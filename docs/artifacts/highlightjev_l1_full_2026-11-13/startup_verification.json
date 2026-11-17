@@ -1,0 +1,66 @@
+{
+  "phase": "running",
+  "parent_pid": 58831,
+  "new_complete_cases": 17,
+  "new_complete_by_dataset": {
+    "qv": 14,
+    "mrhisum": 3
+  },
+  "reused_complete_cases": 10,
+  "total_scope_cases": 3438,
+  "successful_pixel_releases": 17,
+  "max_repeat_error_on_complete_new_cases": 0,
+  "status_snapshot": {
+    "phase": "running",
+    "stop_reason": null,
+    "exited_shards": [],
+    "time": 1794508338.90491,
+    "reused_cases": 10,
+    "shards": {
+      "0": {
+        "phase": "between_videos",
+        "case": null,
+        "completed": 5,
+        "failed_inputs": [],
+        "attempts": 1220,
+        "attempt_limit": 257824,
+        "time": 1794508320.7643716
+      },
+      "1": {
+        "phase": "scoring",
+        "case": "qv_7803",
+        "dataset": "qv",
+        "completed": 4,
+        "failed_inputs": [],
+        "questions_this_case": 226,
+        "questions_total": 250,
+        "attempts": 1265,
+        "attempt_limit": 257916,
+        "time": 1794508338.6968274
+      },
+      "2": {
+        "phase": "between_videos",
+        "case": null,
+        "completed": 5,
+        "failed_inputs": [],
+        "attempts": 1260,
+        "attempt_limit": 258081,
+        "time": 1794508332.7695897
+      },
+      "3": {
+        "phase": "scoring",
+        "case": "mrhisum_video_24642",
+        "dataset": "mrhisum",
+        "completed": 3,
+        "failed_inputs": [],
+        "questions_this_case": 126,
+        "questions_total": 360,
+        "attempts": 1038,
+        "attempt_limit": 258150,
+        "time": 1794508336.1811662
+      }
+    }
+  },
+  "new_inference_failures_found": [],
+  "not_final_results": true
+}

@@ -1,0 +1,167 @@
+........................................................................ [ 12%]
+........................................................................ [ 25%]
+..........................FFF.....FF.................................... [ 38%]
+........................................................................ [ 51%]
+........................................................................ [ 63%]
+........................................................................ [ 76%]
+........................................................................ [ 89%]
+...........................................................              [100%]
+=================================== FAILURES ===================================
+______________ test_frozen_six_window_question_compilation[qv-57] ______________
+
+dataset = 'qv', count = 57
+
+    @pytest.mark.parametrize("dataset,count",[("qv",57),("mrhisum",51)])
+    def test_frozen_six_window_question_compilation(dataset,count):
+>       row, windows, items=sample(dataset)
+
+tests/test_highlightjev_decision.py:82: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_highlightjev_decision.py:29: in sample
+    scope = json.loads((DESIGN / "fixed_scope.json").read_text())
+/usr/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/home/linyifei/MERIT-based-method/docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return self._accessor.open(self, mode, buffering, encoding, errors,
+                                   newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/home/linyifei/MERIT-based-method/docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json'
+
+/usr/lib/python3.10/pathlib.py:1119: FileNotFoundError
+___________ test_frozen_six_window_question_compilation[mrhisum-51] ____________
+
+dataset = 'mrhisum', count = 51
+
+    @pytest.mark.parametrize("dataset,count",[("qv",57),("mrhisum",51)])
+    def test_frozen_six_window_question_compilation(dataset,count):
+>       row, windows, items=sample(dataset)
+
+tests/test_highlightjev_decision.py:82: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_highlightjev_decision.py:29: in sample
+    scope = json.loads((DESIGN / "fixed_scope.json").read_text())
+/usr/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/home/linyifei/MERIT-based-method/docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return self._accessor.open(self, mode, buffering, encoding, errors,
+                                   newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/home/linyifei/MERIT-based-method/docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json'
+
+/usr/lib/python3.10/pathlib.py:1119: FileNotFoundError
+____ test_conditional_schedule_uses_only_presence_and_is_shadow_independent ____
+
+    def test_conditional_schedule_uses_only_presence_and_is_shadow_independent():
+>       row,windows,items=sample()
+
+tests/test_highlightjev_decision.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_highlightjev_decision.py:29: in sample
+    scope = json.loads((DESIGN / "fixed_scope.json").read_text())
+/usr/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/home/linyifei/MERIT-based-method/docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return self._accessor.open(self, mode, buffering, encoding, errors,
+                                   newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/home/linyifei/MERIT-based-method/docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json'
+
+/usr/lib/python3.10/pathlib.py:1119: FileNotFoundError
+___________ test_complete_original_scope_and_deterministic_balancing ___________
+
+    def test_complete_original_scope_and_deterministic_balancing():
+>       rows = full_rows()
+
+tests/test_highlightjev_decision_full.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_highlightjev_decision_full.py:16: in full_rows
+    rows = json.loads((design / "fixed_scope.json").read_text())["cases"]
+/usr/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/home/linyifei/MERIT-based-method/docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return self._accessor.open(self, mode, buffering, encoding, errors,
+                                   newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/home/linyifei/MERIT-based-method/docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json'
+
+/usr/lib/python3.10/pathlib.py:1119: FileNotFoundError
+_______________________ test_duplicate_video_is_rejected _______________________
+
+    def test_duplicate_video_is_rejected():
+>       rows = full_rows()
+
+tests/test_highlightjev_decision_full.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_highlightjev_decision_full.py:16: in full_rows
+    rows = json.loads((design / "fixed_scope.json").read_text())["cases"]
+/usr/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/home/linyifei/MERIT-based-method/docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return self._accessor.open(self, mode, buffering, encoding, errors,
+                                   newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/home/linyifei/MERIT-based-method/docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json'
+
+/usr/lib/python3.10/pathlib.py:1119: FileNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_highlightjev_decision.py::test_frozen_six_window_question_compilation[qv-57]
+FAILED tests/test_highlightjev_decision.py::test_frozen_six_window_question_compilation[mrhisum-51]
+FAILED tests/test_highlightjev_decision.py::test_conditional_schedule_uses_only_presence_and_is_shadow_independent
+FAILED tests/test_highlightjev_decision_full.py::test_complete_original_scope_and_deterministic_balancing
+FAILED tests/test_highlightjev_decision_full.py::test_duplicate_video_is_rejected
+5 failed, 558 passed in 12.67s

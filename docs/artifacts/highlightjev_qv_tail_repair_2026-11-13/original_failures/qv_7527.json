@@ -1,0 +1,8 @@
+{
+  "status": "input_failure",
+  "key": "qv_7527",
+  "error": "Media does not cover the annotation time domain",
+  "model_calls": 0,
+  "traceback": "Traceback (most recent call last):\n  File \"/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/source_snapshot/highlightjev/full_l1.py\", line 37, in prepare_one\n    return {\"status\": \"prepared\", \"receipt\": prepare_case(root, key)}\n  File \"/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/source_snapshot/highlightjev/dataset_input.py\", line 79, in prepare_case\n    validate_media_tail(row[\"dataset\"], row[\"duration\"], sample[\"sampled_duration\"])\n  File \"/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/source_snapshot/highlightjev/dataset_input.py\", line 52, in validate_media_tail\n    raise ValueError(\"Media does not cover the annotation time domain\")\nValueError: Media does not cover the annotation time domain\n",
+  "metric_policy": "zero_credit_full_available_denominator"
+}

@@ -1,0 +1,1860 @@
+{
+  "cross_tab": {
+    "no/no": 356,
+    "unresolved/no": 273,
+    "unresolved/unresolved": 297,
+    "yes/yes": 413,
+    "yes/unresolved": 136,
+    "no/unresolved": 7,
+    "yes/no": 2,
+    "unresolved/yes": 4
+  },
+  "blockers": {
+    "suff_only": 501,
+    "both": 570,
+    "neither": 413,
+    "match_only": 4
+  },
+  "annotation_breakdown": {
+    "both": {
+      "windows": 570,
+      "relevant_annotation": 88,
+      "verygood_annotator_clip_pairs": 139,
+      "known_value": 442
+    },
+    "match_only": {
+      "windows": 4,
+      "relevant_annotation": 0,
+      "verygood_annotator_clip_pairs": 0,
+      "known_value": 4
+    },
+    "neither": {
+      "windows": 413,
+      "relevant_annotation": 317,
+      "verygood_annotator_clip_pairs": 332,
+      "known_value": 413
+    },
+    "suff_only": {
+      "windows": 501,
+      "relevant_annotation": 82,
+      "verygood_annotator_clip_pairs": 90,
+      "known_value": 361
+    }
+  },
+  "probability_pearson": 0.940006535070988,
+  "probability_quantiles": {
+    "match": [
+      0.031565111130476,
+      0.12594446688890457,
+      0.3062248229980469,
+      0.5261720716953278,
+      0.8766764849424362,
+      0.9800994396209717,
+      0.9987965822219849
+    ],
+    "suff": [
+      0.013304738327860832,
+      0.10996333211660385,
+      0.1929367035627365,
+      0.3831934779882431,
+      0.750429704785347,
+      0.944656229019165,
+      0.99739009141922
+    ]
+  },
+  "unresolved_suff_yes_majority": 193,
+  "summary": {
+    "original_070": {
+      "mAP": 37.31661897416036,
+      "Hit1": 50.0,
+      "unknown_windows": 1075,
+      "paired_mAP_minus_original": {
+        "mean_pp": 0.0,
+        "bootstrap_95ci_pp": [
+          0.0,
+          0.0
+        ],
+        "n_cases": 20,
+        "n_source_videos": 6,
+        "seed": 42,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "improved": 0,
+        "worse": 0,
+        "unchanged": 20
+      }
+    },
+    "suff_060_match_070": {
+      "mAP": 39.868011009115705,
+      "Hit1": 50.0,
+      "unknown_windows": 998,
+      "paired_mAP_minus_original": {
+        "mean_pp": 2.5513920349553465,
+        "bootstrap_95ci_pp": [
+          -1.4337522186301168,
+          10.397564762835911
+        ],
+        "n_cases": 20,
+        "n_source_videos": 6,
+        "seed": 42,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "improved": 4,
+        "worse": 10,
+        "unchanged": 6
+      }
+    },
+    "suff_050_match_070": {
+      "mAP": 38.22811637084497,
+      "Hit1": 45.0,
+      "unknown_windows": 967,
+      "paired_mAP_minus_original": {
+        "mean_pp": 0.9114973966846189,
+        "bootstrap_95ci_pp": [
+          -2.257397479217018,
+          5.661021757403699
+        ],
+        "n_cases": 20,
+        "n_source_videos": 6,
+        "seed": 42,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "improved": 5,
+        "worse": 11,
+        "unchanged": 4
+      }
+    },
+    "suff_off_match_070": {
+      "mAP": 36.9502805803911,
+      "Hit1": 40.0,
+      "unknown_windows": 578,
+      "paired_mAP_minus_original": {
+        "mean_pp": -0.3663383937692547,
+        "bootstrap_95ci_pp": [
+          -2.6610296878069564,
+          2.884953066905515
+        ],
+        "n_cases": 20,
+        "n_source_videos": 6,
+        "seed": 42,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "improved": 5,
+        "worse": 11,
+        "unchanged": 4
+      }
+    },
+    "match_off_suff_070": {
+      "mAP": 37.154581937123325,
+      "Hit1": 50.0,
+      "unknown_windows": 1071,
+      "paired_mAP_minus_original": {
+        "mean_pp": -0.1620370370370372,
+        "bootstrap_95ci_pp": [
+          -0.4419191919191924,
+          0.0
+        ],
+        "n_cases": 20,
+        "n_source_videos": 6,
+        "seed": 42,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "improved": 0,
+        "worse": 1,
+        "unchanged": 19
+      }
+    },
+    "both_060": {
+      "mAP": 39.019150668067866,
+      "Hit1": 50.0,
+      "unknown_windows": 983,
+      "paired_mAP_minus_original": {
+        "mean_pp": 1.7025316939075055,
+        "bootstrap_95ci_pp": [
+          -2.501638222624979,
+          10.334627287235172
+        ],
+        "n_cases": 20,
+        "n_source_videos": 6,
+        "seed": 42,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "improved": 4,
+        "worse": 11,
+        "unchanged": 5
+      }
+    },
+    "both_050": {
+      "mAP": 36.189012056970306,
+      "Hit1": 40.0,
+      "unknown_windows": 894,
+      "paired_mAP_minus_original": {
+        "mean_pp": -1.1276069171900531,
+        "bootstrap_95ci_pp": [
+          -4.768090272355005,
+          4.17096508958
+        ],
+        "n_cases": 20,
+        "n_source_videos": 6,
+        "seed": 42,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "improved": 5,
+        "worse": 12,
+        "unchanged": 3
+      }
+    },
+    "both_off_value_only": {
+      "mAP": 29.60851043764857,
+      "Hit1": 25.0,
+      "unknown_windows": 268,
+      "paired_mAP_minus_original": {
+        "mean_pp": -7.7081085365117925,
+        "bootstrap_95ci_pp": [
+          -12.610993215162763,
+          -3.478472873962581
+        ],
+        "n_cases": 20,
+        "n_source_videos": 6,
+        "seed": 42,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "improved": 4,
+        "worse": 14,
+        "unchanged": 2
+      }
+    },
+    "match_probability_only": {
+      "mAP": 47.5917033447637,
+      "Hit1": 75.0,
+      "unknown_windows": 0,
+      "paired_mAP_minus_original": {
+        "mean_pp": 10.275084370603343,
+        "bootstrap_95ci_pp": [
+          6.887782756661385,
+          15.56942829446541
+        ],
+        "n_cases": 20,
+        "n_source_videos": 6,
+        "seed": 42,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "improved": 16,
+        "worse": 3,
+        "unchanged": 1
+      }
+    },
+    "suff_probability_only": {
+      "mAP": 47.23296238993085,
+      "Hit1": 75.0,
+      "unknown_windows": 0,
+      "paired_mAP_minus_original": {
+        "mean_pp": 9.916343415770488,
+        "bootstrap_95ci_pp": [
+          6.247925000626505,
+          15.716367002115721
+        ],
+        "n_cases": 20,
+        "n_source_videos": 6,
+        "seed": 42,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "improved": 15,
+        "worse": 4,
+        "unchanged": 1
+      }
+    }
+  },
+  "per_case": {
+    "qv_2579": {
+      "original_070": {
+        "mAP": 15.5699096225412,
+        "Hit1": 0.0,
+        "unknown_windows": 53,
+        "distinct_scores": 23
+      },
+      "suff_060_match_070": {
+        "mAP": 18.120414673046252,
+        "Hit1": 0.0,
+        "unknown_windows": 48,
+        "distinct_scores": 28
+      },
+      "suff_050_match_070": {
+        "mAP": 18.120414673046252,
+        "Hit1": 0.0,
+        "unknown_windows": 48,
+        "distinct_scores": 28
+      },
+      "suff_off_match_070": {
+        "mAP": 18.120414673046252,
+        "Hit1": 0.0,
+        "unknown_windows": 5,
+        "distinct_scores": 29
+      },
+      "match_off_suff_070": {
+        "mAP": 15.5699096225412,
+        "Hit1": 0.0,
+        "unknown_windows": 53,
+        "distinct_scores": 23
+      },
+      "both_060": {
+        "mAP": 18.120414673046252,
+        "Hit1": 0.0,
+        "unknown_windows": 48,
+        "distinct_scores": 28
+      },
+      "both_050": {
+        "mAP": 18.120414673046252,
+        "Hit1": 0.0,
+        "unknown_windows": 48,
+        "distinct_scores": 28
+      },
+      "both_off_value_only": {
+        "mAP": 17.915286467918044,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "match_probability_only": {
+        "mAP": 19.14052287581699,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 18.319809941520468,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_5071": {
+      "original_070": {
+        "mAP": 21.944444444444443,
+        "Hit1": 0.0,
+        "unknown_windows": 66,
+        "distinct_scores": 10
+      },
+      "suff_060_match_070": {
+        "mAP": 18.94179894179894,
+        "Hit1": 0.0,
+        "unknown_windows": 65,
+        "distinct_scores": 11
+      },
+      "suff_050_match_070": {
+        "mAP": 18.94179894179894,
+        "Hit1": 0.0,
+        "unknown_windows": 65,
+        "distinct_scores": 11
+      },
+      "suff_off_match_070": {
+        "mAP": 18.94179894179894,
+        "Hit1": 0.0,
+        "unknown_windows": 21,
+        "distinct_scores": 12
+      },
+      "match_off_suff_070": {
+        "mAP": 21.944444444444443,
+        "Hit1": 0.0,
+        "unknown_windows": 66,
+        "distinct_scores": 10
+      },
+      "both_060": {
+        "mAP": 18.94179894179894,
+        "Hit1": 0.0,
+        "unknown_windows": 64,
+        "distinct_scores": 12
+      },
+      "both_050": {
+        "mAP": 18.94179894179894,
+        "Hit1": 0.0,
+        "unknown_windows": 60,
+        "distinct_scores": 12
+      },
+      "both_off_value_only": {
+        "mAP": 8.333333333333332,
+        "Hit1": 0.0,
+        "unknown_windows": 49,
+        "distinct_scores": 27
+      },
+      "match_probability_only": {
+        "mAP": 18.94179894179894,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 18.94179894179894,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_5342": {
+      "original_070": {
+        "mAP": 53.307071112454665,
+        "Hit1": 100.0,
+        "unknown_windows": 39,
+        "distinct_scores": 37
+      },
+      "suff_060_match_070": {
+        "mAP": 49.36795692936044,
+        "Hit1": 100.0,
+        "unknown_windows": 37,
+        "distinct_scores": 39
+      },
+      "suff_050_match_070": {
+        "mAP": 49.36795692936044,
+        "Hit1": 100.0,
+        "unknown_windows": 37,
+        "distinct_scores": 39
+      },
+      "suff_off_match_070": {
+        "mAP": 49.36795692936044,
+        "Hit1": 100.0,
+        "unknown_windows": 33,
+        "distinct_scores": 40
+      },
+      "match_off_suff_070": {
+        "mAP": 53.307071112454665,
+        "Hit1": 100.0,
+        "unknown_windows": 39,
+        "distinct_scores": 37
+      },
+      "both_060": {
+        "mAP": 49.36795692936044,
+        "Hit1": 100.0,
+        "unknown_windows": 37,
+        "distinct_scores": 39
+      },
+      "both_050": {
+        "mAP": 49.36795692936044,
+        "Hit1": 100.0,
+        "unknown_windows": 37,
+        "distinct_scores": 39
+      },
+      "both_off_value_only": {
+        "mAP": 49.36795692936044,
+        "Hit1": 100.0,
+        "unknown_windows": 36,
+        "distinct_scores": 40
+      },
+      "match_probability_only": {
+        "mAP": 68.96787160062013,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 71.68047803182938,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_8636": {
+      "original_070": {
+        "mAP": 59.39393939393939,
+        "Hit1": 0.0,
+        "unknown_windows": 58,
+        "distinct_scores": 18
+      },
+      "suff_060_match_070": {
+        "mAP": 58.838383838383834,
+        "Hit1": 0.0,
+        "unknown_windows": 57,
+        "distinct_scores": 19
+      },
+      "suff_050_match_070": {
+        "mAP": 58.838383838383834,
+        "Hit1": 0.0,
+        "unknown_windows": 57,
+        "distinct_scores": 19
+      },
+      "suff_off_match_070": {
+        "mAP": 58.838383838383834,
+        "Hit1": 0.0,
+        "unknown_windows": 36,
+        "distinct_scores": 22
+      },
+      "match_off_suff_070": {
+        "mAP": 59.39393939393939,
+        "Hit1": 0.0,
+        "unknown_windows": 58,
+        "distinct_scores": 18
+      },
+      "both_060": {
+        "mAP": 58.838383838383834,
+        "Hit1": 0.0,
+        "unknown_windows": 57,
+        "distinct_scores": 19
+      },
+      "both_050": {
+        "mAP": 58.838383838383834,
+        "Hit1": 0.0,
+        "unknown_windows": 57,
+        "distinct_scores": 19
+      },
+      "both_off_value_only": {
+        "mAP": 58.838383838383834,
+        "Hit1": 0.0,
+        "unknown_windows": 17,
+        "distinct_scores": 59
+      },
+      "match_probability_only": {
+        "mAP": 61.24338624338623,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 60.403050108932455,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_8749": {
+      "original_070": {
+        "mAP": 52.38095238095239,
+        "Hit1": 100.0,
+        "unknown_windows": 68,
+        "distinct_scores": 8
+      },
+      "suff_060_match_070": {
+        "mAP": 52.38095238095239,
+        "Hit1": 100.0,
+        "unknown_windows": 68,
+        "distinct_scores": 8
+      },
+      "suff_050_match_070": {
+        "mAP": 52.38095238095239,
+        "Hit1": 100.0,
+        "unknown_windows": 68,
+        "distinct_scores": 8
+      },
+      "suff_off_match_070": {
+        "mAP": 52.38095238095239,
+        "Hit1": 100.0,
+        "unknown_windows": 16,
+        "distinct_scores": 9
+      },
+      "match_off_suff_070": {
+        "mAP": 52.38095238095239,
+        "Hit1": 100.0,
+        "unknown_windows": 68,
+        "distinct_scores": 8
+      },
+      "both_060": {
+        "mAP": 47.02380952380952,
+        "Hit1": 100.0,
+        "unknown_windows": 67,
+        "distinct_scores": 9
+      },
+      "both_050": {
+        "mAP": 40.74074074074075,
+        "Hit1": 0.0,
+        "unknown_windows": 66,
+        "distinct_scores": 10
+      },
+      "both_off_value_only": {
+        "mAP": 22.916666666666664,
+        "Hit1": 0.0,
+        "unknown_windows": 54,
+        "distinct_scores": 20
+      },
+      "match_probability_only": {
+        "mAP": 55.55555555555555,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 53.095238095238095,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_2638": {
+      "original_070": {
+        "mAP": 12.417861409796894,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_060_match_070": {
+        "mAP": 12.417861409796894,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_050_match_070": {
+        "mAP": 12.417861409796894,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_off_match_070": {
+        "mAP": 12.417861409796894,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "match_off_suff_070": {
+        "mAP": 12.417861409796894,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "both_060": {
+        "mAP": 12.417861409796894,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "both_050": {
+        "mAP": 12.417861409796894,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "both_off_value_only": {
+        "mAP": 12.417861409796894,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "match_probability_only": {
+        "mAP": 3.2955974842767293,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 3.2839506172839505,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_5979": {
+      "original_070": {
+        "mAP": 33.12077294685991,
+        "Hit1": 100.0,
+        "unknown_windows": 53,
+        "distinct_scores": 23
+      },
+      "suff_060_match_070": {
+        "mAP": 32.79951025405571,
+        "Hit1": 100.0,
+        "unknown_windows": 42,
+        "distinct_scores": 34
+      },
+      "suff_050_match_070": {
+        "mAP": 33.914328469884026,
+        "Hit1": 100.0,
+        "unknown_windows": 39,
+        "distinct_scores": 37
+      },
+      "suff_off_match_070": {
+        "mAP": 33.914328469884026,
+        "Hit1": 100.0,
+        "unknown_windows": 18,
+        "distinct_scores": 38
+      },
+      "match_off_suff_070": {
+        "mAP": 33.12077294685991,
+        "Hit1": 100.0,
+        "unknown_windows": 53,
+        "distinct_scores": 23
+      },
+      "both_060": {
+        "mAP": 32.79951025405571,
+        "Hit1": 100.0,
+        "unknown_windows": 42,
+        "distinct_scores": 34
+      },
+      "both_050": {
+        "mAP": 33.942975460981,
+        "Hit1": 100.0,
+        "unknown_windows": 31,
+        "distinct_scores": 42
+      },
+      "both_off_value_only": {
+        "mAP": 33.04380159837825,
+        "Hit1": 100.0,
+        "unknown_windows": 2,
+        "distinct_scores": 74
+      },
+      "match_probability_only": {
+        "mAP": 34.171828623048135,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 32.91446210133169,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_6223": {
+      "original_070": {
+        "mAP": 35.76497806622198,
+        "Hit1": 100.0,
+        "unknown_windows": 32,
+        "distinct_scores": 44
+      },
+      "suff_060_match_070": {
+        "mAP": 35.67078189300412,
+        "Hit1": 100.0,
+        "unknown_windows": 30,
+        "distinct_scores": 46
+      },
+      "suff_050_match_070": {
+        "mAP": 35.67078189300412,
+        "Hit1": 100.0,
+        "unknown_windows": 30,
+        "distinct_scores": 46
+      },
+      "suff_off_match_070": {
+        "mAP": 31.09534518705929,
+        "Hit1": 0.0,
+        "unknown_windows": 20,
+        "distinct_scores": 53
+      },
+      "match_off_suff_070": {
+        "mAP": 35.76497806622198,
+        "Hit1": 100.0,
+        "unknown_windows": 32,
+        "distinct_scores": 44
+      },
+      "both_060": {
+        "mAP": 35.67078189300412,
+        "Hit1": 100.0,
+        "unknown_windows": 30,
+        "distinct_scores": 46
+      },
+      "both_050": {
+        "mAP": 35.67078189300412,
+        "Hit1": 100.0,
+        "unknown_windows": 30,
+        "distinct_scores": 46
+      },
+      "both_off_value_only": {
+        "mAP": 28.322036687298507,
+        "Hit1": 0.0,
+        "unknown_windows": 9,
+        "distinct_scores": 67
+      },
+      "match_probability_only": {
+        "mAP": 66.28507295173961,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 66.34086497398867,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_8737": {
+      "original_070": {
+        "mAP": 15.112433862433864,
+        "Hit1": 0.0,
+        "unknown_windows": 49,
+        "distinct_scores": 15
+      },
+      "suff_060_match_070": {
+        "mAP": 13.890478734228736,
+        "Hit1": 0.0,
+        "unknown_windows": 47,
+        "distinct_scores": 17
+      },
+      "suff_050_match_070": {
+        "mAP": 12.863756613756614,
+        "Hit1": 0.0,
+        "unknown_windows": 45,
+        "distinct_scores": 19
+      },
+      "suff_off_match_070": {
+        "mAP": 13.333333333333334,
+        "Hit1": 0.0,
+        "unknown_windows": 43,
+        "distinct_scores": 21
+      },
+      "match_off_suff_070": {
+        "mAP": 11.87169312169312,
+        "Hit1": 0.0,
+        "unknown_windows": 45,
+        "distinct_scores": 19
+      },
+      "both_060": {
+        "mAP": 9.405912123303429,
+        "Hit1": 0.0,
+        "unknown_windows": 40,
+        "distinct_scores": 24
+      },
+      "both_050": {
+        "mAP": 4.873072160306203,
+        "Hit1": 0.0,
+        "unknown_windows": 14,
+        "distinct_scores": 49
+      },
+      "both_off_value_only": {
+        "mAP": 4.444444444444445,
+        "Hit1": 0.0,
+        "unknown_windows": 3,
+        "distinct_scores": 61
+      },
+      "match_probability_only": {
+        "mAP": 33.33333333333333,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 63
+      },
+      "suff_probability_only": {
+        "mAP": 25.852490421455936,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 63
+      }
+    },
+    "qv_8783": {
+      "original_070": {
+        "mAP": 83.34545454545456,
+        "Hit1": 0.0,
+        "unknown_windows": 64,
+        "distinct_scores": 12
+      },
+      "suff_060_match_070": {
+        "mAP": 80.62652499016136,
+        "Hit1": 0.0,
+        "unknown_windows": 60,
+        "distinct_scores": 16
+      },
+      "suff_050_match_070": {
+        "mAP": 80.96296296296296,
+        "Hit1": 0.0,
+        "unknown_windows": 59,
+        "distinct_scores": 17
+      },
+      "suff_off_match_070": {
+        "mAP": 80.48309178743963,
+        "Hit1": 0.0,
+        "unknown_windows": 52,
+        "distinct_scores": 18
+      },
+      "match_off_suff_070": {
+        "mAP": 83.34545454545456,
+        "Hit1": 0.0,
+        "unknown_windows": 64,
+        "distinct_scores": 12
+      },
+      "both_060": {
+        "mAP": 80.33792470156106,
+        "Hit1": 0.0,
+        "unknown_windows": 58,
+        "distinct_scores": 18
+      },
+      "both_050": {
+        "mAP": 79.8820816864295,
+        "Hit1": 0.0,
+        "unknown_windows": 51,
+        "distinct_scores": 25
+      },
+      "both_off_value_only": {
+        "mAP": 78.20579362104964,
+        "Hit1": 0.0,
+        "unknown_windows": 1,
+        "distinct_scores": 75
+      },
+      "match_probability_only": {
+        "mAP": 80.06456819205886,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 80.856642187281,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_781": {
+      "original_070": {
+        "mAP": 32.87074829931973,
+        "Hit1": 100.0,
+        "unknown_windows": 59,
+        "distinct_scores": 17
+      },
+      "suff_060_match_070": {
+        "mAP": 23.81045751633987,
+        "Hit1": 0.0,
+        "unknown_windows": 56,
+        "distinct_scores": 20
+      },
+      "suff_050_match_070": {
+        "mAP": 15.920634920634921,
+        "Hit1": 0.0,
+        "unknown_windows": 47,
+        "distinct_scores": 29
+      },
+      "suff_off_match_070": {
+        "mAP": 16.97530864197531,
+        "Hit1": 0.0,
+        "unknown_windows": 45,
+        "distinct_scores": 31
+      },
+      "match_off_suff_070": {
+        "mAP": 32.87074829931973,
+        "Hit1": 100.0,
+        "unknown_windows": 59,
+        "distinct_scores": 17
+      },
+      "both_060": {
+        "mAP": 23.81045751633987,
+        "Hit1": 0.0,
+        "unknown_windows": 56,
+        "distinct_scores": 20
+      },
+      "both_050": {
+        "mAP": 15.920634920634921,
+        "Hit1": 0.0,
+        "unknown_windows": 47,
+        "distinct_scores": 29
+      },
+      "both_off_value_only": {
+        "mAP": 16.666666666666664,
+        "Hit1": 0.0,
+        "unknown_windows": 15,
+        "distinct_scores": 61
+      },
+      "match_probability_only": {
+        "mAP": 57.184429327286466,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 57.89545703338806,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_3359": {
+      "original_070": {
+        "mAP": 8.095238095238095,
+        "Hit1": 0.0,
+        "unknown_windows": 18,
+        "distinct_scores": 58
+      },
+      "suff_060_match_070": {
+        "mAP": 8.095238095238095,
+        "Hit1": 0.0,
+        "unknown_windows": 13,
+        "distinct_scores": 63
+      },
+      "suff_050_match_070": {
+        "mAP": 8.095238095238095,
+        "Hit1": 0.0,
+        "unknown_windows": 13,
+        "distinct_scores": 63
+      },
+      "suff_off_match_070": {
+        "mAP": 8.095238095238095,
+        "Hit1": 0.0,
+        "unknown_windows": 13,
+        "distinct_scores": 63
+      },
+      "match_off_suff_070": {
+        "mAP": 8.095238095238095,
+        "Hit1": 0.0,
+        "unknown_windows": 18,
+        "distinct_scores": 58
+      },
+      "both_060": {
+        "mAP": 8.095238095238095,
+        "Hit1": 0.0,
+        "unknown_windows": 11,
+        "distinct_scores": 65
+      },
+      "both_050": {
+        "mAP": 8.095238095238095,
+        "Hit1": 0.0,
+        "unknown_windows": 6,
+        "distinct_scores": 70
+      },
+      "both_off_value_only": {
+        "mAP": 8.095238095238095,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "match_probability_only": {
+        "mAP": 14.444444444444446,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 13.333333333333334,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_3503": {
+      "original_070": {
+        "mAP": 33.17438271604939,
+        "Hit1": 100.0,
+        "unknown_windows": 63,
+        "distinct_scores": 13
+      },
+      "suff_060_match_070": {
+        "mAP": 33.15099715099715,
+        "Hit1": 100.0,
+        "unknown_windows": 62,
+        "distinct_scores": 14
+      },
+      "suff_050_match_070": {
+        "mAP": 33.15099715099715,
+        "Hit1": 100.0,
+        "unknown_windows": 62,
+        "distinct_scores": 14
+      },
+      "suff_off_match_070": {
+        "mAP": 32.728395061728385,
+        "Hit1": 100.0,
+        "unknown_windows": 37,
+        "distinct_scores": 18
+      },
+      "match_off_suff_070": {
+        "mAP": 33.17438271604939,
+        "Hit1": 100.0,
+        "unknown_windows": 63,
+        "distinct_scores": 13
+      },
+      "both_060": {
+        "mAP": 33.15099715099715,
+        "Hit1": 100.0,
+        "unknown_windows": 62,
+        "distinct_scores": 14
+      },
+      "both_050": {
+        "mAP": 33.15099715099715,
+        "Hit1": 100.0,
+        "unknown_windows": 61,
+        "distinct_scores": 15
+      },
+      "both_off_value_only": {
+        "mAP": 32.27716876910425,
+        "Hit1": 100.0,
+        "unknown_windows": 36,
+        "distinct_scores": 40
+      },
+      "match_probability_only": {
+        "mAP": 51.864085595897556,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 53.302716363322425,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_4625": {
+      "original_070": {
+        "mAP": 45.45454545454546,
+        "Hit1": 100.0,
+        "unknown_windows": 63,
+        "distinct_scores": 13
+      },
+      "suff_060_match_070": {
+        "mAP": 45.45454545454546,
+        "Hit1": 100.0,
+        "unknown_windows": 62,
+        "distinct_scores": 14
+      },
+      "suff_050_match_070": {
+        "mAP": 36.1904761904762,
+        "Hit1": 0.0,
+        "unknown_windows": 59,
+        "distinct_scores": 17
+      },
+      "suff_off_match_070": {
+        "mAP": 26.294903926482878,
+        "Hit1": 0.0,
+        "unknown_windows": 52,
+        "distinct_scores": 24
+      },
+      "match_off_suff_070": {
+        "mAP": 45.45454545454546,
+        "Hit1": 100.0,
+        "unknown_windows": 63,
+        "distinct_scores": 13
+      },
+      "both_060": {
+        "mAP": 45.45454545454546,
+        "Hit1": 100.0,
+        "unknown_windows": 62,
+        "distinct_scores": 14
+      },
+      "both_050": {
+        "mAP": 36.1904761904762,
+        "Hit1": 0.0,
+        "unknown_windows": 59,
+        "distinct_scores": 17
+      },
+      "both_off_value_only": {
+        "mAP": 16.240399385560675,
+        "Hit1": 0.0,
+        "unknown_windows": 10,
+        "distinct_scores": 66
+      },
+      "match_probability_only": {
+        "mAP": 45.45454545454546,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 45.45454545454546,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_7803": {
+      "original_070": {
+        "mAP": 5.333333333333334,
+        "Hit1": 0.0,
+        "unknown_windows": 75,
+        "distinct_scores": 1
+      },
+      "suff_060_match_070": {
+        "mAP": 61.851851851851855,
+        "Hit1": 100.0,
+        "unknown_windows": 68,
+        "distinct_scores": 8
+      },
+      "suff_050_match_070": {
+        "mAP": 47.11111111111111,
+        "Hit1": 100.0,
+        "unknown_windows": 64,
+        "distinct_scores": 12
+      },
+      "suff_off_match_070": {
+        "mAP": 47.11111111111111,
+        "Hit1": 100.0,
+        "unknown_windows": 60,
+        "distinct_scores": 13
+      },
+      "match_off_suff_070": {
+        "mAP": 5.333333333333334,
+        "Hit1": 0.0,
+        "unknown_windows": 75,
+        "distinct_scores": 1
+      },
+      "both_060": {
+        "mAP": 61.851851851851855,
+        "Hit1": 100.0,
+        "unknown_windows": 68,
+        "distinct_scores": 8
+      },
+      "both_050": {
+        "mAP": 47.11111111111111,
+        "Hit1": 100.0,
+        "unknown_windows": 64,
+        "distinct_scores": 12
+      },
+      "both_off_value_only": {
+        "mAP": 35.16483516483517,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "match_probability_only": {
+        "mAP": 38.484848484848484,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 46.46464646464647,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_8056": {
+      "original_070": {
+        "mAP": 25.0,
+        "Hit1": 0.0,
+        "unknown_windows": 70,
+        "distinct_scores": 6
+      },
+      "suff_060_match_070": {
+        "mAP": 25.0,
+        "Hit1": 0.0,
+        "unknown_windows": 70,
+        "distinct_scores": 6
+      },
+      "suff_050_match_070": {
+        "mAP": 22.349206349206348,
+        "Hit1": 0.0,
+        "unknown_windows": 68,
+        "distinct_scores": 8
+      },
+      "suff_off_match_070": {
+        "mAP": 17.058201058201057,
+        "Hit1": 0.0,
+        "unknown_windows": 61,
+        "distinct_scores": 11
+      },
+      "match_off_suff_070": {
+        "mAP": 25.0,
+        "Hit1": 0.0,
+        "unknown_windows": 70,
+        "distinct_scores": 6
+      },
+      "both_060": {
+        "mAP": 25.0,
+        "Hit1": 0.0,
+        "unknown_windows": 70,
+        "distinct_scores": 6
+      },
+      "both_050": {
+        "mAP": 22.349206349206348,
+        "Hit1": 0.0,
+        "unknown_windows": 64,
+        "distinct_scores": 10
+      },
+      "both_off_value_only": {
+        "mAP": 3.472222222222222,
+        "Hit1": 0.0,
+        "unknown_windows": 8,
+        "distinct_scores": 67
+      },
+      "match_probability_only": {
+        "mAP": 36.6969696969697,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 31.185185185185187,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_2321": {
+      "original_070": {
+        "mAP": 9.777777777777779,
+        "Hit1": 0.0,
+        "unknown_windows": 54,
+        "distinct_scores": 22
+      },
+      "suff_060_match_070": {
+        "mAP": 11.655026455026459,
+        "Hit1": 0.0,
+        "unknown_windows": 25,
+        "distinct_scores": 51
+      },
+      "suff_050_match_070": {
+        "mAP": 13.052099946836787,
+        "Hit1": 0.0,
+        "unknown_windows": 20,
+        "distinct_scores": 56
+      },
+      "suff_off_match_070": {
+        "mAP": 13.582251082251082,
+        "Hit1": 0.0,
+        "unknown_windows": 17,
+        "distinct_scores": 58
+      },
+      "match_off_suff_070": {
+        "mAP": 9.777777777777779,
+        "Hit1": 0.0,
+        "unknown_windows": 54,
+        "distinct_scores": 22
+      },
+      "both_060": {
+        "mAP": 11.655026455026459,
+        "Hit1": 0.0,
+        "unknown_windows": 25,
+        "distinct_scores": 51
+      },
+      "both_050": {
+        "mAP": 13.052099946836787,
+        "Hit1": 0.0,
+        "unknown_windows": 20,
+        "distinct_scores": 56
+      },
+      "both_off_value_only": {
+        "mAP": 13.007190549563429,
+        "Hit1": 0.0,
+        "unknown_windows": 2,
+        "distinct_scores": 74
+      },
+      "match_probability_only": {
+        "mAP": 13.69047619047619,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 13.437183383991893,
+        "Hit1": 0.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_2343": {
+      "original_070": {
+        "mAP": 93.76853602184413,
+        "Hit1": 0.0,
+        "unknown_windows": 51,
+        "distinct_scores": 25
+      },
+      "suff_060_match_070": {
+        "mAP": 89.89855072463769,
+        "Hit1": 0.0,
+        "unknown_windows": 50,
+        "distinct_scores": 26
+      },
+      "suff_050_match_070": {
+        "mAP": 89.89855072463769,
+        "Hit1": 0.0,
+        "unknown_windows": 50,
+        "distinct_scores": 26
+      },
+      "suff_off_match_070": {
+        "mAP": 86.33816425120773,
+        "Hit1": 0.0,
+        "unknown_windows": 40,
+        "distinct_scores": 28
+      },
+      "match_off_suff_070": {
+        "mAP": 93.76853602184413,
+        "Hit1": 0.0,
+        "unknown_windows": 51,
+        "distinct_scores": 25
+      },
+      "both_060": {
+        "mAP": 83.05165366034933,
+        "Hit1": 0.0,
+        "unknown_windows": 48,
+        "distinct_scores": 28
+      },
+      "both_050": {
+        "mAP": 69.79959482624278,
+        "Hit1": 0.0,
+        "unknown_windows": 43,
+        "distinct_scores": 33
+      },
+      "both_off_value_only": {
+        "mAP": 43.589743589743584,
+        "Hit1": 0.0,
+        "unknown_windows": 11,
+        "distinct_scores": 65
+      },
+      "match_probability_only": {
+        "mAP": 98.81085098476404,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 98.81085098476404,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_5926": {
+      "original_070": {
+        "mAP": 73.6111111111111,
+        "Hit1": 100.0,
+        "unknown_windows": 66,
+        "distinct_scores": 10
+      },
+      "suff_060_match_070": {
+        "mAP": 73.6111111111111,
+        "Hit1": 100.0,
+        "unknown_windows": 66,
+        "distinct_scores": 10
+      },
+      "suff_050_match_070": {
+        "mAP": 73.6111111111111,
+        "Hit1": 100.0,
+        "unknown_windows": 66,
+        "distinct_scores": 10
+      },
+      "suff_off_match_070": {
+        "mAP": 73.6111111111111,
+        "Hit1": 100.0,
+        "unknown_windows": 3,
+        "distinct_scores": 11
+      },
+      "match_off_suff_070": {
+        "mAP": 73.6111111111111,
+        "Hit1": 100.0,
+        "unknown_windows": 66,
+        "distinct_scores": 10
+      },
+      "both_060": {
+        "mAP": 73.6111111111111,
+        "Hit1": 100.0,
+        "unknown_windows": 66,
+        "distinct_scores": 10
+      },
+      "both_050": {
+        "mAP": 73.6111111111111,
+        "Hit1": 100.0,
+        "unknown_windows": 66,
+        "distinct_scores": 10
+      },
+      "both_off_value_only": {
+        "mAP": 62.96296296296296,
+        "Hit1": 0.0,
+        "unknown_windows": 11,
+        "distinct_scores": 19
+      },
+      "match_probability_only": {
+        "mAP": 95.55555555555556,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 95.55555555555556,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    },
+    "qv_9760": {
+      "original_070": {
+        "mAP": 36.888888888888886,
+        "Hit1": 100.0,
+        "unknown_windows": 74,
+        "distinct_scores": 2
+      },
+      "suff_060_match_070": {
+        "mAP": 51.77777777777778,
+        "Hit1": 100.0,
+        "unknown_windows": 72,
+        "distinct_scores": 4
+      },
+      "suff_050_match_070": {
+        "mAP": 51.70370370370371,
+        "Hit1": 100.0,
+        "unknown_windows": 70,
+        "distinct_scores": 6
+      },
+      "suff_off_match_070": {
+        "mAP": 48.317460317460316,
+        "Hit1": 100.0,
+        "unknown_windows": 6,
+        "distinct_scores": 8
+      },
+      "match_off_suff_070": {
+        "mAP": 36.888888888888886,
+        "Hit1": 100.0,
+        "unknown_windows": 74,
+        "distinct_scores": 2
+      },
+      "both_060": {
+        "mAP": 51.77777777777778,
+        "Hit1": 100.0,
+        "unknown_windows": 72,
+        "distinct_scores": 4
+      },
+      "both_050": {
+        "mAP": 51.70370370370371,
+        "Hit1": 100.0,
+        "unknown_windows": 70,
+        "distinct_scores": 6
+      },
+      "both_off_value_only": {
+        "mAP": 46.88821635044427,
+        "Hit1": 100.0,
+        "unknown_windows": 4,
+        "distinct_scores": 15
+      },
+      "match_probability_only": {
+        "mAP": 58.64832535885167,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      },
+      "suff_probability_only": {
+        "mAP": 57.53098861922391,
+        "Hit1": 100.0,
+        "unknown_windows": 0,
+        "distinct_scores": 75
+      }
+    }
+  },
+  "per_case_diagnostics": {
+    "qv_2579": {
+      "query": "A girl and her mother cooked while talking with each other on facetime.",
+      "source_video": "NUsG9BgSes0",
+      "cross_tab": {
+        "no/no": 43,
+        "unresolved/no": 4,
+        "unresolved/unresolved": 1,
+        "yes/yes": 22,
+        "yes/unresolved": 5
+      },
+      "blockers": {
+        "suff_only": 48,
+        "both": 5,
+        "neither": 22
+      },
+      "known_value_hidden": 53
+    },
+    "qv_5071": {
+      "query": "A woman sitting in front of a desk wearing headphones and using her laptop",
+      "source_video": "NUsG9BgSes0",
+      "cross_tab": {
+        "no/no": 40,
+        "unresolved/unresolved": 19,
+        "no/unresolved": 4,
+        "unresolved/no": 2,
+        "yes/unresolved": 1,
+        "yes/yes": 9
+      },
+      "blockers": {
+        "suff_only": 45,
+        "both": 21,
+        "neither": 9
+      },
+      "known_value_hidden": 17
+    },
+    "qv_5342": {
+      "query": "An Asian woman wearing a Boston t-shirt is in her home talking.",
+      "source_video": "NUsG9BgSes0",
+      "cross_tab": {
+        "no/no": 4,
+        "unresolved/unresolved": 27,
+        "unresolved/no": 4,
+        "yes/unresolved": 4,
+        "yes/yes": 36
+      },
+      "blockers": {
+        "suff_only": 8,
+        "both": 31,
+        "neither": 36
+      },
+      "known_value_hidden": 3
+    },
+    "qv_8636": {
+      "query": "Woman holds up a green bottle.",
+      "source_video": "NUsG9BgSes0",
+      "cross_tab": {
+        "yes/unresolved": 3,
+        "unresolved/no": 28,
+        "unresolved/unresolved": 8,
+        "no/no": 19,
+        "yes/yes": 17
+      },
+      "blockers": {
+        "suff_only": 22,
+        "both": 36,
+        "neither": 17
+      },
+      "known_value_hidden": 41
+    },
+    "qv_8749": {
+      "query": "Woman opens a cup of noodles and puts in water.",
+      "source_video": "NUsG9BgSes0",
+      "cross_tab": {
+        "unresolved/unresolved": 6,
+        "no/no": 51,
+        "unresolved/no": 10,
+        "yes/yes": 7,
+        "no/unresolved": 1
+      },
+      "blockers": {
+        "both": 16,
+        "suff_only": 52,
+        "neither": 7
+      },
+      "known_value_hidden": 14
+    },
+    "qv_2638": {
+      "query": "Woman in plaid shirt sits still by a red couch.",
+      "source_video": "bP5KfdFJzC4",
+      "cross_tab": {
+        "yes/yes": 75
+      },
+      "blockers": {
+        "neither": 75
+      },
+      "known_value_hidden": 0
+    },
+    "qv_5979": {
+      "query": "A video showing how to prepare a dish with beans",
+      "source_video": "bP5KfdFJzC4",
+      "cross_tab": {
+        "unresolved/unresolved": 17,
+        "no/unresolved": 2,
+        "no/no": 19,
+        "yes/unresolved": 15,
+        "yes/yes": 22
+      },
+      "blockers": {
+        "both": 17,
+        "suff_only": 36,
+        "neither": 22
+      },
+      "known_value_hidden": 51
+    },
+    "qv_6223": {
+      "query": "A woman in plaid black and white is showing images to her kid on her laptop",
+      "source_video": "bP5KfdFJzC4",
+      "cross_tab": {
+        "no/no": 4,
+        "unresolved/no": 11,
+        "unresolved/unresolved": 9,
+        "yes/yes": 43,
+        "yes/unresolved": 6,
+        "yes/no": 2
+      },
+      "blockers": {
+        "suff_only": 12,
+        "both": 20,
+        "neither": 43
+      },
+      "known_value_hidden": 23
+    },
+    "qv_8737": {
+      "query": "A family is playing basketball together on a green court outside.",
+      "source_video": "bP5KfdFJzC4",
+      "cross_tab": {
+        "yes/unresolved": 6,
+        "yes/yes": 14,
+        "unresolved/unresolved": 36,
+        "unresolved/no": 3,
+        "unresolved/yes": 4
+      },
+      "blockers": {
+        "suff_only": 6,
+        "neither": 14,
+        "both": 39,
+        "match_only": 4
+      },
+      "known_value_hidden": 46
+    },
+    "qv_8783": {
+      "query": "A kid in blue hoodie is sitting with a paper in front of him and then he starts to writing on the paper",
+      "source_video": "bP5KfdFJzC4",
+      "cross_tab": {
+        "yes/yes": 11,
+        "yes/unresolved": 6,
+        "unresolved/unresolved": 48,
+        "unresolved/no": 3,
+        "no/no": 7
+      },
+      "blockers": {
+        "neither": 11,
+        "suff_only": 13,
+        "both": 51
+      },
+      "known_value_hidden": 63
+    },
+    "qv_781": {
+      "query": "Man talks to the camera while fiddling with his mask.",
+      "source_video": "nY42UppPhhg",
+      "cross_tab": {
+        "yes/unresolved": 14,
+        "yes/yes": 16,
+        "unresolved/unresolved": 7,
+        "unresolved/no": 38
+      },
+      "blockers": {
+        "suff_only": 14,
+        "neither": 16,
+        "both": 45
+      },
+      "known_value_hidden": 44
+    },
+    "qv_3359": {
+      "query": "Man wears a bandana around his face while out and about.",
+      "source_video": "nY42UppPhhg",
+      "cross_tab": {
+        "yes/yes": 57,
+        "yes/unresolved": 5,
+        "unresolved/unresolved": 13
+      },
+      "blockers": {
+        "neither": 57,
+        "suff_only": 5,
+        "both": 13
+      },
+      "known_value_hidden": 18
+    },
+    "qv_3503": {
+      "query": "A man talking from a beach",
+      "source_video": "nY42UppPhhg",
+      "cross_tab": {
+        "unresolved/no": 28,
+        "no/no": 22,
+        "yes/unresolved": 4,
+        "yes/yes": 12,
+        "unresolved/unresolved": 9
+      },
+      "blockers": {
+        "both": 37,
+        "suff_only": 26,
+        "neither": 12
+      },
+      "known_value_hidden": 27
+    },
+    "qv_4625": {
+      "query": "A woman wearing glasses eating something at a street market",
+      "source_video": "RoripwjYFp8",
+      "cross_tab": {
+        "unresolved/unresolved": 16,
+        "unresolved/no": 36,
+        "yes/unresolved": 10,
+        "yes/yes": 12,
+        "no/no": 1
+      },
+      "blockers": {
+        "both": 52,
+        "suff_only": 11,
+        "neither": 12
+      },
+      "known_value_hidden": 53
+    },
+    "qv_7803": {
+      "query": "Man in gray top walks from outside to inside.",
+      "source_video": "RoripwjYFp8",
+      "cross_tab": {
+        "unresolved/no": 54,
+        "unresolved/unresolved": 6,
+        "yes/unresolved": 11,
+        "no/no": 4
+      },
+      "blockers": {
+        "both": 60,
+        "suff_only": 15
+      },
+      "known_value_hidden": 75
+    },
+    "qv_8056": {
+      "query": "Chef makes pizza and cuts it up.",
+      "source_video": "RoripwjYFp8",
+      "cross_tab": {
+        "yes/yes": 5,
+        "unresolved/unresolved": 47,
+        "no/no": 5,
+        "unresolved/no": 14,
+        "yes/unresolved": 4
+      },
+      "blockers": {
+        "neither": 5,
+        "both": 61,
+        "suff_only": 9
+      },
+      "known_value_hidden": 62
+    },
+    "qv_2321": {
+      "query": "A girl opening post office mails in a car",
+      "source_video": "r7A-cfBq2Xw",
+      "cross_tab": {
+        "unresolved/no": 14,
+        "unresolved/unresolved": 3,
+        "no/no": 2,
+        "yes/unresolved": 35,
+        "yes/yes": 21
+      },
+      "blockers": {
+        "both": 17,
+        "suff_only": 37,
+        "neither": 21
+      },
+      "known_value_hidden": 52
+    },
+    "qv_2343": {
+      "query": "Blonde girl talks in her car parked in a lot.",
+      "source_video": "r7A-cfBq2Xw",
+      "cross_tab": {
+        "yes/yes": 24,
+        "unresolved/unresolved": 21,
+        "unresolved/no": 19,
+        "no/no": 9,
+        "yes/unresolved": 2
+      },
+      "blockers": {
+        "neither": 24,
+        "both": 40,
+        "suff_only": 11
+      },
+      "known_value_hidden": 40
+    },
+    "qv_5926": {
+      "query": "Woman in parked car holds up a blue water bottle",
+      "source_video": "r7A-cfBq2Xw",
+      "cross_tab": {
+        "yes/yes": 9,
+        "unresolved/no": 3,
+        "no/no": 63
+      },
+      "blockers": {
+        "neither": 9,
+        "both": 3,
+        "suff_only": 63
+      },
+      "known_value_hidden": 55
+    },
+    "qv_9760": {
+      "query": "Different types of meat products are being cut, shaped and prepared.",
+      "source_video": "pA6Z-qYhSNg",
+      "cross_tab": {
+        "unresolved/unresolved": 4,
+        "no/no": 63,
+        "yes/unresolved": 5,
+        "yes/yes": 1,
+        "unresolved/no": 2
+      },
+      "blockers": {
+        "both": 6,
+        "suff_only": 68,
+        "neither": 1
+      },
+      "known_value_hidden": 70
+    }
+  },
+  "old_controls": {
+    "C_conditional_L1": {
+      "VeryGood_mAP": 37.31661897416036,
+      "VeryGood_Hit1": 50.0
+    },
+    "QA5_original": {
+      "VeryGood_mAP": 44.81924099253232,
+      "VeryGood_Hit1": 70.0
+    },
+    "TG_single": {
+      "VeryGood_mAP": 51.97666815889278,
+      "VeryGood_Hit1": 90.0
+    }
+  },
+  "reproduced_original_metrics": true,
+  "new_model_calls": 0,
+  "new_gpu_seconds": 0,
+  "exploratory_not_new_predictions": true
+}

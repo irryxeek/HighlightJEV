@@ -1,0 +1,119 @@
+{
+  "version": "QV_CONDITIONAL_UNKNOWN_OFFLINE_20261116_V1",
+  "source": "/ssd/linyifei/highlightjev/runs/l1_decision_qv20_mr20_20261116_v1",
+  "new_model_calls": 0,
+  "new_experiment_tokens": 0,
+  "gpu_allocations": 0,
+  "gpu_seconds": 0,
+  "arms": {
+    "original_070": {
+      "match_threshold": 0.7,
+      "suff_threshold": 0.7
+    },
+    "suff_060_match_070": {
+      "match_threshold": 0.7,
+      "suff_threshold": 0.6
+    },
+    "suff_050_match_070": {
+      "match_threshold": 0.7,
+      "suff_threshold": 0.5
+    },
+    "suff_off_match_070": {
+      "match_threshold": 0.7,
+      "suff_threshold": null
+    },
+    "match_off_suff_070": {
+      "match_threshold": null,
+      "suff_threshold": 0.7
+    },
+    "both_060": {
+      "match_threshold": 0.6,
+      "suff_threshold": 0.6
+    },
+    "both_050": {
+      "match_threshold": 0.5,
+      "suff_threshold": 0.5
+    },
+    "both_off_value_only": {
+      "match_threshold": null,
+      "suff_threshold": null
+    }
+  },
+  "additional_diagnostic_curves": [
+    "match_probability_only",
+    "suff_probability_only"
+  ],
+  "denominator": 20,
+  "windows": 1488,
+  "selection": [
+    {
+      "key": "qv_7803",
+      "window_id": "qv_7803:c0015",
+      "reason": "max_sufficiency_control"
+    },
+    {
+      "key": "qv_7803",
+      "window_id": "qv_7803:c0015",
+      "reason": "max_match_among_suff_blocked"
+    },
+    {
+      "key": "qv_7803",
+      "window_id": "qv_7803:c0015",
+      "reason": "nearest_sufficiency_cutoff"
+    },
+    {
+      "key": "qv_2321",
+      "window_id": "qv_2321:c0048",
+      "reason": "max_sufficiency_control"
+    },
+    {
+      "key": "qv_2321",
+      "window_id": "qv_2321:c0039",
+      "reason": "max_match_among_suff_blocked"
+    },
+    {
+      "key": "qv_2321",
+      "window_id": "qv_2321:c0054",
+      "reason": "nearest_sufficiency_cutoff"
+    },
+    {
+      "key": "qv_8737",
+      "window_id": "qv_8737:c0003",
+      "reason": "max_sufficiency_control"
+    },
+    {
+      "key": "qv_8737",
+      "window_id": "qv_8737:c0000",
+      "reason": "max_match_among_suff_blocked"
+    },
+    {
+      "key": "qv_8737",
+      "window_id": "qv_8737:c0008",
+      "reason": "nearest_sufficiency_cutoff"
+    },
+    {
+      "key": "qv_5926",
+      "window_id": "qv_5926:c0015",
+      "reason": "reuse_previous_assistant_negative_visual_audit"
+    },
+    {
+      "key": "qv_5926",
+      "window_id": "qv_5926:c0001",
+      "reason": "max_sufficiency_positive_control"
+    }
+  ],
+  "label_access": "Previously viewed development labels; offline sensitivity only, no threshold selection or held-out claim",
+  "unchanged": [
+    "all original model outputs",
+    "conditional branch execution",
+    "dimension grades, U, conflicts and No gates",
+    "native evaluator",
+    "unknown export -1"
+  ],
+  "cannot_infer": [
+    "new model answers",
+    "calibrated confidence",
+    "new prompt efficacy",
+    "causal benefit on unseen data"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "status": "passed",
+  "cumulative_cost": {
+    "attempts": 8103,
+    "successes": 8100,
+    "old_interrupted": 3,
+    "explicit_interrupted_recoveries": 3,
+    "automatic_retries": 0,
+    "success_phase_counts": {
+      "cache_reference_fresh": 30,
+      "pipeline": 8040,
+      "cache_repeat_after_other_questions": 30
+    },
+    "logical_input_tokens": 137697939,
+    "generated_tokens": 0,
+    "gpu_seconds": 2048.413106580032,
+    "worker_starts": 8,
+    "reused_successes": 1006,
+    "new_successes_on_continuation": 7094
+  },
+  "max_repeat_abs_error": 0.0,
+  "max_fresh_abs_error": 0.02705603837966919,
+  "original_gate_failure_cases": [
+    "qv_9429",
+    "qv_5073",
+    "qv_7795",
+    "mrhisum_video_23234",
+    "mrhisum_video_22751"
+  ],
+  "fresh_unknown_flip_cases": [
+    "mrhisum_video_23234"
+  ],
+  "dimensions": {
+    "qv": {
+      "original_L1": {
+        "windows": 993,
+        "all_unknown": 29,
+        "unknown_by_dimension": {
+          "outcome": 59,
+          "information": 304,
+          "affect": 232,
+          "kinetic": 514,
+          "sensory": 467
+        },
+        "dominant_counts": {
+          "sensory": 123,
+          "kinetic": 400,
+          "affect": 172,
+          "information": 155,
+          "unknown": 29,
+          "outcome": 114
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 993,
+        "all_unknown": 19,
+        "unknown_by_dimension": {
+          "outcome": 22,
+          "information": 259,
+          "affect": 27,
+          "kinetic": 68,
+          "sensory": 220
+        },
+        "dominant_counts": {
+          "sensory": 473,
+          "kinetic": 145,
+          "affect": 55,
+          "outcome": 152,
+          "unknown": 19,
+          "information": 149
+        }
+      }
+    },
+    "mrhisum": {
+      "original_L1": {
+        "windows": 615,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 2,
+          "information": 0,
+          "affect": 4,
+          "kinetic": 60,
+          "sensory": 15
+        },
+        "dominant_counts": {
+          "affect": 114,
+          "outcome": 183,
+          "kinetic": 150,
+          "sensory": 79,
+          "information": 89
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 615,
+        "all_unknown": 4,
+        "unknown_by_dimension": {
+          "outcome": 169,
+          "information": 252,
+          "affect": 231,
+          "kinetic": 137,
+          "sensory": 175
+        },
+        "dominant_counts": {
+          "affect": 64,
+          "kinetic": 109,
+          "outcome": 249,
+          "information": 45,
+          "sensory": 144,
+          "unknown": 4
+        }
+      }
+    }
+  }
+}

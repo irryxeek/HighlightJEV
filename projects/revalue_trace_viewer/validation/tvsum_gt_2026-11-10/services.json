@@ -1,0 +1,33 @@
+{
+  "at": "2026-11-10T18:08:04.231018+08:00",
+  "services": [
+    {
+      "name": "32b",
+      "host": "127.0.0.1",
+      "port": 8765,
+      "pid": 23441,
+      "log": "/home/linyifei/MERIT/projects/revalue_trace_viewer/validation/tvsum_gt_2026-11-10/server_32b.log",
+      "start": "/home/linyifei/MERIT/projects/revalue_trace_viewer/start-current.sh",
+      "tvsum_url": "http://127.0.0.1:8765/tvsum",
+      "qv_cases": 74,
+      "tvsum_videos": 50,
+      "tvsum_experiments": 4,
+      "official_tvsum_annotations": true
+    },
+    {
+      "name": "8b",
+      "host": "127.0.0.1",
+      "port": 8766,
+      "pid": 23442,
+      "log": "/home/linyifei/MERIT/projects/revalue_trace_viewer/validation/tvsum_gt_2026-11-10/server_8b.log",
+      "start": "/home/linyifei/MERIT/projects/revalue_trace_viewer/start-8b100.sh",
+      "tvsum_url": "http://127.0.0.1:8766/tvsum",
+      "qv_cases": 278,
+      "tvsum_videos": 50,
+      "tvsum_experiments": 4,
+      "official_tvsum_annotations": true
+    }
+  ],
+  "new_experiment_model_calls": 0,
+  "new_model_workers": 0
+}

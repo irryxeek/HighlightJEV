@@ -57,3 +57,6 @@ scripts/merit-qvh-supervisor.service
 
 # Reviewed historical logs belong to the frozen comparison archive.
 !/comparisons/qvhighlights/**/*.log
+
+# Small, reviewed HighlightJEV functional-test receipts (no tensors or weights).
+!/docs/artifacts/highlightjev_cached_smoke_2026-11-12/**/*.log

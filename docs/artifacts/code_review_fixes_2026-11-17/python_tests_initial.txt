@@ -1,0 +1,48 @@
+........................................................................ [ 12%]
+........................................................................ [ 24%]
+........................................................................ [ 37%]
+.........................................................F.............. [ 49%]
+........................................................................ [ 62%]
+........................................................................ [ 74%]
+........................................................................ [ 86%]
+........................................................................ [ 99%]
+....                                                                     [100%]
+=================================== FAILURES ===================================
+_________________ test_worker_read_guard_in_fresh_cpu_process __________________
+
+    def test_worker_read_guard_in_fresh_cpu_process():
+        code = """
+    from pathlib import Path
+    from highlightjev.full_event_experiment import install_worker_read_guard, REFERENCE
+    from highlightjev.campaign import read
+    r=Path('/ssd/linyifei/highlightjev/runs/full_event_first_qv20_mr20_20261117_v1')
+    guard=install_worker_read_guard(r)
+    assert read(r/'scope.json')['total_cases']==40
+    for path in [REFERENCE/'results.json', *map(Path,guard['evaluation_label_paths_denied'])]:
+        try:
+            path.open('rb')
+        except RuntimeError as error:
+            assert 'old experiment or label' in str(error)
+        else:
+            raise AssertionError('Read guard allowed forbidden source')
+    print('guard passed; no model loaded')
+    """
+        result = subprocess.run(
+            [sys.executable, "-c", code],
+            env=dict(os.environ, CUDA_VISIBLE_DEVICES=""),
+            text=True,
+            capture_output=True,
+            timeout=30,
+        )
+>       assert result.returncode == 0, result.stderr
+E       AssertionError: Traceback (most recent call last):
+E           File "<string>", line 3, in <module>
+E         ModuleNotFoundError: No module named 'highlightjev'
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['/ssd/linyifei/longvt-repro/env/inference/bin/python', '-c', "\nfrom pathlib import Path\nfrom ...t recent call last):\n  File "<string>", line 3, in <module>\nModuleNotFoundError: No module named \'highlightjev\'\n').returncode
+
+tests/test_highlightjev_full_event_runner.py:74: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_highlightjev_full_event_runner.py::test_worker_read_guard_in_fresh_cpu_process
+1 failed, 579 passed in 12.39s

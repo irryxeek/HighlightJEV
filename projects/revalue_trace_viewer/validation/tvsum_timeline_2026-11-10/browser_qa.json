@@ -1,0 +1,31 @@
+{
+  "at": "2026-11-10T10:12:18.591Z",
+  "checks": [
+    {
+      "name": "same timeline shows all three official-reference tracks and all five model tracks",
+      "passed": true
+    },
+    {
+      "name": "clicking official GT15 selects its actual interval on the left and preserves the right model selection",
+      "passed": true
+    },
+    {
+      "name": "official Top5 track is directly selectable",
+      "passed": true
+    },
+    {
+      "name": "official reference intervals are keyboard selectable",
+      "passed": true
+    },
+    {
+      "name": "official reference tracks remain selectable across memory, verifier and legacy batches",
+      "passed": true
+    },
+    {
+      "name": "timeline stays within the mobile viewport",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "origin": "http://127.0.0.1:8766"
+}

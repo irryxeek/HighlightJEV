@@ -1,0 +1,30 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/724 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 420/724 [00:00<00:00, 4193.67it/s]Loading weights: 100%|██████████| 724/724 [00:00<00:00, 3881.37it/s]
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/linyifei/MERIT-based-method/src/highlightjev/run.py", line 248, in <module>
+    main()
+  File "/home/linyifei/MERIT-based-method/src/highlightjev/run.py", line 240, in main
+    worker(root)
+  File "/home/linyifei/MERIT-based-method/src/highlightjev/run.py", line 135, in worker
+    write_json(root / "model_load_receipt.json", backend.load_audit | {
+  File "/home/linyifei/MERIT-based-method/src/highlightjev/contracts.py", line 28, in write_json
+    Path(path).write_text(json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False) + "\n")
+  File "/usr/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/usr/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/usr/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/usr/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type set is not JSON serializable

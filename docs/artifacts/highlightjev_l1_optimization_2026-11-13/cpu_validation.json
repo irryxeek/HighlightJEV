@@ -1,0 +1,9 @@
+{
+  "tests_passed": 50,
+  "ruff": "passed",
+  "new_qa_batch_tests": 6,
+  "date": "2026-11-13",
+  "command": "CUDA_VISIBLE_DEVICES=\"\" PYTHONPATH=src /ssd/linyifei/longvt-repro/env/inference/bin/python -m pytest -q tests/test_highlightjev_batch.py tests/test_highlightjev_full.py tests/test_highlightjev.py tests/test_highlightjev_prompt_resume.py tests/test_highlightjev_value_prompts.py",
+  "unique_tests_passed": 51,
+  "additional_focused_suite": "7 passed; includes six rechecked optimization tests plus one new finalizer test"
+}

@@ -1,0 +1,589 @@
+{
+  "selection": "descriptive full40; extremes shown after frozen primary evaluation, not selected for reruns",
+  "cache": {
+    "cases": 40,
+    "all_cached_gates_passed": true,
+    "max_repeat_error": 0.0,
+    "max_fresh_path_error": 0.05317839980125427
+  },
+  "datasets": {
+    "qv": {
+      "cases": 20,
+      "source_videos": 6,
+      "primary_wins_ties_losses": [
+        7,
+        2,
+        11
+      ],
+      "dimension_native_max_share": {
+        "outcome": 0.1898521505376344,
+        "information": 0.1881720430107527,
+        "affect": 0.3088037634408602,
+        "kinetic": 0.13844086021505375,
+        "sensory": 0.17473118279569894
+      },
+      "mean_score": {
+        "TG5_max": 0.16209389377090797,
+        "TG_single": 0.29845242214640716,
+        "QA5": 1.7751939073855723
+      },
+      "lowest_changes": [
+        {
+          "key": "qv_3359",
+          "vid": "nY42UppPhhg_210.0_360.0",
+          "query": "Man wears a bandana around his face while out and about.",
+          "TG5_minus_single_pp": -22.008547008547012,
+          "metrics": {
+            "TG5_max": {
+              "VeryGood_mAP": 13.888888888888888,
+              "VeryGood_Hit1": 0.0
+            },
+            "TG_single": {
+              "VeryGood_mAP": 35.8974358974359,
+              "VeryGood_Hit1": 100.0
+            },
+            "QA5": {
+              "VeryGood_mAP": 13.095238095238097,
+              "VeryGood_Hit1": 0.0
+            },
+            "outcome": {
+              "VeryGood_mAP": 40.0,
+              "VeryGood_Hit1": 100.0
+            },
+            "information": {
+              "VeryGood_mAP": 10.897435897435898,
+              "VeryGood_Hit1": 0.0
+            },
+            "affect": {
+              "VeryGood_mAP": 6.944444444444444,
+              "VeryGood_Hit1": 0.0
+            },
+            "kinetic": {
+              "VeryGood_mAP": 36.36363636363636,
+              "VeryGood_Hit1": 100.0
+            },
+            "sensory": {
+              "VeryGood_mAP": 35.8974358974359,
+              "VeryGood_Hit1": 100.0
+            }
+          }
+        },
+        {
+          "key": "qv_5071",
+          "vid": "NUsG9BgSes0_60.0_210.0",
+          "query": "A woman sitting in front of a desk wearing headphones and using her laptop",
+          "TG5_minus_single_pp": -12.314814814814817,
+          "metrics": {
+            "TG5_max": {
+              "VeryGood_mAP": 18.51851851851852,
+              "VeryGood_Hit1": 0.0
+            },
+            "TG_single": {
+              "VeryGood_mAP": 30.833333333333336,
+              "VeryGood_Hit1": 100.0
+            },
+            "QA5": {
+              "VeryGood_mAP": 16.666666666666664,
+              "VeryGood_Hit1": 0.0
+            },
+            "outcome": {
+              "VeryGood_mAP": 18.51851851851852,
+              "VeryGood_Hit1": 0.0
+            },
+            "information": {
+              "VeryGood_mAP": 16.666666666666664,
+              "VeryGood_Hit1": 0.0
+            },
+            "affect": {
+              "VeryGood_mAP": 33.33333333333333,
+              "VeryGood_Hit1": 100.0
+            },
+            "kinetic": {
+              "VeryGood_mAP": 18.51851851851852,
+              "VeryGood_Hit1": 0.0
+            },
+            "sensory": {
+              "VeryGood_mAP": 18.51851851851852,
+              "VeryGood_Hit1": 0.0
+            }
+          }
+        },
+        {
+          "key": "qv_5342",
+          "vid": "NUsG9BgSes0_360.0_510.0",
+          "query": "An Asian woman wearing a Boston t-shirt is in her home talking.",
+          "TG5_minus_single_pp": -11.198511885314964,
+          "metrics": {
+            "TG5_max": {
+              "VeryGood_mAP": 61.90196320277621,
+              "VeryGood_Hit1": 100.0
+            },
+            "TG_single": {
+              "VeryGood_mAP": 73.10047508809117,
+              "VeryGood_Hit1": 100.0
+            },
+            "QA5": {
+              "VeryGood_mAP": 67.2099618415408,
+              "VeryGood_Hit1": 100.0
+            },
+            "outcome": {
+              "VeryGood_mAP": 52.05817439513092,
+              "VeryGood_Hit1": 100.0
+            },
+            "information": {
+              "VeryGood_mAP": 53.865180970444136,
+              "VeryGood_Hit1": 100.0
+            },
+            "affect": {
+              "VeryGood_mAP": 50.676480051480056,
+              "VeryGood_Hit1": 100.0
+            },
+            "kinetic": {
+              "VeryGood_mAP": 71.09998111799914,
+              "VeryGood_Hit1": 100.0
+            },
+            "sensory": {
+              "VeryGood_mAP": 46.23973512107919,
+              "VeryGood_Hit1": 100.0
+            }
+          }
+        }
+      ],
+      "highest_changes": [
+        {
+          "key": "qv_7803",
+          "vid": "RoripwjYFp8_360.0_510.0",
+          "query": "Man in gray top walks from outside to inside.",
+          "TG5_minus_single_pp": 5.40248640248641,
+          "metrics": {
+            "TG5_max": {
+              "VeryGood_mAP": 65.29137529137529,
+              "VeryGood_Hit1": 100.0
+            },
+            "TG_single": {
+              "VeryGood_mAP": 59.88888888888888,
+              "VeryGood_Hit1": 100.0
+            },
+            "QA5": {
+              "VeryGood_mAP": 29.53951845256193,
+              "VeryGood_Hit1": 0.0
+            },
+            "outcome": {
+              "VeryGood_mAP": 66.66666666666666,
+              "VeryGood_Hit1": 100.0
+            },
+            "information": {
+              "VeryGood_mAP": 42.96296296296296,
+              "VeryGood_Hit1": 100.0
+            },
+            "affect": {
+              "VeryGood_mAP": 29.02553485162181,
+              "VeryGood_Hit1": 0.0
+            },
+            "kinetic": {
+              "VeryGood_mAP": 65.18518518518518,
+              "VeryGood_Hit1": 100.0
+            },
+            "sensory": {
+              "VeryGood_mAP": 65.77777777777779,
+              "VeryGood_Hit1": 100.0
+            }
+          }
+        },
+        {
+          "key": "qv_2638",
+          "vid": "bP5KfdFJzC4_60.0_210.0",
+          "query": "Woman in plaid shirt sits still by a red couch.",
+          "TG5_minus_single_pp": 7.432503442777416,
+          "metrics": {
+            "TG5_max": {
+              "VeryGood_mAP": 12.261904761904763,
+              "VeryGood_Hit1": 100.0
+            },
+            "TG_single": {
+              "VeryGood_mAP": 4.829401319127347,
+              "VeryGood_Hit1": 0.0
+            },
+            "QA5": {
+              "VeryGood_mAP": 5.480480480480479,
+              "VeryGood_Hit1": 0.0
+            },
+            "outcome": {
+              "VeryGood_mAP": 11.53655850276434,
+              "VeryGood_Hit1": 100.0
+            },
+            "information": {
+              "VeryGood_mAP": 9.484126984126984,
+              "VeryGood_Hit1": 0.0
+            },
+            "affect": {
+              "VeryGood_mAP": 12.905844155844157,
+              "VeryGood_Hit1": 100.0
+            },
+            "kinetic": {
+              "VeryGood_mAP": 11.473341473341474,
+              "VeryGood_Hit1": 100.0
+            },
+            "sensory": {
+              "VeryGood_mAP": 12.21139971139971,
+              "VeryGood_Hit1": 100.0
+            }
+          }
+        },
+        {
+          "key": "qv_6223",
+          "vid": "bP5KfdFJzC4_360.0_510.0",
+          "query": "A woman in plaid black and white is showing images to her kid on her laptop",
+          "TG5_minus_single_pp": 11.112481584266966,
+          "metrics": {
+            "TG5_max": {
+              "VeryGood_mAP": 61.04806934594168,
+              "VeryGood_Hit1": 100.0
+            },
+            "TG_single": {
+              "VeryGood_mAP": 49.93558776167471,
+              "VeryGood_Hit1": 100.0
+            },
+            "QA5": {
+              "VeryGood_mAP": 65.73075526506898,
+              "VeryGood_Hit1": 100.0
+            },
+            "outcome": {
+              "VeryGood_mAP": 42.27803942089656,
+              "VeryGood_Hit1": 100.0
+            },
+            "information": {
+              "VeryGood_mAP": 61.04806934594168,
+              "VeryGood_Hit1": 100.0
+            },
+            "affect": {
+              "VeryGood_mAP": 34.99442586399108,
+              "VeryGood_Hit1": 100.0
+            },
+            "kinetic": {
+              "VeryGood_mAP": 48.28535154539883,
+              "VeryGood_Hit1": 100.0
+            },
+            "sensory": {
+              "VeryGood_mAP": 66.60362490149724,
+              "VeryGood_Hit1": 100.0
+            }
+          }
+        }
+      ]
+    },
+    "mrhisum": {
+      "cases": 20,
+      "source_videos": 20,
+      "primary_wins_ties_losses": [
+        9,
+        0,
+        11
+      ],
+      "dimension_native_max_share": {
+        "outcome": 0.06216285640893912,
+        "information": 0.3958386848189057,
+        "affect": 0.19984587721551503,
+        "kinetic": 0.19445157975854097,
+        "sensory": 0.14770100179809914
+      },
+      "mean_score": {
+        "TG5_max": 0.18502835290174754,
+        "TG_single": 0.19387928235754312,
+        "QA5": 2.491922832294768
+      },
+      "lowest_changes": [
+        {
+          "key": "mrhisum_video_16773",
+          "vid": "video_16773",
+          "query": "Highlight of this video.",
+          "TG5_minus_single_pp": -23.484172166090637,
+          "metrics": {
+            "TG5_max": {
+              "mAP50": 46.74108226581105,
+              "mAP15": 15.900938658291597,
+              "F1": 27.777775925925916
+            },
+            "TG_single": {
+              "mAP50": 70.22525443190169,
+              "mAP15": 15.551267733480199,
+              "F1": 33.33333111111118
+            },
+            "QA5": {
+              "mAP50": 58.86526398875927,
+              "mAP15": 13.581581117295405,
+              "F1": 80.55555018518517
+            },
+            "outcome": {
+              "mAP50": 58.99304619844481,
+              "mAP15": 19.130713688984365,
+              "F1": 11.11111037037039
+            },
+            "information": {
+              "mAP50": 46.392224311322174,
+              "mAP15": 17.32449440596166,
+              "F1": 0.0
+            },
+            "affect": {
+              "mAP50": 68.51413936518715,
+              "mAP15": 28.515829408686557,
+              "F1": 38.88888629629631
+            },
+            "kinetic": {
+              "mAP50": 63.73586046929112,
+              "mAP15": 18.053264367948135,
+              "F1": 11.11111037037039
+            },
+            "sensory": {
+              "mAP50": 53.15371361369754,
+              "mAP15": 17.348484848484848,
+              "F1": 47.22221907407405
+            }
+          }
+        },
+        {
+          "key": "mrhisum_video_6643",
+          "vid": "video_6643",
+          "query": "Highlight of this video.",
+          "TG5_minus_single_pp": -23.38885612362195,
+          "metrics": {
+            "TG5_max": {
+              "mAP50": 70.26193886273452,
+              "mAP15": 25.362375224825595,
+              "F1": 34.37499765820313
+            },
+            "TG_single": {
+              "mAP50": 93.65079498635647,
+              "mAP15": 25.783769063180827,
+              "F1": 34.37499765820312
+            },
+            "QA5": {
+              "mAP50": 61.00269214099683,
+              "mAP15": 21.56583390419597,
+              "F1": 49.99999659374999
+            },
+            "outcome": {
+              "mAP50": 83.88470311660987,
+              "mAP15": 21.33935870892393,
+              "F1": 34.37499765820312
+            },
+            "information": {
+              "mAP50": 55.46174073438536,
+              "mAP15": 25.078794773562212,
+              "F1": 15.624998935546875
+            },
+            "affect": {
+              "mAP50": 61.26819941569428,
+              "mAP15": 10.638681727832275,
+              "F1": 34.37499765820312
+            },
+            "kinetic": {
+              "mAP50": 83.47874843300313,
+              "mAP15": 22.858314524981193,
+              "F1": 15.62499893554687
+            },
+            "sensory": {
+              "mAP50": 76.16673947830027,
+              "mAP15": 37.254901960784316,
+              "F1": 31.24999787109375
+            }
+          }
+        },
+        {
+          "key": "mrhisum_video_1865",
+          "vid": "video_1865",
+          "query": "Highlight of this video.",
+          "TG5_minus_single_pp": -17.001942533307457,
+          "metrics": {
+            "TG5_max": {
+              "mAP50": 40.46123733952399,
+              "mAP15": 12.003901107674693,
+              "F1": 23.809522222222228
+            },
+            "TG_single": {
+              "mAP50": 57.46317987283145,
+              "mAP15": 21.709491075589753,
+              "F1": 9.523808888888897
+            },
+            "QA5": {
+              "mAP50": 65.64183729527255,
+              "mAP15": 23.144956773246246,
+              "F1": 69.04761444444442
+            },
+            "outcome": {
+              "mAP50": 47.301425551631624,
+              "mAP15": 17.345169128257364,
+              "F1": 19.047617777777788
+            },
+            "information": {
+              "mAP50": 55.79456333764653,
+              "mAP15": 11.510692677182602,
+              "F1": 30.952378888888898
+            },
+            "affect": {
+              "mAP50": 39.41548260069542,
+              "mAP15": 13.050232305347395,
+              "F1": 2.3809522222222252
+            },
+            "kinetic": {
+              "mAP50": 47.395386652882664,
+              "mAP15": 11.402715506489091,
+              "F1": 2.3809522222222235
+            },
+            "sensory": {
+              "mAP50": 61.93998412767857,
+              "mAP15": 25.785579594230214,
+              "F1": 28.571426666666667
+            }
+          }
+        }
+      ],
+      "highest_changes": [
+        {
+          "key": "mrhisum_video_12709",
+          "vid": "video_12709",
+          "query": "Highlight of this video.",
+          "TG5_minus_single_pp": 10.064901501434008,
+          "metrics": {
+            "TG5_max": {
+              "mAP50": 75.44043337696588,
+              "mAP15": 40.476190476190474,
+              "F1": 72.72726770247947
+            },
+            "TG_single": {
+              "mAP50": 65.37553187553188,
+              "mAP15": 17.144660894660895,
+              "F1": 63.63635923966954
+            },
+            "QA5": {
+              "mAP50": 60.33560883560883,
+              "mAP15": 17.888888888888886,
+              "F1": 60.4651120043268
+            },
+            "outcome": {
+              "mAP50": 66.50904069557319,
+              "mAP15": 19.133986928104573,
+              "F1": 45.454542314049675
+            },
+            "information": {
+              "mAP50": 91.1299517475988,
+              "mAP15": 77.08333333333333,
+              "F1": 49.999996545454614
+            },
+            "affect": {
+              "mAP50": 52.875786695462146,
+              "mAP15": 14.90431981811292,
+              "F1": 32.558137233099046
+            },
+            "kinetic": {
+              "mAP50": 66.67818052260776,
+              "mAP15": 16.695314489432135,
+              "F1": 36.36363385123974
+            },
+            "sensory": {
+              "mAP50": 61.83660266686245,
+              "mAP15": 25.520833333333332,
+              "F1": 18.181816925619863
+            }
+          }
+        },
+        {
+          "key": "mrhisum_video_3286",
+          "vid": "video_3286",
+          "query": "Highlight of this video.",
+          "TG5_minus_single_pp": 19.254747868878297,
+          "metrics": {
+            "TG5_max": {
+              "mAP50": 93.33765771265772,
+              "mAP15": 49.99999999999999,
+              "F1": 72.22221720679045
+            },
+            "TG_single": {
+              "mAP50": 74.08290984377942,
+              "mAP15": 8.580368906455863,
+              "F1": 33.333331018518614
+            },
+            "QA5": {
+              "mAP50": 95.66666666666667,
+              "mAP15": 19.0,
+              "F1": 72.22221720679045
+            },
+            "outcome": {
+              "mAP50": 98.11507936507937,
+              "mAP15": 50.0,
+              "F1": 66.66666203703733
+            },
+            "information": {
+              "mAP50": 87.75102212602212,
+              "mAP15": 80.95238095238095,
+              "F1": 72.22221720679045
+            },
+            "affect": {
+              "mAP50": 83.52027504659083,
+              "mAP15": 31.77777777777778,
+              "F1": 49.999996527777995
+            },
+            "kinetic": {
+              "mAP50": 98.66452991452991,
+              "mAP15": 42.5,
+              "F1": 44.444441358024875
+            },
+            "sensory": {
+              "mAP50": 88.682208994709,
+              "mAP15": 69.84126984126983,
+              "F1": 66.66666203703733
+            }
+          }
+        },
+        {
+          "key": "mrhisum_video_21096",
+          "vid": "video_21096",
+          "query": "Highlight of this video.",
+          "TG5_minus_single_pp": 26.755758737862195,
+          "metrics": {
+            "TG5_max": {
+              "mAP50": 59.90693437149079,
+              "mAP15": 16.010038545332662,
+              "F1": 75.86206389060663
+            },
+            "TG_single": {
+              "mAP50": 33.1511756336286,
+              "mAP15": 10.496723648020984,
+              "F1": 79.31033952199786
+            },
+            "QA5": {
+              "mAP50": 32.51406589294594,
+              "mAP15": 8.686829686829686,
+              "F1": 62.06896136504169
+            },
+            "outcome": {
+              "mAP50": 36.17050028558398,
+              "mAP15": 10.86381673881674,
+              "F1": 27.586205051129642
+            },
+            "information": {
+              "mAP50": 31.983764384833158,
+              "mAP15": 8.937347285173374,
+              "F1": 65.51723699643289
+            },
+            "affect": {
+              "mAP50": 94.62461300309594,
+              "mAP15": 25.027777777777775,
+              "F1": 86.2068907847803
+            },
+            "kinetic": {
+              "mAP50": 47.29065436284105,
+              "mAP15": 12.606431928348218,
+              "F1": 79.31033952199786
+            },
+            "sensory": {
+              "mAP50": 32.044596905204976,
+              "mAP15": 10.326381304068931,
+              "F1": 62.06896136504169
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-11-10T16:17:23.618896+08:00",
+  "status": "complete",
+  "new_experimental_consumption": {
+    "model_requests": 0,
+    "model_tokens": 0,
+    "model_workers": 0,
+    "retries": 0,
+    "gpu_allocations": 0,
+    "gpu_seconds": 0
+  },
+  "cpu_wall_seconds": 28.845706124906428,
+  "source_manifest_sha256": "dd242f980aee2142314237e25a0c3adb78eb31beb6a1811bb912db4e9a48affe",
+  "old_sources_and_ledgers_unchanged": true,
+  "old_ledger_count": 12,
+  "owned_experiment_processes": [],
+  "output_sha256": {
+    "/home/linyifei/MERIT/comparisons/tvsum_map15_map50_2026-11-10/results.json": "c68ab8ade882ff7473215e7e6d5f8710aff7cce38b50b0caba610683578d7cee",
+    "/home/linyifei/MERIT/comparisons/tvsum_map15_map50_2026-11-10/summary.csv": "8d4b6ba02296d848193d81dc2d019eba6ebb2eef658454d69fd0b31b4722ce22",
+    "/home/linyifei/MERIT/comparisons/tvsum_map15_map50_2026-11-10/per_video.csv": "5684a3a07686a6a495a4ba3bd1da6b73345a1528771c80c427adcf1b194cb679",
+    "/home/linyifei/MERIT/comparisons/tvsum_map15_map50_2026-11-10/paired.csv": "1fbc5a44b04df0fe5895e82d5c7f81cc86f9b482ffcb687c2d6c1094e7772928",
+    "/home/linyifei/MERIT/comparisons/tvsum_map15_map50_2026-11-10/validation.json": "79a7e1e73be6f53fdd44ecfc05057be9809e09a8c8e26bc9d2d6b3d465fddca9",
+    "/home/linyifei/MERIT/comparisons/tvsum_map15_map50_2026-11-10/REPORT.md": "2d6105505ddcd86f095b07f9dc363c54da1fa08ebf324ed596e7a9e1f3349fb7",
+    "/home/linyifei/MERIT/comparisons/tvsum_map15_map50_2026-11-10/source_manifest.json": "dd242f980aee2142314237e25a0c3adb78eb31beb6a1811bb912db4e9a48affe",
+    "/home/linyifei/MERIT/comparisons/tvsum_map15_map50_2026-11-10/test_receipt.json": "38d64e17b913ad80a6bb0ce0f1e512f403d997041c301f20ba903f02c1a2dcff"
+  }
+}

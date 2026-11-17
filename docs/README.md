@@ -1,6 +1,37 @@
 # 文档索引
 
+**最新组会汇报（2026-11-17）：[HighlightJEV PPT，16页](presentations/HighlightJEV_组会汇报_2026-11-17.pptx) · [逐页讲稿](presentations/HighlightJEV_组会汇报_2026-11-17_讲稿.md) · [制作工程与预览](../projects/highlightjev_results_20261117/README.md)。** 包含全量对照、事件流程、原帧案例与下一步讨论；3张原生图表、5张原生表格，16页均有讲稿。
+
+**当前阶段结果：[完整汇总](highlightjev_current_experiment_results_2026-11-17.md)。** QV val1550、Mr.HiSum可用test1888及SVHighlights35已完成；QV单query TG mAP45.90，Mr加权QA mAP50为60.96。最新全片事件首次评分仅在QV20/Mr20完成，尚未确认精度收益，见[结果与边界](highlightjev_full_event_first_qv20_mr20_results_2026-11-17.md)。下方历史启动条目保留当时状态，当前结论以汇总和各轮最终报告为准。
+
+**Valen 五维 score 小规模测试（2026-11-17）：[完整结果](highlightjev_valen_score_qv20_mr20_results_2026-11-17.md) · [协议](highlightjev_valen_score_qv20_mr20_protocol_2026-11-17.md) · [执行与核验](highlightjev_valen_score_qv20_mr20_execution_2026-11-17.md)。** QV20/Mr20全部完成，780次forward零失败。Valen max的QV mAP34.91低于旧QA44.82；Mr mAP50 64.99低于67.29，F1 60.41高于56.01但配对区间跨零。
+
+**代码审阅修复（2026-11-17）：[四项修复、CPU 回归与 Git 工作区同步记录](project_code_review_fixes_2026-11-17.md)。** 前端证据联动与重播、截断账本处理、PID 复用检查已修复；本轮未重跑实验。
+
+**五维 TG 融合离线诊断（2026-11-13）：[max失败案例与mean对照](highlightjev_tg_fusion_offline_results_2026-11-13.md)。** 同40条旧预测，mean的QV mAP为48.12（max49.66），Mr.HiSum mAP50为62.22（max63.58）；含四例42张原帧、逐维概率与排名归因。平均未修复主要问题；零新增模型调用。[离线协议](highlightjev_tg_fusion_offline_protocol_2026-11-13.md)。
+
+**五维 TG 小规模测试已完成（2026-11-13）：[QV20／Mr.HiSum20 配对报告](highlightjev_five_value_tg_pilot_results_2026-11-13.md)。** 相同输入与选片器，五维 TG max 的 QV mAP 为49.66（单query51.98、QA44.82），Mr.HiSum mAP50为63.58（64.67、67.29）；主指标未见稳定增益。40/40成功、零重试，旧预测未重跑；[冻结协议](highlightjev_five_value_tg_pilot_protocol_2026-11-13.md)。
+
+**原生 TG / QV20 已准备（2026-11-13）：[协议与队列入口](highlightjev_tg_qv20_protocol_2026-11-13.md)。** 同旧L1像素、原query，20次正式TG＋40次缓存诊断；保留已有QA结果，等空卡执行。
+
+**QV 原 L1 阶段结果（2026-11-13）：[评价报告](highlightjev_qv_interim_results_2026-11-13.md)。** 全1550（26条失败暂计零）mAP 42.56 / Hit@1 67.81；共同有效1524 mAP 43.28，对REZE 42.84，未确认提升；26条补齐尚未完成。
+
+**QV 26 条输入失败修复（2026-11-13）：[诊断、修复与补齐入口](highlightjev_qv_tail_failure_repair_2026-11-13.md)。** 全部通过完整解码与 CPU 输入验证；保留原成功结果，单独排队补齐，不重跑已完成样本。
+
+- [L1 推理优化与无重复续跑](highlightjev_l1_inference_optimization_2026-11-13.md)：batch4/8未过一致性检查，正式采用优化单题路径；203条旧完整结果与2条新验证结果直接保留。
+
+- [原 L1 全量启动与首批验证](highlightjev_l1_full_execution_2026-11-13.md)：QV val1550＋Mr.HiSum可用test1888，仅原L1；[冻结协议](highlightjev_l1_full_protocol_2026-11-13.md)。启动快照已有17条新视频完整、另复用10条，不是全量指标。
+
 当前仓库：[irryxeek/HighlightJEV](https://github.com/irryxeek/HighlightJEV)（2026-11-12 更名，原名 `MERIT-based-method`）。历史报告中的旧仓库名与本地路径保留原记录。
+
+## 当前实现：官方 Cached 与 L1–L2–L3（2026-11-12）
+
+- [M2/M4 价值规则配对实验](highlightjev_l1_m2_m4_prompt_results_2026-11-12.md)：QV20 mAP 38.49、Mr.HiSum10 mAP50 75.03，均低于原 L1，配对区间跨零。[原协议](highlightjev_l1_m2_m4_prompt_protocol_2026-11-12.md)、[用户确认的 Cached 续跑修订](highlightjev_l1_m2_m4_cached_continuation_2026-11-12.md)、[附件原包](references/m2_m6_simplified_20261112/original.zip)与完整审计归档。
+- [L1 两数据集小样本结果](highlightjev_l1_qv_mrhisum_results_2026-11-12.md)：QV20 开发样本 mAP 41.20，Mr.HiSum10 mAP50 76.48；30/30 完整、8,100 次零重试。[协议与入口](highlightjev_l1_qv_mrhisum_protocol_2026-11-12.md)保留固定清单、CPU 尾秒修复、缓存校验与独立资源边界。
+- [实现记录与运行入口](highlightjev_implementation_2026-11-12.md)：独立 4B 环境、官方缓存执行器适配、五维概率、未知处理、逐层输出及最小功能验证。
+- [源码](../src/highlightjev)、[CPU 契约测试](../tests/test_highlightjev.py)、[独立运行环境依赖](../configs/highlightjev-runtime.txt)。
+
+以上为2026-11-12的阶段归档。后续全量与事件实验已完成，当前指标和解释边界见顶部汇总；功能验证与精度验证仍分别报告。
 
 ## 最新：HighlightJEV L1–L2–L3 精简方案与 v6 图稿（2026-11-12）
 

@@ -1,0 +1,41 @@
+{
+  "exits": {
+    "3": {
+      "worker_pid": 48782,
+      "gpu_uuid": "GPU-9b39095c-bc69-aa41-f4f5-87c7832cb7b4",
+      "exit_code": 0,
+      "gpu_seconds": 1972.1413181249518,
+      "status": "complete",
+      "retries": 0
+    },
+    "1": {
+      "worker_pid": 48744,
+      "gpu_uuid": "GPU-e79c6a8a-f8b3-022f-cb1d-ae1d0ec8c6c0",
+      "exit_code": 0,
+      "gpu_seconds": 1985.3604691838846,
+      "status": "complete",
+      "retries": 0
+    },
+    "2": {
+      "worker_pid": 48757,
+      "gpu_uuid": "GPU-085557b9-ee2b-1d9f-0092-ff58c8f7e103",
+      "exit_code": 0,
+      "gpu_seconds": 2003.8462163659278,
+      "status": "complete",
+      "retries": 0
+    },
+    "0": {
+      "worker_pid": 48726,
+      "gpu_uuid": "GPU-52bc8c91-36c3-e8a6-29d7-855731f40568",
+      "exit_code": 0,
+      "gpu_seconds": 2016.917742057005,
+      "status": "complete",
+      "retries": 0
+    }
+  },
+  "worker_starts": 4,
+  "gpu_seconds": 7978.265745731769,
+  "stop_reason": null,
+  "unstarted_shards": [],
+  "retries": 0
+}

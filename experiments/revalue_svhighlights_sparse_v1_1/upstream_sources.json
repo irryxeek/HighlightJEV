@@ -1,0 +1,135 @@
+[
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_fact_local40_v1/contract.py",
+    "source_sha256": "f2e699d03313ace807bf60a02a4436d6bcb5ddae1637b6a2f262f87afbe1fcf0",
+    "destination": "fact/contract.py",
+    "destination_sha256": "f2e699d03313ace807bf60a02a4436d6bcb5ddae1637b6a2f262f87afbe1fcf0",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_fact_local40_v1/fact_contract.py",
+    "source_sha256": "e740dc94ec529e3a04e58820865d8d1c04ff532cc184f784e5e40b7d0157a481",
+    "destination": "fact/fact_contract.py",
+    "destination_sha256": "c8c213b9037356568adf4a5855abddd2f37b8d45bef1f186749db734d23ec610",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_fact_local40_v1/anchors.py",
+    "source_sha256": "471af4fb21e4f4954b8c485ef8119d6b6f3c7eba9d09bcdf4139759b3317e404",
+    "destination": "fact/anchors.py",
+    "destination_sha256": "471af4fb21e4f4954b8c485ef8119d6b6f3c7eba9d09bcdf4139759b3317e404",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_fact_local40_v1/legacy_prompts.py",
+    "source_sha256": "b4d0013b02cee88902db192eabcaf9feb834986e6b79e6ffeafcd9d5e302c8c3",
+    "destination": "fact/legacy_prompts.py",
+    "destination_sha256": "8de281a5944fecc1d221753b963b0d4dd263c1702b8815e8bb297b81d8d89ef1",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_fact_local40_v1/value_prompts.py",
+    "source_sha256": "8161b915ff875d70d07ae69fe12082fb9dc6cdfa0588e56e0e2d3dbed0e8b74f",
+    "destination": "fact/value_prompts.py",
+    "destination_sha256": "255001ee0a426c5057b949e9c09742ce9909ae8ad6651075f32367df2ad0af7d",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_fact_local40_v1/prompts.py",
+    "source_sha256": "28ad4f3064b3a386a283bd98450b6da825f07d8b3b6f03798999f163de0bf066",
+    "destination": "fact/prompts.py",
+    "destination_sha256": "f2d4dd41c1d168c6b412eec1eac255b5c238fd4c010fadc8f39087798b00d1aa",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_fact_local40_v1/memory_reader.py",
+    "source_sha256": "52173cfae52c9859008a5f4da5aa03c1314a43efe8d731bf275dbad4ae9505f4",
+    "destination": "fact/memory_reader.py",
+    "destination_sha256": "63d3464d34df3267f0c95b1b9e8fac33ad8e2d8bac134567036c46353e9732c5",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_fact_local40_v1/value_rubric.json",
+    "source_sha256": "bfeb86fc6c595e91c79c2bbc46fb434c13c8be86c9f6fc8f50ed182d13d2ba51",
+    "destination": "fact/value_rubric.json",
+    "destination_sha256": "bfeb86fc6c595e91c79c2bbc46fb434c13c8be86c9f6fc8f50ed182d13d2ba51",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_value15_consistency_v2/legacy_contract.py",
+    "source_sha256": "af14ca52cab40386337e33a07920100780ea2751ed7182ec76ae73c32b4053ae",
+    "destination": "verifier/legacy_contract.py",
+    "destination_sha256": "af14ca52cab40386337e33a07920100780ea2751ed7182ec76ae73c32b4053ae",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_value15_consistency_v2/legacy_prompts.py",
+    "source_sha256": "c6f9c4431b80eda898d2110e53d76225346f97834252babb97b6218cb74241d8",
+    "destination": "verifier/legacy_prompts.py",
+    "destination_sha256": "c6f9c4431b80eda898d2110e53d76225346f97834252babb97b6218cb74241d8",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_value15_consistency_v2/old_value15_contract.py",
+    "source_sha256": "e4aeb1ab9553aa1646c91ec51485170f6301695e1cad781dad6633429d8463b6",
+    "destination": "verifier/old_value15_contract.py",
+    "destination_sha256": "c8f70f9861bb6670889151cac94d3a3b99b858ff2600ce68d0f589d320853a97",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_value15_consistency_v2/old_value15_prompts.py",
+    "source_sha256": "85296c5f79204ff8d082e88586d6778e694549a3258f9d43236caed211037fb6",
+    "destination": "verifier/old_value15_prompts.py",
+    "destination_sha256": "4df5fb52df11f3868da3702c2e53ae78368980b1989b380bbf0c1ba8bad30794",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_value15_consistency_v2/contract.py",
+    "source_sha256": "cdc1c3a0796abcd1bd2c37ad98fae167a59059416ae491286c357aaf5d2a4a9f",
+    "destination": "verifier/contract.py",
+    "destination_sha256": "cacf049880758f19ba7777d378023ca5aac23c91f050c9d6a6f06153e4677744",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_value15_consistency_v2/prompts.py",
+    "source_sha256": "e370a2223a88b76bfc06f4bddf593d76eb8606c21658f7342766a29ffb12c909",
+    "destination": "verifier/prompts.py",
+    "destination_sha256": "5112451208c33f13cddf5b96623759b6469a47e4893bba7e9d095a85d5a0c668",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_value15_consistency_v2/pairs.py",
+    "source_sha256": "ce551401b695c76368e4c8c48f211b6878e67830be48975b5f10b1eaf2a5cbce",
+    "destination": "verifier/pairs.py",
+    "destination_sha256": "ce551401b695c76368e4c8c48f211b6878e67830be48975b5f10b1eaf2a5cbce",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_value15_consistency_v2/selection_integrate.py",
+    "source_sha256": "5c42d5c7f5eadc62b68d57160a32257dc0b45bf3b1781d8fd30abe8b9f91072e",
+    "destination": "verifier/selection_integrate.py",
+    "destination_sha256": "5c42d5c7f5eadc62b68d57160a32257dc0b45bf3b1781d8fd30abe8b9f91072e",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/home/linyifei/MERIT/experiments/revalue_tvsum_value15_consistency_v2/value_rubric.json",
+    "source_sha256": "bfeb86fc6c595e91c79c2bbc46fb434c13c8be86c9f6fc8f50ed182d13d2ba51",
+    "destination": "verifier/value_rubric.json",
+    "destination_sha256": "bfeb86fc6c595e91c79c2bbc46fb434c13c8be86c9f6fc8f50ed182d13d2ba51",
+    "changes": "package-relative imports and standalone digest import only"
+  },
+  {
+    "source": "/ssd/linyifei/qvhighlights-zeroshot/reze_svhighlights_pilot7_gpu5_v2/source_snapshot/vendor/svhighlights_eval.py",
+    "source_sha256": "18c03a13c5e9fd998dcf692bf5d670bd0c89294bb59d4f981486aadaaa2438e8",
+    "destination": "vendor/svhighlights_eval.py",
+    "destination_sha256": "18c03a13c5e9fd998dcf692bf5d670bd0c89294bb59d4f981486aadaaa2438e8",
+    "changes": "none"
+  },
+  {
+    "source": "/ssd/linyifei/qvhighlights-zeroshot/reze_svhighlights_pilot7_gpu5_v2/source_snapshot/vendor/SVHighlights.LICENSE",
+    "source_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "destination": "vendor/SVHighlights.LICENSE",
+    "destination_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "changes": "none"
+  }
+]

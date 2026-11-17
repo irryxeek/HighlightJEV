@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "time_utc": "2026-11-13T18:33:58.308464+00:00",
+  "tests": {
+    "passed": 55,
+    "files": [
+      "test_highlightjev_tg_m2m4_pilot.py",
+      "test_highlightjev_tg_value_pilot.py",
+      "test_highlightjev_tg.py",
+      "test_highlightjev_tg_full.py",
+      "test_highlightjev_tg_mr_full.py"
+    ],
+    "interpreter": "/ssd/linyifei/longvt-repro/env/inference/bin/python",
+    "ruff": "passed"
+  },
+  "all_40_exact_pixels_PTS": true,
+  "all_200_question_contracts_checked": true,
+  "baseline_native_backend_unchanged": true,
+  "official_visual_prefix_split": "last video_pad immediately followed by vision_end, independent of query_indices",
+  "invariant_fields": [
+    "model",
+    "pixels",
+    "PTS",
+    "candidate grid",
+    "score mask",
+    "task grounding",
+    "native sigmoid",
+    "max fusion",
+    "projection",
+    "selector",
+    "evaluation"
+  ],
+  "source_changes": "Reusable optional prompt/verification hooks; old defaults retained. New prompt-only condition runner.",
+  "old_files_protected": 1121,
+  "contract_receipt": {
+    "videos": 40,
+    "formal_queries": 200,
+    "total_attempts": 600,
+    "exact_logical_tokens_if_complete": 11162745,
+    "max_input_tokens": 20855,
+    "extra_tokens_per_query_range": [
+      130,
+      168
+    ],
+    "visual_time_prefix_and_output_masks_unchanged": true,
+    "new_model_calls": 0,
+    "gpu_allocations": 0
+  },
+  "new_model_calls_at_preparation": 0,
+  "gpu_allocations_at_preparation": 0,
+  "frozen_test_sources": {
+    "/home/linyifei/MERIT/tests/test_highlightjev_tg_fusion_analysis.py": "7e7176c7b52026a0d9cf80dafa00fe05acdc7125ffb5c7718ef73b52aeae9dcb",
+    "/home/linyifei/MERIT/tests/test_highlightjev_tg.py": "65013810e66567e9b10a3017a93f7c94f12dd89c703dfbada91df07b51230189",
+    "/home/linyifei/MERIT/tests/test_highlightjev_tg_m2m4_pilot.py": "106d0ed3bbc9c293e402cf16b6c73144ad763002a1be4341b0dbe36ec8165d9f",
+    "/home/linyifei/MERIT/tests/test_highlightjev_tg_value_pilot.py": "682126c5740168300ec33d64b7b0aeb4a88a76b8a15a65aa414fc127b718c62a",
+    "/home/linyifei/MERIT/tests/test_highlightjev_tg_mr_full.py": "8a3a419411d681f7c08c3750be9c4c01f2c04d1335cdebebf66d8ef0e1e433c8",
+    "/home/linyifei/MERIT/tests/test_highlightjev_tg_full.py": "f38c7ace9aa9a6d4802ec2fd57905bf083fa34f5e4e01e4502d18f04fa2eb3fb"
+  }
+}

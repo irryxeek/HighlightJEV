@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "time": 1794580936.1713178,
+  "results_sha256": "2d21ddc68c1e345375f6e23f642427a8be44d9107a14e61c4e68f3238a1f088b",
+  "old_predictions_unchanged": true,
+  "protected_old_files": 447,
+  "all40_input_source_freeze_verified": true,
+  "old_baseline_per_case_metrics_exactly_reconstructed": true,
+  "new_calls": 600,
+  "formal_calls": 200,
+  "cache_diagnostic_calls": 400,
+  "failed_calls": 0,
+  "retries": 0,
+  "worker_starts": 2,
+  "worker_pids_gone": [
+    29312,
+    29324
+  ],
+  "gpu_seconds": 592.145002980018,
+  "logical_tokens": 11070705,
+  "cache": {
+    "cases": 40,
+    "all_cached_gates_passed": true,
+    "max_repeat_error": 0.0,
+    "max_fresh_path_error": 0.05317839980125427
+  },
+  "gpu_after": "0, GPU-52bc8c91-36c3-e8a6-29d7-855731f40568, 15 MiB, 24067 MiB, 0 %\n1, GPU-e79c6a8a-f8b3-022f-cb1d-ae1d0ec8c6c0, 15 MiB, 24067 MiB, 0 %\n2, GPU-085557b9-ee2b-1d9f-0092-ff58c8f7e103, 15 MiB, 24067 MiB, 0 %\n3, GPU-9b39095c-bc69-aa41-f4f5-87c7832cb7b4, 15 MiB, 24067 MiB, 0 %\n4, GPU-d10eb394-a7a8-6d84-1093-59199e1e3844, 21177 MiB, 2905 MiB, 0 %\n5, GPU-36b85f2d-f15f-dfd0-8077-2ba366acfdad, 21177 MiB, 2905 MiB, 0 %\n6, GPU-ad65fcb4-2ea3-97af-810d-0fd7a4c9c433, 21177 MiB, 2905 MiB, 0 %\n7, GPU-fc25b561-af72-ca7b-fe62-ba0d3a097fd9, 21197 MiB, 2885 MiB, 0 %\n"
+}

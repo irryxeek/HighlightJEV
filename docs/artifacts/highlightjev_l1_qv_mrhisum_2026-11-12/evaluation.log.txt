@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/linyifei/MERIT-based-method/src/highlightjev/evaluate_l1.py", line 160, in <module>
+    evaluate(parser.parse_args().root)
+  File "/home/linyifei/MERIT-based-method/src/highlightjev/evaluate_l1.py", line 99, in evaluate
+    import h5py
+ModuleNotFoundError: No module named 'h5py'

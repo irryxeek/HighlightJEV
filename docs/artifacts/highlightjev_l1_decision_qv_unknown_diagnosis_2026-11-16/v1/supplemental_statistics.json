@@ -1,0 +1,102 @@
+{
+  "cross_annotation": {
+    "yes/yes": {
+      "n": 413,
+      "annotated_relevant": 317,
+      "VG_votes": 332
+    },
+    "yes/no": {
+      "n": 2,
+      "annotated_relevant": 0,
+      "VG_votes": 0
+    },
+    "yes/unresolved": {
+      "n": 136,
+      "annotated_relevant": 70,
+      "VG_votes": 74
+    },
+    "no/yes": {
+      "n": 0,
+      "annotated_relevant": 0,
+      "VG_votes": 0
+    },
+    "no/no": {
+      "n": 356,
+      "annotated_relevant": 12,
+      "VG_votes": 16
+    },
+    "no/unresolved": {
+      "n": 7,
+      "annotated_relevant": 0,
+      "VG_votes": 0
+    },
+    "unresolved/yes": {
+      "n": 4,
+      "annotated_relevant": 0,
+      "VG_votes": 0
+    },
+    "unresolved/no": {
+      "n": 273,
+      "annotated_relevant": 13,
+      "VG_votes": 10
+    },
+    "unresolved/unresolved": {
+      "n": 297,
+      "annotated_relevant": 75,
+      "VG_votes": 129
+    }
+  },
+  "within_video_probability_pearson": {
+    "qv_2579": 0.9915148968742351,
+    "qv_5071": 0.9537199815754995,
+    "qv_5342": 0.9891931539218913,
+    "qv_8636": 0.9588050691970881,
+    "qv_8749": 0.9670557855673844,
+    "qv_2638": 0.995591858529814,
+    "qv_5979": 0.9579263112348715,
+    "qv_6223": 0.9477107633538672,
+    "qv_8737": 0.4958908112282946,
+    "qv_8783": 0.960886241199687,
+    "qv_781": 0.9674775601790189,
+    "qv_3359": 0.9671499318219062,
+    "qv_3503": 0.941753005584748,
+    "qv_4625": 0.9350711092503724,
+    "qv_7803": 0.9824035301694556,
+    "qv_8056": 0.7657292769594815,
+    "qv_2321": 0.9771943966151957,
+    "qv_2343": 0.9868978830008209,
+    "qv_5926": 0.9821416498624531,
+    "qv_9760": 0.9558940562620265
+  },
+  "S060_contribution_to_full20_mAP_pp": {
+    "qv_2579": 0.1275252525252526,
+    "qv_5071": -0.15013227513227517,
+    "qv_5342": -0.1969557091547113,
+    "qv_8636": -0.027777777777777856,
+    "qv_8749": 0.0,
+    "qv_2638": 0.0,
+    "qv_5979": -0.016063134640209854,
+    "qv_6223": -0.004709808660892989,
+    "qv_8737": -0.06109775641025639,
+    "qv_8783": -0.13594647776466004,
+    "qv_781": -0.4530145391489929,
+    "qv_3359": 0.0,
+    "qv_3503": -0.0011692782526118606,
+    "qv_4625": 0.0,
+    "qv_7803": 2.825925925925926,
+    "qv_8056": 0.0,
+    "qv_2321": 0.09386243386243401,
+    "qv_2343": -0.19349926486032204,
+    "qv_5926": 0.0,
+    "qv_9760": 0.7444444444444447
+  },
+  "unknown_relevant_windows": 170,
+  "total_relevant_windows": 487,
+  "source_unit": "fixed20 evaluation; influences do not redefine benchmark subset",
+  "CPU_validation": {
+    "tests_passed": 5,
+    "ruff": "pass",
+    "new_model_calls": 0,
+    "GPU_allocations": 0
+  }
+}

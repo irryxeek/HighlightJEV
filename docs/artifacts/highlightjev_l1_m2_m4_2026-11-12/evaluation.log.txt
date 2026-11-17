@@ -1,0 +1,74 @@
+{
+  "summary": {
+    "qv": {
+      "L1_4B": {
+        "VeryGood_mAP": 38.49235334100058,
+        "VeryGood_Hit1": 60.0
+      },
+      "REZE_8B": {
+        "VeryGood_mAP": 40.06209340518861,
+        "VeryGood_Hit1": 50.0
+      }
+    },
+    "mrhisum": {
+      "L1_4B": {
+        "mAP50": 75.02956711877422,
+        "mAP15": 33.554876736772144,
+        "F1": 58.02180945202069
+      },
+      "REZE_8B": {
+        "mAP50": 63.86582385686752,
+        "mAP15": 20.068723457639045,
+        "F1": 36.99845299406558
+      },
+      "Constant": {
+        "mAP50": 48.99977818537245,
+        "mAP15": 13.310970246051937,
+        "F1": 50.37371568323565
+      }
+    }
+  },
+  "completed": 30,
+  "costs": [
+    {
+      "shard": 0,
+      "attempts": 2268,
+      "successes": 2268,
+      "failures": 0,
+      "unfinished": 0,
+      "logical_input_tokens": 37782360,
+      "gpu_seconds": 525.2054014741443,
+      "ledger_sha256": "5e217b5598f3b25ea89596e0c111bda04abff0498f10cf15d614c208cd8f41dd"
+    },
+    {
+      "shard": 1,
+      "attempts": 2254,
+      "successes": 2254,
+      "failures": 0,
+      "unfinished": 0,
+      "logical_input_tokens": 37809580,
+      "gpu_seconds": 522.985222233925,
+      "ledger_sha256": "7f8f5689615e1b5c82eccd1a04d6168a5b86b070cc5e9134b0879e230dc840f9"
+    },
+    {
+      "shard": 2,
+      "attempts": 1069,
+      "successes": 1069,
+      "failures": 0,
+      "unfinished": 0,
+      "logical_input_tokens": 18419718,
+      "gpu_seconds": 272.51325507904403,
+      "ledger_sha256": "c629a82b239d67d244d8b1033cf5c5190a90b48cd2e8f806b9510dcbbb423806"
+    },
+    {
+      "shard": 3,
+      "attempts": 1503,
+      "successes": 1503,
+      "failures": 0,
+      "unfinished": 0,
+      "logical_input_tokens": 26898127,
+      "gpu_seconds": 436.45266210194677,
+      "ledger_sha256": "3bf656f7190a2c4cfe206652f914ae02b7fb82210216865a53238b1cf79c1026"
+    }
+  ]
+}

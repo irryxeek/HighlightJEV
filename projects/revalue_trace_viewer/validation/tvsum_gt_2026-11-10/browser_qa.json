@@ -1,0 +1,58 @@
+{
+  "at": "2026-11-10T10:06:57.266Z",
+  "checks": [
+    {
+      "name": "latest full50 is the default; five original Top5 metrics match frozen evaluations",
+      "passed": true
+    },
+    {
+      "name": "official-reference panel shows all 2-second human scores and defaults to GT15 on the left player",
+      "passed": true
+    },
+    {
+      "name": "GT Top5 uses human mean scores and seeks to the actual original video interval",
+      "passed": true
+    },
+    {
+      "name": "each annotation bar exposes its original twenty ratings and plays the matching two-second clip",
+      "passed": true
+    },
+    {
+      "name": "GT50 uses the frozen positive set and merges only temporally adjacent selected bins",
+      "passed": true
+    },
+    {
+      "name": "mAP15/mAP50 follow the exact saved supplement and do not replace Top5 definitions",
+      "passed": true
+    },
+    {
+      "name": "real cached six-frame input, original probability/template, and 3-second window playback work",
+      "passed": true
+    },
+    {
+      "name": "all seven memory arms are present; F-local facts and FV-local actual value input are accessible",
+      "passed": true
+    },
+    {
+      "name": "verifier has four matched methods, five pairs per video, and thirty explicit value answers per valid pair",
+      "passed": true
+    },
+    {
+      "name": "invalid original output is retained and is never promoted into valid per-question evidence",
+      "passed": true
+    },
+    {
+      "name": "original legacy40/val10 comparison remains available with missing-method coverage explicit",
+      "passed": true
+    },
+    {
+      "name": "mobile layout has no page-level horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "existing QV page remains functional",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

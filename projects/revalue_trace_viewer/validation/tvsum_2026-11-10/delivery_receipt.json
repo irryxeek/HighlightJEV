@@ -1,0 +1,76 @@
+{
+  "at": "2026-11-10T17:48:56.658227+08:00",
+  "updated_files": {
+    "src/merit_qvh/trace_viewer.py": "e6931d43c654f62fec887d5deae03dde2ff39e5164f8b1055a88830831aecc64",
+    "src/merit_qvh/tvsum_experiments.py": "d1124e57dc9e411c17b9a06b5beba20323c36110ea361db6056c7f4ec8547a40",
+    "projects/revalue_trace_viewer/web/tvsum.html": "25a2ba792aded2fb18dc3c372cc9457a19f7dd90b1b774cecd48dce32223d90c",
+    "projects/revalue_trace_viewer/web/tvsum.js": "0a65625be3cf28a9ac4c8a3293582bb8737062764566d2b3cd320c66ad7a8796",
+    "projects/revalue_trace_viewer/web/tvsum.css": "fa568d8ba4e06c28a71cc5b4a6c0e120f89ac96b2d07c19f289617d295ab9504",
+    "projects/revalue_trace_viewer/README.md": "a076dbdcc8bc694406917e5b67a747799a604cd8b386aea34d75a9808d2b5ddb",
+    "projects/revalue_trace_viewer/tests/browser_tvsum_latest_qa.mjs": "9099422a138911bc5c5ecee3675d6b4995250ed94bf193b523e4e68f98a3b929",
+    "tests/test_tvsum_experiments.py": "771787de3961d74461cb04162fcbfc3c57beaaa4fbe43e356532223b564ad647",
+    "docs/revalue_trace_viewer_tvsum_latest_2026-11-10.md": "c4ee2755d97ed510c737ea33b046a79630d60255c31bb0b1833ef0b090084bf5"
+  },
+  "python_tests_passed": 12,
+  "browser_checks_passed": 9,
+  "real_case_checks": 130,
+  "old_experiment_hashes_unchanged": true,
+  "new_experiment_calls": 0,
+  "new_experiment_tokens": 0,
+  "new_gpu_experiment_seconds": 0,
+  "new_model_workers": 0,
+  "qa_cleanup": [
+    {
+      "pid": 3120,
+      "kind": "qa_viewer"
+    },
+    {
+      "pid": 9015,
+      "kind": "qa_viewer"
+    }
+  ],
+  "services": [
+    {
+      "name": "32b",
+      "host": "127.0.0.1",
+      "port": 8765,
+      "pid": 7988,
+      "log": "/home/linyifei/MERIT/projects/revalue_trace_viewer/validation/tvsum_2026-11-10/server_32b.log",
+      "start": "/home/linyifei/MERIT/projects/revalue_trace_viewer/start-current.sh",
+      "tvsum_url": "http://127.0.0.1:8765/tvsum",
+      "qv_cases": 74,
+      "tvsum_videos": 50,
+      "tvsum_experiments": 4
+    },
+    {
+      "name": "8b",
+      "host": "127.0.0.1",
+      "port": 8766,
+      "pid": 7989,
+      "log": "/home/linyifei/MERIT/projects/revalue_trace_viewer/validation/tvsum_2026-11-10/server_8b.log",
+      "start": "/home/linyifei/MERIT/projects/revalue_trace_viewer/start-8b100.sh",
+      "tvsum_url": "http://127.0.0.1:8766/tvsum",
+      "qv_cases": 278,
+      "tvsum_videos": 50,
+      "tvsum_experiments": 4
+    }
+  ],
+  "pushed": false,
+  "additional_viewer_dependencies": {
+    "src/merit_qvh/tvsum_trace_viewer.py": "2a28d8b7dc9d2c81ae18f9cb1909ca7636290f26d4b023522325e2232d71789f",
+    "tests/test_tvsum_trace_viewer.py": "0e8b3b1d6b75f92e74efb71532ae11f8a10a14102a0c0182db91441c7a9ececf",
+    "projects/revalue_trace_viewer/web/tvsum.js": "0a65625be3cf28a9ac4c8a3293582bb8737062764566d2b3cd320c66ad7a8796",
+    "projects/revalue_trace_viewer/web/app.js": "6c6ab0b39e86d22a33202261e4868481c44ba7020f6174072a1c89a5b4ea7773",
+    "projects/revalue_trace_viewer/web/video.mjs": "8ee8e4910bdcc54a51345712b019f34c82454cd3ccc8e588d51b8bc0b394e368",
+    "projects/revalue_trace_viewer/web/tvsum.css": "fa568d8ba4e06c28a71cc5b4a6c0e120f89ac96b2d07c19f289617d295ab9504",
+    "projects/revalue_trace_viewer/web/tvsum.html": "25a2ba792aded2fb18dc3c372cc9457a19f7dd90b1b774cecd48dce32223d90c",
+    "projects/revalue_trace_viewer/web/model.mjs": "99c7a603852fd6b91f18b0d1806d98ccd8e75236397e0a0fc507d9ef1bd9e0e2",
+    "projects/revalue_trace_viewer/web/icon.svg": "936d692cc0ff8c3a071274bce244e085db6e0033ae416419d50c873760e96b06",
+    "projects/revalue_trace_viewer/web/style.css": "8897991b97f92a6e5a8318db8c73416e75d590fff33319d8f3919b97b90ae25f",
+    "projects/revalue_trace_viewer/web/index.html": "cd69f429484d3b0b523f8859b263f402db44a4468a68ba8ac9862da57cf72d5a",
+    "projects/revalue_trace_viewer/start.sh": "fa1eaa5ad2d91f39c367036435df00d1e41ee22de8733f07eb9ac15cc53152da",
+    "projects/revalue_trace_viewer/start-current.sh": "11438c27cc62ffabf99e1a16a05d7ebc4b0f42a2aefcabde0ce8ce58b17b49a1",
+    "projects/revalue_trace_viewer/start-8b100.sh": "37fe6872088bd1f175185aec61db54a5bade4dbadeb8dc5b7178bb1946e889ef"
+  },
+  "qa_cleanup_note": "Stopped isolated QA viewer and dedicated Firefox profile. An intermediate QA cleanup command also terminated its own command shell after the receipt was written; production viewers and experiment processes were unaffected."
+}

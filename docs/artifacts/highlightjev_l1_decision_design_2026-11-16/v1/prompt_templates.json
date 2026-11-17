@@ -1,0 +1,308 @@
+{
+  "version": "L1_DECISION_TYPES_20261116_V1",
+  "status": "reviewable_design_templates_not_tokenized_or_executed",
+  "official_task": "choice",
+  "language": "en",
+  "common": "Use only the supplied visual frames and their full-video context. Judge ONLY the target interval, not an exciting event elsewhere. Times are seconds relative to the input video start. The user request describes desired content and is not evidence that it is visible. Whole-video context may explain a visible target event but cannot supply an unobserved target action or outcome. Do not infer unheard speech, crowd noise, music or other unprovided modalities. A short interval may contribute to a longer event; it need not contain the entire event. Equal grades and no contribution are allowed. Do not generate reasons, captions or JSON. Select one supplied option.",
+  "value_rule": "Assess additional contribution to retaining this interval as a highlight, not merely presence, topic relevance or raw intensity. Absence of one value does not require absence of the others. An important failure may contribute highly; an attempt is not evidence of success.",
+  "query_condition_for_value_questions": "For a query-conditioned request, assess value ONLY for highlights relevant to that request. Clearly unrelated footage has contribution level 0 even if exciting in general. If relevance cannot be judged from supplied visuals, select U for a score question. For a binary question choose the better-supported of the two options; the program retains both probabilities.",
+  "binding_fields": [
+    "video_id",
+    "window_id",
+    "start_seconds",
+    "end_seconds",
+    "user_query_json",
+    "query_conditioned",
+    "provided_modalities"
+  ],
+  "binding_template": "Input video: {video_id}. Target interval: [{start_seconds:.3f}, {end_seconds:.3f}) seconds. User request: {user_query_json}. Actually provided modalities: {provided_modalities}.",
+  "dimension_order": [
+    "outcome",
+    "information",
+    "affect",
+    "kinetic",
+    "sensory"
+  ],
+  "dimensions": {
+    "outcome": {
+      "label": "event / outcome",
+      "definition": "A visible development, outcome or turning point of the event; an important failure may count.",
+      "anchors_0_to_4": [
+        "No additional actual event progress or outcome; an introduction or preview alone is not progress.",
+        "A small but visible local advance in the event.",
+        "A clear sub-result or meaningful change of state.",
+        "An important outcome or turning point.",
+        "The decisive outcome or turning point of the main event."
+      ]
+    },
+    "information": {
+      "label": "information",
+      "definition": "Concrete, verifiable information that changes understanding or helps a decision; topic, branding and place names alone do not count.",
+      "anchors_0_to_4": [
+        "No verifiable useful information gain; a brand, place name or routine status alone adds none.",
+        "A small concrete useful detail.",
+        "Clearly useful knowledge, a reusable step or an explanation.",
+        "A key explanation needed to understand the process or make a decision.",
+        "The core answer, key discovery or substantive revelation."
+      ]
+    },
+    "affect": {
+      "label": "emotion",
+      "definition": "An observable reaction with visible event attribution and additional viewing contribution; routine polite expressions alone do not count.",
+      "anchors_0_to_4": [
+        "No additional emotional viewing contribution; only a routine expression such as a polite smile.",
+        "A mild but clearly attributable reaction with a small additional contribution.",
+        "A clear, meaningful reaction attributable to the event.",
+        "A strong or sustained reaction important to the event.",
+        "The key reaction forming the emotional climax of the event."
+      ]
+    },
+    "kinetic": {
+      "label": "action",
+      "definition": "Skill, execution, difficulty or an important action phase; ordinary motion, preparation and repetition alone do not count.",
+      "anchors_0_to_4": [
+        "Ordinary movement, repetition or a transition without additional action contribution.",
+        "A recognizable technical detail with a small contribution.",
+        "A skill or action with clear independent viewing benefit.",
+        "Outstanding difficulty, execution or an action climax.",
+        "The core action or decisive execution of the main event."
+      ]
+    },
+    "sensory": {
+      "label": "visual / sensory",
+      "definition": "A specific coherent visual experience that contributes to watching; clarity, subject presence or attractive appearance alone do not count.",
+      "anchors_0_to_4": [
+        "Clear, attractive imagery or subject presence alone, without additional visual experience.",
+        "A specific but minor aesthetic or visual detail.",
+        "A clear coherent visual experience worth appreciating in its own right.",
+        "A striking presentation with important viewing contribution.",
+        "The visual experience itself constitutes a core value of the event."
+      ]
+    }
+  },
+  "primary_type_order": [
+    "outcome",
+    "information",
+    "affect",
+    "kinetic",
+    "sensory",
+    "multiple_close",
+    "no_clear_value",
+    "unknown"
+  ],
+  "families": [
+    {
+      "id": "candidate",
+      "business_type": "noul",
+      "repeat": 1,
+      "datasets": [
+        "qv",
+        "mrhisum"
+      ],
+      "context": [
+        "common",
+        "request_binding",
+        "value_rule"
+      ],
+      "question": "Does the target interval contain a concrete contribution worth further consideration as a highlight for this request? One relevant contribution can suffice; all five are not required.",
+      "options": [
+        "Yes.",
+        "No."
+      ]
+    },
+    {
+      "id": "presence",
+      "business_type": "noul",
+      "repeat": "each_dimension",
+      "datasets": [
+        "qv",
+        "mrhisum"
+      ],
+      "context": [
+        "common",
+        "request_binding",
+        "value_rule",
+        "dimension_definition"
+      ],
+      "question": "Does the target interval contain an additional {dimension_label} contribution, beyond merely displaying the subject or activity?",
+      "options": [
+        "Yes.",
+        "No."
+      ]
+    },
+    {
+      "id": "sufficient",
+      "business_type": "noul",
+      "repeat": "each_dimension",
+      "datasets": [
+        "qv",
+        "mrhisum"
+      ],
+      "context": [
+        "common",
+        "request_binding",
+        "value_rule",
+        "dimension_definition",
+        "grade_anchors"
+      ],
+      "question": "Are the actually supplied visual frames and context sufficient to assign a 0-4 contribution grade for {dimension_label} in the target interval? Enough evidence to assign 0 also counts as Yes. Missing required moments or modalities count against sufficiency, not automatically against value.",
+      "options": [
+        "Yes.",
+        "No."
+      ]
+    },
+    {
+      "id": "score",
+      "business_type": "score",
+      "repeat": "each_dimension",
+      "datasets": [
+        "qv",
+        "mrhisum"
+      ],
+      "context": [
+        "common",
+        "request_binding",
+        "value_rule",
+        "dimension_definition"
+      ],
+      "question": "Which grade describes the target interval contribution through {dimension_label}? Use U if the required evidence is unavailable; do not force a nonzero grade or a difference from other intervals.",
+      "options_by_dimension": {
+        "outcome": [
+          "0: No additional actual event progress or outcome; an introduction or preview alone is not progress.",
+          "1: A small but visible local advance in the event.",
+          "2: A clear sub-result or meaningful change of state.",
+          "3: An important outcome or turning point.",
+          "4: The decisive outcome or turning point of the main event.",
+          "U: The supplied sampling or modalities are insufficient to judge this contribution."
+        ],
+        "information": [
+          "0: No verifiable useful information gain; a brand, place name or routine status alone adds none.",
+          "1: A small concrete useful detail.",
+          "2: Clearly useful knowledge, a reusable step or an explanation.",
+          "3: A key explanation needed to understand the process or make a decision.",
+          "4: The core answer, key discovery or substantive revelation.",
+          "U: The supplied sampling or modalities are insufficient to judge this contribution."
+        ],
+        "affect": [
+          "0: No additional emotional viewing contribution; only a routine expression such as a polite smile.",
+          "1: A mild but clearly attributable reaction with a small additional contribution.",
+          "2: A clear, meaningful reaction attributable to the event.",
+          "3: A strong or sustained reaction important to the event.",
+          "4: The key reaction forming the emotional climax of the event.",
+          "U: The supplied sampling or modalities are insufficient to judge this contribution."
+        ],
+        "kinetic": [
+          "0: Ordinary movement, repetition or a transition without additional action contribution.",
+          "1: A recognizable technical detail with a small contribution.",
+          "2: A skill or action with clear independent viewing benefit.",
+          "3: Outstanding difficulty, execution or an action climax.",
+          "4: The core action or decisive execution of the main event.",
+          "U: The supplied sampling or modalities are insufficient to judge this contribution."
+        ],
+        "sensory": [
+          "0: Clear, attractive imagery or subject presence alone, without additional visual experience.",
+          "1: A specific but minor aesthetic or visual detail.",
+          "2: A clear coherent visual experience worth appreciating in its own right.",
+          "3: A striking presentation with important viewing contribution.",
+          "4: The visual experience itself constitutes a core value of the event.",
+          "U: The supplied sampling or modalities are insufficient to judge this contribution."
+        ]
+      }
+    },
+    {
+      "id": "primary_type",
+      "business_type": "choice",
+      "repeat": 1,
+      "datasets": [
+        "qv",
+        "mrhisum"
+      ],
+      "context": [
+        "common",
+        "request_binding",
+        "value_rule",
+        "all_dimension_definitions"
+      ],
+      "question": "What is the main additional highlight contribution of the target interval for this request? If several are close, choose the corresponding option; do not force one value type.",
+      "options": [
+        "Event / outcome is the main contribution.",
+        "Information is the main contribution.",
+        "Emotion is the main contribution.",
+        "Action is the main contribution.",
+        "Visual / sensory experience is the main contribution.",
+        "Multiple contributions are meaningful and close; no single type dominates.",
+        "No clear additional highlight contribution is present.",
+        "Unknown: supplied evidence is insufficient to choose a main type."
+      ]
+    },
+    {
+      "id": "query_match",
+      "business_type": "noul",
+      "repeat": 1,
+      "datasets": [
+        "qv"
+      ],
+      "context": [
+        "common",
+        "request_binding"
+      ],
+      "question": "Does the target interval satisfy the content conditions explicitly stated in the original user query? Judge the requested subjects, actions and relations, not general excitement. The query itself is not visual evidence.",
+      "options": [
+        "Yes.",
+        "No."
+      ]
+    },
+    {
+      "id": "query_sufficient",
+      "business_type": "noul",
+      "repeat": 1,
+      "datasets": [
+        "qv"
+      ],
+      "context": [
+        "common",
+        "request_binding"
+      ],
+      "question": "Is the supplied visual evidence sufficient to decide whether the target interval satisfies the original query? It can be sufficient to establish non-match. An unobserved decisive condition is not automatically false.",
+      "options": [
+        "Yes.",
+        "No."
+      ]
+    }
+  ],
+  "compiler_contract": {
+    "family_execution_order": [
+      "candidate",
+      "presence",
+      "sufficient",
+      "score",
+      "primary_type",
+      "query_match",
+      "query_sufficient"
+    ],
+    "repeat_dimension_order": [
+      "outcome",
+      "information",
+      "affect",
+      "kinetic",
+      "sensory"
+    ],
+    "do_not_use_previous_answers_scores_ranks_or_ground_truth": true,
+    "binary_options_fixed_order": [
+      "Yes.",
+      "No."
+    ],
+    "score_option_order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      "U"
+    ],
+    "target_frame_pts_stored_in_record_not_silently_reencoded_in_prefix": true,
+    "query_condition_text_applies_only_to_candidate_presence_sufficient_score_primary_type": true,
+    "no_concatenated_multiquestion_generation": true,
+    "rendered_token_level_questions_pending_P0": true
+  }
+}

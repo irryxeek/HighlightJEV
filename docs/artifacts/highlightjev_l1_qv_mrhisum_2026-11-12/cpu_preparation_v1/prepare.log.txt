@@ -1,0 +1,48 @@
+{"prepared": "qv_5172", "questions": 215, "count": 1}
+{"prepared": "qv_10272", "questions": 250, "count": 2}
+{"prepared": "qv_5370", "questions": 250, "count": 3}
+{"prepared": "qv_9429", "questions": 250, "count": 4}
+{"prepared": "qv_8963", "questions": 250, "count": 5}
+{"prepared": "qv_1058", "questions": 250, "count": 6}
+{"prepared": "qv_881", "questions": 250, "count": 7}
+{"prepared": "qv_8025", "questions": 250, "count": 8}
+{"prepared": "qv_9196", "questions": 250, "count": 9}
+{"prepared": "qv_5073", "questions": 250, "count": 10}
+{"prepared": "qv_764", "questions": 250, "count": 11}
+{"prepared": "qv_7795", "questions": 250, "count": 12}
+{"prepared": "qv_5967", "questions": 250, "count": 13}
+{"prepared": "qv_1910", "questions": 250, "count": 14}
+{"prepared": "qv_7050", "questions": 250, "count": 15}
+{"prepared": "qv_6468", "questions": 250, "count": 16}
+{"prepared": "qv_10249", "questions": 250, "count": 17}
+{"prepared": "qv_9841", "questions": 250, "count": 18}
+{"prepared": "qv_7971", "questions": 250, "count": 19}
+{"prepared": "qv_3202", "questions": 250, "count": 20}
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 246, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/home/linyifei/MERIT-based-method/src/highlightjev/dataset_input.py", line 71, in prepare_case
+    raise ValueError(f"Media does not cover the annotation time domain: {key}")
+ValueError: Media does not cover the annotation time domain: mrhisum_video_26502
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/linyifei/MERIT-based-method/src/highlightjev/campaign.py", line 293, in <module>
+    main()
+  File "/home/linyifei/MERIT-based-method/src/highlightjev/campaign.py", line 285, in main
+    prepare(args.root)
+  File "/home/linyifei/MERIT-based-method/src/highlightjev/campaign.py", line 101, in prepare
+    receipt = result.result()
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 451, in result
+    return self.__get_result()
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+ValueError: Media does not cover the annotation time domain: mrhisum_video_26502

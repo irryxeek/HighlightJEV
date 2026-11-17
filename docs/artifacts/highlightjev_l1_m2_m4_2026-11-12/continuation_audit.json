@@ -1,0 +1,1574 @@
+{
+  "status": "passed",
+  "source_hashes_checked": 35,
+  "frozen_files_checked": 471,
+  "paired_questions_only_guidance_suffix_changed": 8040,
+  "reused_formal_probabilities_verified": 999,
+  "all_predictions_replayed_exactly": 30,
+  "all_workers_exited": true,
+  "ledger_sha256": {
+    "/ssd/linyifei/highlightjev/runs/l1_m2_m4_qv20_mrhisum10_20261112_v1/shard_0/requests.jsonl": "aa4414fd3b6587565f31d3573bed3351967d01f50ef90d4f1cad5b4856de0b65",
+    "/ssd/linyifei/highlightjev/runs/l1_m2_m4_qv20_mrhisum10_20261112_v1/shard_1/requests.jsonl": "d60a486d6208d446a19afe98ee9f8a86cce7d542872e907c3eb0f3ca85e57a32",
+    "/ssd/linyifei/highlightjev/runs/l1_m2_m4_qv20_mrhisum10_20261112_v1/shard_2/requests.jsonl": "60a6f0701d913eae8be5b5b6f7583f999d873879e422526b497e0d36bf8c5da0",
+    "/ssd/linyifei/highlightjev/runs/l1_m2_m4_qv20_mrhisum10_20261112_v1/shard_3/requests.jsonl": "eeaf4e3fb94bba48fb1c31eb84bd00fca1a303782dfa480dc9b89e65866a7bec",
+    "/ssd/linyifei/highlightjev/runs/l1_m2_m4_qv20_mrhisum10_20261112_v2/shard_0/requests.jsonl": "5e217b5598f3b25ea89596e0c111bda04abff0498f10cf15d614c208cd8f41dd",
+    "/ssd/linyifei/highlightjev/runs/l1_m2_m4_qv20_mrhisum10_20261112_v2/shard_1/requests.jsonl": "7f8f5689615e1b5c82eccd1a04d6168a5b86b070cc5e9134b0879e230dc840f9",
+    "/ssd/linyifei/highlightjev/runs/l1_m2_m4_qv20_mrhisum10_20261112_v2/shard_2/requests.jsonl": "c629a82b239d67d244d8b1033cf5c5190a90b48cd2e8f806b9510dcbbb423806",
+    "/ssd/linyifei/highlightjev/runs/l1_m2_m4_qv20_mrhisum10_20261112_v2/shard_3/requests.jsonl": "3bf656f7190a2c4cfe206652f914ae02b7fb82210216865a53238b1cf79c1026"
+  },
+  "stages": {
+    "l1_m2_m4_qv20_mrhisum10_20261112_v1": {
+      "attempts": 1009,
+      "successes": 1006,
+      "interrupted": [
+        {
+          "shard": 1,
+          "attempt": 232,
+          "question_id": "qv_10272:L1:w00002:kinetic",
+          "input_tokens": 16663,
+          "phase": "pipeline"
+        },
+        {
+          "shard": 2,
+          "attempt": 262,
+          "question_id": "mrhisum_video_23234:L1:w00052:outcome",
+          "input_tokens": 16048,
+          "phase": "pipeline"
+        },
+        {
+          "shard": 3,
+          "attempt": 263,
+          "question_id": "mrhisum_video_26502:L1:w00052:information",
+          "input_tokens": 15983,
+          "phase": "pipeline"
+        }
+      ],
+      "logical_input_tokens": 16788154,
+      "gpu_seconds": 291.2565656909719,
+      "worker_starts": 4
+    },
+    "l1_m2_m4_qv20_mrhisum10_20261112_v2": {
+      "attempts": 7094,
+      "successes": 7094,
+      "interrupted": [],
+      "logical_input_tokens": 120909785,
+      "gpu_seconds": 1757.1565408890601,
+      "worker_starts": 4
+    }
+  },
+  "cumulative_cost": {
+    "attempts": 8103,
+    "successes": 8100,
+    "old_interrupted": 3,
+    "explicit_interrupted_recoveries": 3,
+    "automatic_retries": 0,
+    "success_phase_counts": {
+      "cache_reference_fresh": 30,
+      "pipeline": 8040,
+      "cache_repeat_after_other_questions": 30
+    },
+    "logical_input_tokens": 137697939,
+    "generated_tokens": 0,
+    "gpu_seconds": 2048.413106580032,
+    "worker_starts": 8,
+    "reused_successes": 1006,
+    "new_successes_on_continuation": 7094
+  },
+  "cache_checks": {
+    "qv_9429": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.010400861501693726,
+      "original_0_01_gate_passed": false,
+      "fresh_unknown_flip": false,
+      "cached_score": 1.8477779139663093,
+      "fresh_score": 1.8070723052472213,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_5172": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.004693448543548584,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.26635183290509795,
+      "fresh_score": 0.26867236567558156,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_5370": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.005899250507354736,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.48321768814266947,
+      "fresh_score": 0.49137395737467726,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_10272": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.004270315170288086,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 1.8909006065595966,
+      "fresh_score": 1.8793731272385261,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_8963": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.006975889205932617,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.23493523530721866,
+      "fresh_score": 0.24583358754808854,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_1058": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.00906825065612793,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 1.6182479620957086,
+      "fresh_score": 1.6209952149558353,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_881": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.005238592624664307,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 2.571226808008016,
+      "fresh_score": 2.5880421323821023,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_8025": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.00510377436876297,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.05352658875875565,
+      "fresh_score": 0.05315089064621581,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_9196": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.007339201867580414,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 1.9634163947721974,
+      "fresh_score": 1.9569272524188206,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_5073": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.02705603837966919,
+      "original_0_01_gate_passed": false,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.5275604274542405,
+      "fresh_score": 0.5715151855841555,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_764": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.004543125629425049,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.3761886522098355,
+      "fresh_score": 0.38455763898094547,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_7795": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.010649874806404114,
+      "original_0_01_gate_passed": false,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.7623471922456154,
+      "fresh_score": 0.7471884033716618,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_5967": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.003676474094390869,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.3383024583560316,
+      "fresh_score": 0.3338830801571084,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_6468": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.005299121141433716,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 1.9478973530849364,
+      "fresh_score": 1.9297432433664705,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_1910": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.006134033203125,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.30106817626052457,
+      "fresh_score": 0.28920037510124547,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_7050": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.009805828332901001,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.7552017922990202,
+      "fresh_score": 0.7542347735824947,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_10249": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.0009415745735168457,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.23573107129300475,
+      "fresh_score": 0.24352490981645997,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_9841": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.0030145645141601562,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.06490323579835573,
+      "fresh_score": 0.06572017289896799,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_7971": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.002783477306365967,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.09329998103711931,
+      "fresh_score": 0.09252133695802234,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "qv_3202": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.007291197776794434,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.10484385383350163,
+      "fresh_score": 0.11419021977456133,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "mrhisum_video_23234": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.010538965463638306,
+      "original_0_01_gate_passed": false,
+      "fresh_unknown_flip": true,
+      "cached_score": null,
+      "fresh_score": 1.5404418310101102,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "mrhisum_video_26502": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.0036469250917434692,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 0.25018253465250456,
+      "fresh_score": 0.24968088145158368,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "mrhisum_video_9757": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.005170084536075592,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": null,
+      "fresh_score": null,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "mrhisum_video_6458": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.0030549541115760803,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": null,
+      "fresh_score": null,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "mrhisum_video_3286": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.0023888498544692993,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 1.6522521084894446,
+      "fresh_score": 1.651581060928366,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "mrhisum_video_12709": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.003300875425338745,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 1.8713988045718635,
+      "fresh_score": 1.8888061875280737,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "mrhisum_video_11969": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.004147559404373169,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": null,
+      "fresh_score": null,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "mrhisum_video_22751": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.01079016923904419,
+      "original_0_01_gate_passed": false,
+      "fresh_unknown_flip": false,
+      "cached_score": 1.6074733358701494,
+      "fresh_score": 1.6008357463332976,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "mrhisum_video_20977": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.004853114485740662,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": 1.6358150915825653,
+      "fresh_score": 1.6220019728013777,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    },
+    "mrhisum_video_23227": {
+      "cached_gate_passed": true,
+      "repeat_max_abs_error": 0.0,
+      "fresh_max_abs_error": 0.008787065744400024,
+      "original_0_01_gate_passed": true,
+      "fresh_unknown_flip": false,
+      "cached_score": null,
+      "fresh_score": null,
+      "cross_path_equivalence_claimed": false,
+      "same_original_visual_feature_and_prefix": true
+    }
+  },
+  "max_repeat_abs_error": 0.0,
+  "max_fresh_abs_error": 0.02705603837966919,
+  "original_gate_failure_cases": [
+    "qv_9429",
+    "qv_5073",
+    "qv_7795",
+    "mrhisum_video_23234",
+    "mrhisum_video_22751"
+  ],
+  "fresh_unknown_flip_cases": [
+    "mrhisum_video_23234"
+  ],
+  "dimensions": {
+    "qv": {
+      "original_L1": {
+        "windows": 993,
+        "all_unknown": 29,
+        "unknown_by_dimension": {
+          "outcome": 59,
+          "information": 304,
+          "affect": 232,
+          "kinetic": 514,
+          "sensory": 467
+        },
+        "dominant_counts": {
+          "sensory": 123,
+          "kinetic": 400,
+          "affect": 172,
+          "information": 155,
+          "unknown": 29,
+          "outcome": 114
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 993,
+        "all_unknown": 19,
+        "unknown_by_dimension": {
+          "outcome": 22,
+          "information": 259,
+          "affect": 27,
+          "kinetic": 68,
+          "sensory": 220
+        },
+        "dominant_counts": {
+          "sensory": 473,
+          "kinetic": 145,
+          "affect": 55,
+          "outcome": 152,
+          "unknown": 19,
+          "information": 149
+        }
+      }
+    },
+    "mrhisum": {
+      "original_L1": {
+        "windows": 615,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 2,
+          "information": 0,
+          "affect": 4,
+          "kinetic": 60,
+          "sensory": 15
+        },
+        "dominant_counts": {
+          "affect": 114,
+          "outcome": 183,
+          "kinetic": 150,
+          "sensory": 79,
+          "information": 89
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 615,
+        "all_unknown": 4,
+        "unknown_by_dimension": {
+          "outcome": 169,
+          "information": 252,
+          "affect": 231,
+          "kinetic": 137,
+          "sensory": 175
+        },
+        "dominant_counts": {
+          "affect": 64,
+          "kinetic": 109,
+          "outcome": 249,
+          "information": 45,
+          "sensory": 144,
+          "unknown": 4
+        }
+      }
+    }
+  },
+  "per_case": {
+    "qv_9429": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 4,
+        "unknown_by_dimension": {
+          "outcome": 7,
+          "information": 8,
+          "affect": 5,
+          "kinetic": 12,
+          "sensory": 8
+        },
+        "dominant_counts": {
+          "sensory": 8,
+          "kinetic": 33,
+          "affect": 4,
+          "information": 1,
+          "unknown": 4
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 4,
+        "unknown_by_dimension": {
+          "outcome": 4,
+          "information": 12,
+          "affect": 5,
+          "kinetic": 5,
+          "sensory": 11
+        },
+        "dominant_counts": {
+          "sensory": 37,
+          "kinetic": 2,
+          "affect": 5,
+          "outcome": 2,
+          "unknown": 4
+        }
+      }
+    },
+    "qv_5172": {
+      "original_L1": {
+        "windows": 43,
+        "all_unknown": 1,
+        "unknown_by_dimension": {
+          "outcome": 1,
+          "information": 31,
+          "affect": 21,
+          "kinetic": 38,
+          "sensory": 38
+        },
+        "dominant_counts": {
+          "affect": 16,
+          "outcome": 18,
+          "kinetic": 5,
+          "unknown": 1,
+          "information": 3
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 43,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 3,
+          "affect": 0,
+          "kinetic": 3,
+          "sensory": 19
+        },
+        "dominant_counts": {
+          "kinetic": 15,
+          "sensory": 24,
+          "information": 4
+        }
+      }
+    },
+    "qv_5370": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 1,
+          "information": 4,
+          "affect": 0,
+          "kinetic": 23,
+          "sensory": 14
+        },
+        "dominant_counts": {
+          "information": 7,
+          "affect": 14,
+          "kinetic": 22,
+          "sensory": 7
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 12,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 29,
+          "outcome": 9,
+          "kinetic": 3,
+          "affect": 5,
+          "information": 4
+        }
+      }
+    },
+    "qv_10272": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "kinetic": 50
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 5,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "outcome": 32,
+          "information": 13,
+          "affect": 5
+        }
+      }
+    },
+    "qv_8963": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 8,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 8,
+          "kinetic": 42
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 1,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 9,
+          "outcome": 3,
+          "information": 38
+        }
+      }
+    },
+    "qv_1058": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 6,
+          "affect": 0,
+          "kinetic": 37,
+          "sensory": 30
+        },
+        "dominant_counts": {
+          "sensory": 17,
+          "kinetic": 3,
+          "affect": 17,
+          "information": 13
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 4,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 4
+        },
+        "dominant_counts": {
+          "sensory": 39,
+          "outcome": 5,
+          "affect": 3,
+          "information": 2,
+          "kinetic": 1
+        }
+      }
+    },
+    "qv_881": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 38,
+          "affect": 19,
+          "kinetic": 0,
+          "sensory": 5
+        },
+        "dominant_counts": {
+          "kinetic": 21,
+          "sensory": 29
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 18,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 49,
+          "outcome": 1
+        }
+      }
+    },
+    "qv_8025": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 26,
+          "kinetic": 35,
+          "sensory": 29
+        },
+        "dominant_counts": {
+          "affect": 6,
+          "information": 24,
+          "sensory": 5,
+          "kinetic": 15
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 2
+        },
+        "dominant_counts": {
+          "kinetic": 2,
+          "sensory": 48
+        }
+      }
+    },
+    "qv_9196": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 2,
+          "information": 3,
+          "affect": 3,
+          "kinetic": 29,
+          "sensory": 27
+        },
+        "dominant_counts": {
+          "kinetic": 19,
+          "sensory": 5,
+          "information": 22,
+          "outcome": 1,
+          "affect": 3
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 2,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 4
+        },
+        "dominant_counts": {
+          "sensory": 42,
+          "information": 5,
+          "kinetic": 1,
+          "affect": 2
+        }
+      }
+    },
+    "qv_5073": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 39,
+          "affect": 28,
+          "kinetic": 31,
+          "sensory": 42
+        },
+        "dominant_counts": {
+          "affect": 13,
+          "kinetic": 11,
+          "sensory": 8,
+          "outcome": 17,
+          "information": 1
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 24,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 25
+        },
+        "dominant_counts": {
+          "sensory": 25,
+          "outcome": 1,
+          "kinetic": 24
+        }
+      }
+    },
+    "qv_764": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 5,
+          "affect": 2,
+          "kinetic": 22,
+          "sensory": 12
+        },
+        "dominant_counts": {
+          "information": 12,
+          "affect": 25,
+          "outcome": 1,
+          "sensory": 2,
+          "kinetic": 10
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 1,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "information": 26,
+          "sensory": 1,
+          "outcome": 23
+        }
+      }
+    },
+    "qv_7795": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 45,
+          "affect": 12,
+          "kinetic": 37,
+          "sensory": 43
+        },
+        "dominant_counts": {
+          "outcome": 9,
+          "affect": 28,
+          "kinetic": 13
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 32,
+          "affect": 0,
+          "kinetic": 11,
+          "sensory": 37
+        },
+        "dominant_counts": {
+          "kinetic": 39,
+          "outcome": 10,
+          "information": 1
+        }
+      }
+    },
+    "qv_5967": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 8,
+        "unknown_by_dimension": {
+          "outcome": 9,
+          "information": 41,
+          "affect": 42,
+          "kinetic": 38,
+          "sensory": 37
+        },
+        "dominant_counts": {
+          "outcome": 28,
+          "unknown": 8,
+          "kinetic": 12,
+          "sensory": 2
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 19,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 20
+        },
+        "dominant_counts": {
+          "kinetic": 4,
+          "outcome": 17,
+          "sensory": 29
+        }
+      }
+    },
+    "qv_6468": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 2,
+          "affect": 1,
+          "kinetic": 34,
+          "sensory": 36
+        },
+        "dominant_counts": {
+          "kinetic": 16,
+          "sensory": 4,
+          "information": 24,
+          "affect": 6
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 4
+        },
+        "dominant_counts": {
+          "sensory": 44,
+          "information": 1,
+          "kinetic": 3,
+          "affect": 2
+        }
+      }
+    },
+    "qv_1910": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 12,
+          "affect": 1,
+          "kinetic": 31,
+          "sensory": 21
+        },
+        "dominant_counts": {
+          "sensory": 12,
+          "information": 7,
+          "kinetic": 19,
+          "affect": 12
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 9,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 3
+        },
+        "dominant_counts": {
+          "sensory": 40,
+          "outcome": 1,
+          "kinetic": 4,
+          "information": 3,
+          "affect": 2
+        }
+      }
+    },
+    "qv_7050": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 21,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 3,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 4,
+          "kinetic": 45,
+          "affect": 1
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 38,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 4,
+          "outcome": 32,
+          "information": 6,
+          "affect": 8
+        }
+      }
+    },
+    "qv_10249": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 16,
+        "unknown_by_dimension": {
+          "outcome": 16,
+          "information": 20,
+          "affect": 27,
+          "kinetic": 34,
+          "sensory": 34
+        },
+        "dominant_counts": {
+          "information": 12,
+          "outcome": 5,
+          "affect": 1,
+          "kinetic": 16,
+          "unknown": 16
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 15,
+        "unknown_by_dimension": {
+          "outcome": 18,
+          "information": 45,
+          "affect": 22,
+          "kinetic": 29,
+          "sensory": 33
+        },
+        "dominant_counts": {
+          "affect": 11,
+          "outcome": 5,
+          "unknown": 15,
+          "kinetic": 4,
+          "sensory": 14,
+          "information": 1
+        }
+      }
+    },
+    "qv_9841": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 11,
+          "affect": 15,
+          "kinetic": 41,
+          "sensory": 34
+        },
+        "dominant_counts": {
+          "information": 16,
+          "affect": 11,
+          "outcome": 7,
+          "kinetic": 9,
+          "sensory": 7
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 9,
+          "sensory": 29
+        },
+        "dominant_counts": {
+          "affect": 7,
+          "information": 9,
+          "kinetic": 13,
+          "sensory": 17,
+          "outcome": 4
+        }
+      }
+    },
+    "qv_7971": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 5,
+          "affect": 1,
+          "kinetic": 28,
+          "sensory": 23
+        },
+        "dominant_counts": {
+          "information": 13,
+          "kinetic": 22,
+          "affect": 10,
+          "sensory": 5
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 1,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "information": 36,
+          "sensory": 13,
+          "outcome": 1
+        }
+      }
+    },
+    "qv_3202": {
+      "original_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 2,
+          "information": 34,
+          "affect": 29,
+          "kinetic": 33,
+          "sensory": 34
+        },
+        "dominant_counts": {
+          "affect": 5,
+          "outcome": 28,
+          "kinetic": 17
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 50,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 33,
+          "affect": 0,
+          "kinetic": 11,
+          "sensory": 29
+        },
+        "dominant_counts": {
+          "affect": 5,
+          "kinetic": 30,
+          "sensory": 9,
+          "outcome": 6
+        }
+      }
+    },
+    "mrhisum_video_23234": {
+      "original_L1": {
+        "windows": 54,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 1,
+          "sensory": 3
+        },
+        "dominant_counts": {
+          "affect": 38,
+          "outcome": 9,
+          "kinetic": 5,
+          "sensory": 2
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 54,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 31,
+          "information": 52,
+          "affect": 4,
+          "kinetic": 8,
+          "sensory": 26
+        },
+        "dominant_counts": {
+          "affect": 28,
+          "kinetic": 2,
+          "outcome": 22,
+          "information": 2
+        }
+      }
+    },
+    "mrhisum_video_26502": {
+      "original_L1": {
+        "windows": 53,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 0,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 4,
+          "affect": 49
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 53,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 19,
+          "kinetic": 42,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 53
+        }
+      }
+    },
+    "mrhisum_video_9757": {
+      "original_L1": {
+        "windows": 48,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 13,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 6,
+          "outcome": 28,
+          "information": 4,
+          "affect": 10
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 48,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 6,
+          "information": 8,
+          "affect": 14,
+          "kinetic": 13,
+          "sensory": 26
+        },
+        "dominant_counts": {
+          "sensory": 4,
+          "outcome": 30,
+          "information": 10,
+          "affect": 4
+        }
+      }
+    },
+    "mrhisum_video_6458": {
+      "original_L1": {
+        "windows": 91,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 1,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 8,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "information": 67,
+          "outcome": 8,
+          "kinetic": 15,
+          "sensory": 1
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 91,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 66,
+          "information": 76,
+          "affect": 10,
+          "kinetic": 9,
+          "sensory": 50
+        },
+        "dominant_counts": {
+          "sensory": 16,
+          "kinetic": 42,
+          "outcome": 11,
+          "affect": 17,
+          "information": 5
+        }
+      }
+    },
+    "mrhisum_video_3286": {
+      "original_L1": {
+        "windows": 42,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 2,
+          "kinetic": 0,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 28,
+          "kinetic": 13,
+          "outcome": 1
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 42,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 4,
+          "information": 36,
+          "affect": 7,
+          "kinetic": 2,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "outcome": 1,
+          "sensory": 33,
+          "kinetic": 8
+        }
+      }
+    },
+    "mrhisum_video_12709": {
+      "original_L1": {
+        "windows": 51,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 1,
+          "information": 0,
+          "affect": 2,
+          "kinetic": 2,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 16,
+          "kinetic": 4,
+          "outcome": 28,
+          "information": 3
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 51,
+        "all_unknown": 3,
+        "unknown_by_dimension": {
+          "outcome": 19,
+          "information": 9,
+          "affect": 47,
+          "kinetic": 8,
+          "sensory": 7
+        },
+        "dominant_counts": {
+          "sensory": 14,
+          "outcome": 26,
+          "information": 5,
+          "kinetic": 3,
+          "unknown": 3
+        }
+      }
+    },
+    "mrhisum_video_11969": {
+      "original_L1": {
+        "windows": 69,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 12,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "sensory": 7,
+          "kinetic": 37,
+          "affect": 8,
+          "information": 6,
+          "outcome": 11
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 69,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 24,
+          "information": 49,
+          "affect": 9,
+          "kinetic": 28,
+          "sensory": 34
+        },
+        "dominant_counts": {
+          "sensory": 12,
+          "kinetic": 28,
+          "affect": 15,
+          "outcome": 11,
+          "information": 3
+        }
+      }
+    },
+    "mrhisum_video_22751": {
+      "original_L1": {
+        "windows": 84,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 7,
+          "sensory": 2
+        },
+        "dominant_counts": {
+          "sensory": 7,
+          "information": 1,
+          "outcome": 49,
+          "kinetic": 27
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 84,
+        "all_unknown": 1,
+        "unknown_by_dimension": {
+          "outcome": 3,
+          "information": 11,
+          "affect": 36,
+          "kinetic": 9,
+          "sensory": 16
+        },
+        "dominant_counts": {
+          "sensory": 6,
+          "information": 2,
+          "outcome": 59,
+          "kinetic": 16,
+          "unknown": 1
+        }
+      }
+    },
+    "mrhisum_video_20977": {
+      "original_L1": {
+        "windows": 51,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 6,
+          "sensory": 0
+        },
+        "dominant_counts": {
+          "outcome": 29,
+          "information": 8,
+          "kinetic": 14
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 51,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 6,
+          "information": 0,
+          "affect": 14,
+          "kinetic": 1,
+          "sensory": 1
+        },
+        "dominant_counts": {
+          "outcome": 37,
+          "sensory": 2,
+          "information": 12
+        }
+      }
+    },
+    "mrhisum_video_23227": {
+      "original_L1": {
+        "windows": 72,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 0,
+          "information": 0,
+          "affect": 0,
+          "kinetic": 11,
+          "sensory": 10
+        },
+        "dominant_counts": {
+          "sensory": 8,
+          "outcome": 20,
+          "kinetic": 35,
+          "affect": 9
+        }
+      },
+      "M2_M4_L1": {
+        "windows": 72,
+        "all_unknown": 0,
+        "unknown_by_dimension": {
+          "outcome": 10,
+          "information": 11,
+          "affect": 71,
+          "kinetic": 17,
+          "sensory": 15
+        },
+        "dominant_counts": {
+          "sensory": 4,
+          "outcome": 52,
+          "kinetic": 10,
+          "information": 6
+        }
+      }
+    }
+  },
+  "new_model_calls_during_audit": 0,
+  "audit_script_sha256": "381005070bb134c7fb21dded7b3f2b89ebaf539132afcc270d7de78fd5b778d7"
+}

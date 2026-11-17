@@ -1,0 +1,480 @@
+{
+  "full35_primary_mAP": {
+    "TG_single": 13.544546740109212,
+    "TG5_M2M4_max": 11.252602224381185,
+    "TG5_M2M4_mean": 11.31423755163206
+  },
+  "all_diagnostic_mAP": {
+    "TG_single": 13.544546740109212,
+    "TG5_M2M4_max": 11.252602224381185,
+    "TG5_M2M4_mean": 11.31423755163206,
+    "outcome": 12.394040858850524,
+    "information": 9.692490480980297,
+    "affect": 10.144795690417144,
+    "kinetic": 13.472629946115477,
+    "sensory": 9.00175753277917,
+    "rank_mean": 11.247646165246199,
+    "rank_max": 9.824399178068811,
+    "max_without_outcome": 10.943107104165145,
+    "mean_without_outcome": 10.855663154532172,
+    "max_without_information": 11.89446901430393,
+    "mean_without_information": 11.71994774666411,
+    "max_without_affect": 11.31864951422517,
+    "mean_without_affect": 11.549946409752325,
+    "max_without_kinetic": 11.049735402982598,
+    "mean_without_kinetic": 10.72962002059482,
+    "max_without_sensory": 11.43745690065497,
+    "mean_without_sensory": 11.7148071626981,
+    "GT_native_density_reference": 57.87710225086505,
+    "constant_reference": 7.218827226555635
+  },
+  "dimension_summary": {
+    "outcome": {
+      "mAP": 12.394040858850524,
+      "pooled_probability_quantiles": [
+        0.0028072029817849398,
+        0.010577407851815223,
+        0.02364828810095787,
+        0.06343281045556069,
+        0.6326942443847656
+      ],
+      "mean": 0.033750131096790675,
+      "std": 0.03302286415474947,
+      "positive_mean": 0.04566576599950881,
+      "negative_mean": 0.0330483336998815,
+      "max_winner_share": 0.32924107142857145,
+      "max_top5pct_winner_share": 0.38901098901098907,
+      "spearman_to_single": 0.8058297501880128
+    },
+    "information": {
+      "mAP": 9.692490480980297,
+      "pooled_probability_quantiles": [
+        0.0020208843052387238,
+        0.0077036087401211265,
+        0.021008528769016266,
+        0.05267448350787165,
+        0.7751120924949646
+      ],
+      "mean": 0.02974001886130801,
+      "std": 0.03598112424296666,
+      "positive_mean": 0.03028846402117245,
+      "negative_mean": 0.029839687342057074,
+      "max_winner_share": 0.3314732142857143,
+      "max_top5pct_winner_share": 0.2593406593406593,
+      "spearman_to_single": 0.5234274760487853
+    },
+    "affect": {
+      "mAP": 10.144795690417144,
+      "pooled_probability_quantiles": [
+        0.0004487113037612289,
+        0.0034617244731634856,
+        0.00943852961063385,
+        0.026570456102490425,
+        0.9569442868232727
+      ],
+      "mean": 0.014670164450698004,
+      "std": 0.023144663502279863,
+      "positive_mean": 0.015960940781654293,
+      "negative_mean": 0.014675645889890428,
+      "max_winner_share": 0.0328125,
+      "max_top5pct_winner_share": 0.09450549450549452,
+      "spearman_to_single": 0.5859103096491515
+    },
+    "kinetic": {
+      "mAP": 13.472629946115477,
+      "pooled_probability_quantiles": [
+        0.002098747994750738,
+        0.008762737829238176,
+        0.019945179112255573,
+        0.051708013564348225,
+        0.48946547508239746
+      ],
+      "mean": 0.027273527414789507,
+      "std": 0.024657109374093225,
+      "positive_mean": 0.03899978072866897,
+      "negative_mean": 0.02651727076687671,
+      "max_winner_share": 0.2806919642857143,
+      "max_top5pct_winner_share": 0.16483516483516486,
+      "spearman_to_single": 0.8072738735572047
+    },
+    "sensory": {
+      "mAP": 9.00175753277917,
+      "pooled_probability_quantiles": [
+        9.616621537134051e-05,
+        0.0007645026315003633,
+        0.004840537440031767,
+        0.018622893095016486,
+        0.9179171323776245
+      ],
+      "mean": 0.009997181049931214,
+      "std": 0.025492936521694924,
+      "positive_mean": 0.008029433846509414,
+      "negative_mean": 0.010143209065273244,
+      "max_winner_share": 0.02578125,
+      "max_top5pct_winner_share": 0.09230769230769233,
+      "spearman_to_single": 0.4508787152993492
+    }
+  },
+  "paired_contrasts": {
+    "TG5_M2M4_max_minus_TG_single": {
+      "mean_pp": -2.291944515728027,
+      "bootstrap_95ci_pp": [
+        -3.2425462448710682,
+        -1.424708748540705
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 7,
+      "worse": 28,
+      "unchanged": 0
+    },
+    "TG5_M2M4_mean_minus_TG_single": {
+      "mean_pp": -2.230309188477152,
+      "bootstrap_95ci_pp": [
+        -3.083265463863449,
+        -1.4407627804376286
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 2,
+      "worse": 33,
+      "unchanged": 0
+    },
+    "TG5_M2M4_mean_minus_TG5_M2M4_max": {
+      "mean_pp": 0.061635327250875706,
+      "bootstrap_95ci_pp": [
+        -0.19449109332813072,
+        0.34923026451007994
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 17,
+      "worse": 18,
+      "unchanged": 0
+    },
+    "rank_mean_minus_TG5_M2M4_mean": {
+      "mean_pp": -0.06659138638586025,
+      "bootstrap_95ci_pp": [
+        -0.5186300910705675,
+        0.3720232301495536
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 17,
+      "worse": 18,
+      "unchanged": 0
+    },
+    "rank_max_minus_TG5_M2M4_max": {
+      "mean_pp": -1.4282030463123705,
+      "bootstrap_95ci_pp": [
+        -2.1739611144403317,
+        -0.7942494907703758
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 6,
+      "worse": 29,
+      "unchanged": 0
+    },
+    "outcome_minus_TG_single": {
+      "mean_pp": -1.1505058812586877,
+      "bootstrap_95ci_pp": [
+        -1.7486060738762699,
+        -0.5692183904472224
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 6,
+      "worse": 29,
+      "unchanged": 0
+    },
+    "information_minus_TG_single": {
+      "mean_pp": -3.852056259128911,
+      "bootstrap_95ci_pp": [
+        -5.285142986912383,
+        -2.6128769921552855
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 2,
+      "worse": 33,
+      "unchanged": 0
+    },
+    "affect_minus_TG_single": {
+      "mean_pp": -3.3997510496920675,
+      "bootstrap_95ci_pp": [
+        -4.639125026631278,
+        -2.29098396658307
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 2,
+      "worse": 33,
+      "unchanged": 0
+    },
+    "kinetic_minus_TG_single": {
+      "mean_pp": -0.07191679399373369,
+      "bootstrap_95ci_pp": [
+        -1.0028106915547008,
+        0.7453107956219605
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 21,
+      "worse": 14,
+      "unchanged": 0
+    },
+    "sensory_minus_TG_single": {
+      "mean_pp": -4.542789207330042,
+      "bootstrap_95ci_pp": [
+        -6.173075001360257,
+        -3.02870378389799
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 2,
+      "worse": 33,
+      "unchanged": 0
+    }
+  },
+  "leave_one_out": {
+    "outcome": {
+      "max_mAP": 10.943107104165145,
+      "mean_mAP": 10.855663154532172
+    },
+    "information": {
+      "max_mAP": 11.89446901430393,
+      "mean_mAP": 11.71994774666411
+    },
+    "affect": {
+      "max_mAP": 11.31864951422517,
+      "mean_mAP": 11.549946409752325
+    },
+    "kinetic": {
+      "max_mAP": 11.049735402982598,
+      "mean_mAP": 10.72962002059482
+    },
+    "sensory": {
+      "max_mAP": 11.43745690065497,
+      "mean_mAP": 11.7148071626981
+    }
+  },
+  "duration_correlations": {
+    "single_AP": {
+      "rho": -0.5226890756302521,
+      "p_descriptive_not_causal": 0.001276285095956459
+    },
+    "mean_AP": {
+      "rho": -0.5056022408963585,
+      "p_descriptive_not_causal": 0.001946332256999392
+    },
+    "mean_minus_single_AP": {
+      "rho": 0.20756302521008405,
+      "p_descriptive_not_causal": 0.2315222115457432
+    }
+  },
+  "duration_groups": [
+    {
+      "n": 12,
+      "duration_min": 5574.122,
+      "duration_max": 6027.734,
+      "mAP": {
+        "TG_single": 17.396584968270762,
+        "TG5_M2M4_max": 13.928086219244532,
+        "TG5_M2M4_mean": 14.036438174885836
+      },
+      "mean_minus_single_AP": -3.3601467933849243
+    },
+    {
+      "n": 12,
+      "duration_min": 6056.304,
+      "duration_max": 8455.48,
+      "mAP": {
+        "TG_single": 12.206557103158396,
+        "TG5_M2M4_max": 10.41554299306293,
+        "TG5_M2M4_mean": 10.630184656160077
+      },
+      "mean_minus_single_AP": -1.5763724469983174
+    },
+    {
+      "n": 11,
+      "duration_min": 8581.4,
+      "duration_max": 12275.9,
+      "mAP": {
+        "TG_single": 10.80194827697023,
+        "TG5_M2M4_max": 9.247047936877443,
+        "TG5_M2M4_mean": 9.09080366677919
+      },
+      "mean_minus_single_AP": -1.711144610191038
+    }
+  ],
+  "positive_run_coverage": {
+    "all": {
+      "n": 1547,
+      "no_sampled_frames": 619,
+      "missing_fraction": 0.4001292824822237
+    },
+    "le10s": {
+      "n": 863,
+      "no_sampled_frames": 564,
+      "missing_fraction": 0.6535341830822712
+    },
+    "gt10_le20s": {
+      "n": 487,
+      "no_sampled_frames": 55,
+      "missing_fraction": 0.11293634496919917
+    },
+    "gt20s": {
+      "n": 197,
+      "no_sampled_frames": 0,
+      "missing_fraction": 0.0
+    }
+  },
+  "GT_grid_reference_mAP": 57.87710225086505,
+  "GT_grid_reference_is_ground_truth_informed_not_predictor_or_strict_upper_bound": true,
+  "REZE14_coarsening": {
+    "n": 14,
+    "original_mAP": 15.320034063432674,
+    "coarsened_mAP": 15.027912504635411,
+    "cases": [
+      {
+        "key": "svh_american_football_1",
+        "original_AP": 22.098761319745712,
+        "coarsened_AP": 13.467402216145066
+      },
+      {
+        "key": "svh_american_football_36",
+        "original_AP": 24.66412499397742,
+        "coarsened_AP": 20.01336859603008
+      },
+      {
+        "key": "svh_baseball_13",
+        "original_AP": 8.430648709543943,
+        "coarsened_AP": 5.601681266688018
+      },
+      {
+        "key": "svh_baseball_38",
+        "original_AP": 8.024328396256735,
+        "coarsened_AP": 9.461965861728249
+      },
+      {
+        "key": "svh_ice_hockey_10",
+        "original_AP": 14.00202622101431,
+        "coarsened_AP": 10.823655991455503
+      },
+      {
+        "key": "svh_ice_hockey_8",
+        "original_AP": 10.638578831302807,
+        "coarsened_AP": 10.63327844457103
+      },
+      {
+        "key": "svh_race_15",
+        "original_AP": 12.042197517881622,
+        "coarsened_AP": 14.381008794250677
+      },
+      {
+        "key": "svh_race_30",
+        "original_AP": 14.429043984915726,
+        "coarsened_AP": 17.086041531923385
+      },
+      {
+        "key": "svh_rugby_21",
+        "original_AP": 15.244118329224593,
+        "coarsened_AP": 11.654997609116965
+      },
+      {
+        "key": "svh_rugby_32",
+        "original_AP": 17.520640824861864,
+        "coarsened_AP": 13.75261254118742
+      },
+      {
+        "key": "svh_soccer_39",
+        "original_AP": 27.573390521031467,
+        "coarsened_AP": 36.95969915268354
+      },
+      {
+        "key": "svh_soccer_40",
+        "original_AP": 14.60850442027489,
+        "coarsened_AP": 24.4293946122201
+      },
+      {
+        "key": "svh_volleyball_10",
+        "original_AP": 14.57983465558835,
+        "coarsened_AP": 12.815359008770045
+      },
+      {
+        "key": "svh_volleyball_17",
+        "original_AP": 10.624278162438,
+        "coarsened_AP": 9.310309438125683
+      }
+    ],
+    "interpretation": "CPU-only rebinning of old scores; not a denser-sampling TG experiment"
+  },
+  "input_audit": {
+    "same_prefix_and_mask_pairs": 35,
+    "exact_projection_max_error": 0.0,
+    "value_minus_single_input_tokens_range": [
+      205,
+      237
+    ],
+    "single_query_names_sport": true,
+    "value_queries_explicitly_name_sport": false,
+    "frames_per_video": 512,
+    "native_cells_per_video": 256
+  },
+  "examples": [
+    {
+      "key": "svh_ice_hockey_38",
+      "reason": "Largest existing mean-minus-single AP loss",
+      "posthoc_not_representative_accuracy_sample": true
+    },
+    {
+      "key": "svh_soccer_2",
+      "reason": "Largest existing mean-minus-max AP gain; fusion sensitivity",
+      "posthoc_not_representative_accuracy_sample": true
+    },
+    {
+      "key": "svh_baseball_33",
+      "reason": "Longest registered input; sparsity illustration",
+      "posthoc_not_representative_accuracy_sample": true
+    },
+    {
+      "key": "svh_rugby_27",
+      "reason": "Largest existing mean-minus-single AP gain; counterexample",
+      "posthoc_not_representative_accuracy_sample": true
+    }
+  ],
+  "new_model_calls": 0,
+  "new_experiment_tokens": 0,
+  "gpu_seconds": 0
+}

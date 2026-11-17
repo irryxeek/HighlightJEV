@@ -1,0 +1,819 @@
+{
+  "cases": [
+    {
+      "key": "qv_5172",
+      "question_count": 215,
+      "windows": 43,
+      "max_tokens": 18135,
+      "frames": 256,
+      "visual_tokens": 16384,
+      "files": {
+        "pixels.npy": "648f5005f9bb0d4dda7afe20e31319b642de33d75be85e9f0cd0178331d58c7c",
+        "input.json": "2321a65f991007906c33199f8465bfd9c9c95e05b9c5d3a05fb034b953921ce2",
+        "questions.json": "dfd46ff1263b7131b470f1b613ac1f3d9652f2ad44afcca075c1e2b775c1dd52",
+        "input_contract.json": "80c7505bd839015c747e09419fee298ebc6545e63b31fc92b67a8a715c881c6b"
+      },
+      "baseline_input_receipt_sha256": "9e07a66c4c1f59e1e26409dd1593d89cc80ca7d1cf09c1d9d521d563a6b5df20",
+      "visual_prefix_sha256": "4a49658692025cb091f8d5f34453dd116978707974836c1cadeb3ae8a764464a",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_5370",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16673,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "55013104e1686a6a9f83a48cb3a343159a8d0727d266f1688bfaa2957fa1429e",
+        "input.json": "88cce56e476f89ed977cef078f274cfbff5c5bc356a10d9ac3a0355f85272f37",
+        "questions.json": "fb376c3adf4ce776a459e2cb0cd09dc21034c395a23de9595cd6c0daab458a10",
+        "input_contract.json": "03048b8214efa41d5340caaf85d53b1881a0157f33c4cb0922fbf3527dd249fa"
+      },
+      "baseline_input_receipt_sha256": "852c5e9fda788dd8e3d17d8cec0161eb225aa38b33a8f6806b5f9a2e1680edf0",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_9429",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16672,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "29fe7502f3de28364608ab6cf5981139e6aa02edd33183c55de9e8e54d69ff51",
+        "input.json": "8f71e9502016d31eb526285d44dd2e332d9e5a3ee7a7d8d92d6c15c075572fd4",
+        "questions.json": "75f4eda52f63870fb43b5cb1ad546484af148112079d4dd1488ae6b2edf949b5",
+        "input_contract.json": "9db91a1c74c3733b01b22b2df40c5ead3ad9178d9597f7596e55fd00c6f7157f"
+      },
+      "baseline_input_receipt_sha256": "bf2d9aeba603ab1b01e873c07df6011bea18c6bfa79d785c746f808b11aa4898",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_10272",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16672,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "1f0d8ac54fde3e13773248124001e816b8bc357af8056e44755bb90ca9c42369",
+        "input.json": "bc193a71b0d38dc457597c848a758c1bbde43dd4ee74c25329b8980790ebca56",
+        "questions.json": "57953d2ddc9ff89d218545259146d00b482adf962cb0f17e5c5e23c6f99ad550",
+        "input_contract.json": "928cb9024b42d41df31763774acd9f082e34af81bfeca4708db0b4317b971e78"
+      },
+      "baseline_input_receipt_sha256": "d5f63f992c147dffffc552bf3e45c3319e327a41117342b147c1a76fd449f346",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_8963",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16676,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "25c83df1c47af9827d3bc3a9471fedbe8e8593b33a1bae1de5facc25ca477c33",
+        "input.json": "24a09e4772bf82ae62733951b6971da9477501e3c7dcf89fe83d82bea59629e3",
+        "questions.json": "d6f8d657dcdb37ad266179fdff66e8e2f4d751c01faef91b095b0005ae9f4f8c",
+        "input_contract.json": "d7b560d10e1c98d8d8559e67157b3f646ad674f4a0631c75e83b16290d56f924"
+      },
+      "baseline_input_receipt_sha256": "e9378c975e3c1a09b34161f566cc4a1fb8aeee153db0426e7e3f7ce5de6d699b",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_1058",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16673,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "e24586479de8fd83e7170b391123cdcc5336a2e6217715e0d87e6e8dd1214898",
+        "input.json": "9af2b975f0857fcd157568e8fef5cc96597029fe4cee9a02590f3b752f310b9b",
+        "questions.json": "4f60f39188ff55236144cd2eec9521239171f5f7220c6e1f98a2c19b74655907",
+        "input_contract.json": "d16e0b4c59a8d45f057d7346ea440c87425a2b57ac6fe48ff29bea5c1390bf4e"
+      },
+      "baseline_input_receipt_sha256": "49deb146ea08c73595051b2c2ecae76d03c9fdd531f414552925e91fa560be24",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_881",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16675,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "fa416b91bd4234994f29d704b4ec86e472a5d2867fc63712c8f560c5e03a4411",
+        "input.json": "e2f52a94c61f05f79c69a1b56479cd34d8674db71e51ad2273e5ced605e664d8",
+        "questions.json": "9ac3dd26d6c82cd43e1b65b20a698185fa2dd4e7367c6cae1f5de9a0b43bc1dc",
+        "input_contract.json": "471826396fa9bd28770f3877dd07d1c78700c584e1851f2d7e618750ef3d81ef"
+      },
+      "baseline_input_receipt_sha256": "b718a0df75934d836d0decc64aed54b8ba40991349a0e65c1311a3c46179cb7a",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_8025",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16671,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "fb2045be47159ba6ee29ca0b9235ee4cfc348f639705b05d02a6b757fa27a5b3",
+        "input.json": "414d61fc1443f509271a5bed8e6533f233ba72fbdecec4332e96f4f3124c1a44",
+        "questions.json": "082be766c5f4540b8f936cd1a848ae7d8c6f1dc64384883da9da7a5b27b9c461",
+        "input_contract.json": "e7ac415caf7c1c7438c9286ffa568b344ec88c72fe7f17d9f0556d6ffeeaa774"
+      },
+      "baseline_input_receipt_sha256": "26ccca83949990e73af600d5e66687d1cf9c96464be7495311240d328b9c2763",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_9196",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16685,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "9d671b355f8e98dbfaf94ae496163613a2ec5d0baa8e1f7ca213ac9e6d1484c3",
+        "input.json": "12878897e0bd598b7d398e41da39491f42973d9024d2d784165cd956edcb9cfe",
+        "questions.json": "ce72d0344fe8d14ea9b2698ef5821d024076140d2d3bd140af48832ac0656353",
+        "input_contract.json": "70661ffdd95c9d3d3cea6b3064e58a6ed1cd496a9e1e3788c659468b2fa39009"
+      },
+      "baseline_input_receipt_sha256": "32b452f002116728e38d2d53c83f0998b76365f0511238a1195a354b4215f4d9",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_5073",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16669,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "06d610848fe7b330f9ee010a95c15d3ac427161770d3eb20357f8073ae4d903a",
+        "input.json": "833ca48b0768fe94199ecf9eff927e5381e7a4b0d98608b80d87d32fdeba1cb2",
+        "questions.json": "f428ebdca01fb0d5e6008d62602b23733c6d175ce09c9c5883762ab4c3bf858b",
+        "input_contract.json": "2f894887c9c1417cf10f8b5b99e03c30ffbc455b0de7c9834a02467da0615ddc"
+      },
+      "baseline_input_receipt_sha256": "357aae27fc40e3e453daeb8f445ea746a90afbcb9ca88886e2bff9ee9279c633",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_764",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16675,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "54f4cf1665e69b0efa94b9da4890bfeaedc2ae9b694641224fba0a3567aed688",
+        "input.json": "848df9cd0241a257ceaf5930dd6ece5e34c21a08e3558c7a1bd9ff427645cffe",
+        "questions.json": "e475ac4dd14a39a2263e7349aeb793e968ac11a2e81ef4f0aae733d00caab7d4",
+        "input_contract.json": "8c11b37231e512bb81d234af2c65c88c150309f8a69214f244456867e1424faf"
+      },
+      "baseline_input_receipt_sha256": "219398f7ad5c94c94c873639e0104f62e7ae7c0b349afa9374ed99dcab0e213c",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_7795",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16672,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "274ad3fd64efeb6281403c1b3dae70290009d21f4226435a21cc74d9ffe8dd97",
+        "input.json": "74e56e6e4abe072c1f977254850ac0ce8cc113c0b9714d0224bcd8e0a3198b46",
+        "questions.json": "fe3e2933d42f6dca4b67df6791dbe30fb757ee18ec6f22aafe4bbf547142144d",
+        "input_contract.json": "e192ab2fbd8857267783375b0dcef81d6bebaec74106f1bc65bac4103aa4bfe7"
+      },
+      "baseline_input_receipt_sha256": "0f237862a281c7d740e9da1131eb671cdc11f5c363d063bb2482cafc277550f6",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_5967",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16673,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "c50bccaf23af96dd72eb6c3ed4d25a06478e2c85617263e0bc32bd23d422a61b",
+        "input.json": "4c35e87c8d04607b543fb1570b8ed85789dfabead33b87aec4da7bfee25f6cbf",
+        "questions.json": "86d12870de60ea365b24575c481246f23a5cdb0d95b6c3332d4951ee326c51db",
+        "input_contract.json": "9fb0864f8f18ccc3b2b9cf9dcd50f5130571f2fe35c908b36bf6f3378dd357f7"
+      },
+      "baseline_input_receipt_sha256": "744aecf10fa8169db8c952c21844d5d15f1411b08e051a6e9089778521f319cc",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_6468",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 17727,
+      "frames": 300,
+      "visual_tokens": 15750,
+      "files": {
+        "pixels.npy": "487517ab50470b87807e73d140de353435519d94b58f7cadc9dbb6f6e07cd67f",
+        "input.json": "3adc6f7ed70f02a863efc3b26220cda37961e42396ed070cd7f25382d1f80d11",
+        "questions.json": "91ee4a3f924c39396997702dcaadfebe6420dc0b84fc9ca0e35ec2a14c99f8fd",
+        "input_contract.json": "3997c90f207ee252400a27bd15937248650ecfe2e5066b2cafc028cedd60a34e"
+      },
+      "baseline_input_receipt_sha256": "af0bf8926d5620b7a8bf32c791ce18f1433cbb28b6538c68b42269f13b05a021",
+      "visual_prefix_sha256": "38d6dd3ab76f13b3d0106863307acd901ad1db38741f842693f3722ca2e8ea44",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_1910",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16676,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "05a0bc29025469fd94b6c8e3e53215cc912411b5f3b706040dc57f74a710aa9a",
+        "input.json": "743599b0a5589798486872366ea888fedbb55004547282ab47f897cffd8df978",
+        "questions.json": "83c152f05fc02a2abca913eb01618a17d422315e8a475e6b3c3e3485f781500b",
+        "input_contract.json": "d207e5ec60930b8881e6672454515043481abf1f229c6420abf55a468711e128"
+      },
+      "baseline_input_receipt_sha256": "1ebd92636bf683f3d2151f049c4a9321d02cc85c7f44914a3164a3679a868de4",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_7050",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16678,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "04183caaa529c77e100b1673e0bce6a861be5512111f17a33d5e4b18befaaa26",
+        "input.json": "14ac38e01da2acde2274cb3dbc5ce921fc570c0fb9b5b634d0a1afa03d60da82",
+        "questions.json": "3fbd0785851b79aee597e1f072e7dd8db183d7585831a3a546ca8fa17b3ad82d",
+        "input_contract.json": "37c0f3c57e5048a91f8ce0c509af600e79fd2d639e619f43e880c25ee3be3a0d"
+      },
+      "baseline_input_receipt_sha256": "819b81503d190ad070f4f174227a2b62d0af1d71c4e147719150531e6808123e",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_10249",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16673,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "3676dd2a62a346a0b3c91c565784db29fdf9b633f0641013bfe9752435fe4def",
+        "input.json": "a6a78b8e2f4767af2731b4279a523e7732488b0abda2c766655dd36067daee1e",
+        "questions.json": "dc4b73d5e2147f2a7dc80d10841a3171abf2fdd5d0aa289f202a2b03426bc5aa",
+        "input_contract.json": "60f3edfdf1cd1c2e7276427a64e4e17896aed9c98deccfa6e4c38072e9768022"
+      },
+      "baseline_input_receipt_sha256": "1aeb44a1d075ba4bcd655bad9f7e896dc1f6edcb6ea7ed620dde2d1e02253299",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_9841",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16672,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "747f7b1b9d64236540a910f47cb1f8f44c5506e18229cb16c039d7a8f29cb9e9",
+        "input.json": "643e3391bbd139b64c811dbc8d81ea9557f4a08f25ed473bb86a841656c9dfe2",
+        "questions.json": "fcb5818112a6aca414ea23d5c090cf135d6ab93abeabebe4acae7949b91aa746",
+        "input_contract.json": "7c3d9b0997419ae95746b58889d7d32cb725b42481626c8419a06ac43a5abf49"
+      },
+      "baseline_input_receipt_sha256": "c564a6b67e637d7c0c819e3312cdae1b75370114efda30ae666233398d98f504",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_7971",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16674,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "375d9d62cd10519c5b80e326efb15f73c993afe387bb1bde3a70927a868eaf3a",
+        "input.json": "78e39cc1e5102cca0474e01a7982f9e8b31504fd2d8afc2d8567fc523204c545",
+        "questions.json": "7fb0c72f8d677641025b57129205dffcc450b0b55dcf040fb6c2676f59b88b83",
+        "input_contract.json": "e4f6e4726d4f2acdd8fdcca5d810b99b0ae7e49cf94f2772e3708627ff7f4e61"
+      },
+      "baseline_input_receipt_sha256": "8692080b6ea7e1e7658a699a234fcb824c0c06dc587eca1e12b56e987e565c7d",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "qv_3202",
+      "question_count": 250,
+      "windows": 50,
+      "max_tokens": 16679,
+      "frames": 300,
+      "visual_tokens": 14700,
+      "files": {
+        "pixels.npy": "04b1bfc318a9b966204494ad7f33a220b3a7ffeff5920c3cab031b3fa7866b50",
+        "input.json": "be4d6135709ae1ec690d74298a7d8257bef91847f85edae7d24ff397cf9fa037",
+        "questions.json": "2ea7ea90a869772bdff6cc757a06695e0e66f2652cb63b47cfe5f7bfe5980ff3",
+        "input_contract.json": "f9ddac5635c51c802cafa828c3a32f48650325664ad157d5321b0c538ea7c06b"
+      },
+      "baseline_input_receipt_sha256": "0f02a04ce07b6442a26dd2576c8cd1da9562de2d3728a2e7ba1ebd4012a7e306",
+      "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "mrhisum_video_23234",
+      "question_count": 270,
+      "windows": 54,
+      "max_tokens": 16084,
+      "frames": 320,
+      "visual_tokens": 14080,
+      "files": {
+        "pixels.npy": "db28c632f60ec6ca2b5bb607e3837732df4dcd72a2150596c903c90e3423bbed",
+        "input.json": "bcb1bf079f7c5912850fa41d2e29445b44fc8bcc9ba284b986e2463ab4ffa262",
+        "questions.json": "dfd558e5ec8898bacabeb1333b7906873cdd9ec48aef4ec79a67367b5dd06210",
+        "input_contract.json": "1f248f22769be2a12fda1b0e82fb3d0e9a88a42d8f47452574ccd7da4ba837e1"
+      },
+      "baseline_input_receipt_sha256": "bc8adf4df9c56096915aca0b26abb885d95a0e76dcb35a7ce8ac44068cb0bd7e",
+      "visual_prefix_sha256": "95b6bf015db9da35d2295fe30bdf8223c356fc76da87fa4d6ba4d59e953d00a5",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "mrhisum_video_9757",
+      "question_count": 240,
+      "windows": 48,
+      "max_tokens": 17972,
+      "frames": 288,
+      "visual_tokens": 16128,
+      "files": {
+        "pixels.npy": "c763db76df9f9bb120c28fe43daa97110e35fc169b861ca8222b2dbb9477b753",
+        "input.json": "6386dab5e60c1c168258d6b63ce4b21482425dcc4318827669d605eeae082446",
+        "questions.json": "4c001bd744785c62effecefdf3d0ebd02a0d68f0cc80e972f38b1bdb00c1a48f",
+        "input_contract.json": "100e3316bdaa6e42e721b642c993c4a7dc2ea2a0a120c3a286e595ed7913ed48"
+      },
+      "baseline_input_receipt_sha256": "9644c255d126a07b57605c62fee302279b8d89968ab9ed7a0d454ffc6c1222b6",
+      "visual_prefix_sha256": "cd24e84e4b6aa5c314c4dee5b0b780e6041c1e3213d9cfcb59792c48327c1745",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "mrhisum_video_26502",
+      "question_count": 265,
+      "windows": 53,
+      "max_tokens": 15986,
+      "frames": 318,
+      "visual_tokens": 13992,
+      "files": {
+        "pixels.npy": "0cce09e9a4c470589d9d8013b37d3b4a56671341398850f95c873f5f5c44ffea",
+        "input.json": "29af8e88c1f22fba3b4a031fe3bd45bacb3e68cdf71aa943ae9296190fd319e9",
+        "questions.json": "4f87f022f7ad94efb05e93711a594d8b505e4cc812b3b863bcdec0b99fcb2e95",
+        "input_contract.json": "e797d452c331a89481b63c9a967b841bd7c5f381ac1cf79f1e1e68ca5f1bcab3"
+      },
+      "baseline_input_receipt_sha256": "5ed827f05b7ee8d4fb991dc68846fce274f132df11b8265ba27bfad837064e5a",
+      "visual_prefix_sha256": "a599896b28ffc69386d317b01542d8b289aca0ce1d4b032957e1562a7fb7ef54",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "mrhisum_video_3286",
+      "question_count": 210,
+      "windows": 42,
+      "max_tokens": 16654,
+      "frames": 250,
+      "visual_tokens": 15000,
+      "files": {
+        "pixels.npy": "119bbc2bd07cd578b8cf3601298cd3fe1cfc8938d0e045c35414635c8a4cd599",
+        "input.json": "7fd900ffc9b6b00b48a1b1bdfa69158ccc82369ef0401b3d5d4302d7dbc98e6e",
+        "questions.json": "6d5f265bcfc0f7e83cf9fa8724930ec3b9662f427dbe279a29964089885b4edf",
+        "input_contract.json": "1419f4e8b1e919cad0f9e7b18fb55bd7519248ae235b5e056f794d627ebb1935"
+      },
+      "baseline_input_receipt_sha256": "0e3fd4de8a38e1bfedb5458dee0240ff5a223040f8c3cc13c245f9949cc2723b",
+      "visual_prefix_sha256": "326e179b578b47125cb0e5fc9a84646f6cfd752df9f165ab2c55df88f97dfeeb",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "mrhisum_video_12709",
+      "question_count": 255,
+      "windows": 51,
+      "max_tokens": 16820,
+      "frames": 304,
+      "visual_tokens": 14896,
+      "files": {
+        "pixels.npy": "4297acafbdb9d0518eff9daf8b98a8ab35d04da7ac484aae2f9c6d2271c9adf6",
+        "input.json": "9b051310c484a406ffe5bfa1907d9aef9cbd6695ec2137029e8145760064deef",
+        "questions.json": "935a65e05feb4d9363d3d4bf323d4db89a51f2f95630645538dbbe7131ef1334",
+        "input_contract.json": "81bda041692e69b0183469807ac5ae8095bbf95528c9a1d785818e9d9eba75d5"
+      },
+      "baseline_input_receipt_sha256": "d6bda951cb00b817d3db321aaf9f5e34f006e2a1d4c82f83b8db41dfd37ff5e0",
+      "visual_prefix_sha256": "8cf9f4bb747f96a80f92a403a2280d6ca94216beef4ad056489fb3968fe7593f",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "mrhisum_video_6458",
+      "question_count": 455,
+      "windows": 91,
+      "max_tokens": 18330,
+      "frames": 512,
+      "visual_tokens": 15360,
+      "files": {
+        "pixels.npy": "0f3dc355d8a7999e0167e0e8a70f7b01af303975c0fb0c230afdccda263b7b16",
+        "input.json": "98f6b2e42859f66e2f91b7e6e50f3ec55405af6c09da32e8baaf9be39ed466cf",
+        "questions.json": "be3c7e58c1f849ba47e79ab3415878fc5a029b50ad45215a2939ba6b434b440e",
+        "input_contract.json": "ff46e19ae51337bfa97dc56de8b2c5888cfd62a0222e8db6de8435fe650ac803"
+      },
+      "baseline_input_receipt_sha256": "fab5d166de1679149565bfe3f4c183d799f85e6c170e9599370fc5b65664edd1",
+      "visual_prefix_sha256": "9dcce7f09189648b4c80c654d34697caf40344f02f346028f1710782268be8a4",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "mrhisum_video_11969",
+      "question_count": 345,
+      "windows": 69,
+      "max_tokens": 17378,
+      "frames": 414,
+      "visual_tokens": 14904,
+      "files": {
+        "pixels.npy": "b475117bc0352577c0e811018ef7896a2b5ec0cf1b42aea7e03e5bb28903100a",
+        "input.json": "9bd097defa6103f96b24d2772d737c08a1316a8d417ff75e59660052a640c20a",
+        "questions.json": "5b112efd7fb3e82a5dee682ecf39c1b6931a55efbb14d2a8e72d1b372e908b4c",
+        "input_contract.json": "4db4e1702afcfd199b8f8210097d0c77470625af9b020aea3422ddbf044a9065"
+      },
+      "baseline_input_receipt_sha256": "cc2d3adc969379b29f9d778ae31f12da0438f68053cce8c83a92572c5193ff5f",
+      "visual_prefix_sha256": "1b279176f7ed42b7fcb549969b7c2076ceeaf872213d90cbc5b964c0823f2cce",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "mrhisum_video_20977",
+      "question_count": 255,
+      "windows": 51,
+      "max_tokens": 16928,
+      "frames": 306,
+      "visual_tokens": 14994,
+      "files": {
+        "pixels.npy": "0eaf3d6805c1c4be892e4e8e3b017b21c1ad05baad1c571ce9a606dd0328dcc6",
+        "input.json": "cc742be3fbf95bb6fca8818c4257bb32a92d82349dfd1f975b63d77095171c05",
+        "questions.json": "f7c76481edda328f1b96572e2cce113eec71fb90ee8cc8ab7dc5353ff7992f9f",
+        "input_contract.json": "363e85b3fa78c84115b27ddb787d1fb91ee441b2659339636332f9c0128bfc2c"
+      },
+      "baseline_input_receipt_sha256": "696eb4d084d2af947f85ed7cd8317a897c883b470c606b5d250605e3adbaf309",
+      "visual_prefix_sha256": "fb9035bcac9e2a2353d6a76eeb8d9debc5ef5d0af85f37ebc9b4670434e86d07",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "mrhisum_video_22751",
+      "question_count": 420,
+      "windows": 84,
+      "max_tokens": 18044,
+      "frames": 504,
+      "visual_tokens": 15120,
+      "files": {
+        "pixels.npy": "d0eb4e99a6fbc5968996c1f956fc458b058bdd30927a7fc92365e6c3931ac0a5",
+        "input.json": "25278df57dd68f95392081cac6ba062b32885205641d980ec11f8630efb001c8",
+        "questions.json": "df18af534ce50db6b72eaab79a07f9330cf4668af89c0ef0fa843102debf2f25",
+        "input_contract.json": "63f9691bd8da74358809086b1ddb14ce6444ac68486e566c2596c087b5ca758a"
+      },
+      "baseline_input_receipt_sha256": "48124d658d4bccfd758c1a6f3979ee416d5ef30f104adabb1ae6c689bede075b",
+      "visual_prefix_sha256": "0560921d074e0de8937f4bafe0dd0b0a96f429d5e1fa489505a2adbd547856ca",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    },
+    {
+      "key": "mrhisum_video_23227",
+      "question_count": 360,
+      "windows": 72,
+      "max_tokens": 18034,
+      "frames": 430,
+      "visual_tokens": 15480,
+      "files": {
+        "pixels.npy": "726febceccb2cdf0da9ed8f34ecd7a139c1d88ce0db8c48b9703aecc0887f334",
+        "input.json": "a4b7114c47d12db4afbf1084a1da164881759d638be48d55fc6de257e97b771f",
+        "questions.json": "84fba1638fb219d6e47b48ea0da9e6738c1d2b876c42ed5c95710c3cc4bbdb44",
+        "input_contract.json": "a9ea9ba09d0fa8609aa37d2e19d298d669a57b48ca207afa2114f56b9b561a77"
+      },
+      "baseline_input_receipt_sha256": "69025575955e5d80f61408a8f63b3eb48af24cf41e66216bcf3f5d6931005c25",
+      "visual_prefix_sha256": "4e1e039004f39eaf423e5d4300aa450c4295fe2a338098f2ca8de2d33834a51b",
+      "same_pixels_and_pts": true,
+      "same_options_and_intervals": true,
+      "added_tokens_per_question": [
+        228,
+        232,
+        253,
+        262,
+        266
+      ],
+      "new_model_calls": 0,
+      "cuda_initialized": false
+    }
+  ],
+  "prepared": 30,
+  "baseline_inputs_reused": true,
+  "new_frames_decoded": 0,
+  "model_calls": 0,
+  "gpu_allocations": 0
+}

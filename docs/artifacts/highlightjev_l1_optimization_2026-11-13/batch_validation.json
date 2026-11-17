@@ -1,0 +1,108 @@
+{
+  "records": [
+    {
+      "passed": false,
+      "max_abs_probability_error": 0.023120492696762085,
+      "max_score_error": 0.12176714236649033,
+      "unknown_flips": [],
+      "choice_flips": [
+        75,
+        105
+      ],
+      "pairs": 250,
+      "probability_tolerance": 0.001,
+      "score_tolerance": 0.005,
+      "bitwise_equal": false,
+      "all_dataset_equivalence_claimed": false,
+      "key": "qv_3054",
+      "batch_size": 4,
+      "seconds": 22.242352321045473,
+      "serial_seconds": 31.01622147904709,
+      "speedup": 1.3944667826208237,
+      "peak_allocated_bytes": 12564411904
+    },
+    {
+      "passed": false,
+      "max_abs_probability_error": 0.020989924669265747,
+      "max_score_error": 0.10835186806565122,
+      "unknown_flips": [],
+      "choice_flips": [
+        75,
+        99,
+        105
+      ],
+      "pairs": 250,
+      "probability_tolerance": 0.001,
+      "score_tolerance": 0.005,
+      "bitwise_equal": false,
+      "all_dataset_equivalence_claimed": false,
+      "key": "qv_3054",
+      "batch_size": 8,
+      "seconds": 21.89601372485049,
+      "serial_seconds": 31.01622147904709,
+      "speedup": 1.4165236590003496,
+      "peak_allocated_bytes": 12564411904
+    },
+    {
+      "passed": false,
+      "max_abs_probability_error": 0.01741209626197815,
+      "max_score_error": 0.0369738959060153,
+      "unknown_flips": [
+        222
+      ],
+      "choice_flips": [
+        54,
+        222,
+        265
+      ],
+      "pairs": 315,
+      "probability_tolerance": 0.001,
+      "score_tolerance": 0.005,
+      "bitwise_equal": false,
+      "all_dataset_equivalence_claimed": false,
+      "key": "mrhisum_video_5237",
+      "batch_size": 4,
+      "seconds": 26.245324403978884,
+      "serial_seconds": 42.64462019200437,
+      "speedup": 1.6248463739903056,
+      "peak_allocated_bytes": 12687833088
+    },
+    {
+      "passed": false,
+      "max_abs_probability_error": 0.01741209626197815,
+      "max_score_error": 0.04536676565607656,
+      "unknown_flips": [
+        222
+      ],
+      "choice_flips": [
+        222,
+        265,
+        278
+      ],
+      "pairs": 315,
+      "probability_tolerance": 0.001,
+      "score_tolerance": 0.005,
+      "bitwise_equal": false,
+      "all_dataset_equivalence_claimed": false,
+      "key": "mrhisum_video_5237",
+      "batch_size": 8,
+      "seconds": 26.100315992021933,
+      "serial_seconds": 42.64462019200437,
+      "speedup": 1.6338737126799354,
+      "peak_allocated_bytes": 12687833088
+    }
+  ],
+  "selected_batch_size": 1,
+  "diagnostic_attempts": 1132,
+  "diagnostic_tokens": 18984684,
+  "diagnostic_ledger_sha256": "7cdeb5186b5225cffdb4dbb67214320d5c946bbf1844120158f041201ec16239",
+  "worker_lifecycle_seconds": 206.44452112796716,
+  "max_worker_seconds": 1800,
+  "calibration_cases_complete": [
+    "qv_3054",
+    "mrhisum_video_5237"
+  ],
+  "all_dataset_equivalence_claimed": false,
+  "completed_predecessor_cases_rerun": 0,
+  "note": "If both batch variants fail fidelity, retain the optimized original singleton path"
+}

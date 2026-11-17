@@ -1,0 +1,27 @@
+{
+  "key": "qv_7050",
+  "question_count": 250,
+  "windows": 50,
+  "max_tokens": 16678,
+  "frames": 300,
+  "visual_tokens": 14700,
+  "files": {
+    "pixels.npy": "04183caaa529c77e100b1673e0bce6a861be5512111f17a33d5e4b18befaaa26",
+    "input.json": "14ac38e01da2acde2274cb3dbc5ce921fc570c0fb9b5b634d0a1afa03d60da82",
+    "questions.json": "3fbd0785851b79aee597e1f072e7dd8db183d7585831a3a546ca8fa17b3ad82d",
+    "input_contract.json": "37c0f3c57e5048a91f8ce0c509af600e79fd2d639e619f43e880c25ee3be3a0d"
+  },
+  "baseline_input_receipt_sha256": "819b81503d190ad070f4f174227a2b62d0af1d71c4e147719150531e6808123e",
+  "visual_prefix_sha256": "8af72f43c87f6756f2f4f0b2586b7d8c1d5c8fbb56bd19c8583e55c67720a369",
+  "same_pixels_and_pts": true,
+  "same_options_and_intervals": true,
+  "added_tokens_per_question": [
+    228,
+    232,
+    253,
+    262,
+    266
+  ],
+  "new_model_calls": 0,
+  "cuda_initialized": false
+}

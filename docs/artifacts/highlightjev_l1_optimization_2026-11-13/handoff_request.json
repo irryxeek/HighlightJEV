@@ -1,0 +1,36 @@
+{
+  "client_date": "2026-11-13",
+  "previous": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_v2",
+  "authorization": "User requested faster independent QA batching; preserve inputs/rules and completed results",
+  "parent": 58831,
+  "workers": {
+    "0": {
+      "pid": 58883,
+      "time": 1794508042.9165285,
+      "gpu_uuid": "GPU-52bc8c91-36c3-e8a6-29d7-855731f40568"
+    },
+    "1": {
+      "pid": 58895,
+      "time": 1794508043.1492627,
+      "gpu_uuid": "GPU-e79c6a8a-f8b3-022f-cb1d-ae1d0ec8c6c0"
+    },
+    "2": {
+      "pid": 58907,
+      "time": 1794508043.3687904,
+      "gpu_uuid": "GPU-085557b9-ee2b-1d9f-0092-ff58c8f7e103"
+    },
+    "3": {
+      "pid": 58925,
+      "time": 1794508043.5782647,
+      "gpu_uuid": "GPU-9b39095c-bc69-aa41-f4f5-87c7832cb7b4"
+    }
+  },
+  "initial_completed": {
+    "0": 48,
+    "1": 45,
+    "2": 50,
+    "3": 46
+  },
+  "action": "finish each current video, preserve ledger, then replace owned workers",
+  "time": 1794511538.1814628
+}

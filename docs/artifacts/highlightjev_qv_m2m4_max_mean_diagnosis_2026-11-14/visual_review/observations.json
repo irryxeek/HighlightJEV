@@ -1,0 +1,40 @@
+{
+  "reviewer": "assistant visual review",
+  "input": "Original sampled RGB and PTS only, checked against frozen input hashes",
+  "model_experiment_calls_added": 0,
+  "original_frames_displayed": 39,
+  "selection_manifest": "../example_manifest.json",
+  "not_independent_human_annotation": true,
+  "examples": {
+    "qv_9061": {
+      "selection": "Largest mAP improvement among Hit1 repairs; posthoc extreme illustration",
+      "observed": "40–42秒可见红衣人物与瀑布；128–130秒为人物对镜头讲话、手势及字幕，画面背景为植被与岩壁。",
+      "interpretation": "信息维度的孤立高分决定了max最高排名；平均压低该段，选择标注为VeryGood的瀑布片段。",
+      "limits": "后段是否确实仍在瀑布旁不能由这三帧确定；不能证明字幕就是高信息概率的内部原因。"
+    },
+    "qv_6358": {
+      "selection": "Largest mAP decline among Hit1 regressions; posthoc counterexample",
+      "observed": "52–54秒是金色建筑入口、台阶与装饰；74–76秒是室内佛像及陈设。",
+      "interpretation": "max保留感官维度突出的入口镜头，平均改选多维较高的室内片段；该例平均降低mAP及Hit1。",
+      "limits": "两段都相关；高光等级引用原标注，不把助手美感判断当作真值。"
+    },
+    "qv_5071": {
+      "selection": "Previous fixed QV pilot failure; no new favorable selection",
+      "observed": "所示三个时段都可见戴耳机的人坐在桌前操作电脑。118–120秒有字幕，后段有姿态变化。",
+      "interpretation": "max和平均的选择都落在GT区间；评价差异涉及3分与4分的区分。",
+      "limits": "仅凭原帧不能确认后段具有更强情绪价值；平均命中不等于价值语义更正确。"
+    },
+    "qv_2791": {
+      "selection": "Middle mAP change among Hit1 repairs sorted by delta; posthoc illustration",
+      "observed": "两个相邻单元均展示桌面上的相框、点亮的蜡烛及其他陈设，并有手势指示；后段视角更近。",
+      "interpretation": "非常接近的概率改变前两名排序，后段有一位标注者达到4分。",
+      "limits": "相近内容的细微排序案例，不能称为明显语义错误；不能以该例推断总体。"
+    },
+    "qv_3359": {
+      "selection": "Previous fixed QV pilot failure; no new favorable selection",
+      "observed": "26–28秒头巾位于嘴部下方；64–66秒和70–72秒覆盖口鼻，人物站在标牌旁。",
+      "interpretation": "平均最高的26–28秒情绪及动作高分并未保证query定位符合标注；max则在另一段70–72秒未达VeryGood。",
+      "limits": "原query措辞本身较宽；这里以可见佩戴方式及标注分别记录，不把所有未命中都归为同一个视觉错误。"
+    }
+  }
+}

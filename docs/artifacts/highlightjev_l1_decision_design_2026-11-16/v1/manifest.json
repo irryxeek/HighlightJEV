@@ -1,0 +1,266 @@
+{
+  "version": "L1_DECISION_TYPES_20261116_V1",
+  "created_at_utc": "2026-11-16T08:43:38.392173+00:00",
+  "status": "design_bundle_not_execution_snapshot",
+  "design_document": {
+    "path": "/home/linyifei/MERIT/docs/highlightjev_l1_decision_qa_implementation_plan_2026-11-16.md",
+    "bytes": 21477,
+    "sha256": "46911c40d8ca52839f676d625122f3334641c5a4360a120eb8a1269e11c0f057"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1176,
+      "sha256": "f6b127c057ccfcfba7a0f1e5865b65aed6cd284b079c5f5927fa2d2f94299edb"
+    },
+    {
+      "path": "cpu_contract_receipt.json",
+      "bytes": 1016,
+      "sha256": "19090662d62942cf630029917eae9ecf3889c1d1f96660d90e0c98dde375826f"
+    },
+    {
+      "path": "cpu_sampling_audit.json",
+      "bytes": 6828,
+      "sha256": "287fd530eca8822121d17a2e5db92b420eb53ff98b5bfe44a10eb7a358da161a"
+    },
+    {
+      "path": "design_contract.json",
+      "bytes": 8025,
+      "sha256": "2d95d0dce0a25fe9b9be24b9e765922e98f7a6090dad2090115ddad289b854c8"
+    },
+    {
+      "path": "fixed_scope.json",
+      "bytes": 122225,
+      "sha256": "87090ae2349897a22bf278894206cdff973768704fecae3efaa818a1e7e7f80d"
+    },
+    {
+      "path": "fixed_windows.json",
+      "bytes": 1436680,
+      "sha256": "f92d288027d7839d09a29a00e22d6d2e4564f229f6fcfda4f8321260bfe931b9"
+    },
+    {
+      "path": "prompt_templates.json",
+      "bytes": 13038,
+      "sha256": "d18f629f79777e4e20467a7ad6a40a94868358c4a7a4f7a99b94e293cdf1b564"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_10906.json",
+      "bytes": 18626,
+      "sha256": "f056e533e4dc983f67cca7a6a40c6c39e468cc6f4135cade19a6fbda9ba80184"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_11969.json",
+      "bytes": 24140,
+      "sha256": "9bd097defa6103f96b24d2772d737c08a1316a8d417ff75e59660052a640c20a"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_12709.json",
+      "bytes": 17892,
+      "sha256": "9b051310c484a406ffe5bfa1907d9aef9cbd6695ec2137029e8145760064deef"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_13919.json",
+      "bytes": 23767,
+      "sha256": "ca333cddf4a4e76c32e69e9cb6b4fcfeab8078432580b2c9235d9a819ee14abe"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_16773.json",
+      "bytes": 27937,
+      "sha256": "074f179d8fb6e290039bec9320785d05389a35ab26529d23c42f5c862dc66156"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_1865.json",
+      "bytes": 36090,
+      "sha256": "50f444964f6447be20df82e2776b0ecd257585ac7dd70c5ee8209955eeeda90f"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_20977.json",
+      "bytes": 17984,
+      "sha256": "cc742be3fbf95bb6fca8818c4257bb32a92d82349dfd1f975b63d77095171c05"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_21096.json",
+      "bytes": 22905,
+      "sha256": "1a1fe13c961d090edd8c082ecd61fda1387c55cdd913122857c2b55ed953bc6d"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_22751.json",
+      "bytes": 29401,
+      "sha256": "25278df57dd68f95392081cac6ba062b32885205641d980ec11f8630efb001c8"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_23227.json",
+      "bytes": 20952,
+      "sha256": "a4b7114c47d12db4afbf1084a1da164881759d638be48d55fc6de257e97b771f"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_23234.json",
+      "bytes": 15813,
+      "sha256": "bcb1bf079f7c5912850fa41d2e29445b44fc8bcc9ba284b986e2463ab4ffa262"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_24642.json",
+      "bytes": 20817,
+      "sha256": "a1fcc1097c65c84023e62a957fdb305a2227f16877c62021781367c1f6926577"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_26502.json",
+      "bytes": 15717,
+      "sha256": "29af8e88c1f22fba3b4a031fe3bd45bacb3e68cdf71aa943ae9296190fd319e9"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_26854.json",
+      "bytes": 18373,
+      "sha256": "1c591d8ea75e837baf9551e90ce10a8db3fb595c77f0e24eb641ec37e85a9956"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_2718.json",
+      "bytes": 19922,
+      "sha256": "d554adc510038810b12894e896c1af69d672d32dbb0ce656ab8e6c8ef7dfdf99"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_28366.json",
+      "bytes": 19615,
+      "sha256": "9a1431b274324e90de7eb7f1f810d5cada7924bcb95b22da736f594364c4f5e1"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_3286.json",
+      "bytes": 12312,
+      "sha256": "7fd900ffc9b6b00b48a1b1bdfa69158ccc82369ef0401b3d5d4302d7dbc98e6e"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_6458.json",
+      "bytes": 39668,
+      "sha256": "98f6b2e42859f66e2f91b7e6e50f3ec55405af6c09da32e8baaf9be39ed466cf"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_6643.json",
+      "bytes": 25281,
+      "sha256": "c797328ba39cdd146ad8572d2a04014cacf83c25abf4c11926431f8e6e166803"
+    },
+    {
+      "path": "source_inputs/mrhisum_video_9757.json",
+      "bytes": 14673,
+      "sha256": "6386dab5e60c1c168258d6b63ce4b21482425dcc4318827669d605eeae082446"
+    },
+    {
+      "path": "source_inputs/qv_2321.json",
+      "bytes": 17646,
+      "sha256": "1f390718dd398f28e1b570fcc10310951d2f22f1652038c19590d8fe97206cbc"
+    },
+    {
+      "path": "source_inputs/qv_2343.json",
+      "bytes": 17646,
+      "sha256": "46b1efbf1f015eef7d355e63bb3cd4cf8891795b4eac86f9427c64946a448ed8"
+    },
+    {
+      "path": "source_inputs/qv_2579.json",
+      "bytes": 18614,
+      "sha256": "96c38e07501f3dead766dd6a5edca5c7e83ae10948c43555537b19433124d68c"
+    },
+    {
+      "path": "source_inputs/qv_2638.json",
+      "bytes": 14697,
+      "sha256": "050b99fe6ba2bfd45908785a3f583688dd436c6dedacd1edf7db5605d4bc6ca9"
+    },
+    {
+      "path": "source_inputs/qv_3359.json",
+      "bytes": 14698,
+      "sha256": "686cd856c715feb1c962f3f0e81ee3cc85b2ec1f5c616c94976f40787c276375"
+    },
+    {
+      "path": "source_inputs/qv_3503.json",
+      "bytes": 14698,
+      "sha256": "3bf1f33489a13555b78f801740b53fafe3d6ea4bf3e7180b5210c5a2a07b4fdc"
+    },
+    {
+      "path": "source_inputs/qv_4625.json",
+      "bytes": 17646,
+      "sha256": "da025989c7893021eeb3a91402e2919b7a2c2bf1b461d4ff024e7bb94cfdd262"
+    },
+    {
+      "path": "source_inputs/qv_5071.json",
+      "bytes": 18613,
+      "sha256": "05f5e776ea0a805f75cc00943ecd1ed956e5f7578103641db47461deed457ce7"
+    },
+    {
+      "path": "source_inputs/qv_5342.json",
+      "bytes": 18614,
+      "sha256": "dbc7fe58a81ba56e6be7908eafbf4d99bfdb1bf27b1bfc5543b1d3dcbaeb1e64"
+    },
+    {
+      "path": "source_inputs/qv_5926.json",
+      "bytes": 17645,
+      "sha256": "8ba76b34bff988d233cc796f606805a6fcef93b8d0a05ccf30086ae51b617085"
+    },
+    {
+      "path": "source_inputs/qv_5979.json",
+      "bytes": 14698,
+      "sha256": "07ec9b8be0d53814c0319039684007a082c597e99236dad2abe64f2fda2d4474"
+    },
+    {
+      "path": "source_inputs/qv_6223.json",
+      "bytes": 14698,
+      "sha256": "8d3211b83f36f23a1dec2b4b9918cb2a234c04b78fc5c573bc09dbab1e588be4"
+    },
+    {
+      "path": "source_inputs/qv_7803.json",
+      "bytes": 17646,
+      "sha256": "256e8296736f018e9ea03ba947297fa3c3064f0a7f1d1b32c32ec8457b26dbfd"
+    },
+    {
+      "path": "source_inputs/qv_781.json",
+      "bytes": 14697,
+      "sha256": "4987d04a1df60b8d48d720401a564401d550b7487b1250d610f18a7f85414080"
+    },
+    {
+      "path": "source_inputs/qv_8056.json",
+      "bytes": 17645,
+      "sha256": "2244de02055aa9e08e366f172a3fb2798b25b07e0d4d510292a5780fce24e104"
+    },
+    {
+      "path": "source_inputs/qv_8636.json",
+      "bytes": 18614,
+      "sha256": "5d2443210b67a6b0482679db4a1fe0c7557ed7b22f285b2da86bfd8eb22153c1"
+    },
+    {
+      "path": "source_inputs/qv_8737.json",
+      "bytes": 12432,
+      "sha256": "93c1aec173712d07eee6bb8bf847da574aebe34783064f02d216f9f760945f0d"
+    },
+    {
+      "path": "source_inputs/qv_8749.json",
+      "bytes": 18614,
+      "sha256": "03e7de62800854bc853f8b6270b1fb5461da4897740a0edcfe156dd92bc5f5d2"
+    },
+    {
+      "path": "source_inputs/qv_8783.json",
+      "bytes": 14698,
+      "sha256": "85ae2cd6347da3adee630e7c5d7e0139949f82e8788ad18f5eb1c4b1910bd9a2"
+    },
+    {
+      "path": "source_inputs/qv_9760.json",
+      "bytes": 17645,
+      "sha256": "bb8cddc9fda7fa68a745988d4c6273b0e6b4c79e0653e93780389b6dc73260f6"
+    },
+    {
+      "path": "source_manifest.json",
+      "bytes": 81545,
+      "sha256": "b89fd388d169132635e91c683dccb281a87c2dd1771b439f957c6dbeb3e637ca"
+    },
+    {
+      "path": "source_workflow.html",
+      "bytes": 36427,
+      "sha256": "8ede029a5e10151c9d4445129e6ab7f3e48eb8c5ca760071eacc5dab9d17b867"
+    },
+    {
+      "path": "validate_design.py",
+      "bytes": 9163,
+      "sha256": "4abb226adf98db34b5e041970a3f46547e6c8b7405272f385dde1f11a074e006"
+    }
+  ],
+  "excluded": [
+    "manifest.json itself"
+  ],
+  "execution_authorized": false
+}

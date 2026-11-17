@@ -1,0 +1,12 @@
+{
+  "reason": "original CPU evaluator interpreter lacked h5py; model inference complete",
+  "time": 1794577972.05019,
+  "allowed_changes": "CPU import path to already-installed h5py package; original frozen evaluation implementation unchanged",
+  "new_model_calls": 0,
+  "new_experiment_tokens": 0,
+  "gpu_allocations": 0,
+  "gpu_seconds": 0,
+  "retries_of_model_calls": 0,
+  "all_four_workers_exited": true,
+  "original_failure_retained": true
+}

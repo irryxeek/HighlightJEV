@@ -1,0 +1,97 @@
+{
+  "exits": {
+    "0": {
+      "worker_pid": 61211,
+      "worker_identity": {
+        "pid": 61211,
+        "uid": 1021,
+        "start_ticks": 164460743,
+        "boot_id": "7366e8ff-a29e-48b8-90b1-b83ae310b057",
+        "argv": [
+          "/ssd/linyifei/highlightjev/env_torch28/bin/python",
+          "-m",
+          "highlightjev.valen_score_pilot",
+          "worker",
+          "--root",
+          "/ssd/linyifei/highlightjev/runs/valen_score_qv20_mr20_20261117_v1",
+          "--shard",
+          "0"
+        ],
+        "cwd": "/home/linyifei/MERIT"
+      },
+      "gpu": 0,
+      "exit_code": 0,
+      "worker_lifecycle_seconds": 335.6347485219594
+    },
+    "1": {
+      "worker_pid": 61725,
+      "worker_identity": {
+        "pid": 61725,
+        "uid": 1021,
+        "start_ticks": 164463431,
+        "boot_id": "7366e8ff-a29e-48b8-90b1-b83ae310b057",
+        "argv": [
+          "/ssd/linyifei/highlightjev/env_torch28/bin/python",
+          "-m",
+          "highlightjev.valen_score_pilot",
+          "worker",
+          "--root",
+          "/ssd/linyifei/highlightjev/runs/valen_score_qv20_mr20_20261117_v1",
+          "--shard",
+          "1"
+        ],
+        "cwd": "/home/linyifei/MERIT"
+      },
+      "gpu": 1,
+      "exit_code": 0,
+      "worker_lifecycle_seconds": 318.77379465987906
+    },
+    "2": {
+      "worker_pid": 61738,
+      "worker_identity": {
+        "pid": 61738,
+        "uid": 1021,
+        "start_ticks": 164463598,
+        "boot_id": "7366e8ff-a29e-48b8-90b1-b83ae310b057",
+        "argv": [
+          "/ssd/linyifei/highlightjev/env_torch28/bin/python",
+          "-m",
+          "highlightjev.valen_score_pilot",
+          "worker",
+          "--root",
+          "/ssd/linyifei/highlightjev/runs/valen_score_qv20_mr20_20261117_v1",
+          "--shard",
+          "2"
+        ],
+        "cwd": "/home/linyifei/MERIT"
+      },
+      "gpu": 2,
+      "exit_code": 0,
+      "worker_lifecycle_seconds": 372.16384342010133
+    },
+    "3": {
+      "worker_pid": 61770,
+      "worker_identity": {
+        "pid": 61770,
+        "uid": 1021,
+        "start_ticks": 164463774,
+        "boot_id": "7366e8ff-a29e-48b8-90b1-b83ae310b057",
+        "argv": [
+          "/ssd/linyifei/highlightjev/env_torch28/bin/python",
+          "-m",
+          "highlightjev.valen_score_pilot",
+          "worker",
+          "--root",
+          "/ssd/linyifei/highlightjev/runs/valen_score_qv20_mr20_20261117_v1",
+          "--shard",
+          "3"
+        ],
+        "cwd": "/home/linyifei/MERIT"
+      },
+      "gpu": 3,
+      "exit_code": 0,
+      "worker_lifecycle_seconds": 385.42011484503746
+    }
+  },
+  "status": "exited"
+}

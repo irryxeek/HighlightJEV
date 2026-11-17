@@ -2004,6 +2004,1523 @@
       "source_sha256": "4ff559dae695f9bc2bffa15b914ec398248d8d2c7167077e6ff2c886308867ee",
       "publication_sha256": "4ff559dae695f9bc2bffa15b914ec398248d8d2c7167077e6ff2c886308867ee",
       "publication_changes": "None; isolated CPU-only audit/preparation implementation mirrored identically."
+    },
+    {
+      "source": "MERIT:configs/highlightjev-runtime.txt",
+      "destination": "configs/highlightjev-runtime.txt",
+      "source_sha256": "d9762b642339d425a105e5d18dc5079d400f931fdc2db2afe8bab228a53d8611",
+      "publication_sha256": "d9762b642339d425a105e5d18dc5079d400f931fdc2db2afe8bab228a53d8611",
+      "basis": "highlightjev_initial_implementation_and_audited_functional_smoke"
+    },
+    {
+      "source": "MERIT:src/highlightjev/__init__.py",
+      "destination": "src/highlightjev/__init__.py",
+      "source_sha256": "0fb8c366406a95b755c7cacb2eead7e4d51be7dcbd7cd31962cd13234e1c5d37",
+      "publication_sha256": "0fb8c366406a95b755c7cacb2eead7e4d51be7dcbd7cd31962cd13234e1c5d37",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/contracts.py",
+      "destination": "src/highlightjev/contracts.py",
+      "source_sha256": "6d58d1784224659c188f885a11ad92c85af96e32e69d1ec0f9699c9dce12e760",
+      "publication_sha256": "6d58d1784224659c188f885a11ad92c85af96e32e69d1ec0f9699c9dce12e760",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/official.py",
+      "destination": "src/highlightjev/official.py",
+      "source_sha256": "bf690c174efb3e6692139ad39b39450a3e091464a3f21e036769a5f4d806205f",
+      "publication_sha256": "bf690c174efb3e6692139ad39b39450a3e091464a3f21e036769a5f4d806205f",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/pipeline.py",
+      "destination": "src/highlightjev/pipeline.py",
+      "source_sha256": "f8895f3b663d2c30e200f0974fe0ed2a470de45d61632912385d669b2dd579ea",
+      "publication_sha256": "f8895f3b663d2c30e200f0974fe0ed2a470de45d61632912385d669b2dd579ea",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/prepare.py",
+      "destination": "src/highlightjev/prepare.py",
+      "source_sha256": "29c1703017c8831efe4ea19ef009b68e4d0baa5a53ad713724eb4ce636de1540",
+      "publication_sha256": "29c1703017c8831efe4ea19ef009b68e4d0baa5a53ad713724eb4ce636de1540",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/prompts.py",
+      "destination": "src/highlightjev/prompts.py",
+      "source_sha256": "d3f39090df095115a0303c669cd78c81c048e694156e5c56543f2ccfd803bdb9",
+      "publication_sha256": "d3f39090df095115a0303c669cd78c81c048e694156e5c56543f2ccfd803bdb9",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/run.py",
+      "destination": "src/highlightjev/run.py",
+      "source_sha256": "760aa4888dc3fa83376b039f1df29f3efee6bb14a1227321dd0dbf6db87b8b72",
+      "publication_sha256": "760aa4888dc3fa83376b039f1df29f3efee6bb14a1227321dd0dbf6db87b8b72",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev.py",
+      "destination": "tests/test_highlightjev.py",
+      "source_sha256": "621b5bd798bb91960ac5aa55cdcf229d37c91a425a5193b7ae71324f663fda31",
+      "publication_sha256": "621b5bd798bb91960ac5aa55cdcf229d37c91a425a5193b7ae71324f663fda31",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/campaign.py",
+      "destination": "src/highlightjev/campaign.py",
+      "source_sha256": "746a2916298ac37be27be1be8b521142e92b867c85412f7ef846550a40e77720",
+      "publication_sha256": "746a2916298ac37be27be1be8b521142e92b867c85412f7ef846550a40e77720",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/dataset_input.py",
+      "destination": "src/highlightjev/dataset_input.py",
+      "source_sha256": "a90e030f65920166e55d60482e0afd7494b5c7894893fce0edcd0ed4c97e5d75",
+      "publication_sha256": "a90e030f65920166e55d60482e0afd7494b5c7894893fce0edcd0ed4c97e5d75",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/evaluate_l1.py",
+      "destination": "src/highlightjev/evaluate_l1.py",
+      "source_sha256": "8f4dd870842fcd235ed448e3366ddfa38baad9b928a15189d6fff81f48b8f004",
+      "publication_sha256": "8f4dd870842fcd235ed448e3366ddfa38baad9b928a15189d6fff81f48b8f004",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/package_value_prompts.py",
+      "destination": "src/highlightjev/package_value_prompts.py",
+      "source_sha256": "52124b96a66a623182eefaf4bbae96381fd01d7b85cde6f398bb5b6c048170bf",
+      "publication_sha256": "52124b96a66a623182eefaf4bbae96381fd01d7b85cde6f398bb5b6c048170bf",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/prompt_transfer.py",
+      "destination": "src/highlightjev/prompt_transfer.py",
+      "source_sha256": "ae7875844cb9e8882b6ac94a65a4ed6f9c6be9550aa6e2ca2a142050fa338a66",
+      "publication_sha256": "ae7875844cb9e8882b6ac94a65a4ed6f9c6be9550aa6e2ca2a142050fa338a66",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/prompt_resume.py",
+      "destination": "src/highlightjev/prompt_resume.py",
+      "source_sha256": "0b3e311b4b24f068cf16674fa6a65efd6fd78f7e67170305644b50ed0dbec5bf",
+      "publication_sha256": "0b3e311b4b24f068cf16674fa6a65efd6fd78f7e67170305644b50ed0dbec5bf",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_value_prompts.py",
+      "destination": "tests/test_highlightjev_value_prompts.py",
+      "source_sha256": "801988fb38795b7d33ac8073f570bb72ca7b8a2e1083b1cd9bc3a36864e8e5c5",
+      "publication_sha256": "801988fb38795b7d33ac8073f570bb72ca7b8a2e1083b1cd9bc3a36864e8e5c5",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_prompt_resume.py",
+      "destination": "tests/test_highlightjev_prompt_resume.py",
+      "source_sha256": "a2998595bb62a257542d6ec04830c2f5bf0f6591cc6d1027283131d52b6fc6f2",
+      "publication_sha256": "a2998595bb62a257542d6ec04830c2f5bf0f6591cc6d1027283131d52b6fc6f2",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:scripts/audit_highlightjev_prompt_transfer.py",
+      "destination": "scripts/audit_highlightjev_prompt_transfer.py",
+      "source_sha256": "381005070bb134c7fb21dded7b3f2b89ebaf539132afcc270d7de78fd5b778d7",
+      "publication_sha256": "381005070bb134c7fb21dded7b3f2b89ebaf539132afcc270d7de78fd5b778d7",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/full_data.py",
+      "destination": "src/highlightjev/full_data.py",
+      "source_sha256": "707fd5b57e9232ce8b08b594ce25ecf7c8654dd29730537c00f0bc3cf129be29",
+      "publication_sha256": "707fd5b57e9232ce8b08b594ce25ecf7c8654dd29730537c00f0bc3cf129be29",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/full_l1.py",
+      "destination": "src/highlightjev/full_l1.py",
+      "source_sha256": "2575d35f0dbefb58bfc563ae40b036a508b6c5862b35ee00af512ee64d8fbc94",
+      "publication_sha256": "2575d35f0dbefb58bfc563ae40b036a508b6c5862b35ee00af512ee64d8fbc94",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/full_eval.py",
+      "destination": "src/highlightjev/full_eval.py",
+      "source_sha256": "703f9df1ea1bf495fd67d55aa50cc76bf4bec8bfaeb9c5b963c9102c6646c713",
+      "publication_sha256": "703f9df1ea1bf495fd67d55aa50cc76bf4bec8bfaeb9c5b963c9102c6646c713",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_full.py",
+      "destination": "tests/test_highlightjev_full.py",
+      "source_sha256": "0476886ea566ceab113bf9e53a27bdd77ed971e5a6b04799b22dbb9218264d5a",
+      "publication_sha256": "0476886ea566ceab113bf9e53a27bdd77ed971e5a6b04799b22dbb9218264d5a",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/batched_qa.py",
+      "destination": "src/highlightjev/batched_qa.py",
+      "source_sha256": "a39308202f822c4f7f64f15b1f23a63396d1bbcd268d2ca0004a53065fab14e2",
+      "publication_sha256": "a39308202f822c4f7f64f15b1f23a63396d1bbcd268d2ca0004a53065fab14e2",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/fast_l1.py",
+      "destination": "src/highlightjev/fast_l1.py",
+      "source_sha256": "a3c5e0d0dc10e9d16f6bdebce6aeae9dcdb2ca5086452fe24d805d9867ba32ef",
+      "publication_sha256": "a3c5e0d0dc10e9d16f6bdebce6aeae9dcdb2ca5086452fe24d805d9867ba32ef",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/optimization_finalize.py",
+      "destination": "src/highlightjev/optimization_finalize.py",
+      "source_sha256": "1b9f97da81874b9db74c6f850533ca2307b4b58c92ede383d8e92eef776c4969",
+      "publication_sha256": "1b9f97da81874b9db74c6f850533ca2307b4b58c92ede383d8e92eef776c4969",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_batch.py",
+      "destination": "tests/test_highlightjev_batch.py",
+      "source_sha256": "287283ac7c3cc2fdc0b4cc623cb33d27e154b3d8d44e5ae403a0ad92019bbc27",
+      "publication_sha256": "287283ac7c3cc2fdc0b4cc623cb33d27e154b3d8d44e5ae403a0ad92019bbc27",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/qv_tail_repair.py",
+      "destination": "src/highlightjev/qv_tail_repair.py",
+      "source_sha256": "84f9c60becd1c3cdb569cc961dfd8e83e95cf77e77a1b5c45176aaf3613b5b27",
+      "publication_sha256": "84f9c60becd1c3cdb569cc961dfd8e83e95cf77e77a1b5c45176aaf3613b5b27",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_qv_tail_repair.py",
+      "destination": "tests/test_highlightjev_qv_tail_repair.py",
+      "source_sha256": "c1b6a9f7170cb901bbbbb2592731943e9ec8f031e4d9759576cc9a7b9bb9c29c",
+      "publication_sha256": "c1b6a9f7170cb901bbbbb2592731943e9ec8f031e4d9759576cc9a7b9bb9c29c",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_pilot.py",
+      "destination": "src/highlightjev/tg_pilot.py",
+      "source_sha256": "4a30858d820d52194ae846f528d990aa28127129b80f36da8760aea12b3e8e51",
+      "publication_sha256": "4a30858d820d52194ae846f528d990aa28127129b80f36da8760aea12b3e8e51",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg.py",
+      "destination": "tests/test_highlightjev_tg.py",
+      "source_sha256": "65013810e66567e9b10a3017a93f7c94f12dd89c703dfbada91df07b51230189",
+      "publication_sha256": "65013810e66567e9b10a3017a93f7c94f12dd89c703dfbada91df07b51230189",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:projects/revalue_trace_viewer/tests/browser_comparison_qa.mjs",
+      "destination": "projects/revalue_trace_viewer/tests/browser_comparison_qa.mjs",
+      "source_sha256": "122960bce330c49efaf380b791e2f061d48fb6d84212cf19bf32ba9c0ae2d72b",
+      "publication_sha256": "122960bce330c49efaf380b791e2f061d48fb6d84212cf19bf32ba9c0ae2d72b",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:projects/revalue_trace_viewer/tests/browser_entry_qa.mjs",
+      "destination": "projects/revalue_trace_viewer/tests/browser_entry_qa.mjs",
+      "source_sha256": "eacff16b95ac3500dd2d7c3689c9d50b2c7c1eb090e24360f01697fc1155996f",
+      "publication_sha256": "eacff16b95ac3500dd2d7c3689c9d50b2c7c1eb090e24360f01697fc1155996f",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:projects/revalue_trace_viewer/tests/browser_live_qa.mjs",
+      "destination": "projects/revalue_trace_viewer/tests/browser_live_qa.mjs",
+      "source_sha256": "0feb11b4d22bd88ff96df1e83f9b55fe0f0d97de7692250c117196188f878913",
+      "publication_sha256": "0feb11b4d22bd88ff96df1e83f9b55fe0f0d97de7692250c117196188f878913",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:projects/revalue_trace_viewer/tests/browser_qa.mjs",
+      "destination": "projects/revalue_trace_viewer/tests/browser_qa.mjs",
+      "source_sha256": "9133b4a2c82a034c1013b2c5ae8907b368ce73dad6cd8771f077567039ad35bf",
+      "publication_sha256": "9133b4a2c82a034c1013b2c5ae8907b368ce73dad6cd8771f077567039ad35bf",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:projects/revalue_trace_viewer/tests/browser_tvsum_qa.mjs",
+      "destination": "projects/revalue_trace_viewer/tests/browser_tvsum_qa.mjs",
+      "source_sha256": "67dca50e61a89c750cfc78a01f599c50d384715d597b7a71ee561f439809ed5a",
+      "publication_sha256": "67dca50e61a89c750cfc78a01f599c50d384715d597b7a71ee561f439809ed5a",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:projects/revalue_trace_viewer/tests/browser_video_qa.mjs",
+      "destination": "projects/revalue_trace_viewer/tests/browser_video_qa.mjs",
+      "source_sha256": "02cc048dc88b3d51499a1ab96de8231b1da65aa4aed58e03fd795a18d11ce646",
+      "publication_sha256": "02cc048dc88b3d51499a1ab96de8231b1da65aa4aed58e03fd795a18d11ce646",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:projects/revalue_trace_viewer/tests/model.test.mjs",
+      "destination": "projects/revalue_trace_viewer/tests/model.test.mjs",
+      "source_sha256": "28575d596811476184fbb4781fb12d3bff9ba671cf96f6bd24609203abe6b56f",
+      "publication_sha256": "28575d596811476184fbb4781fb12d3bff9ba671cf96f6bd24609203abe6b56f",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:projects/revalue_trace_viewer/tests/tvsum_interactions.test.mjs",
+      "destination": "projects/revalue_trace_viewer/tests/tvsum_interactions.test.mjs",
+      "source_sha256": "aa1a6214420753bf80392b7719b31afd063f85a8e6b2d13e0ccbf99d3fc024a9",
+      "publication_sha256": "aa1a6214420753bf80392b7719b31afd063f85a8e6b2d13e0ccbf99d3fc024a9",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:projects/revalue_trace_viewer/web/tvsum.html",
+      "destination": "projects/revalue_trace_viewer/web/tvsum.html",
+      "source_sha256": "e4f5126d1b50d79e89f5605c7546edaeab05f466ac7cbf91070a0f00db400983",
+      "publication_sha256": "e4f5126d1b50d79e89f5605c7546edaeab05f466ac7cbf91070a0f00db400983",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:projects/revalue_trace_viewer/web/tvsum.js",
+      "destination": "projects/revalue_trace_viewer/web/tvsum.js",
+      "source_sha256": "952c7b79365de92cd0b7ef3424830eecbe33234c44e65e9ad37036dba641bb7c",
+      "publication_sha256": "952c7b79365de92cd0b7ef3424830eecbe33234c44e65e9ad37036dba641bb7c",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:scripts/archive_highlightjev_tg_m2m4_full.py",
+      "destination": "scripts/archive_highlightjev_tg_m2m4_full.py",
+      "source_sha256": "adbd5bac6db82d42d42ddd1bb7aadc654f09d6525df83ceb4a193d4272adb68b",
+      "publication_sha256": "adbd5bac6db82d42d42ddd1bb7aadc654f09d6525df83ceb4a193d4272adb68b",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:scripts/diagnose_highlightjev_context_scale.py",
+      "destination": "scripts/diagnose_highlightjev_context_scale.py",
+      "source_sha256": "eeeb8b61b54345d92bd231f4832c983794574fa6c8c7d97d570a6364405b6475",
+      "publication_sha256": "eeeb8b61b54345d92bd231f4832c983794574fa6c8c7d97d570a6364405b6475",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:scripts/diagnose_highlightjev_qv_max_mean.py",
+      "destination": "scripts/diagnose_highlightjev_qv_max_mean.py",
+      "source_sha256": "336cb672e9f26fc7636d38fc9f4513034ab087f571fc8b36d30c3fe4d2a53097",
+      "publication_sha256": "336cb672e9f26fc7636d38fc9f4513034ab087f571fc8b36d30c3fe4d2a53097",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:scripts/diagnose_highlightjev_svh_sport.py",
+      "destination": "scripts/diagnose_highlightjev_svh_sport.py",
+      "source_sha256": "8b1aaacb6e6f2b418f62295f7afa60e6c50cf31b5262902f903c8b56763b5fbe",
+      "publication_sha256": "8b1aaacb6e6f2b418f62295f7afa60e6c50cf31b5262902f903c8b56763b5fbe",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:scripts/diagnose_highlightjev_svh_tg.py",
+      "destination": "scripts/diagnose_highlightjev_svh_tg.py",
+      "source_sha256": "78f5d95f766132e40b17eda5efb0a18ae0c5f57027d4a751feafe79bc8a39203",
+      "publication_sha256": "78f5d95f766132e40b17eda5efb0a18ae0c5f57027d4a751feafe79bc8a39203",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:scripts/diagnose_highlightjev_value_subsets.py",
+      "destination": "scripts/diagnose_highlightjev_value_subsets.py",
+      "source_sha256": "a23beb8792ead3bfc9a1f14e763cecc774e958a71a6ac1260853f59410cfd0d7",
+      "publication_sha256": "a23beb8792ead3bfc9a1f14e763cecc774e958a71a6ac1260853f59410cfd0d7",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:scripts/render_highlightjev_context_diagnosis.py",
+      "destination": "scripts/render_highlightjev_context_diagnosis.py",
+      "source_sha256": "ef20e55146b9d18f1fa2e3415f57114f7d4e86f6972bd65a52c68fe27b847be3",
+      "publication_sha256": "ef20e55146b9d18f1fa2e3415f57114f7d4e86f6972bd65a52c68fe27b847be3",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:scripts/render_highlightjev_qv_fusion_diagnosis.py",
+      "destination": "scripts/render_highlightjev_qv_fusion_diagnosis.py",
+      "source_sha256": "06ecd29879f62c432cc8145c6616a06102272b1e9eedd1addb8a51afbb0d040d",
+      "publication_sha256": "06ecd29879f62c432cc8145c6616a06102272b1e9eedd1addb8a51afbb0d040d",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:scripts/render_highlightjev_svh_sport_cases.py",
+      "destination": "scripts/render_highlightjev_svh_sport_cases.py",
+      "source_sha256": "7583c6ab89ddafffdf8d3b91a372af266d2c833ffde01e1417188428b53ddfce",
+      "publication_sha256": "7583c6ab89ddafffdf8d3b91a372af266d2c833ffde01e1417188428b53ddfce",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:scripts/render_highlightjev_svh_tg_cases.py",
+      "destination": "scripts/render_highlightjev_svh_tg_cases.py",
+      "source_sha256": "ced8441958c12163dac56fba2dcd6cc2a4678e6ab55948344539a0f43857a69e",
+      "publication_sha256": "ced8441958c12163dac56fba2dcd6cc2a4678e6ab55948344539a0f43857a69e",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/audit_io.py",
+      "destination": "src/highlightjev/audit_io.py",
+      "source_sha256": "b2c2b09c671d86868df2366b87a575f1d5ffc8e03eb57852cebec3efa82bdfaa",
+      "publication_sha256": "b2c2b09c671d86868df2366b87a575f1d5ffc8e03eb57852cebec3efa82bdfaa",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/batched_decision_qa.py",
+      "destination": "src/highlightjev/batched_decision_qa.py",
+      "source_sha256": "589b481f05f2d2bbf03767077685738d27d4144ca74ae8dc95aa0e3a05d9c382",
+      "publication_sha256": "589b481f05f2d2bbf03767077685738d27d4144ca74ae8dc95aa0e3a05d9c382",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/context_diagnosis.py",
+      "destination": "src/highlightjev/context_diagnosis.py",
+      "source_sha256": "195b740922bbbaad281705ebc7e26b7194e5fd88843edb755153f9cbcd72cb26",
+      "publication_sha256": "195b740922bbbaad281705ebc7e26b7194e5fd88843edb755153f9cbcd72cb26",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/decision_full.py",
+      "destination": "src/highlightjev/decision_full.py",
+      "source_sha256": "4fe54282fcc634ee2782ee90535ca545d6b229195efb5d0e04b4dc906e935710",
+      "publication_sha256": "4fe54282fcc634ee2782ee90535ca545d6b229195efb5d0e04b4dc906e935710",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/decision_full_eval.py",
+      "destination": "src/highlightjev/decision_full_eval.py",
+      "source_sha256": "1db93bda5050279ad416788c41ba0cf2bd14d27cc19e101ad044267f617e9cbf",
+      "publication_sha256": "1db93bda5050279ad416788c41ba0cf2bd14d27cc19e101ad044267f617e9cbf",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/decision_pilot.py",
+      "destination": "src/highlightjev/decision_pilot.py",
+      "source_sha256": "e31e16d31b95bd662e84ac610cbf13930ccfe80f16511c772f1c70752b5d0d6d",
+      "publication_sha256": "e31e16d31b95bd662e84ac610cbf13930ccfe80f16511c772f1c70752b5d0d6d",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/decision_prompts.py",
+      "destination": "src/highlightjev/decision_prompts.py",
+      "source_sha256": "5032b4ebbfaf186f3eb3cf52f1fa8eb5e088e1adc4dec755db168fe946df60c7",
+      "publication_sha256": "5032b4ebbfaf186f3eb3cf52f1fa8eb5e088e1adc4dec755db168fe946df60c7",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/decision_types.py",
+      "destination": "src/highlightjev/decision_types.py",
+      "source_sha256": "75a8222a189eef295b3d27f167c60b93d453c257bd8fee241602ed52bde0666c",
+      "publication_sha256": "75a8222a189eef295b3d27f167c60b93d453c257bd8fee241602ed52bde0666c",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/decision_unknown_diagnosis.py",
+      "destination": "src/highlightjev/decision_unknown_diagnosis.py",
+      "source_sha256": "b0387d6a6f6c2b9b987cf8377e57a13ad47a2f7687fab87ea4eb4976a54fe27b",
+      "publication_sha256": "b0387d6a6f6c2b9b987cf8377e57a13ad47a2f7687fab87ea4eb4976a54fe27b",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/event_context_analysis.py",
+      "destination": "src/highlightjev/event_context_analysis.py",
+      "source_sha256": "330efe4df085d9cdae2ff40c9dadb9f72bb202d0519d5ad88e3e8f6321f960a9",
+      "publication_sha256": "330efe4df085d9cdae2ff40c9dadb9f72bb202d0519d5ad88e3e8f6321f960a9",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/event_context_experiment.py",
+      "destination": "src/highlightjev/event_context_experiment.py",
+      "source_sha256": "983f6d01f03c5b73644874d7928cce930512d05aba4f52bcc8e12a5d59d67622",
+      "publication_sha256": "983f6d01f03c5b73644874d7928cce930512d05aba4f52bcc8e12a5d59d67622",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/event_context_pixels.py",
+      "destination": "src/highlightjev/event_context_pixels.py",
+      "source_sha256": "ca3deae39232585eaba28c6d902367a3bef852ae72a86b7d8f5540f1f7339da5",
+      "publication_sha256": "ca3deae39232585eaba28c6d902367a3bef852ae72a86b7d8f5540f1f7339da5",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/event_context_score.py",
+      "destination": "src/highlightjev/event_context_score.py",
+      "source_sha256": "abe7347741e97285468419832c1646207c5d6d4cb8f1b3f3a3765d254162c342",
+      "publication_sha256": "abe7347741e97285468419832c1646207c5d6d4cb8f1b3f3a3765d254162c342",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/event_rank.py",
+      "destination": "src/highlightjev/event_rank.py",
+      "source_sha256": "d3e40f529a9cf498044b88c7960650dab1092c9266af9eeb4ef2cc2642cf3051",
+      "publication_sha256": "d3e40f529a9cf498044b88c7960650dab1092c9266af9eeb4ef2cc2642cf3051",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/event_rank_analysis.py",
+      "destination": "src/highlightjev/event_rank_analysis.py",
+      "source_sha256": "290685a24a128c85be0ccee93736db9ef0f06d8b20514159e30754cc5481ad2b",
+      "publication_sha256": "290685a24a128c85be0ccee93736db9ef0f06d8b20514159e30754cc5481ad2b",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/event_rank_experiment.py",
+      "destination": "src/highlightjev/event_rank_experiment.py",
+      "source_sha256": "5127a70a38b9e85089a979d7b9500759467a5bbc79158a7cc058a00f01a37583",
+      "publication_sha256": "5127a70a38b9e85089a979d7b9500759467a5bbc79158a7cc058a00f01a37583",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/event_rank_full.py",
+      "destination": "src/highlightjev/event_rank_full.py",
+      "source_sha256": "eed0027e416257a8363b4a12da82f8d0b0cdd8158fda2de77c9c2a0cff67ee1e",
+      "publication_sha256": "eed0027e416257a8363b4a12da82f8d0b0cdd8158fda2de77c9c2a0cff67ee1e",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/event_rank_full_analysis.py",
+      "destination": "src/highlightjev/event_rank_full_analysis.py",
+      "source_sha256": "82ea44f8f7924cfbbb475e143f6b5f87edb32e0e3619d04a7750361d8741e708",
+      "publication_sha256": "82ea44f8f7924cfbbb475e143f6b5f87edb32e0e3619d04a7750361d8741e708",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/event_rank_full_core.py",
+      "destination": "src/highlightjev/event_rank_full_core.py",
+      "source_sha256": "f15da219a4719bda0624a333722fcd2f95dfafde8c7b7d88f2dc495345c83eed",
+      "publication_sha256": "f15da219a4719bda0624a333722fcd2f95dfafde8c7b7d88f2dc495345c83eed",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/event_rank_full_pixels.py",
+      "destination": "src/highlightjev/event_rank_full_pixels.py",
+      "source_sha256": "394896aeac84b1f719efa8d32a83006a65b07550654652ac3a54393f18483923",
+      "publication_sha256": "394896aeac84b1f719efa8d32a83006a65b07550654652ac3a54393f18483923",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/full_event_analysis.py",
+      "destination": "src/highlightjev/full_event_analysis.py",
+      "source_sha256": "9ebeabb9f3e7ec4e731375098883c3384936116a6cb661e1a13510fb2ebd3733",
+      "publication_sha256": "9ebeabb9f3e7ec4e731375098883c3384936116a6cb661e1a13510fb2ebd3733",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/full_event_core.py",
+      "destination": "src/highlightjev/full_event_core.py",
+      "source_sha256": "df6245bb9c30647539a5906023c530083824787814f4be2c4c0659c1b436724c",
+      "publication_sha256": "df6245bb9c30647539a5906023c530083824787814f4be2c4c0659c1b436724c",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/full_event_experiment.py",
+      "destination": "src/highlightjev/full_event_experiment.py",
+      "source_sha256": "6f61453eae4b57c498f7391f2f9e61d8432ac60dafa6daefb78ca62d72495db7",
+      "publication_sha256": "6f61453eae4b57c498f7391f2f9e61d8432ac60dafa6daefb78ca62d72495db7",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/full_event_pixels.py",
+      "destination": "src/highlightjev/full_event_pixels.py",
+      "source_sha256": "e9422c37defdc2ab8f1928a7ea2b37c05c76d3fff84d3da2ca8e389dc5c58f17",
+      "publication_sha256": "e9422c37defdc2ab8f1928a7ea2b37c05c76d3fff84d3da2ca8e389dc5c58f17",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/l2_mr_pilot.py",
+      "destination": "src/highlightjev/l2_mr_pilot.py",
+      "source_sha256": "024267d092aa983299d00ffb0e866ad6fd235096e316711ea3fde6bb076ee5e0",
+      "publication_sha256": "024267d092aa983299d00ffb0e866ad6fd235096e316711ea3fde6bb076ee5e0",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/l2_pilot.py",
+      "destination": "src/highlightjev/l2_pilot.py",
+      "source_sha256": "d4fc9524d3e44d67a9fe4523f2f422273edd33cf9f4e3a218d849eab35c70337",
+      "publication_sha256": "d4fc9524d3e44d67a9fe4523f2f422273edd33cf9f4e3a218d849eab35c70337",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/process_guard.py",
+      "destination": "src/highlightjev/process_guard.py",
+      "source_sha256": "22c442a0554591286c0b13a8c2d6845af1c2c96fb9d50e1ba39de87717ca6bec",
+      "publication_sha256": "22c442a0554591286c0b13a8c2d6845af1c2c96fb9d50e1ba39de87717ca6bec",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/qa_svh_pilot.py",
+      "destination": "src/highlightjev/qa_svh_pilot.py",
+      "source_sha256": "72193526f9a480ae6277d8ac2a19e98920a7cb84ef6d50f14a17bb7d7fb81fae",
+      "publication_sha256": "72193526f9a480ae6277d8ac2a19e98920a7cb84ef6d50f14a17bb7d7fb81fae",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/qa_weighted_full.py",
+      "destination": "src/highlightjev/qa_weighted_full.py",
+      "source_sha256": "eafd5a6e3aa77b18a201b4d4363937c27c39e1426257d062c3b8db10a1024e83",
+      "publication_sha256": "eafd5a6e3aa77b18a201b4d4363937c27c39e1426257d062c3b8db10a1024e83",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/qa_weighted_full_analysis.py",
+      "destination": "src/highlightjev/qa_weighted_full_analysis.py",
+      "source_sha256": "0fb2bafe5e069fad45a016e8bd7095d73dcfa75e4411d544f80acd679a760ba2",
+      "publication_sha256": "0fb2bafe5e069fad45a016e8bd7095d73dcfa75e4411d544f80acd679a760ba2",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/query_transfer_analysis.py",
+      "destination": "src/highlightjev/query_transfer_analysis.py",
+      "source_sha256": "4a851cf3914b18981c2737803706db78dd93349be676f7d5494a48c37c90bff3",
+      "publication_sha256": "4a851cf3914b18981c2737803706db78dd93349be676f7d5494a48c37c90bff3",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/qv_information_analysis.py",
+      "destination": "src/highlightjev/qv_information_analysis.py",
+      "source_sha256": "00bcd4ed8046732b2bbabac04d94a85d06bec21efa8632c7e4849240947fc989",
+      "publication_sha256": "00bcd4ed8046732b2bbabac04d94a85d06bec21efa8632c7e4849240947fc989",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/qv_information_raw_analysis.py",
+      "destination": "src/highlightjev/qv_information_raw_analysis.py",
+      "source_sha256": "26736f8614001502f5ad3f50d0f57690c4cf057faf4a3fdf39a3d8b8a2786bb1",
+      "publication_sha256": "26736f8614001502f5ad3f50d0f57690c4cf057faf4a3fdf39a3d8b8a2786bb1",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/qv_mr_context_analysis.py",
+      "destination": "src/highlightjev/qv_mr_context_analysis.py",
+      "source_sha256": "bfc8a17291fab36683f1b7394eb1af23f01d77c37cdcb05f2655cd952e782e3f",
+      "publication_sha256": "bfc8a17291fab36683f1b7394eb1af23f01d77c37cdcb05f2655cd952e782e3f",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/summary_diagnosis.py",
+      "destination": "src/highlightjev/summary_diagnosis.py",
+      "source_sha256": "2fb649b79f106f590783ed56de698b7f9afb22f204c07aef6ece34b14972412c",
+      "publication_sha256": "2fb649b79f106f590783ed56de698b7f9afb22f204c07aef6ece34b14972412c",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/svh_complementarity.py",
+      "destination": "src/highlightjev/svh_complementarity.py",
+      "source_sha256": "30876840cb61925a374042280d65c68f39f285f0d30d9d0ef6c71b77fa1a2a3a",
+      "publication_sha256": "30876840cb61925a374042280d65c68f39f285f0d30d9d0ef6c71b77fa1a2a3a",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_full.py",
+      "destination": "src/highlightjev/tg_full.py",
+      "source_sha256": "a918db98b247430638cbc28b3d725aa619872bac0e7281c66a8641750021274c",
+      "publication_sha256": "a918db98b247430638cbc28b3d725aa619872bac0e7281c66a8641750021274c",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_m2m4_full.py",
+      "destination": "src/highlightjev/tg_m2m4_full.py",
+      "source_sha256": "54c8d6262d7911bda7a64636d924948c606db59fffbf27df995295fb623e5ebb",
+      "publication_sha256": "54c8d6262d7911bda7a64636d924948c606db59fffbf27df995295fb623e5ebb",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_m2m4_pilot.py",
+      "destination": "src/highlightjev/tg_m2m4_pilot.py",
+      "source_sha256": "bcf2d625f136b48ce20b533430865776c3e8fd9322aff53c608944703c4e24a9",
+      "publication_sha256": "bcf2d625f136b48ce20b533430865776c3e8fd9322aff53c608944703c4e24a9",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_mr_full.py",
+      "destination": "src/highlightjev/tg_mr_full.py",
+      "source_sha256": "da3e57d163f3df6bda22934dec6a119e1631c167940288823c369ede80b6d230",
+      "publication_sha256": "da3e57d163f3df6bda22934dec6a119e1631c167940288823c369ede80b6d230",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_query_gate.py",
+      "destination": "src/highlightjev/tg_query_gate.py",
+      "source_sha256": "5aae1c85be210bd9a2dd58d2d1f8c6ae3ef08e242ac543ac1ee716518584c61c",
+      "publication_sha256": "5aae1c85be210bd9a2dd58d2d1f8c6ae3ef08e242ac543ac1ee716518584c61c",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_query_transfer.py",
+      "destination": "src/highlightjev/tg_query_transfer.py",
+      "source_sha256": "c53af6f49a5130c1c96a57b4e4ac8c1480b1887777bcb914f810299cf9277683",
+      "publication_sha256": "c53af6f49a5130c1c96a57b4e4ac8c1480b1887777bcb914f810299cf9277683",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_qv_information.py",
+      "destination": "src/highlightjev/tg_qv_information.py",
+      "source_sha256": "3addf0c4f9677747762a139484f1bbf0cf8618e91b8630b8e4cb2ca06fb7aa83",
+      "publication_sha256": "3addf0c4f9677747762a139484f1bbf0cf8618e91b8630b8e4cb2ca06fb7aa83",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_qv_information_raw.py",
+      "destination": "src/highlightjev/tg_qv_information_raw.py",
+      "source_sha256": "5643d1112403c9f7ed6401670ed1e64769f953713da5045a2f8a97235c53d14b",
+      "publication_sha256": "5643d1112403c9f7ed6401670ed1e64769f953713da5045a2f8a97235c53d14b",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_qv_mr_context.py",
+      "destination": "src/highlightjev/tg_qv_mr_context.py",
+      "source_sha256": "1a1629579c353d6977ecd6f15f2f56c80bb2b315c7b1cf73ebd19f8f12bffb7a",
+      "publication_sha256": "1a1629579c353d6977ecd6f15f2f56c80bb2b315c7b1cf73ebd19f8f12bffb7a",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_svh_context.py",
+      "destination": "src/highlightjev/tg_svh_context.py",
+      "source_sha256": "73a244f71b87cfa8c61af2ee4ab9d421fd201cef0b2ee10e52c69d6a120cf977",
+      "publication_sha256": "73a244f71b87cfa8c61af2ee4ab9d421fd201cef0b2ee10e52c69d6a120cf977",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_svh_query28.py",
+      "destination": "src/highlightjev/tg_svh_query28.py",
+      "source_sha256": "acc71d67eefb36846ee91c907e8552166a8f29c3d4a7fc968535345443b44fa0",
+      "publication_sha256": "acc71d67eefb36846ee91c907e8552166a8f29c3d4a7fc968535345443b44fa0",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_svh_sport.py",
+      "destination": "src/highlightjev/tg_svh_sport.py",
+      "source_sha256": "53f5afd4e8119457782dd5e2a7a44ecac7a6994fc4b32b1c55df1dc794672106",
+      "publication_sha256": "53f5afd4e8119457782dd5e2a7a44ecac7a6994fc4b32b1c55df1dc794672106",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_svhighlights.py",
+      "destination": "src/highlightjev/tg_svhighlights.py",
+      "source_sha256": "3a1bd91d1c9f353d4ec6e342e2720d11cd5e4ca6d6ec9465b198e9625a38c701",
+      "publication_sha256": "3a1bd91d1c9f353d4ec6e342e2720d11cd5e4ca6d6ec9465b198e9625a38c701",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_value_pilot.py",
+      "destination": "src/highlightjev/tg_value_pilot.py",
+      "source_sha256": "d9e87b45380d371a31c9a0bdd25b42a842349758f16f60be48de1fb46496f974",
+      "publication_sha256": "d9e87b45380d371a31c9a0bdd25b42a842349758f16f60be48de1fb46496f974",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_context_diagnosis.py",
+      "destination": "tests/test_highlightjev_context_diagnosis.py",
+      "source_sha256": "f305fd1745d9de5e995344ecab637cba89dde4735a3c0fdfef026b883b724a77",
+      "publication_sha256": "f305fd1745d9de5e995344ecab637cba89dde4735a3c0fdfef026b883b724a77",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_decision.py",
+      "destination": "tests/test_highlightjev_decision.py",
+      "source_sha256": "f4f9d9d73e379369068678f0bfd6af92258c50a702deb831cde9fb850ee79502",
+      "publication_sha256": "f4f9d9d73e379369068678f0bfd6af92258c50a702deb831cde9fb850ee79502",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_decision_full.py",
+      "destination": "tests/test_highlightjev_decision_full.py",
+      "source_sha256": "30ef7180d1d1144cca7e1b900e3368735cf3610b91ebcdda623a2637181b3de2",
+      "publication_sha256": "30ef7180d1d1144cca7e1b900e3368735cf3610b91ebcdda623a2637181b3de2",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_decision_unknown.py",
+      "destination": "tests/test_highlightjev_decision_unknown.py",
+      "source_sha256": "d764df7334d7d8280dc16dabd7c008b1dd174743040f8b26747114a4922a8592",
+      "publication_sha256": "d764df7334d7d8280dc16dabd7c008b1dd174743040f8b26747114a4922a8592",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_event_context_score.py",
+      "destination": "tests/test_highlightjev_event_context_score.py",
+      "source_sha256": "a5c178340a1b162131e05bf621dbc06a00097d363638874ad3f8257ee66ba883",
+      "publication_sha256": "a5c178340a1b162131e05bf621dbc06a00097d363638874ad3f8257ee66ba883",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_event_rank.py",
+      "destination": "tests/test_highlightjev_event_rank.py",
+      "source_sha256": "f0bb95258eae806de9c31305c592ad919d8b657eb8300eaef20fe0addf3b188e",
+      "publication_sha256": "f0bb95258eae806de9c31305c592ad919d8b657eb8300eaef20fe0addf3b188e",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_event_rank_full.py",
+      "destination": "tests/test_highlightjev_event_rank_full.py",
+      "source_sha256": "386cb022289dac0817cb005229020728ddb889ff715cda2d3273ebe63a3eeb3a",
+      "publication_sha256": "386cb022289dac0817cb005229020728ddb889ff715cda2d3273ebe63a3eeb3a",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_full_event_analysis.py",
+      "destination": "tests/test_highlightjev_full_event_analysis.py",
+      "source_sha256": "e73c37b7dfc9be2ccce524c85d1e5df06b252d869aeca3c4d38b848a1e80a5c6",
+      "publication_sha256": "e73c37b7dfc9be2ccce524c85d1e5df06b252d869aeca3c4d38b848a1e80a5c6",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_full_event_core.py",
+      "destination": "tests/test_highlightjev_full_event_core.py",
+      "source_sha256": "f662752f1dc21197eda1a5bac325f7ec3239a5d5d912e4b4be63fac1fa153f52",
+      "publication_sha256": "f662752f1dc21197eda1a5bac325f7ec3239a5d5d912e4b4be63fac1fa153f52",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_full_event_runner.py",
+      "destination": "tests/test_highlightjev_full_event_runner.py",
+      "source_sha256": "bd5aeaf57b7c1b270915215b6de51ae38cfe3b4bf6c246c937e17edb4efef3dd",
+      "publication_sha256": "bd5aeaf57b7c1b270915215b6de51ae38cfe3b4bf6c246c937e17edb4efef3dd",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_l2_mr_pilot.py",
+      "destination": "tests/test_highlightjev_l2_mr_pilot.py",
+      "source_sha256": "408273ab2e2a3170c1632def21d1d60f35dc0579b5be36eb236d0afdfad202f3",
+      "publication_sha256": "408273ab2e2a3170c1632def21d1d60f35dc0579b5be36eb236d0afdfad202f3",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_l2_pilot.py",
+      "destination": "tests/test_highlightjev_l2_pilot.py",
+      "source_sha256": "3727508830dcbac16ad896a2bf1ac7b8afda678505e1c3866db89a4f1a6c87e5",
+      "publication_sha256": "3727508830dcbac16ad896a2bf1ac7b8afda678505e1c3866db89a4f1a6c87e5",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_qa_svh_pilot.py",
+      "destination": "tests/test_highlightjev_qa_svh_pilot.py",
+      "source_sha256": "b1fe41324f57754d4b0fde41d5b54fc6faa0fb376f062bdb9682dc65dd1b3f9c",
+      "publication_sha256": "b1fe41324f57754d4b0fde41d5b54fc6faa0fb376f062bdb9682dc65dd1b3f9c",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_qa_weighted_full.py",
+      "destination": "tests/test_highlightjev_qa_weighted_full.py",
+      "source_sha256": "1191a2fc8f384f27d5439ac9344f3d6fb41c9a55ef2436a11b071099a4854122",
+      "publication_sha256": "1191a2fc8f384f27d5439ac9344f3d6fb41c9a55ef2436a11b071099a4854122",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_query_transfer.py",
+      "destination": "tests/test_highlightjev_query_transfer.py",
+      "source_sha256": "e7bd034ab79a504d81becf87f74f8e122a2b67eb7cb840b1ee1c21503ba8170a",
+      "publication_sha256": "e7bd034ab79a504d81becf87f74f8e122a2b67eb7cb840b1ee1c21503ba8170a",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_qv_fusion_diagnosis.py",
+      "destination": "tests/test_highlightjev_qv_fusion_diagnosis.py",
+      "source_sha256": "364b371d9186cdab5b37085db7c43017263c9e2b80e035267ca7c41f6b3dcd6e",
+      "publication_sha256": "364b371d9186cdab5b37085db7c43017263c9e2b80e035267ca7c41f6b3dcd6e",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_qv_information.py",
+      "destination": "tests/test_highlightjev_qv_information.py",
+      "source_sha256": "cbbcae18bb0f02ac8b0ca529de6880e7377be51d2e6bd718c111e391674baa61",
+      "publication_sha256": "cbbcae18bb0f02ac8b0ca529de6880e7377be51d2e6bd718c111e391674baa61",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_qv_information_raw.py",
+      "destination": "tests/test_highlightjev_qv_information_raw.py",
+      "source_sha256": "e4f48b62293f3daadbd785529cb57ce64cacd7ece0a6de38cbde735f5db062ba",
+      "publication_sha256": "e4f48b62293f3daadbd785529cb57ce64cacd7ece0a6de38cbde735f5db062ba",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_qv_mr_context.py",
+      "destination": "tests/test_highlightjev_qv_mr_context.py",
+      "source_sha256": "3dd1fa9de29c3fc73e8174ff2c323abbe3bda40144eb5442fa3f560772485fa9",
+      "publication_sha256": "3dd1fa9de29c3fc73e8174ff2c323abbe3bda40144eb5442fa3f560772485fa9",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_recovery.py",
+      "destination": "tests/test_highlightjev_recovery.py",
+      "source_sha256": "03f6e8a5721d680beaa556878c3ff93b05b00f716e51e3210263af2413481c39",
+      "publication_sha256": "03f6e8a5721d680beaa556878c3ff93b05b00f716e51e3210263af2413481c39",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_svh_query28.py",
+      "destination": "tests/test_highlightjev_svh_query28.py",
+      "source_sha256": "6f7ba19182800e0a2defe33e1fd4c90633c6ebfcde1237a708bc4d1f4cb6bff4",
+      "publication_sha256": "6f7ba19182800e0a2defe33e1fd4c90633c6ebfcde1237a708bc4d1f4cb6bff4",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_svh_sport_condition.py",
+      "destination": "tests/test_highlightjev_svh_sport_condition.py",
+      "source_sha256": "56c717328baa0210031178a9f89bf96dd1d738b65ef3150ec9d00070251a6283",
+      "publication_sha256": "56c717328baa0210031178a9f89bf96dd1d738b65ef3150ec9d00070251a6283",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_svh_tg_diagnosis.py",
+      "destination": "tests/test_highlightjev_svh_tg_diagnosis.py",
+      "source_sha256": "4afb264a12ca03909c839f02f02cd848b40a4c483a91ce9da448d96e758886ea",
+      "publication_sha256": "4afb264a12ca03909c839f02f02cd848b40a4c483a91ce9da448d96e758886ea",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg_full.py",
+      "destination": "tests/test_highlightjev_tg_full.py",
+      "source_sha256": "3fc6bb772b572f97be4f41ff89cb7147fed78903f7a5dc256921db5c3a32c7ba",
+      "publication_sha256": "3fc6bb772b572f97be4f41ff89cb7147fed78903f7a5dc256921db5c3a32c7ba",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg_m2m4_archive.py",
+      "destination": "tests/test_highlightjev_tg_m2m4_archive.py",
+      "source_sha256": "de56a30d87f33ea8c4598d59aadf9cbe826f736c3a1e0ccbc09bbf655bb5fc9c",
+      "publication_sha256": "de56a30d87f33ea8c4598d59aadf9cbe826f736c3a1e0ccbc09bbf655bb5fc9c",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg_m2m4_full.py",
+      "destination": "tests/test_highlightjev_tg_m2m4_full.py",
+      "source_sha256": "5c28f3ba55d58d8a8675fd0b3dc3a5e83e5e0d25847f824ec7e738041b877b73",
+      "publication_sha256": "5c28f3ba55d58d8a8675fd0b3dc3a5e83e5e0d25847f824ec7e738041b877b73",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg_query_gate.py",
+      "destination": "tests/test_highlightjev_tg_query_gate.py",
+      "source_sha256": "e1c0261621413c020034b889d7ef36101455b9ff2eb9355a89147966097e41f5",
+      "publication_sha256": "e1c0261621413c020034b889d7ef36101455b9ff2eb9355a89147966097e41f5",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg_svh_context.py",
+      "destination": "tests/test_highlightjev_tg_svh_context.py",
+      "source_sha256": "bfb79a46b1625309211e63a0c2f5cfc82aba75a50c5b03d90ee2674a90373e79",
+      "publication_sha256": "bfb79a46b1625309211e63a0c2f5cfc82aba75a50c5b03d90ee2674a90373e79",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg_svh_sport.py",
+      "destination": "tests/test_highlightjev_tg_svh_sport.py",
+      "source_sha256": "5ed8ee4175da30f5f896c9d8de5828491ea7c3300d0d3055b843bc992670466c",
+      "publication_sha256": "5ed8ee4175da30f5f896c9d8de5828491ea7c3300d0d3055b843bc992670466c",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg_svhighlights.py",
+      "destination": "tests/test_highlightjev_tg_svhighlights.py",
+      "source_sha256": "a567040c815e8eca3ed353b251afb274ca772de7a297995017d6a6a4fc55bf38",
+      "publication_sha256": "a567040c815e8eca3ed353b251afb274ca772de7a297995017d6a6a4fc55bf38",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_value_subsets.py",
+      "destination": "tests/test_highlightjev_value_subsets.py",
+      "source_sha256": "a98fa27be011f97f166d10a31073f0cf24461e82f727fa68b1b1074185bee941",
+      "publication_sha256": "a98fa27be011f97f166d10a31073f0cf24461e82f727fa68b1b1074185bee941",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/cpu_contract_receipt.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/cpu_contract_receipt.json",
+      "source_sha256": "19090662d62942cf630029917eae9ecf3889c1d1f96660d90e0c98dde375826f",
+      "publication_sha256": "19090662d62942cf630029917eae9ecf3889c1d1f96660d90e0c98dde375826f",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/cpu_sampling_audit.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/cpu_sampling_audit.json",
+      "source_sha256": "287fd530eca8822121d17a2e5db92b420eb53ff98b5bfe44a10eb7a358da161a",
+      "publication_sha256": "287fd530eca8822121d17a2e5db92b420eb53ff98b5bfe44a10eb7a358da161a",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/design_contract.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/design_contract.json",
+      "source_sha256": "2d95d0dce0a25fe9b9be24b9e765922e98f7a6090dad2090115ddad289b854c8",
+      "publication_sha256": "2d95d0dce0a25fe9b9be24b9e765922e98f7a6090dad2090115ddad289b854c8",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_scope.json",
+      "source_sha256": "87090ae2349897a22bf278894206cdff973768704fecae3efaa818a1e7e7f80d",
+      "publication_sha256": "87090ae2349897a22bf278894206cdff973768704fecae3efaa818a1e7e7f80d",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_windows.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/fixed_windows.json",
+      "source_sha256": "f92d288027d7839d09a29a00e22d6d2e4564f229f6fcfda4f8321260bfe931b9",
+      "publication_sha256": "f92d288027d7839d09a29a00e22d6d2e4564f229f6fcfda4f8321260bfe931b9",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/manifest.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/manifest.json",
+      "source_sha256": "6eabf5a7b3bfff36916a8f96297d4f9b26305973f841593a9a1c71219d3856bf",
+      "publication_sha256": "6eabf5a7b3bfff36916a8f96297d4f9b26305973f841593a9a1c71219d3856bf",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/prompt_templates.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/prompt_templates.json",
+      "source_sha256": "d18f629f79777e4e20467a7ad6a40a94868358c4a7a4f7a99b94e293cdf1b564",
+      "publication_sha256": "d18f629f79777e4e20467a7ad6a40a94868358c4a7a4f7a99b94e293cdf1b564",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_10906.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_10906.json",
+      "source_sha256": "f056e533e4dc983f67cca7a6a40c6c39e468cc6f4135cade19a6fbda9ba80184",
+      "publication_sha256": "f056e533e4dc983f67cca7a6a40c6c39e468cc6f4135cade19a6fbda9ba80184",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_11969.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_11969.json",
+      "source_sha256": "9bd097defa6103f96b24d2772d737c08a1316a8d417ff75e59660052a640c20a",
+      "publication_sha256": "9bd097defa6103f96b24d2772d737c08a1316a8d417ff75e59660052a640c20a",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_12709.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_12709.json",
+      "source_sha256": "9b051310c484a406ffe5bfa1907d9aef9cbd6695ec2137029e8145760064deef",
+      "publication_sha256": "9b051310c484a406ffe5bfa1907d9aef9cbd6695ec2137029e8145760064deef",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_13919.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_13919.json",
+      "source_sha256": "ca333cddf4a4e76c32e69e9cb6b4fcfeab8078432580b2c9235d9a819ee14abe",
+      "publication_sha256": "ca333cddf4a4e76c32e69e9cb6b4fcfeab8078432580b2c9235d9a819ee14abe",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_16773.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_16773.json",
+      "source_sha256": "074f179d8fb6e290039bec9320785d05389a35ab26529d23c42f5c862dc66156",
+      "publication_sha256": "074f179d8fb6e290039bec9320785d05389a35ab26529d23c42f5c862dc66156",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_1865.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_1865.json",
+      "source_sha256": "50f444964f6447be20df82e2776b0ecd257585ac7dd70c5ee8209955eeeda90f",
+      "publication_sha256": "50f444964f6447be20df82e2776b0ecd257585ac7dd70c5ee8209955eeeda90f",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_20977.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_20977.json",
+      "source_sha256": "cc742be3fbf95bb6fca8818c4257bb32a92d82349dfd1f975b63d77095171c05",
+      "publication_sha256": "cc742be3fbf95bb6fca8818c4257bb32a92d82349dfd1f975b63d77095171c05",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_21096.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_21096.json",
+      "source_sha256": "1a1fe13c961d090edd8c082ecd61fda1387c55cdd913122857c2b55ed953bc6d",
+      "publication_sha256": "1a1fe13c961d090edd8c082ecd61fda1387c55cdd913122857c2b55ed953bc6d",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_22751.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_22751.json",
+      "source_sha256": "25278df57dd68f95392081cac6ba062b32885205641d980ec11f8630efb001c8",
+      "publication_sha256": "25278df57dd68f95392081cac6ba062b32885205641d980ec11f8630efb001c8",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_23227.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_23227.json",
+      "source_sha256": "a4b7114c47d12db4afbf1084a1da164881759d638be48d55fc6de257e97b771f",
+      "publication_sha256": "a4b7114c47d12db4afbf1084a1da164881759d638be48d55fc6de257e97b771f",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_23234.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_23234.json",
+      "source_sha256": "bcb1bf079f7c5912850fa41d2e29445b44fc8bcc9ba284b986e2463ab4ffa262",
+      "publication_sha256": "bcb1bf079f7c5912850fa41d2e29445b44fc8bcc9ba284b986e2463ab4ffa262",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_24642.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_24642.json",
+      "source_sha256": "a1fcc1097c65c84023e62a957fdb305a2227f16877c62021781367c1f6926577",
+      "publication_sha256": "a1fcc1097c65c84023e62a957fdb305a2227f16877c62021781367c1f6926577",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_26502.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_26502.json",
+      "source_sha256": "29af8e88c1f22fba3b4a031fe3bd45bacb3e68cdf71aa943ae9296190fd319e9",
+      "publication_sha256": "29af8e88c1f22fba3b4a031fe3bd45bacb3e68cdf71aa943ae9296190fd319e9",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_26854.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_26854.json",
+      "source_sha256": "1c591d8ea75e837baf9551e90ce10a8db3fb595c77f0e24eb641ec37e85a9956",
+      "publication_sha256": "1c591d8ea75e837baf9551e90ce10a8db3fb595c77f0e24eb641ec37e85a9956",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_2718.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_2718.json",
+      "source_sha256": "d554adc510038810b12894e896c1af69d672d32dbb0ce656ab8e6c8ef7dfdf99",
+      "publication_sha256": "d554adc510038810b12894e896c1af69d672d32dbb0ce656ab8e6c8ef7dfdf99",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_28366.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_28366.json",
+      "source_sha256": "9a1431b274324e90de7eb7f1f810d5cada7924bcb95b22da736f594364c4f5e1",
+      "publication_sha256": "9a1431b274324e90de7eb7f1f810d5cada7924bcb95b22da736f594364c4f5e1",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_3286.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_3286.json",
+      "source_sha256": "7fd900ffc9b6b00b48a1b1bdfa69158ccc82369ef0401b3d5d4302d7dbc98e6e",
+      "publication_sha256": "7fd900ffc9b6b00b48a1b1bdfa69158ccc82369ef0401b3d5d4302d7dbc98e6e",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_6458.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_6458.json",
+      "source_sha256": "98f6b2e42859f66e2f91b7e6e50f3ec55405af6c09da32e8baaf9be39ed466cf",
+      "publication_sha256": "98f6b2e42859f66e2f91b7e6e50f3ec55405af6c09da32e8baaf9be39ed466cf",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_6643.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_6643.json",
+      "source_sha256": "c797328ba39cdd146ad8572d2a04014cacf83c25abf4c11926431f8e6e166803",
+      "publication_sha256": "c797328ba39cdd146ad8572d2a04014cacf83c25abf4c11926431f8e6e166803",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_9757.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/mrhisum_video_9757.json",
+      "source_sha256": "6386dab5e60c1c168258d6b63ce4b21482425dcc4318827669d605eeae082446",
+      "publication_sha256": "6386dab5e60c1c168258d6b63ce4b21482425dcc4318827669d605eeae082446",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_2321.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_2321.json",
+      "source_sha256": "1f390718dd398f28e1b570fcc10310951d2f22f1652038c19590d8fe97206cbc",
+      "publication_sha256": "1f390718dd398f28e1b570fcc10310951d2f22f1652038c19590d8fe97206cbc",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_2343.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_2343.json",
+      "source_sha256": "46b1efbf1f015eef7d355e63bb3cd4cf8891795b4eac86f9427c64946a448ed8",
+      "publication_sha256": "46b1efbf1f015eef7d355e63bb3cd4cf8891795b4eac86f9427c64946a448ed8",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_2579.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_2579.json",
+      "source_sha256": "96c38e07501f3dead766dd6a5edca5c7e83ae10948c43555537b19433124d68c",
+      "publication_sha256": "96c38e07501f3dead766dd6a5edca5c7e83ae10948c43555537b19433124d68c",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_2638.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_2638.json",
+      "source_sha256": "050b99fe6ba2bfd45908785a3f583688dd436c6dedacd1edf7db5605d4bc6ca9",
+      "publication_sha256": "050b99fe6ba2bfd45908785a3f583688dd436c6dedacd1edf7db5605d4bc6ca9",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_3359.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_3359.json",
+      "source_sha256": "686cd856c715feb1c962f3f0e81ee3cc85b2ec1f5c616c94976f40787c276375",
+      "publication_sha256": "686cd856c715feb1c962f3f0e81ee3cc85b2ec1f5c616c94976f40787c276375",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_3503.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_3503.json",
+      "source_sha256": "3bf1f33489a13555b78f801740b53fafe3d6ea4bf3e7180b5210c5a2a07b4fdc",
+      "publication_sha256": "3bf1f33489a13555b78f801740b53fafe3d6ea4bf3e7180b5210c5a2a07b4fdc",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_4625.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_4625.json",
+      "source_sha256": "da025989c7893021eeb3a91402e2919b7a2c2bf1b461d4ff024e7bb94cfdd262",
+      "publication_sha256": "da025989c7893021eeb3a91402e2919b7a2c2bf1b461d4ff024e7bb94cfdd262",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_5071.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_5071.json",
+      "source_sha256": "05f5e776ea0a805f75cc00943ecd1ed956e5f7578103641db47461deed457ce7",
+      "publication_sha256": "05f5e776ea0a805f75cc00943ecd1ed956e5f7578103641db47461deed457ce7",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_5342.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_5342.json",
+      "source_sha256": "dbc7fe58a81ba56e6be7908eafbf4d99bfdb1bf27b1bfc5543b1d3dcbaeb1e64",
+      "publication_sha256": "dbc7fe58a81ba56e6be7908eafbf4d99bfdb1bf27b1bfc5543b1d3dcbaeb1e64",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_5926.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_5926.json",
+      "source_sha256": "8ba76b34bff988d233cc796f606805a6fcef93b8d0a05ccf30086ae51b617085",
+      "publication_sha256": "8ba76b34bff988d233cc796f606805a6fcef93b8d0a05ccf30086ae51b617085",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_5979.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_5979.json",
+      "source_sha256": "07ec9b8be0d53814c0319039684007a082c597e99236dad2abe64f2fda2d4474",
+      "publication_sha256": "07ec9b8be0d53814c0319039684007a082c597e99236dad2abe64f2fda2d4474",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_6223.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_6223.json",
+      "source_sha256": "8d3211b83f36f23a1dec2b4b9918cb2a234c04b78fc5c573bc09dbab1e588be4",
+      "publication_sha256": "8d3211b83f36f23a1dec2b4b9918cb2a234c04b78fc5c573bc09dbab1e588be4",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_7803.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_7803.json",
+      "source_sha256": "256e8296736f018e9ea03ba947297fa3c3064f0a7f1d1b32c32ec8457b26dbfd",
+      "publication_sha256": "256e8296736f018e9ea03ba947297fa3c3064f0a7f1d1b32c32ec8457b26dbfd",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_781.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_781.json",
+      "source_sha256": "4987d04a1df60b8d48d720401a564401d550b7487b1250d610f18a7f85414080",
+      "publication_sha256": "4987d04a1df60b8d48d720401a564401d550b7487b1250d610f18a7f85414080",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_8056.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_8056.json",
+      "source_sha256": "2244de02055aa9e08e366f172a3fb2798b25b07e0d4d510292a5780fce24e104",
+      "publication_sha256": "2244de02055aa9e08e366f172a3fb2798b25b07e0d4d510292a5780fce24e104",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_8636.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_8636.json",
+      "source_sha256": "5d2443210b67a6b0482679db4a1fe0c7557ed7b22f285b2da86bfd8eb22153c1",
+      "publication_sha256": "5d2443210b67a6b0482679db4a1fe0c7557ed7b22f285b2da86bfd8eb22153c1",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_8737.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_8737.json",
+      "source_sha256": "93c1aec173712d07eee6bb8bf847da574aebe34783064f02d216f9f760945f0d",
+      "publication_sha256": "93c1aec173712d07eee6bb8bf847da574aebe34783064f02d216f9f760945f0d",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_8749.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_8749.json",
+      "source_sha256": "03e7de62800854bc853f8b6270b1fb5461da4897740a0edcfe156dd92bc5f5d2",
+      "publication_sha256": "03e7de62800854bc853f8b6270b1fb5461da4897740a0edcfe156dd92bc5f5d2",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_8783.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_8783.json",
+      "source_sha256": "85ae2cd6347da3adee630e7c5d7e0139949f82e8788ad18f5eb1c4b1910bd9a2",
+      "publication_sha256": "85ae2cd6347da3adee630e7c5d7e0139949f82e8788ad18f5eb1c4b1910bd9a2",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_9760.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_inputs/qv_9760.json",
+      "source_sha256": "bb8cddc9fda7fa68a745988d4c6273b0e6b4c79e0653e93780389b6dc73260f6",
+      "publication_sha256": "bb8cddc9fda7fa68a745988d4c6273b0e6b4c79e0653e93780389b6dc73260f6",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_manifest.json",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_manifest.json",
+      "source_sha256": "b89fd388d169132635e91c683dccb281a87c2dd1771b439f957c6dbeb3e637ca",
+      "publication_sha256": "b89fd388d169132635e91c683dccb281a87c2dd1771b439f957c6dbeb3e637ca",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_workflow.html",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/source_workflow.html",
+      "source_sha256": "8ede029a5e10151c9d4445129e6ab7f3e48eb8c5ca760071eacc5dab9d17b867",
+      "publication_sha256": "8ede029a5e10151c9d4445129e6ab7f3e48eb8c5ca760071eacc5dab9d17b867",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/validate_design.py",
+      "destination": "docs/artifacts/highlightjev_l1_decision_design_2026-11-16/v1/validate_design.py",
+      "source_sha256": "4abb226adf98db34b5e041970a3f46547e6c8b7405272f385dde1f11a074e006",
+      "publication_sha256": "4abb226adf98db34b5e041970a3f46547e6c8b7405272f385dde1f11a074e006",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:projects/revalue_trace_viewer/README.md",
+      "destination": "projects/revalue_trace_viewer/README.md",
+      "source_sha256": "1449f978980edebe1aedf2b1a4cfe0a05d0b2f472e017a708829c21ceb02d4b6",
+      "publication_sha256": "1449f978980edebe1aedf2b1a4cfe0a05d0b2f472e017a708829c21ceb02d4b6",
+      "basis": "code_review_fixes_and_missing_highlightjev_sync_2026-11-17",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/tg_fusion_analysis.py",
+      "destination": "src/highlightjev/tg_fusion_analysis.py",
+      "source_sha256": "a3dc19c52478995c02ef87ffb384d9b6a2f1b54860b81d8582b4bac5c9537c16",
+      "publication_sha256": "a3dc19c52478995c02ef87ffb384d9b6a2f1b54860b81d8582b4bac5c9537c16",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:src/highlightjev/valen_score.py",
+      "destination": "src/highlightjev/valen_score.py",
+      "source_sha256": "3f000c953b032341513acd2a33e081eac4648be763347f260bbd16a609390d2f",
+      "publication_sha256": "3f000c953b032341513acd2a33e081eac4648be763347f260bbd16a609390d2f",
+      "basis": "valen_score_qv20_mr20_20261117_v1",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:src/highlightjev/valen_score_pilot.py",
+      "destination": "src/highlightjev/valen_score_pilot.py",
+      "source_sha256": "28b9e33c67866cdebfe6bde6354845de8fe119e5ebdf96af2234709c3024fb27",
+      "publication_sha256": "28b9e33c67866cdebfe6bde6354845de8fe119e5ebdf96af2234709c3024fb27",
+      "basis": "valen_score_qv20_mr20_20261117_v1",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg_fusion_analysis.py",
+      "destination": "tests/test_highlightjev_tg_fusion_analysis.py",
+      "source_sha256": "88cf5cca30515959f9609e0a85971a4bee2755bb3aad8adcd5c127f1181336ec",
+      "publication_sha256": "88cf5cca30515959f9609e0a85971a4bee2755bb3aad8adcd5c127f1181336ec",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_valen_score.py",
+      "destination": "tests/test_highlightjev_valen_score.py",
+      "source_sha256": "4555d6929ea9dc9057dbdbbc2c38214c78413a77f71ced6eb4dc1713eee8f436",
+      "publication_sha256": "4555d6929ea9dc9057dbdbbc2c38214c78413a77f71ced6eb4dc1713eee8f436",
+      "basis": "valen_score_qv20_mr20_20261117_v1",
+      "publication_changes": "local Git workspace only; no commit or push"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg_m2m4_pilot.py",
+      "destination": "tests/test_highlightjev_tg_m2m4_pilot.py",
+      "source_sha256": "106d0ed3bbc9c293e402cf16b6c73144ad763002a1be4341b0dbe36ec8165d9f",
+      "publication_sha256": "106d0ed3bbc9c293e402cf16b6c73144ad763002a1be4341b0dbe36ec8165d9f",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg_value_pilot.py",
+      "destination": "tests/test_highlightjev_tg_value_pilot.py",
+      "source_sha256": "682126c5740168300ec33d64b7b0aeb4a88a76b8a15a65aa414fc127b718c62a",
+      "publication_sha256": "682126c5740168300ec33d64b7b0aeb4a88a76b8a15a65aa414fc127b718c62a",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_tg_mr_full.py",
+      "destination": "tests/test_highlightjev_tg_mr_full.py",
+      "source_sha256": "8a3a419411d681f7c08c3750be9c4c01f2c04d1335cdebebf66d8ef0e1e433c8",
+      "publication_sha256": "8a3a419411d681f7c08c3750be9c4c01f2c04d1335cdebebf66d8ef0e1e433c8",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:tests/test_highlightjev_summary_diagnosis.py",
+      "destination": "tests/test_highlightjev_summary_diagnosis.py",
+      "source_sha256": "82ad104285d71f5023b258c357c4b8946b7a3b449145a59d70b839569a415833",
+      "publication_sha256": "82ad104285d71f5023b258c357c4b8946b7a3b449145a59d70b839569a415833",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:scripts/audit_highlightjev_tg_m2m4_results.py",
+      "destination": "scripts/audit_highlightjev_tg_m2m4_results.py",
+      "source_sha256": "37bc6446f15121903e4812a62d3225c8f7dcd8d170c88b752e3556093d032f01",
+      "publication_sha256": "37bc6446f15121903e4812a62d3225c8f7dcd8d170c88b752e3556093d032f01",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:scripts/evaluate_highlightjev_tg_m2m4_mean.py",
+      "destination": "scripts/evaluate_highlightjev_tg_m2m4_mean.py",
+      "source_sha256": "f1c0c5df63bc739a6898f7bc3db55d3cfea32136ff7e01010345e9ba3ad9928b",
+      "publication_sha256": "f1c0c5df63bc739a6898f7bc3db55d3cfea32136ff7e01010345e9ba3ad9928b",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
+    },
+    {
+      "source": "MERIT:scripts/audit_highlightjev_tg_fusion_visuals.py",
+      "destination": "scripts/audit_highlightjev_tg_fusion_visuals.py",
+      "source_sha256": "ddc6d89bda160d71ff7ecb1c65c33bf7497c8d2eb0d75703954d1314ab7c8b7c",
+      "publication_sha256": "ddc6d89bda160d71ff7ecb1c65c33bf7497c8d2eb0d75703954d1314ab7c8b7c",
+      "basis": "reviewed_current_code; existing_publication_variant_preserved"
     }
   ],
   "publication_only": [
@@ -2013,7 +3530,7 @@
     },
     {
       "destination": ".gitignore",
-      "publication_sha256": "bc2d3f3c774b2bf06c8fcb1ac6ee57d27253f5da52f43bf3957dfa3465deb43c"
+      "publication_sha256": "e164b99f913f57bbc32c136ca2eb01d66e5e050654b9c304195d38a5c1dcd36a"
     },
     {
       "destination": ".gitmodules",
@@ -2037,7 +3554,7 @@
     },
     {
       "destination": "docs/reproduction_index.md",
-      "publication_sha256": "5c323241564ee656db6ce3a8fc26cad33a1c36c7b784b8af09fcb9356592d713"
+      "publication_sha256": "611f9a768465fb139e1d4ca852d8ce50bcf8426a7e80f011f35aad5cac41edba"
     },
     {
       "destination": "requirements-reproduction.txt",
@@ -2145,7 +3662,7 @@
     "parent_receipts_verified": 75,
     "publication_validation_at": "2026-10-26T08:34:35.572578+00:00"
   },
-  "updated_at": "2026-10-27T18:07:49+08:00",
+  "updated_at": "2026-11-17",
   "validation_history": [
     {
       "recorded_at": "2026-10-23T04:17:38.620816+00:00",
@@ -2619,5 +4136,123 @@
     "scope": "Presentation and documentation only; no source code changes.",
     "new_experiment_model_calls": 0,
     "new_gpu_allocations": 0
+  },
+  "highlightjev_implementation_2026_11_12": {
+    "scope": "Official Cached + L1/L2/L3 minimal implementation and functional demonstration",
+    "cpu_tests_passed": 25,
+    "qa_attempts": 31,
+    "qa_successes": 31,
+    "worker_starts_including_initialization_failure": 2,
+    "total_gpu_seconds": 150.67073162598535,
+    "benchmark_accuracy_measured": false,
+    "pushed": false,
+    "historical_experiment_allowances_used": 0
+  },
+  "highlightjev_l1_qv_mrhisum_2026_11_12": {
+    "scope": "QV20 train development + Mr.HiSum10 previously viewed test subset",
+    "complete": 30,
+    "attempts": 8100,
+    "retries": 0,
+    "gpu_seconds": 1931.4639808319043,
+    "cpu_tests": 28,
+    "source_freeze_intact": true,
+    "no_push_this_turn": true
+  },
+  "highlightjev_l1_m2_m4_2026_11_12": {
+    "updated_at": "2026-11-12T22:43:15.854341+08:00",
+    "complete_cases": 30,
+    "denominator": 30,
+    "attempts": 8103,
+    "successes": 8100,
+    "old_interrupted": 3,
+    "explicit_recoveries": 3,
+    "automatic_retries": 0,
+    "cumulative_gpu_seconds": 2048.413106580032,
+    "logical_input_tokens": 137697939,
+    "cpu_tests_passed": 36,
+    "cached_mode_only_conclusion": true,
+    "cross_path_equivalence_claimed": false,
+    "push_performed": false,
+    "source_snapshots_and_old_ledgers_preserved": true,
+    "publication_check": "passed",
+    "published_files_checked": 1784,
+    "local_links_checked": 1471,
+    "ruff": "passed",
+    "diff_check": "passed",
+    "research_and_publication_task_files_identical": true
+  },
+  "highlightjev_l1_full_launch_2026_11_13": {
+    "client_date": "2026-11-13",
+    "method": "original L1 only",
+    "qv_val_queries": 1550,
+    "mr_available_test": 1888,
+    "mr_official_test": 2000,
+    "new_attempt_limit": 1031971,
+    "max_gpu_hours": 144,
+    "cpu_tests_passed": 44,
+    "new_completed_at_startup_snapshot": 17,
+    "old_cases_reused": 10,
+    "inference_complete": false,
+    "automatic_native_evaluation_configured": true,
+    "cross_path_equivalence_claimed": false,
+    "push_performed": false
+  },
+  "highlightjev_l1_inference_optimization_2026_11_13": {
+    "date": "2026-11-13",
+    "method": "original L1; optimized singleton Cached formally deployed",
+    "attempted_batch_sizes": [
+      4,
+      8
+    ],
+    "selected_batch_size": 1,
+    "reason": "batched probabilities/choice and Mr.HiSum unknown flips exceeded frozen fidelity gate",
+    "preserved_predecessor_cases": 203,
+    "calibration_new_cases_saved": 2,
+    "diagnostic_calls": 1132,
+    "diagnostic_logical_input_tokens": 18984684,
+    "calibration_worker_gpu_seconds": 206.44452112796716,
+    "cpu_unique_tests_passed": 51,
+    "ruff": "passed",
+    "running_root": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1",
+    "original_input_and_scoring_unchanged": true,
+    "formal_repeat_questions": 0,
+    "startup_four_gpu_qa_per_second": 22.739215773081693,
+    "throughput_comparison_limit": "Different successive videos; operational throughput, not a matched-input benchmark",
+    "experiment_complete": false,
+    "git_push": false
+  },
+  "highlightjev_qv_tail_repair_2026_11_13": {
+    "inputs_prepared": 26,
+    "cpu_tests_passed": 15,
+    "ruff": "passed",
+    "complete_prior_predictions_rerun": 0,
+    "new_model_calls_at_queue_start": 0,
+    "queue_pid": 22794,
+    "git_pushed": false
+  },
+  "highlightjev_tg_qv20_2026_11_13": {
+    "cpu_prepared": 20,
+    "cpu_tests": 16,
+    "queue_pid": 8275,
+    "attempt_ceiling": 60,
+    "gpu_lifecycle_cap_seconds": 1200,
+    "existing_QA_reinference": 0,
+    "pushed": false
+  },
+  "latest_workspace_sync": {
+    "date": "2026-11-17",
+    "receipt": "docs/artifacts/code_review_fixes_2026-11-17/sync_receipt.json",
+    "pushed": false,
+    "last_verified_at": "2026-11-17T15:40:58.672570+08:00"
+  },
+  "valen_score_pilot_2026_11_17": {
+    "completed": 40,
+    "forward_calls": 780,
+    "score_readouts": 11545,
+    "input_tokens": 10109935,
+    "gpu_seconds": 1411.9925014469773,
+    "result": "QV HD degraded; Mr HD not improved over QA; summary F1 gain interval crosses zero",
+    "receipt": "docs/artifacts/highlightjev_valen_score_qv20_mr20_2026-11-17/verification_complete.json",
+    "pushed": false
   }
 }

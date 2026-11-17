@@ -1,0 +1,1155 @@
+{
+  "new_experiment_calls_in_this_CPU_audit": 0,
+  "source_sha256": "37bc6446f15121903e4812a62d3225c8f7dcd8d170c88b752e3556093d032f01",
+  "frozen_results_sha256": "096ea486ec44abb63a6e0cb73e5b13070535e6d67f4372c6a3e4756654ae94e6",
+  "old_files_unchanged": 1121,
+  "ledger_audit": [
+    {
+      "shard": 0,
+      "attempts": 300,
+      "successes": 300,
+      "formal": 100,
+      "tokens": 5416035,
+      "peak_allocated_bytes": 12694481408
+    },
+    {
+      "shard": 1,
+      "attempts": 300,
+      "successes": 300,
+      "formal": 100,
+      "tokens": 5746710,
+      "peak_allocated_bytes": 12859187712
+    }
+  ],
+  "cache": {
+    "cases": 40,
+    "passed": 40,
+    "max_repeat_error": 0.0,
+    "max_fresh_difference": 0.0501839816570282
+  },
+  "workers_exited": true,
+  "current_gpu_processes": "58344, GPU-d10eb394-a7a8-6d84-1093-59199e1e3844\n58345, GPU-36b85f2d-f15f-dfd0-8077-2ba366acfdad\n58346, GPU-ad65fcb4-2ea3-97af-810d-0fd7a4c9c433\n58347, GPU-fc25b561-af72-ca7b-fe62-ba0d3a097fd9\n",
+  "fixed_case_followup": {
+    "qv_5071": {
+      "metrics": {
+        "TG5_M2M4_max": {
+          "VeryGood_mAP": 18.51851851851852,
+          "VeryGood_Hit1": 0.0
+        },
+        "outcome": {
+          "VeryGood_mAP": 18.51851851851852,
+          "VeryGood_Hit1": 0.0
+        },
+        "information": {
+          "VeryGood_mAP": 18.51851851851852,
+          "VeryGood_Hit1": 0.0
+        },
+        "affect": {
+          "VeryGood_mAP": 33.33333333333333,
+          "VeryGood_Hit1": 100.0
+        },
+        "kinetic": {
+          "VeryGood_mAP": 18.51851851851852,
+          "VeryGood_Hit1": 0.0
+        },
+        "sensory": {
+          "VeryGood_mAP": 18.51851851851852,
+          "VeryGood_Hit1": 0.0
+        },
+        "TG5_original_max": {
+          "VeryGood_mAP": 18.51851851851852,
+          "VeryGood_Hit1": 0.0
+        },
+        "TG_single": {
+          "VeryGood_mAP": 30.833333333333336,
+          "VeryGood_Hit1": 100.0
+        },
+        "QA5": {
+          "VeryGood_mAP": 16.666666666666664,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "intervals": {
+        "116": {
+          "M2M4": {
+            "start": 116,
+            "end": 118,
+            "raw_fused_probability": 0.9780922159552574,
+            "official_score_rank_range": [
+              4,
+              4
+            ],
+            "positive": false,
+            "gt_score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dimension_mean_probabilities": {
+              "outcome": 0.9707041680812836,
+              "information": 0.9720150455832481,
+              "affect": 0.017624455271288753,
+              "kinetic": 0.9380689710378647,
+              "sensory": 0.9780922159552574
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.0,
+              "affect": 0.0,
+              "kinetic": 0.0,
+              "sensory": 0.9780922159552574
+            }
+          },
+          "original": {
+            "start": 116,
+            "end": 118,
+            "raw_fused_probability": 0.9874267727136612,
+            "official_score_rank_range": [
+              1,
+              1
+            ],
+            "positive": false,
+            "gt_score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dimension_mean_probabilities": {
+              "outcome": 0.8738131895661354,
+              "information": 0.9874267727136612,
+              "affect": 0.09036878123879433,
+              "kinetic": 0.9615132063627243,
+              "sensory": 0.9573868736624718
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.9874267727136612,
+              "affect": 0.0,
+              "kinetic": 0.0,
+              "sensory": 0.0
+            }
+          }
+        },
+        "124": {
+          "M2M4": {
+            "start": 124,
+            "end": 126,
+            "raw_fused_probability": 0.9677676633000374,
+            "official_score_rank_range": [
+              6,
+              6
+            ],
+            "positive": true,
+            "gt_score": [
+              3.0,
+              4.0,
+              3.0
+            ],
+            "dimension_mean_probabilities": {
+              "outcome": 0.9363019168376923,
+              "information": 0.9003373384475708,
+              "affect": 0.801969476044178,
+              "kinetic": 0.9408148005604744,
+              "sensory": 0.9677676633000374
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.0,
+              "affect": 0.0,
+              "kinetic": 0.0,
+              "sensory": 0.9677676633000374
+            }
+          },
+          "original": {
+            "start": 124,
+            "end": 126,
+            "raw_fused_probability": 0.9564335569739342,
+            "official_score_rank_range": [
+              5,
+              5
+            ],
+            "positive": true,
+            "gt_score": [
+              3.0,
+              4.0,
+              3.0
+            ],
+            "dimension_mean_probabilities": {
+              "outcome": 0.6825263723731041,
+              "information": 0.40326230600476265,
+              "affect": 0.9046651273965836,
+              "kinetic": 0.9564335569739342,
+              "sensory": 0.8441062346100807
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.0,
+              "affect": 0.0,
+              "kinetic": 0.9564335569739342,
+              "sensory": 0.0
+            }
+          }
+        }
+      },
+      "selection": "Predeclared four examples and original visual-review anchor intervals"
+    },
+    "qv_3359": {
+      "metrics": {
+        "TG5_M2M4_max": {
+          "VeryGood_mAP": 6.25,
+          "VeryGood_Hit1": 0.0
+        },
+        "outcome": {
+          "VeryGood_mAP": 36.36363636363636,
+          "VeryGood_Hit1": 100.0
+        },
+        "information": {
+          "VeryGood_mAP": 8.585858585858585,
+          "VeryGood_Hit1": 0.0
+        },
+        "affect": {
+          "VeryGood_mAP": 8.095238095238095,
+          "VeryGood_Hit1": 0.0
+        },
+        "kinetic": {
+          "VeryGood_mAP": 9.444444444444445,
+          "VeryGood_Hit1": 0.0
+        },
+        "sensory": {
+          "VeryGood_mAP": 2.4444444444444446,
+          "VeryGood_Hit1": 0.0
+        },
+        "TG5_original_max": {
+          "VeryGood_mAP": 13.888888888888888,
+          "VeryGood_Hit1": 0.0
+        },
+        "TG_single": {
+          "VeryGood_mAP": 35.8974358974359,
+          "VeryGood_Hit1": 100.0
+        },
+        "QA5": {
+          "VeryGood_mAP": 13.095238095238097,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "intervals": {
+        "26": {
+          "M2M4": {
+            "start": 26,
+            "end": 28,
+            "raw_fused_probability": 0.9248856976628304,
+            "official_score_rank_range": [
+              6,
+              6
+            ],
+            "positive": false,
+            "gt_score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dimension_mean_probabilities": {
+              "outcome": 0.585325613617897,
+              "information": 0.059033806435763836,
+              "affect": 0.9248856976628304,
+              "kinetic": 0.7732152715325356,
+              "sensory": 0.3930219076573849
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.0,
+              "affect": 0.9248856976628304,
+              "kinetic": 0.0,
+              "sensory": 0.0
+            }
+          },
+          "original": {
+            "start": 26,
+            "end": 28,
+            "raw_fused_probability": 0.8869455233216286,
+            "official_score_rank_range": [
+              1,
+              1
+            ],
+            "positive": false,
+            "gt_score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dimension_mean_probabilities": {
+              "outcome": 0.34995569847524166,
+              "information": 0.18710150755941868,
+              "affect": 0.8869455233216286,
+              "kinetic": 0.7112337499856949,
+              "sensory": 0.45801351219415665
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.0,
+              "affect": 0.8869455233216286,
+              "kinetic": 0.0,
+              "sensory": 0.0
+            }
+          }
+        },
+        "64": {
+          "M2M4": {
+            "start": 64,
+            "end": 66,
+            "raw_fused_probability": 0.8601156026124954,
+            "official_score_rank_range": [
+              8,
+              8
+            ],
+            "positive": true,
+            "gt_score": [
+              4.0,
+              2.0,
+              3.0
+            ],
+            "dimension_mean_probabilities": {
+              "outcome": 0.7318587601184845,
+              "information": 0.8601156026124954,
+              "affect": 0.14840120449662209,
+              "kinetic": 0.5414587147533894,
+              "sensory": 0.2663714997470379
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.8601156026124954,
+              "affect": 0.0,
+              "kinetic": 0.0,
+              "sensory": 0.0
+            }
+          },
+          "original": {
+            "start": 64,
+            "end": 66,
+            "raw_fused_probability": 0.791529044508934,
+            "official_score_rank_range": [
+              3,
+              3
+            ],
+            "positive": true,
+            "gt_score": [
+              4.0,
+              2.0,
+              3.0
+            ],
+            "dimension_mean_probabilities": {
+              "outcome": 0.37664906308054924,
+              "information": 0.7054607644677162,
+              "affect": 0.30007049441337585,
+              "kinetic": 0.791529044508934,
+              "sensory": 0.48187531158328056
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.0,
+              "affect": 0.0,
+              "kinetic": 0.791529044508934,
+              "sensory": 0.0
+            }
+          }
+        }
+      },
+      "selection": "Predeclared four examples and original visual-review anchor intervals"
+    },
+    "mrhisum_video_16773": {
+      "metrics": {
+        "TG5_M2M4_max": {
+          "mAP50": 54.421679661492895,
+          "mAP15": 12.555919218382241,
+          "F1": 28.169012180123026
+        },
+        "outcome": {
+          "mAP50": 56.820720650557256,
+          "mAP15": 10.966322497378398,
+          "F1": 33.33333111111117
+        },
+        "information": {
+          "mAP50": 41.930593678469506,
+          "mAP15": 13.701936046190378,
+          "F1": 11.111110370370382
+        },
+        "affect": {
+          "mAP50": 65.04812659637291,
+          "mAP15": 35.48360023467229,
+          "F1": 22.22222074074074
+        },
+        "kinetic": {
+          "mAP50": 51.50494511931956,
+          "mAP15": 12.422418719815788,
+          "F1": 16.66666555555557
+        },
+        "sensory": {
+          "mAP50": 62.59304667033052,
+          "mAP15": 12.087724136596318,
+          "F1": 27.77777592592598
+        },
+        "TG5_original_max": {
+          "mAP50": 46.74108226581105,
+          "mAP15": 15.900938658291597,
+          "F1": 27.777775925925916
+        },
+        "TG_single": {
+          "mAP50": 70.22525443190169,
+          "mAP15": 15.551267733480199,
+          "F1": 33.33333111111118
+        },
+        "QA5": {
+          "mAP50": 58.86526398875927,
+          "mAP15": 13.581581117295405,
+          "F1": 80.55555018518517
+        }
+      },
+      "intervals": {
+        "60": {
+          "M2M4": {
+            "start": 60,
+            "end": 65,
+            "raw_fused_probability": 0.11133623123168945,
+            "official_score_rank_range": [
+              28,
+              28
+            ],
+            "positive": true,
+            "gt_score": 0.9979839324951172,
+            "dimension_mean_probabilities": {
+              "outcome": 0.024125996977090836,
+              "information": 0.11133623123168945,
+              "affect": 0.002090067369863391,
+              "kinetic": 0.02747618779540062,
+              "sensory": 0.03287510201334953
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.11133623123168945,
+              "affect": 0.0,
+              "kinetic": 0.0,
+              "sensory": 0.0
+            }
+          },
+          "original": {
+            "start": 60,
+            "end": 65,
+            "raw_fused_probability": 0.10148276388645172,
+            "official_score_rank_range": [
+              20,
+              20
+            ],
+            "positive": true,
+            "gt_score": 0.9979839324951172,
+            "dimension_mean_probabilities": {
+              "outcome": 0.04988658055663109,
+              "information": 0.09841156005859375,
+              "affect": 0.0010732834925875068,
+              "kinetic": 0.06795775145292282,
+              "sensory": 0.02287311665713787
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.07740557938814163,
+              "affect": 0.0,
+              "kinetic": 0.024077188223600388,
+              "sensory": 0.0
+            }
+          }
+        },
+        "100": {
+          "M2M4": {
+            "start": 100,
+            "end": 105,
+            "raw_fused_probability": 0.7486046552658081,
+            "official_score_rank_range": [
+              4,
+              4
+            ],
+            "positive": false,
+            "gt_score": 0.2277904748916626,
+            "dimension_mean_probabilities": {
+              "outcome": 0.052603770047426224,
+              "information": 0.7486046552658081,
+              "affect": 0.0014242924517020583,
+              "kinetic": 0.003188417060300708,
+              "sensory": 0.028325047343969345
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.7486046552658081,
+              "affect": 0.0,
+              "kinetic": 0.0,
+              "sensory": 0.0
+            }
+          },
+          "original": {
+            "start": 100,
+            "end": 105,
+            "raw_fused_probability": 0.635282576084137,
+            "official_score_rank_range": [
+              1,
+              1
+            ],
+            "positive": false,
+            "gt_score": 0.2277904748916626,
+            "dimension_mean_probabilities": {
+              "outcome": 0.0035670690704137087,
+              "information": 0.635282576084137,
+              "affect": 0.0007148725562728941,
+              "kinetic": 0.005015503615140915,
+              "sensory": 0.013722613453865051
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.635282576084137,
+              "affect": 0.0,
+              "kinetic": 0.0,
+              "sensory": 0.0
+            }
+          }
+        },
+        "210": {
+          "M2M4": {
+            "start": 210,
+            "end": 215,
+            "raw_fused_probability": 0.7957912087440491,
+            "official_score_rank_range": [
+              1,
+              1
+            ],
+            "positive": true,
+            "gt_score": 0.3729650378227234,
+            "dimension_mean_probabilities": {
+              "outcome": 0.45698046684265137,
+              "information": 0.017198901623487473,
+              "affect": 0.0026324670761823654,
+              "kinetic": 0.028224501758813858,
+              "sensory": 0.7957912087440491
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.0,
+              "affect": 0.0,
+              "kinetic": 0.0,
+              "sensory": 0.7957912087440491
+            }
+          },
+          "original": {
+            "start": 210,
+            "end": 215,
+            "raw_fused_probability": 0.04140128567814827,
+            "official_score_rank_range": [
+              30,
+              30
+            ],
+            "positive": true,
+            "gt_score": 0.3729650378227234,
+            "dimension_mean_probabilities": {
+              "outcome": 0.011475808918476105,
+              "information": 0.0073194243013858795,
+              "affect": 0.002171634929254651,
+              "kinetic": 0.030537769198417664,
+              "sensory": 0.04139183089137077
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.0,
+              "affect": 0.0,
+              "kinetic": 0.005567082203924656,
+              "sensory": 0.03583420068025589
+            }
+          }
+        }
+      },
+      "selection": "Predeclared four examples and original visual-review anchor intervals"
+    },
+    "mrhisum_video_6643": {
+      "metrics": {
+        "TG5_M2M4_max": {
+          "mAP50": 63.97519037597748,
+          "mAP15": 13.96380766772145,
+          "F1": 34.37499765820313
+        },
+        "outcome": {
+          "mAP50": 85.34209106401617,
+          "mAP15": 28.473389355742295,
+          "F1": 34.37499765820312
+        },
+        "information": {
+          "mAP50": 58.54592160035699,
+          "mAP15": 24.802285977316576,
+          "F1": 28.12499808398438
+        },
+        "affect": {
+          "mAP50": 89.93332382634811,
+          "mAP15": 23.46560846560847,
+          "F1": 34.37499765820312
+        },
+        "kinetic": {
+          "mAP50": 79.66858775866703,
+          "mAP15": 18.738897268309035,
+          "F1": 15.624998935546875
+        },
+        "sensory": {
+          "mAP50": 70.16146180201204,
+          "mAP15": 28.104395604395606,
+          "F1": 59.374995955078106
+        },
+        "TG5_original_max": {
+          "mAP50": 70.26193886273452,
+          "mAP15": 25.362375224825595,
+          "F1": 34.37499765820313
+        },
+        "TG_single": {
+          "mAP50": 93.65079498635647,
+          "mAP15": 25.783769063180827,
+          "F1": 34.37499765820312
+        },
+        "QA5": {
+          "mAP50": 61.00269214099683,
+          "mAP15": 21.56583390419597,
+          "F1": 49.99999659374999
+        }
+      },
+      "intervals": {
+        "25": {
+          "M2M4": {
+            "start": 25,
+            "end": 30,
+            "raw_fused_probability": 0.021667707711458206,
+            "official_score_rank_range": [
+              42,
+              42
+            ],
+            "positive": true,
+            "gt_score": 0.9451066255569458,
+            "dimension_mean_probabilities": {
+              "outcome": 0.021007215604186058,
+              "information": 0.014934903010725975,
+              "affect": 0.014754580333828926,
+              "kinetic": 0.0013245961163192987,
+              "sensory": 0.007128177676349878
+            },
+            "native_max_contributions": {
+              "outcome": 0.019012348726391792,
+              "information": 0.002655361546203494,
+              "affect": 0.0,
+              "kinetic": 0.0,
+              "sensory": 0.0
+            }
+          },
+          "original": {
+            "start": 25,
+            "end": 30,
+            "raw_fused_probability": 0.00951367523521185,
+            "official_score_rank_range": [
+              40,
+              40
+            ],
+            "positive": true,
+            "gt_score": 0.9451066255569458,
+            "dimension_mean_probabilities": {
+              "outcome": 0.002654226031154394,
+              "information": 0.009081161580979824,
+              "affect": 0.005111064296215773,
+              "kinetic": 0.0015336899086833,
+              "sensory": 0.006801876239478588
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.005640302784740925,
+              "affect": 0.0015270167496055365,
+              "kinetic": 0.0,
+              "sensory": 0.002346355700865388
+            }
+          }
+        },
+        "75": {
+          "M2M4": {
+            "start": 75,
+            "end": 80,
+            "raw_fused_probability": 0.5687921643257141,
+            "official_score_rank_range": [
+              3,
+              3
+            ],
+            "positive": true,
+            "gt_score": 0.8058223724365234,
+            "dimension_mean_probabilities": {
+              "outcome": 0.5562294125556946,
+              "information": 0.3855336904525757,
+              "affect": 0.07185530662536621,
+              "kinetic": 0.11768200248479843,
+              "sensory": 0.018138539046049118
+            },
+            "native_max_contributions": {
+              "outcome": 0.5181722640991211,
+              "information": 0.0506199486553669,
+              "affect": 0.0,
+              "kinetic": 0.0,
+              "sensory": 0.0
+            }
+          },
+          "original": {
+            "start": 75,
+            "end": 80,
+            "raw_fused_probability": 0.8607403039932251,
+            "official_score_rank_range": [
+              1,
+              1
+            ],
+            "positive": true,
+            "gt_score": 0.8058223724365234,
+            "dimension_mean_probabilities": {
+              "outcome": 0.14429567754268646,
+              "information": 0.2475307434797287,
+              "affect": 0.015180793590843678,
+              "kinetic": 0.3598276376724243,
+              "sensory": 0.8607403039932251
+            },
+            "native_max_contributions": {
+              "outcome": 0.0,
+              "information": 0.0,
+              "affect": 0.0,
+              "kinetic": 0.0,
+              "sensory": 0.8607403039932251
+            }
+          }
+        }
+      },
+      "selection": "Predeclared four examples and original visual-review anchor intervals"
+    }
+  },
+  "all20_F1_contributions": [
+    {
+      "key": "mrhisum_video_23234",
+      "delta_pp": -20.83333194444448,
+      "contribution_to_full20_mean_pp": -1.041666597222224
+    },
+    {
+      "key": "mrhisum_video_26502",
+      "delta_pp": 0.0,
+      "contribution_to_full20_mean_pp": 0.0
+    },
+    {
+      "key": "mrhisum_video_9757",
+      "delta_pp": 33.33333104761904,
+      "contribution_to_full20_mean_pp": 1.666666552380952
+    },
+    {
+      "key": "mrhisum_video_6458",
+      "delta_pp": 27.499998123124996,
+      "contribution_to_full20_mean_pp": 1.37499990615625
+    },
+    {
+      "key": "mrhisum_video_3286",
+      "delta_pp": -5.555555169753106,
+      "contribution_to_full20_mean_pp": -0.2777777584876553
+    },
+    {
+      "key": "mrhisum_video_12709",
+      "delta_pp": -9.090908462809928,
+      "contribution_to_full20_mean_pp": -0.4545454231404964
+    },
+    {
+      "key": "mrhisum_video_11969",
+      "delta_pp": 0.0,
+      "contribution_to_full20_mean_pp": 0.0
+    },
+    {
+      "key": "mrhisum_video_22751",
+      "delta_pp": 8.108107555880213,
+      "contribution_to_full20_mean_pp": 0.40540537779401065
+    },
+    {
+      "key": "mrhisum_video_20977",
+      "delta_pp": 90.90908458677707,
+      "contribution_to_full20_mean_pp": 4.545454229338853
+    },
+    {
+      "key": "mrhisum_video_23227",
+      "delta_pp": 3.1249997900390483,
+      "contribution_to_full20_mean_pp": 0.1562499895019524
+    },
+    {
+      "key": "mrhisum_video_13919",
+      "delta_pp": 11.111110364197543,
+      "contribution_to_full20_mean_pp": 0.5555555182098771
+    },
+    {
+      "key": "mrhisum_video_28366",
+      "delta_pp": 0.0,
+      "contribution_to_full20_mean_pp": 0.0
+    },
+    {
+      "key": "mrhisum_video_24642",
+      "delta_pp": -1.4210854715202004e-14,
+      "contribution_to_full20_mean_pp": -7.105427357601002e-16
+    },
+    {
+      "key": "mrhisum_video_26854",
+      "delta_pp": 9.090908479338857,
+      "contribution_to_full20_mean_pp": 0.45454542396694286
+    },
+    {
+      "key": "mrhisum_video_1865",
+      "delta_pp": 28.571426666666646,
+      "contribution_to_full20_mean_pp": 1.4285713333333323
+    },
+    {
+      "key": "mrhisum_video_2718",
+      "delta_pp": 6.666666217777774,
+      "contribution_to_full20_mean_pp": 0.3333333108888887
+    },
+    {
+      "key": "mrhisum_video_16773",
+      "delta_pp": 0.3912362541971106,
+      "contribution_to_full20_mean_pp": 0.01956181270985553
+    },
+    {
+      "key": "mrhisum_video_21096",
+      "delta_pp": 3.448275631391226,
+      "contribution_to_full20_mean_pp": 0.1724137815695613
+    },
+    {
+      "key": "mrhisum_video_10906",
+      "delta_pp": -7.142856660714298,
+      "contribution_to_full20_mean_pp": -0.35714283303571487
+    },
+    {
+      "key": "mrhisum_video_6643",
+      "delta_pp": 0.0,
+      "contribution_to_full20_mean_pp": 0.0
+    }
+  ],
+  "largest_F1_contributor": {
+    "key": "mrhisum_video_20977",
+    "delta_pp": 90.90908458677707,
+    "contribution_to_full20_mean_pp": 4.545454229338853,
+    "posthoc_descriptive_only": true,
+    "selection_outputs": {
+      "M2M4": {
+        "F1": 99.99999304545477,
+        "prediction_length": 152,
+        "label_length": 153,
+        "selected_seconds": 22,
+        "summary": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "original": {
+        "F1": 9.0909084586777,
+        "prediction_length": 152,
+        "label_length": 153,
+        "selected_seconds": 22,
+        "summary": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "CPU_cuda_initialized": false
+}

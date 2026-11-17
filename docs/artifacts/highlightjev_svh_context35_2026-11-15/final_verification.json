@@ -1,0 +1,47 @@
+{
+  "status": "complete",
+  "verified_at": "2026-11-15T20:12:11.952795+08:00",
+  "completed": 35,
+  "new_QA_attempts": 175,
+  "successes": 175,
+  "unique_questions": 175,
+  "new_TG_calls": 0,
+  "control_model_calls": 0,
+  "retries": 0,
+  "prior_files_verified_unchanged": 899,
+  "preparation_files_verified": 258,
+  "new_prediction_files_verified": 280,
+  "worker_exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "all_worker_pids_absent": true,
+  "results_sha256": "cafbbb9e9563109770e77066b3274da3ae8748a67853ff445466815a757fd71e",
+  "frozen_run_report_sha256": "7c5d03c4b77b2555488c3c4a6db9fb5635304efd68278436a654ac2f8de6de2d",
+  "annotated_project_report": "/home/linyifei/MERIT/docs/highlightjev_svh_context35_results_2026-11-15.md",
+  "annotated_project_report_sha256": "613d72cbe5ae188286b6c53a9c99461d2d2c533cf8b11caf2e4030458916a4fe",
+  "analysis_summary_sha256": "79f573a712e62e75615edfceeeae0de5aa0698ee109e8912081d9bacebe1bf2b",
+  "weights_csv_sha256": "dfb0b87ff2f8275cb912deda2d36a32277a452fdc19ac70b674e73a538bb88bf",
+  "protocol_sha256": "41cada98b5443d88fd89d0c156f4378ed6eca5a9091c781fd98ccfde24dc00b1",
+  "new_cost": {
+    "attempts": 175,
+    "successes": 175,
+    "logical_input_tokens": 3243515,
+    "generated_tokens": 0,
+    "phases": {
+      "pipeline": 175
+    },
+    "gpu_seconds": 239.63120954716578,
+    "worker_starts": 4,
+    "retries": 0,
+    "ledger_sha256": {
+      "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_context_20261115_v1/shard_3/requests.jsonl": "f8f84975ad664eeb1f082a89834aceaf984c0cf20ff264394aa497d44043bea5",
+      "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_context_20261115_v1/shard_2/requests.jsonl": "dbcd43f17c7dd435275290ab919f9f7bc14d9e76ab401bed41cb515272becc17",
+      "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_context_20261115_v1/shard_1/requests.jsonl": "d58e971ef5229e1e8f4cb466469142a51550d832cc51013560937d15b867a0f9",
+      "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_context_20261115_v1/shard_0/requests.jsonl": "463b1cb61a9e84ed46e630459885132afa7aeebfd52a320bfe57aeaddfcb2548"
+    }
+  },
+  "pushed": false
+}

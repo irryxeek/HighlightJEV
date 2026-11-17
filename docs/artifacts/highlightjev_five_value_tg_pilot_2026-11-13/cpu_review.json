@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "time": 1794580491.6208293,
+  "tests": {
+    "command": "CUDA_VISIBLE_DEVICES='' /ssd/linyifei/longvt-repro/env/inference/bin/python -m pytest tests/test_highlightjev_tg_value_pilot.py tests/test_highlightjev_tg.py tests/test_highlightjev_tg_full.py -q --tb=short",
+    "passed": 37,
+    "failed": 0
+  },
+  "ruff": "All checks passed",
+  "native_backend_unchanged": {
+    "official.py": {
+      "current": "bf690c174efb3e6692139ad39b39450a3e091464a3f21e036769a5f4d806205f",
+      "old_frozen": "bf690c174efb3e6692139ad39b39450a3e091464a3f21e036769a5f4d806205f"
+    },
+    "tg_pilot.py": {
+      "current": "8842af20f8ee50f6159d11974f9e97df48d6fa3b6ad219fd16b7ce6b0330d27e",
+      "old_frozen": "8842af20f8ee50f6159d11974f9e97df48d6fa3b6ad219fd16b7ce6b0330d27e"
+    },
+    "run.py": {
+      "current": "760aa4888dc3fa83376b039f1df29f3efee6bb14a1227321dd0dbf6db87b8b72",
+      "old_frozen": "760aa4888dc3fa83376b039f1df29f3efee6bb14a1227321dd0dbf6db87b8b72"
+    }
+  },
+  "checks": [
+    "No GT-dependent subset or weights",
+    "Original first20+first20 manifest order",
+    "All5 native sigmoid curves; max before original grid projection",
+    "Repeat isolation across other dimension queries, no fresh-path equivalence assertion",
+    "Durable call ledger with 600 attempts and no retry",
+    "Two owned workers, each900s and aggregate1800s",
+    "Existing summary selector and original evaluator unchanged",
+    "Existing baseline files hash protected",
+    "Existing h5py recovered dependency reused without install"
+  ],
+  "sources": {
+    "src/highlightjev/tg_value_pilot.py": "36422ceab1d53a52e19da874b17f43d99754dab67736c919d12b882bedfe38c3",
+    "tests/test_highlightjev_tg_value_pilot.py": "682126c5740168300ec33d64b7b0aeb4a88a76b8a15a65aa414fc127b718c62a"
+  },
+  "metric_preflight_sha256": "25c58919c27624942a756beb6f147a0882a52b2d717af0c83867f97e57e4b9c4",
+  "real_labels_opened_for_design": false,
+  "new_model_calls_before_freeze": 0,
+  "gpu_allocations_before_freeze": 0,
+  "pending_at_review": "All40 pixel reconstruction must pass before freeze can execute"
+}

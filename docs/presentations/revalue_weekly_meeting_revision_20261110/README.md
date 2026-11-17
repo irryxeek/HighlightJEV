@@ -12,8 +12,8 @@ SVHighlights七视频8B结果已完成。十四视频27B扩测按11月9日23:37�
 
 ## 源文件与验证
 
-- [页面源文件](svg_output/)与[自包含SVG预览](svg_final/)。
-- [设计方案](design_spec.md)、[设计约定](spec_lock.md)、[归档来源](sources/)、[实际输入帧联系表](images/)。
+- [页面源文件](svg_output)与[自包含SVG预览](svg_final)。
+- [设计方案](design_spec.md)、[设计约定](spec_lock.md)、[归档来源](sources)、[实际输入帧联系表](images)。
 - [页面质量检查](validation/svg_quality_report.json)：16页全部通过，0错误、0警告。
 - [图表坐标核验](validation/chart_geometry_verification.json)：4个图表共30个数据标记，最大坐标误差小于0.001像素。
 - [原始交付收据](validation/delivery_receipt.json)及[导出检查](validation/revalue_weekly_meeting_revision_20261110_003155_native_charts_tables.report.json)。收据中的项目别名表示本地来源位置。

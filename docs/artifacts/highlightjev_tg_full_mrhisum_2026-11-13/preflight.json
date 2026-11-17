@@ -1,0 +1,62 @@
+{
+  "cases": [
+    {
+      "key": "mrhisum_video_23234",
+      "files": {
+        "pixels.npy": "db28c632f60ec6ca2b5bb607e3837732df4dcd72a2150596c903c90e3423bbed",
+        "input.json": "bcb1bf079f7c5912850fa41d2e29445b44fc8bcc9ba284b986e2463ab4ffa262"
+      },
+      "cpu_seconds": 8.4515576409176,
+      "new_model_calls": 0,
+      "cuda_initialized": false,
+      "original_pixels_and_PTS_identical": true
+    },
+    {
+      "key": "mrhisum_video_26502",
+      "files": {
+        "pixels.npy": "0cce09e9a4c470589d9d8013b37d3b4a56671341398850f95c873f5f5c44ffea",
+        "input.json": "29af8e88c1f22fba3b4a031fe3bd45bacb3e68cdf71aa943ae9296190fd319e9"
+      },
+      "cpu_seconds": 7.558876354014501,
+      "new_model_calls": 0,
+      "cuda_initialized": false,
+      "original_pixels_and_PTS_identical": true
+    },
+    {
+      "key": "mrhisum_video_9757",
+      "files": {
+        "pixels.npy": "c763db76df9f9bb120c28fe43daa97110e35fc169b861ca8222b2dbb9477b753",
+        "input.json": "6386dab5e60c1c168258d6b63ce4b21482425dcc4318827669d605eeae082446"
+      },
+      "cpu_seconds": 8.067278628004715,
+      "new_model_calls": 0,
+      "cuda_initialized": false,
+      "original_pixels_and_PTS_identical": true
+    },
+    {
+      "key": "mrhisum_video_6458",
+      "files": {
+        "pixels.npy": "0f3dc355d8a7999e0167e0e8a70f7b01af303975c0fb0c230afdccda263b7b16",
+        "input.json": "98f6b2e42859f66e2f91b7e6e50f3ec55405af6c09da32e8baaf9be39ed466cf"
+      },
+      "cpu_seconds": 10.189636897062883,
+      "new_model_calls": 0,
+      "cuda_initialized": false,
+      "original_pixels_and_PTS_identical": true
+    },
+    {
+      "key": "mrhisum_video_2822",
+      "files": {
+        "pixels.npy": "ac1597c9314ffbb084487ffde7022873da55413caf68c6dac92505f886ba75cd",
+        "input.json": "a343162bf60a6ea21799c6fbdfada141dfba7bd2e1e30625fc371a6a6f73a268"
+      },
+      "cpu_seconds": 4.865791367832571,
+      "new_model_calls": 0,
+      "cuda_initialized": false,
+      "original_pixels_and_PTS_identical": true
+    }
+  ],
+  "new_model_calls": 0,
+  "gpu_allocations": 0,
+  "remaining": "Exact original pixel and PTS hashes required by CPU prefetch before every model call"
+}

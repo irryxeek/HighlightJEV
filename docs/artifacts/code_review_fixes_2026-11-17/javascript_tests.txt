@@ -1,0 +1,22 @@
+✔ paired arm filtering preserves Q/QV identity and pending states (1.457746ms)
+✔ filter preserves frozen order and searches case-insensitively without changing states (0.204995ms)
+✔ reference navigation never invents evidence for missing facts (0.261611ms)
+✔ time formatting preserves integer trailing zeroes (0.226723ms)
+✔ local timeline includes candidate and context; full timeline is the whole clip (0.246539ms)
+✔ empty query evidence is not described exclusively as outside evidence (0.266445ms)
+✔ Direct comparison filters retain missed invalid and uncertain cases without calling them detected (0.234269ms)
+✔ table Top-5 clicks bind video, selected call and input frames to the same target (14.298917ms)
+✔ timeline and interval dropdown refresh evidence as well as video (8.620266ms)
+✔ left official-reference selection preserves the right method, time, trace and frames (5.877653ms)
+✔ a late response cannot overwrite the new clip evidence; loading clears old input frames (3.313984ms)
+✔ left player replays from the selected start and preserves mid-clip pause/resume (3.999968ms)
+✔ right player replays from the selected start and preserves mid-clip pause/resume (2.240388ms)
+✔ manual trace navigation seeks once without reloading another trace recursively (2.713769ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 123.934152

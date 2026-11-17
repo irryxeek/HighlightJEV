@@ -1,0 +1,21 @@
+{
+  "status": "cpu_preparation_failed",
+  "cause": "three Mr.HiSum annotation end times exceed actual decoded video by 0.36-0.49s; original tolerance 0.25s",
+  "complete_cpu_cases": 27,
+  "model_calls": 0,
+  "gpu_allocations": 0,
+  "worker_starts": 0,
+  "log_sha256": "85e80a10770e10f95b85cda7bf9afb6593372bf2b7c726a4fab3976f5a7887b1",
+  "frozen_sources": {
+    "prompts.py": "d3f39090df095115a0303c669cd78c81c048e694156e5c56543f2ccfd803bdb9",
+    "dataset_input.py": "cb1b6ec94448138ef4e9f64f258acfe8c91e4c69b8d49a356cc227c71bdbc328",
+    "contracts.py": "6d58d1784224659c188f885a11ad92c85af96e32e69d1ec0f9699c9dce12e760",
+    "evaluate_l1.py": "594acaf9b9788b77be9327b088cc0fbd4a142d2f46450d0c9fde146ae3bec10b",
+    "__init__.py": "0fb8c366406a95b755c7cacb2eead7e4d51be7dcbd7cd31962cd13234e1c5d37",
+    "official.py": "bf690c174efb3e6692139ad39b39450a3e091464a3f21e036769a5f4d806205f",
+    "pipeline.py": "f8895f3b663d2c30e200f0974fe0ed2a470de45d61632912385d669b2dd579ea",
+    "run.py": "760aa4888dc3fa83376b039f1df29f3efee6bb14a1227321dd0dbf6db87b8b72",
+    "campaign.py": "cc3a1196a1ef9e83fdc721e43411353469dcf5ae914e22d99da3f50742f582dc",
+    "prepare.py": "29c1703017c8831efe4ea19ef009b68e4d0baa5a53ad713724eb4ce636de1540"
+  }
+}

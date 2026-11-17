@@ -1,0 +1,13 @@
+{
+  "strict_load": true,
+  "decision_tokens_preserved": true,
+  "executor": "timejev.timestamp_option_memory.TimestampOptionMemoryTimeJev",
+  "additional_parameters": 0,
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "cache_implementation": "official per-layer KV + conv/recurrent state fork"
+}

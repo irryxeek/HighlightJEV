@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24" data-pptx-page-role="content">
+<rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="heading" data-pptx-bounds="56 30 1168 100"><text x="56" y="54" fill="#217F87" font-size="18">09 / 条件式 Decision QA · 固定 QV20</text><text x="56" y="113" fill="#18344B" font-size="40" font-weight="bold">未知过多，而且 No 被混入“缺证”</text></g>
+<g id="unknown-total" data-pptx-bounds="56 194 630 205"><text x="56" y="261" fill="#CC6A2D" font-size="64" font-weight="bold">1,075 / 1,488</text><text x="56" y="321" fill="#18344B" font-size="28">窗口最终为“未知”</text><text x="56" y="369" fill="#647787" font-size="18">2 秒、0–4/U 独立方案；并非原 3 秒五维 QA。</text></g>
+<g id="gating-counts" data-pptx-bounds="758 197 466 235" fill="#243846"><text x="758" y="235">1,071 个未过充分性检查</text><text x="758" y="289">501 个仅被充分性阻断</text><text x="758" y="343"><tspan fill="#B74442" font-weight="bold">363 个匹配 No</tspan> 全部转为未知</text><text x="758" y="402" font-size="18" fill="#647787">需区分“不符合请求”和“看不清”。</text></g>
+<g id="gating-conclusion" data-pptx-bounds="56 468 1168 180"><rect x="56" y="468" width="1168" height="180" fill="#F2F5F7"/><text x="80" y="513" fill="#18344B" font-size="28" font-weight="bold">QV mAP 37.32，原 QA max 为 44.82。</text><text x="80" y="565" fill="#243846">门槛调到 0.60 的正向均值由单例主导，区间跨 0；完全去门控也未改善。</text><text x="80" y="614" fill="#647787">下一步先校正状态含义，不能把“未知变少”当成精度提高。</text></g>
+<g id="footer" data-pptx-role="footer" data-pptx-bounds="56 671 1168 28" font-size="14" fill="#647787"><text x="56" y="690">来源：条件式 QA 结果（11.16）与 QV 未知诊断（11.17）；CPU 诊断无新增推理</text><text x="1224" y="690" text-anchor="end">10 / 16</text></g>
+</svg>

@@ -1,0 +1,89 @@
+{
+  "cases": [
+    "qv_2579",
+    "qv_5071",
+    "qv_5342",
+    "qv_8636"
+  ],
+  "results": [
+    {
+      "status": "prepared",
+      "receipt": {
+        "key": "qv_2579",
+        "question_count": 250,
+        "windows": 50,
+        "max_tokens": 17472,
+        "frames": 300,
+        "visual_tokens": 15750,
+        "files": {
+          "pixels.npy": "5d8246ef03952ce2ac283e7c2e25744c80ded276dc580861c0c967f6f7ab4e22",
+          "input.json": "96c38e07501f3dead766dd6a5edca5c7e83ae10948c43555537b19433124d68c",
+          "questions.json": "eb8aeb4dbaef647dd97da25d653915c74b9a370fd563d679c491efedaa31d5ae",
+          "input_contract.json": "dd7a6b47879f48ee448fdb72400cbaf30dc8b82c90ede6f00c2b09a2adafdbd0"
+        },
+        "new_model_calls": 0,
+        "cuda_initialized": false
+      }
+    },
+    {
+      "status": "prepared",
+      "receipt": {
+        "key": "qv_5071",
+        "question_count": 250,
+        "windows": 50,
+        "max_tokens": 17472,
+        "frames": 300,
+        "visual_tokens": 15750,
+        "files": {
+          "pixels.npy": "0c200ff9773abff29b0446ed264f4f07926605bbaee6ad4f5bcdbf031bf5ddc6",
+          "input.json": "05f5e776ea0a805f75cc00943ecd1ed956e5f7578103641db47461deed457ce7",
+          "questions.json": "2cbe5e50e0b0b68f04ff2a498fe85a6de365d23e518a0ea50985453b4b254a46",
+          "input_contract.json": "e626e40fdee7a99599d4806eb740e36d197b5c5b2cb3f80c4d6752c6d5d201da"
+        },
+        "new_model_calls": 0,
+        "cuda_initialized": false
+      }
+    },
+    {
+      "status": "prepared",
+      "receipt": {
+        "key": "qv_5342",
+        "question_count": 250,
+        "windows": 50,
+        "max_tokens": 17471,
+        "frames": 300,
+        "visual_tokens": 15750,
+        "files": {
+          "pixels.npy": "efcba417b4424d03a5d4f603e89063323e2d91ad65523af5e595f54e66b4e334",
+          "input.json": "dbc7fe58a81ba56e6be7908eafbf4d99bfdb1bf27b1bfc5543b1d3dcbaeb1e64",
+          "questions.json": "9037ef90bcc16f856ad07f60f11f01698ef1459d1a3d25270ace417e70083186",
+          "input_contract.json": "49af4281c888aab92d7d98a3659ea392133d48af008c82a3011af38d52af3194"
+        },
+        "new_model_calls": 0,
+        "cuda_initialized": false
+      }
+    },
+    {
+      "status": "prepared",
+      "receipt": {
+        "key": "qv_8636",
+        "question_count": 250,
+        "windows": 50,
+        "max_tokens": 17464,
+        "frames": 300,
+        "visual_tokens": 15750,
+        "files": {
+          "pixels.npy": "1331a61ad285bd85a655651d697055ca998a671db30358416233748fbb919ae3",
+          "input.json": "5d2443210b67a6b0482679db4a1fe0c7557ed7b22f285b2da86bfd8eb22153c1",
+          "questions.json": "648744dd8bdb5482663a1e3c320d4148c592b39b7f570c4ed3a54896c2db28f7",
+          "input_contract.json": "db906e19d75c27245407ab141be70f350be98c2f212051b71cec5260140d3811"
+        },
+        "new_model_calls": 0,
+        "cuda_initialized": false
+      }
+    }
+  ],
+  "new_model_calls": 0,
+  "gpu_allocations": 0,
+  "remaining_inputs": "CPU-frozen one video ahead before inference"
+}

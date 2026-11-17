@@ -1,0 +1,430 @@
+{
+  "source_results_sha256": "cafbbb9e9563109770e77066b3274da3ae8748a67853ff445466815a757fd71e",
+  "all35": {
+    "n": 35,
+    "metrics": {
+      "TG_single": {
+        "HL-mAP": 13.54,
+        "HL-Hit1": 14.29,
+        "HL-Hitk": 15.09,
+        "HL-IoU": 8.45
+      },
+      "TG5_sport_max": {
+        "HL-mAP": 12.1,
+        "HL-Hit1": 17.14,
+        "HL-Hitk": 12.51,
+        "HL-IoU": 6.82
+      },
+      "TG5_sport_mean": {
+        "HL-mAP": 12.47,
+        "HL-Hit1": 14.29,
+        "HL-Hitk": 13.56,
+        "HL-IoU": 7.53
+      },
+      "TG5_context_weighted": {
+        "HL-mAP": 13.02,
+        "HL-Hit1": 20.0,
+        "HL-Hitk": 14.47,
+        "HL-IoU": 7.97
+      }
+    }
+  },
+  "paired_mAP": {
+    "TG_single": {
+      "mean_pp": -0.5277142857142859,
+      "bootstrap_95ci_pp": [
+        -1.0437214285714291,
+        -0.02742142857142856
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 13,
+      "worse": 22,
+      "unchanged": 0
+    },
+    "TG5_sport_max": {
+      "mean_pp": 0.9165714285714285,
+      "bootstrap_95ci_pp": [
+        0.5597071428571427,
+        1.3022857142857138
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 31,
+      "worse": 4,
+      "unchanged": 0
+    },
+    "TG5_sport_mean": {
+      "mean_pp": 0.5457142857142854,
+      "bootstrap_95ci_pp": [
+        0.33342857142857135,
+        0.7785714285714281
+      ],
+      "n_cases": 35,
+      "n_source_videos": 35,
+      "seed": 42,
+      "resamples": 10000,
+      "resampling_unit": "source_video",
+      "improved": 31,
+      "worse": 4,
+      "unchanged": 0
+    }
+  },
+  "dimension_weights": {
+    "outcome": {
+      "mean_percent": 28.674671769146727,
+      "min_percent": 26.51666994387344,
+      "max_percent": 31.03987777717525,
+      "mean_expected_grade": 3.926956187559714
+    },
+    "information": {
+      "mean_percent": 8.579947845968952,
+      "min_percent": 2.9161242790716497,
+      "max_percent": 16.46657991529913,
+      "mean_expected_grade": 1.1845418284687397
+    },
+    "affect": {
+      "mean_percent": 23.833111529190514,
+      "min_percent": 14.904208284605883,
+      "max_percent": 26.946361282204112,
+      "mean_expected_grade": 3.271920168179339
+    },
+    "kinetic": {
+      "mean_percent": 28.711674148935344,
+      "min_percent": 25.836433945393583,
+      "max_percent": 30.883152200176934,
+      "mean_expected_grade": 3.9311476065823343
+    },
+    "sensory": {
+      "mean_percent": 10.200594706758464,
+      "min_percent": 7.658376977196442,
+      "max_percent": 14.63609354746189,
+      "mean_expected_grade": 1.400604220412905
+    }
+  },
+  "per_sport": {
+    "american_football": {
+      "n": 5,
+      "mean_weights_percent": {
+        "outcome": 28.201633143921878,
+        "information": 10.309178882649073,
+        "affect": 24.677472159983726,
+        "kinetic": 27.74281233610378,
+        "sensory": 9.068903477341546
+      },
+      "metrics": {
+        "TG_single": {
+          "HL-mAP": 12.46,
+          "HL-Hit1": 20.0,
+          "HL-Hitk": 11.29,
+          "HL-IoU": 6.17
+        },
+        "TG5_sport_max": {
+          "HL-mAP": 12.29,
+          "HL-Hit1": 40.0,
+          "HL-Hitk": 11.2,
+          "HL-IoU": 6.02
+        },
+        "TG5_sport_mean": {
+          "HL-mAP": 12.29,
+          "HL-Hit1": 40.0,
+          "HL-Hitk": 10.92,
+          "HL-IoU": 5.87
+        },
+        "TG5_context_weighted": {
+          "HL-mAP": 12.56,
+          "HL-Hit1": 40.0,
+          "HL-Hitk": 11.03,
+          "HL-IoU": 5.97
+        }
+      }
+    },
+    "baseball": {
+      "n": 5,
+      "mean_weights_percent": {
+        "outcome": 27.05677598166662,
+        "information": 12.802704510171623,
+        "affect": 23.010260794143083,
+        "kinetic": 26.604579671371255,
+        "sensory": 10.525679042647425
+      },
+      "metrics": {
+        "TG_single": {
+          "HL-mAP": 7.05,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 9.4,
+          "HL-IoU": 5.16
+        },
+        "TG5_sport_max": {
+          "HL-mAP": 6.6,
+          "HL-Hit1": 20.0,
+          "HL-Hitk": 7.75,
+          "HL-IoU": 3.95
+        },
+        "TG5_sport_mean": {
+          "HL-mAP": 6.480000000000001,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 8.27,
+          "HL-IoU": 4.45
+        },
+        "TG5_context_weighted": {
+          "HL-mAP": 6.529999999999999,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 8.36,
+          "HL-IoU": 4.44
+        }
+      }
+    },
+    "ice_hockey": {
+      "n": 5,
+      "mean_weights_percent": {
+        "outcome": 29.243888597656305,
+        "information": 8.277741696621353,
+        "affect": 24.660339767146453,
+        "kinetic": 29.065221498393434,
+        "sensory": 8.752808440182456
+      },
+      "metrics": {
+        "TG_single": {
+          "HL-mAP": 22.71,
+          "HL-Hit1": 20.0,
+          "HL-Hitk": 25.05,
+          "HL-IoU": 14.690000000000001
+        },
+        "TG5_sport_max": {
+          "HL-mAP": 19.4,
+          "HL-Hit1": 40.0,
+          "HL-Hitk": 24.3,
+          "HL-IoU": 14.0
+        },
+        "TG5_sport_mean": {
+          "HL-mAP": 20.38,
+          "HL-Hit1": 20.0,
+          "HL-Hitk": 24.6,
+          "HL-IoU": 14.529999999999998
+        },
+        "TG5_context_weighted": {
+          "HL-mAP": 21.72,
+          "HL-Hit1": 40.0,
+          "HL-Hitk": 25.54,
+          "HL-IoU": 14.87
+        }
+      }
+    },
+    "race": {
+      "n": 5,
+      "mean_weights_percent": {
+        "outcome": 28.46039460242699,
+        "information": 10.759036726539932,
+        "affect": 17.267111990724494,
+        "kinetic": 29.98447797359965,
+        "sensory": 13.528978706708939
+      },
+      "metrics": {
+        "TG_single": {
+          "HL-mAP": 13.34,
+          "HL-Hit1": 20.0,
+          "HL-Hitk": 13.169999999999998,
+          "HL-IoU": 7.290000000000001
+        },
+        "TG5_sport_max": {
+          "HL-mAP": 12.29,
+          "HL-Hit1": 20.0,
+          "HL-Hitk": 11.92,
+          "HL-IoU": 6.37
+        },
+        "TG5_sport_mean": {
+          "HL-mAP": 12.37,
+          "HL-Hit1": 40.0,
+          "HL-Hitk": 12.57,
+          "HL-IoU": 6.790000000000001
+        },
+        "TG5_context_weighted": {
+          "HL-mAP": 13.0,
+          "HL-Hit1": 40.0,
+          "HL-Hitk": 12.919999999999998,
+          "HL-IoU": 6.95
+        }
+      }
+    },
+    "rugby": {
+      "n": 5,
+      "mean_weights_percent": {
+        "outcome": 30.12615468988098,
+        "information": 6.890753850195219,
+        "affect": 24.7777897951169,
+        "kinetic": 29.999993248776157,
+        "sensory": 8.205308416030746
+      },
+      "metrics": {
+        "TG_single": {
+          "HL-mAP": 15.11,
+          "HL-Hit1": 20.0,
+          "HL-Hitk": 18.21,
+          "HL-IoU": 10.25
+        },
+        "TG5_sport_max": {
+          "HL-mAP": 13.98,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 12.6,
+          "HL-IoU": 7.08
+        },
+        "TG5_sport_mean": {
+          "HL-mAP": 14.14,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 14.319999999999999,
+          "HL-IoU": 8.14
+        },
+        "TG5_context_weighted": {
+          "HL-mAP": 14.99,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 15.85,
+          "HL-IoU": 8.81
+        }
+      }
+    },
+    "soccer": {
+      "n": 5,
+      "mean_weights_percent": {
+        "outcome": 30.069903706727054,
+        "information": 3.8797850428289835,
+        "affect": 26.469917735625813,
+        "kinetic": 29.404449637624204,
+        "sensory": 10.175943877193943
+      },
+      "metrics": {
+        "TG_single": {
+          "HL-mAP": 15.210000000000003,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 20.72,
+          "HL-IoU": 11.56
+        },
+        "TG5_sport_max": {
+          "HL-mAP": 12.36,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 14.35,
+          "HL-IoU": 7.55
+        },
+        "TG5_sport_mean": {
+          "HL-mAP": 13.8,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 18.02,
+          "HL-IoU": 9.7
+        },
+        "TG5_context_weighted": {
+          "HL-mAP": 14.069999999999999,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 19.28,
+          "HL-IoU": 10.43
+        }
+      }
+    },
+    "volleyball": {
+      "n": 5,
+      "mean_weights_percent": {
+        "outcome": 27.563951661747243,
+        "information": 7.140434212776486,
+        "affect": 25.96888846159313,
+        "kinetic": 28.180184676678934,
+        "sensory": 11.146540987204204
+      },
+      "metrics": {
+        "TG_single": {
+          "HL-mAP": 8.93,
+          "HL-Hit1": 20.0,
+          "HL-Hitk": 7.81,
+          "HL-IoU": 4.06
+        },
+        "TG5_sport_max": {
+          "HL-mAP": 7.769999999999999,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 5.44,
+          "HL-IoU": 2.8
+        },
+        "TG5_sport_mean": {
+          "HL-mAP": 7.85,
+          "HL-Hit1": 0.0,
+          "HL-Hitk": 6.18,
+          "HL-IoU": 3.22
+        },
+        "TG5_context_weighted": {
+          "HL-mAP": 8.24,
+          "HL-Hit1": 20.0,
+          "HL-Hitk": 8.31,
+          "HL-IoU": 4.35
+        }
+      }
+    }
+  },
+  "fallback_count": 0,
+  "new_cost": {
+    "attempts": 175,
+    "successes": 175,
+    "logical_input_tokens": 3243515,
+    "generated_tokens": 0,
+    "phases": {
+      "pipeline": 175
+    },
+    "gpu_seconds": 239.63120954716578,
+    "worker_starts": 4,
+    "retries": 0,
+    "ledger_sha256": {
+      "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_context_20261115_v1/shard_3/requests.jsonl": "f8f84975ad664eeb1f082a89834aceaf984c0cf20ff264394aa497d44043bea5",
+      "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_context_20261115_v1/shard_2/requests.jsonl": "dbcd43f17c7dd435275290ab919f9f7bc14d9e76ab401bed41cb515272becc17",
+      "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_context_20261115_v1/shard_1/requests.jsonl": "d58e971ef5229e1e8f4cb466469142a51550d832cc51013560937d15b867a0f9",
+      "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_context_20261115_v1/shard_0/requests.jsonl": "463b1cb61a9e84ed46e630459885132afa7aeebfd52a320bfe57aeaddfcb2548"
+    }
+  },
+  "cpu_preparation_seconds": 824.0051577298436,
+  "pipeline_seconds": 919.6365687847137,
+  "comparison_scope": "Same previously examined 35 videos; no independent visual-context ablation and no held-out claim.",
+  "new_TG_calls": 0,
+  "prior_costs_separate": {
+    "sport_TG": {
+      "attempts": 560,
+      "successes": 560,
+      "logical_input_tokens": 11856780,
+      "phases": {
+        "cache_reference_fresh": 175,
+        "cache_warmup_new_query": 35,
+        "pipeline": 175,
+        "cache_repeat_after_other_queries": 175
+      },
+      "gpu_seconds": 750.2558227533009,
+      "worker_starts": 4,
+      "retries": 0,
+      "ledger_sha256": {
+        "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_sport_20261115_v2/shard_3/requests.jsonl": "0e7d63090d49d5182312e79a9ecfd29cad1219b8f08cdbbd991d8639876a72cd",
+        "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_sport_20261115_v2/shard_2/requests.jsonl": "5f9b0022dc6b66ca80c898e0fb4a3e0341ceda0b0cf2a77c2bc9ccdcf3f7c0e5",
+        "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_sport_20261115_v2/shard_1/requests.jsonl": "9a33f7e800ec6f178756cbe2a02fd49392fe09a5c6013678a102d324969d4b15",
+        "/ssd/linyifei/highlightjev/runs/l1_tg_svh35_sport_20261115_v2/shard_0/requests.jsonl": "753a28e93386601bebad5ff940356c783868527320f9c7ccc8c7e1653b62fc37"
+      }
+    },
+    "original_TG": {
+      "attempts": 630,
+      "successes": 630,
+      "logical_input_tokens": 13310175,
+      "phases": {
+        "cache_reference_fresh": 210,
+        "pipeline": 210,
+        "cache_repeat_after_other_queries": 210
+      },
+      "gpu_seconds": 850.4549654105213,
+      "worker_starts": 4,
+      "retries": 0,
+      "generated_tokens": 0,
+      "ledger_sha256": {
+        "/ssd/linyifei/highlightjev/runs/l1_tg_svhighlights35_20261115_v1/shard_3/requests.jsonl": "3970322dc3eba901aa394bfeb377c92d555723f19c072974b3a3225a0b6ead78",
+        "/ssd/linyifei/highlightjev/runs/l1_tg_svhighlights35_20261115_v1/shard_2/requests.jsonl": "1fc5214cbaeef53b0c4b65b3264e4c3dbd3969ac3aa6742839437fc8017aad6a",
+        "/ssd/linyifei/highlightjev/runs/l1_tg_svhighlights35_20261115_v1/shard_1/requests.jsonl": "a4bf463c662fce8f5d55a3fbded6f3abff04dc58096d7fa47edc67cef21cd31f",
+        "/ssd/linyifei/highlightjev/runs/l1_tg_svhighlights35_20261115_v1/shard_0/requests.jsonl": "82ca2bcf92615da3243af65c86397bffbcd5667f2ae4247d1360991773cf4ff7"
+      }
+    }
+  }
+}

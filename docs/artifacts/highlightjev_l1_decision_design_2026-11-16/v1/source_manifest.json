@@ -1,0 +1,1761 @@
+{
+  "version": "L1_DECISION_TYPES_20261116_V1",
+  "read_only_sources": [
+    {
+      "path": "/home/linyifei/.codex/attachments/4e03a500-64b6-448b-b41d-589f2f7877da/HighlightJEV_Gemini_Flow.html",
+      "role": "user_supplied_workflow",
+      "bytes": 36427,
+      "sha256": "8ede029a5e10151c9d4445129e6ab7f3e48eb8c5ca760071eacc5dab9d17b867"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/scope.json",
+      "role": "existing_development_scope_not_new_authorization",
+      "bytes": 60964,
+      "sha256": "7bc80e6d339bf5c5c0b074a1fd5f53e7dfcb40e2a486f8ac54dd0a8fc7bb8200"
+    },
+    {
+      "path": "/home/linyifei/MERIT/src/highlightjev/contracts.py",
+      "role": "existing_implementation_read_only",
+      "bytes": 6130,
+      "sha256": "6d58d1784224659c188f885a11ad92c85af96e32e69d1ec0f9699c9dce12e760"
+    },
+    {
+      "path": "/home/linyifei/MERIT/src/highlightjev/prompts.py",
+      "role": "existing_implementation_read_only",
+      "bytes": 5970,
+      "sha256": "d3f39090df095115a0303c669cd78c81c048e694156e5c56543f2ccfd803bdb9"
+    },
+    {
+      "path": "/home/linyifei/MERIT/src/highlightjev/official.py",
+      "role": "existing_implementation_read_only",
+      "bytes": 9654,
+      "sha256": "bf690c174efb3e6692139ad39b39450a3e091464a3f21e036769a5f4d806205f"
+    },
+    {
+      "path": "/home/linyifei/MERIT/src/highlightjev/batched_qa.py",
+      "role": "existing_implementation_read_only",
+      "bytes": 9890,
+      "sha256": "a39308202f822c4f7f64f15b1f23a63396d1bbcd268d2ca0004a53065fab14e2"
+    },
+    {
+      "path": "/home/linyifei/MERIT/src/highlightjev/pipeline.py",
+      "role": "existing_implementation_read_only",
+      "bytes": 5413,
+      "sha256": "f8895f3b663d2c30e200f0974fe0ed2a470de45d61632912385d669b2dd579ea"
+    },
+    {
+      "path": "/home/linyifei/MERIT/src/highlightjev/package_value_prompts.py",
+      "role": "existing_implementation_read_only",
+      "bytes": 5016,
+      "sha256": "52124b96a66a623182eefaf4bbae96381fd01d7b85cde6f398bb5b6c048170bf"
+    },
+    {
+      "path": "/home/linyifei/MERIT/src/highlightjev/tg_m2m4_pilot.py",
+      "role": "existing_implementation_read_only",
+      "bytes": 21956,
+      "sha256": "eb2ea1d94999a6c2c5c4b702c7b23064d10b877832d5188840e0ca1834ee87cf"
+    },
+    {
+      "path": "/home/linyifei/MERIT/src/highlightjev/prepare.py",
+      "role": "existing_implementation_read_only",
+      "bytes": 7696,
+      "sha256": "29c1703017c8831efe4ea19ef009b68e4d0baa5a53ad713724eb4ce636de1540"
+    },
+    {
+      "path": "/home/linyifei/MERIT/src/highlightjev/fast_l1.py",
+      "role": "existing_implementation_read_only",
+      "bytes": 33930,
+      "sha256": "a3c5e0d0dc10e9d16f6bdebce6aeae9dcdb2ca5086452fe24d805d9867ba32ef"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_2579/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 18614,
+      "sha256": "96c38e07501f3dead766dd6a5edca5c7e83ae10948c43555537b19433124d68c"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2579/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 107327,
+      "sha256": "df4fe11ecb633304b7931d5edfe574e6d742a31e8d25f7ed4b7fbf056ea68f28"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2579/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9850,
+      "sha256": "5c64727817770a300a20d0549a6a0aa304b6d89e9e06fb5e711379401fd97451"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2579/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "3e7433ed88e7fef4fd5f31648af850b0039d3042f1aab3171bb5a0ea6ee97687"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2579/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15497,
+      "sha256": "f39bb6431c33942b401edb961601c40a0d78955997523aef0a9ebbdfd2978247"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2579/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12506,
+      "sha256": "e8af40e4c181870ba17a7f6ddea498458f45c95a8b09549d8d7e8371ede19e2c"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2579/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "33f3e04edfe2f899bc52b1a4e6b7782620893cb768553fb5fac653ee7c6884c2"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_5071/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 18613,
+      "sha256": "05f5e776ea0a805f75cc00943ecd1ed956e5f7578103641db47461deed457ce7"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5071/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 106251,
+      "sha256": "bf0b50e76c9a0bd4d735324024d119f0843d2f65c598e3b7a29b44957dff3aa9"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5071/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9899,
+      "sha256": "9e6325f66a74b04bd43c9934869140b3cd6f1d777fc1701bc6f74303d00fe72c"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5071/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "15c888c2f23982988ccb55422ae95ba6e2a175e4b7de399ee972bc07976872f9"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5071/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15694,
+      "sha256": "423ee50294396045f781515f2ca9ead425002b9c6946351e8687ba01d9f44c8f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5071/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12619,
+      "sha256": "a26c9259ebca4801cccb3be4154a28763d55c56573fc35aa00f046a3a9126b5f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5071/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "6384065a2f18ddef037e1010e21b45cf4a3950a5346bf5ef0ff4ae4fe5309ad7"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_5342/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 18614,
+      "sha256": "dbc7fe58a81ba56e6be7908eafbf4d99bfdb1bf27b1bfc5543b1d3dcbaeb1e64"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5342/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 107421,
+      "sha256": "723f1373018741af4a383aaad95bffea950b18002fe41dbb535ca305b6495c2b"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5342/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9836,
+      "sha256": "606f5cb3f8f32fc7c68d33e4b29e31c5c7e35e10ac102ccb35d5459a5be39ef2"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5342/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "4b1b61bebc7ccae85318dc78894056f7e7906dd90911f58265491df2aafb78df"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5342/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15477,
+      "sha256": "65bc1f590f491c0463b8d2f35bd5b131ece99561da33b804419a37361a3ebbaa"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5342/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12519,
+      "sha256": "94de7dbef0fd72f44682174dc7c3c5b462fd330367bc5badfa43b8e13706aa0e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5342/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "d3f0034a6ecf8fe8433c58b86b5d14d377d124b5440529b1bb9b28a35bed3ef2"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_8636/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 18614,
+      "sha256": "5d2443210b67a6b0482679db4a1fe0c7557ed7b22f285b2da86bfd8eb22153c1"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8636/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 107602,
+      "sha256": "1b3b0223f36a35df599f5438b9fc24cf2ec5b1cd8240134bf92f09252b36cfb0"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8636/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9856,
+      "sha256": "846d4de609714c9c2de796b5c19726be02955eafc25a88157a4c62c085d372e6"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8636/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "a75e4d5b146a0f4a507d2b206c4912912a7972349048191450f5f48099a44d2d"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8636/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15616,
+      "sha256": "31d50ce3e579be5d1505e5a89826af45d401f9eebfd57ae3d1d09eb280a51a6b"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8636/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12595,
+      "sha256": "02d072b9dd4b80cbaf401ce2cd1ffa644844bd71143e683672f981e633ae9a97"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8636/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "2b7a9385fb98f60c100965cf02083b69358582b63c0ada8be22639f3c172d52b"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_8749/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 18614,
+      "sha256": "03e7de62800854bc853f8b6270b1fb5461da4897740a0edcfe156dd92bc5f5d2"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8749/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 106649,
+      "sha256": "4952d60c0f73897157cc0aa044af703f7689a4a4a3203885f390c6b525ec6171"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8749/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9909,
+      "sha256": "ad68eaa99f88c613b2ab72b64a90fce57bf8fea46a0a9139542a63d7d8cabf65"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8749/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "afaf7013a43e8d9a56a8f6258b8dd745ab25836c4a32e2455c33f2ef3ad6e758"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8749/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15715,
+      "sha256": "1b1767fbc5074e252e431a28eed3e12a98ca6c280076e3f07ce1c4a298ae8015"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8749/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12636,
+      "sha256": "6f44610f7e48e9c89a6d30b7b052d06602f6bf5f89ac470fe2df871ef3bd0088"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8749/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "2ce287da817254841c0d865d550d607f553c2ba6016909475eb3f2ca26979c28"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_2638/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 14697,
+      "sha256": "050b99fe6ba2bfd45908785a3f583688dd436c6dedacd1edf7db5605d4bc6ca9"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2638/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 108517,
+      "sha256": "1bda08aa58c97ba87a8a86f9c566ea8be2750d83286d3c13033ca32e3fea7373"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2638/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9852,
+      "sha256": "18169ee81e808860898c694f831d8249f466a4c70130d3e0e108a9db7be67565"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2638/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "82490525daaa4dfd3e868806432663c844b447850d316f4b0021b7e6710173d9"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2638/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15189,
+      "sha256": "0c652ba6daad56340e8178abd5ba0201678d6b8272415b0fbafc3467f4ad7964"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2638/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12410,
+      "sha256": "c21d8c127e1b6186a9fe7da7bfdcb8715eeb34a856a8deedd5d59184a74452c5"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2638/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "34683d8763625d5f2c98bd6b8e45124b6b8ab7acb178f85670875f9187340b4e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_5979/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 14698,
+      "sha256": "07ec9b8be0d53814c0319039684007a082c597e99236dad2abe64f2fda2d4474"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5979/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 107809,
+      "sha256": "e8adb96e1d5953351622e5dfda3ae16a939d42f497e1f5b63aa0912131e9f04e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5979/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9840,
+      "sha256": "26d05176c6747a3f23a6d52b073eb62edc2fdec8b4da20991f8724b2de0aa6ea"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5979/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "9feceb2e42f2bb34ea1322d347542a7828301f7bdecb0c94ead0551a32daa521"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5979/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15390,
+      "sha256": "b9ba6f4cd2a00334b68a83a46c68bcf64470e527d9faa987b46858a0c67ec03c"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5979/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12444,
+      "sha256": "91120375dd4f9625f7b5e1d189076688dbbd8aa84b87b3c1f140c29db3a07691"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5979/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "5c288366508deccb5586d3053df623cd8531da954fd76f06c74a49841675786a"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_6223/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 14698,
+      "sha256": "8d3211b83f36f23a1dec2b4b9918cb2a234c04b78fc5c573bc09dbab1e588be4"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_6223/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 107312,
+      "sha256": "d83f086a42a09598a85aae5b2575d4a657fa74a310dde76ee2dbb7c9e5a41f70"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_6223/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9800,
+      "sha256": "29bd96db9ed7b9dca15faea814e4cbf1af7e0db0032633e2c037dc7c1d7d155b"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_6223/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "22b26b76427c8b1812fef0d5afd49ab6b95a084aa345edeef79a0f926267fa6a"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_6223/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15404,
+      "sha256": "3d53b85bbcc8ab877a7e31427dbbbf91ae472067356210d3b82ec977b7e49e49"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_6223/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12471,
+      "sha256": "148a9b87cca275208046e66d193f46e63c19412879df365214aed6ec0f4723b3"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_6223/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "6ffd1f6fa8b8a98bf2bc2e79c658d1f07772ac8b78565e25ada50e014f1cf577"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_8737/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 12432,
+      "sha256": "93c1aec173712d07eee6bb8bf847da574aebe34783064f02d216f9f760945f0d"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8737/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 90264,
+      "sha256": "3de28a77fdc5e8e6002194565a3f8d3045c8624d8dc8cc3e6a5b9796ea9636fe"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8737/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 8287,
+      "sha256": "3d31a566f019a7137d53e7a5014fe3e5416f3e42bffbdfa1b19c6b3311edaad4"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8737/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "9cdc2b36d820d4f3e9a97436355dc60650effc3ea9d7ef98e19b1113b180dd0c"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8737/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 13234,
+      "sha256": "ffc70657f47be3fc2daac6cd7d7a40024f865696bda357562c99ebe055df55d4"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8737/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 10583,
+      "sha256": "d87bfe251329c176c953b4893669c5787f3ce969843d7767251192112520dfa4"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8737/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "7e1741821ae1deff4a4d4f070b54a7fab343d1d5a5f2d022d0c3558606c33c38"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_8783/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 14698,
+      "sha256": "85ae2cd6347da3adee630e7c5d7e0139949f82e8788ad18f5eb1c4b1910bd9a2"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8783/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 107811,
+      "sha256": "6d1d79b7241a1cee3015882145b7ab3b31628884ceb9139c411b14fff8d3a748"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8783/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9841,
+      "sha256": "2e873a009d962a0875182891ccf51fc7e69b31f8b56954799f3c6af591a91285"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8783/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "2a7b2217a449f8c7f6bd7a14c2df7a3bf93f58171fcf78c0ca37665ce3b2f52d"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8783/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15581,
+      "sha256": "e52333d9d6e6fd250eccbf52ec8642e7fbd3caf8e1d71b1a99c8298c0fc0a85a"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8783/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12496,
+      "sha256": "d0a456abfbbe2e384c6f0dca57d8d17ec055151eb039e8f915bffc0f01dd122f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8783/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "fe659e56c29b6a5779261011a8cd4702fdecec40a3dd2ead20b0d6f85fe0c248"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_781/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 14697,
+      "sha256": "4987d04a1df60b8d48d720401a564401d550b7487b1250d610f18a7f85414080"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_781/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 106400,
+      "sha256": "9d3c2758671a891a9f3483b6ac11634566bb67bbf98e0a0c59d7cd90956d0c28"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_781/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9833,
+      "sha256": "fd67406ad6a0a541f10ccd6c24f4ef06016ac89a5b38adc4f3fdfb0f2e12325c"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_781/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 424,
+      "sha256": "94081f27b10cf119e6af957e189c280d76ec83c724b5c3ceee0cc10eda0f10c2"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_781/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15716,
+      "sha256": "1bf411df4908eec409f2832b80f7c1265f36d00e23cc7003003da61c5aa76f1e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_781/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12614,
+      "sha256": "b60c29ba0f40baedb2f0ff4bb90461fa4cd000ca7619b0b179fd6d42e1f659e1"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_781/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 480,
+      "sha256": "ed19b08a42d3b8c023444f063d2df39fdb55134fcc85346d1c91439881747688"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_3359/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 14698,
+      "sha256": "686cd856c715feb1c962f3f0e81ee3cc85b2ec1f5c616c94976f40787c276375"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3359/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 106974,
+      "sha256": "26241b5da7f0c7a428c6e13c3886237da937eb944258cc6f4ff0907bc34eabb9"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3359/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9882,
+      "sha256": "a3a63609adf0a900741adbecf4b40e79d45f6be34f1a10439eac9e2f2742103d"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3359/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "1f806d498434cf5e3f0c8859f4dc28182373d6dd424526b3742e0acf65b1639b"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3359/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15458,
+      "sha256": "ea270049df6d38ab819a92f0daa93b96ab3285d8af6ce86b4bb0cb71166cfabc"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3359/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12484,
+      "sha256": "287e87807e768578b62006ad449300b66dc2fb40cfe66cca641cfb5b7839e34e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3359/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "144921d6de3219465fb4797a533348ea51270a22f6efbc23dde205083367ce35"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_3503/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 14698,
+      "sha256": "3bf1f33489a13555b78f801740b53fafe3d6ea4bf3e7180b5210c5a2a07b4fdc"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3503/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 106448,
+      "sha256": "846c1913a707bd8537dbb874a18084d258634f164f68c1be3424765e69e54051"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3503/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9859,
+      "sha256": "4e184dbf9250485eff00e7c7065659909567e250956251e73a3fcc7829f39876"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3503/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "6c6a086085cf2be3dad377be76be23c61bf7db17f76b500a5e506b361262441e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3503/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15600,
+      "sha256": "b37fc81a2f6342c293d929c20d74896ad46881c92c79befbbe3d74f482952cad"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3503/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12575,
+      "sha256": "90f2f175a0df94e35b3ee57ab0ead6b134a721d1ea2d76cc4999e49fce450865"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3503/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "d973ffa2c17946d1bd808ad23ee46eae4a23892c06250d72c5b338acbd3491d0"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_4625/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 17646,
+      "sha256": "da025989c7893021eeb3a91402e2919b7a2c2bf1b461d4ff024e7bb94cfdd262"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_4625/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 106670,
+      "sha256": "c6ef9cb6835ed820c4efdfd8c99397e99144e3ba4a829a509a187b3c0bd3ecd3"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_4625/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9849,
+      "sha256": "96c2baf76d972ef86943454ca54d5e4fd2fd320787eb7b1380d91949e4a7f265"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_4625/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "0a1dfbf6d74f4e36b62248a756d75d577486f5c4b4bc16cce641f3e65c20c6ae"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_4625/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15674,
+      "sha256": "f51acecad95a85a1045db2a802bb5203e36cabe6bca47f55a27b9d551f0b9464"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_4625/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12613,
+      "sha256": "c5367b957e65798066fdca5851ae07915a040acf73865e6a80eaf568d3e0eae5"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_4625/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "c2e9a2c593ee0a1fa0f71619cf6166161c18e841f6a6f73d058ca98245fc8abe"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_7803/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 17646,
+      "sha256": "256e8296736f018e9ea03ba947297fa3c3064f0a7f1d1b32c32ec8457b26dbfd"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_7803/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 106796,
+      "sha256": "51eb2a0ebf4cbe4811a6fe5c2bfa60cb302c9ade38596e11a3b90a0e49c62fb0"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_7803/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9848,
+      "sha256": "153d5d11f7e7e0856463e45d24620cec00c35a8ba5b72f773315758df4b5c8f5"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_7803/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "796254d8e5afe7f2209ba64c738399b4f8b8fd4fb327432bb3f4551dd5e2057f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_7803/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15659,
+      "sha256": "ef139341aa900bac41d2690973f6567521eec0708fad26178030af310c6725f6"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_7803/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12583,
+      "sha256": "092fa3c7be6dda1837a83e7e5aa9378f88cd3b0a36797d56e3eb3b6a008f498d"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_7803/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "1202b8af0bb931d4bd1f918ccb70aa89dd63bebbff7f49fdc6e76ca33f395f4e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_8056/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 17645,
+      "sha256": "2244de02055aa9e08e366f172a3fb2798b25b07e0d4d510292a5780fce24e104"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8056/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 105846,
+      "sha256": "964c32f17cb864678fb09dacb9d39ba135372797f6c709d24e00891b86dc4098"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8056/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9903,
+      "sha256": "3b791ef957a3dc6a6bc6ff513ad0e21a98b00b7718a99f1edf5b02f7e7150ff7"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8056/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "ad79caa2a6ef6013c4ce0faad382340000e7c4f7aeda414e923cf6196e08beab"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8056/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15698,
+      "sha256": "705d5c144411e6348536fcec889488013c7897b35e7efc8515880737d3927da5"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8056/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12639,
+      "sha256": "9c2492ef172f2e9a31544df29c73e8191eaa35abd8c579c86fe49a0493080555"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8056/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "6c0bc5590b5800761c82df0f5793c20e6da9197f56b6b4d2523e0e094a72f0b4"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_2321/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 17646,
+      "sha256": "1f390718dd398f28e1b570fcc10310951d2f22f1652038c19590d8fe97206cbc"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2321/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 107839,
+      "sha256": "4d9a81d206c0d8a0d34201dc71291384e04967d6485a8b7794f984f189d585d7"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2321/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9838,
+      "sha256": "7b5de582c08092189e664cd9815da499316a7c4cd740e70cb0730fe732f1c79a"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2321/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "c973e09ad07aea851e2d7a0531ba7f00b2a9e1d732f07f34426c00efa4e5af13"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2321/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15346,
+      "sha256": "0aec39e739b3d6b9af2854204ba1e36168a477fd2c468ab3c24b3940e6f48124"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2321/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12460,
+      "sha256": "0889083c297f3c9bfc2d32166190ce4d183176726cca4e0bfef29bda8a30ec7e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2321/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "53ea9bc972cb798a2ce56254629a80452194f63826ef633dbb478cda8325bd47"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_2343/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 17646,
+      "sha256": "46b1efbf1f015eef7d355e63bb3cd4cf8891795b4eac86f9427c64946a448ed8"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2343/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 107569,
+      "sha256": "d24b5b19dd0513f4a1235fa3d78fb1db7584bafd3038de28c3a637dbe7b03088"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2343/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9848,
+      "sha256": "691ba4fa7007b4a5b681970711a1d912189b3b8215b074c4d17c4ac86422d22c"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2343/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "3cef9ed21f4aa0152cac8bc653a835eeb70a80eb4ec4ba20ffcf5a7a6d518f69"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2343/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15562,
+      "sha256": "51227384bf15a890a7aac112c1c37e48ee7d7f57e29026f5cc91e74aacfc52d4"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2343/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12568,
+      "sha256": "b81b8fa5152aa98af4ffa39b7f695531f7b67198cf9ee60a1e81769d7a35f6ff"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2343/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "9b73beb67d5026cb262dede74bc0c4b0adc0d0ca2917633b780c4c6e1c680543"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_5926/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 17645,
+      "sha256": "8ba76b34bff988d233cc796f606805a6fcef93b8d0a05ccf30086ae51b617085"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5926/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 107780,
+      "sha256": "49802d5b291cafd7470acd1efd53f4782f6154fe7b542f62deb8294efdefdf5f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5926/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9863,
+      "sha256": "aaee40617a473e131c73fc31230f075db2c10c095f416d9817b618fdad5768da"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5926/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "2448eb8975937a331c4f26907dc32c11e0fc7b270bbb993a156689709794e2f5"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5926/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15672,
+      "sha256": "030331f4479dffb8bed95356df97b0c2eb148019a0a294e4f2d4b45961718225"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5926/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12615,
+      "sha256": "fbcf51908763fa56551da18b3bd5256a82e9a8515a39526a7f06572d828da1a9"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5926/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "4ca6b8ed68b0111ab98b88fcdef0ff8ac12aa96a332013b3d1d0c32834664958"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_9760/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 17645,
+      "sha256": "bb8cddc9fda7fa68a745988d4c6273b0e6b4c79e0653e93780389b6dc73260f6"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_9760/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 106612,
+      "sha256": "28565ebde053e80042fcc8efa5c40cec4b194fe7bb7f452c5ffdd6a68beda2f3"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_9760/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 9897,
+      "sha256": "cef0e3a7da46d2349fa1484055ab38958b178996ce4f1a3ca0d5cfecb4167e22"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_9760/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 425,
+      "sha256": "1f898ed329d03e433636e20ef4c016f5a60f0b982783765bac5e04d056381685"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_9760/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15686,
+      "sha256": "012043857177735655c0b563985de3ed4da2143e4506c1e11d92a0022591860f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_9760/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 12614,
+      "sha256": "c2795e5f790f4351ea51b45c2cdb9f2cf709bb062a1bc49291b6dba6df137599"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_9760/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 481,
+      "sha256": "edda5c477c7c358cc3ae572619978bcac42d699d610fd8b950decbec60156591"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_23234/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 15813,
+      "sha256": "bcb1bf079f7c5912850fa41d2e29445b44fc8bcc9ba284b986e2463ab4ffa262"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23234/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 116430,
+      "sha256": "531485edacd370bf66d2dbd6ec7b0922729cffc5b5a0ee25105808fa8162d442"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23234/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 20972,
+      "sha256": "b2b7c50f7a4df43b785d4d0adaf0549dcacc2e39e2305d14c285fe550cac141c"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23234/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 404,
+      "sha256": "a3c3d7ccb6e9f5251809f7075c89a8b03b0d8b0a34a7293eadbc408e873fc398"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23234/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 16582,
+      "sha256": "de8f8f176cc864810166c6868a3f7758479338f43ff965e3c04f65088026b5e8"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23234/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 25978,
+      "sha256": "9a5244bdee4fe443130198d0f681a63100bd47e06290682003d0afc18c2d52b3"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23234/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "08d8d25cb2cc96a8d1cc3a84faf54f07d688ff45565627edcd8775b8e22b6306"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_26502/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 15717,
+      "sha256": "29af8e88c1f22fba3b4a031fe3bd45bacb3e68cdf71aa943ae9296190fd319e9"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26502/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 115849,
+      "sha256": "efed35d6e9e4be71acb51189c3db8b003713612b3ba43086a88d87e830295e55"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26502/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 21031,
+      "sha256": "b236bfb9e0b5180c1e8d83e650583e0499f3b14ea4087974e8b3407f7473907d"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26502/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 404,
+      "sha256": "328bf692805882617c000ea1c435bde43592537cdb8ffc791a488e2b4e3c80bf"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26502/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 16166,
+      "sha256": "521a6d3d336990e823c9b0283f4cec187a9ec7d6bddf92152ec495d6da7d676f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26502/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 25693,
+      "sha256": "97b6474a4e099425504c242a386592dae26c6cd8d11232111b9aa9946c3bb58f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26502/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "4bd495b711b1af495c3a2f427ce43233c4395fcab9a8bcf87cfa4b9e773d90a8"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_9757/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 14673,
+      "sha256": "6386dab5e60c1c168258d6b63ce4b21482425dcc4318827669d605eeae082446"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_9757/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 103451,
+      "sha256": "745ac759270efe668449b372550f50a6ef587172f3cb56d0175604c21fad84ea"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_9757/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 18868,
+      "sha256": "3bdcb295fbfa67b15374dc7cb50032a3b6dede2682c50f5640bc96db5b55d31b"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_9757/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 403,
+      "sha256": "8831d733abd50088e37ef8985964add2c6fe4c0dca9330c86ebdc746bbb44da8"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_9757/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15032,
+      "sha256": "4d5d1f216dff81e4191a555dc990783b160ee1f7340aebdc67e09aa72211f868"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_9757/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 23537,
+      "sha256": "d632f5f07f5a36c20665e7a62f64227862b82e9dc7949a030237313a8d4cddc2"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_9757/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 492,
+      "sha256": "9a629d628d4adda3bd1eb1517cec156ba9f149e2b999bbccd91c953cac69c092"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_6458/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 39668,
+      "sha256": "98f6b2e42859f66e2f91b7e6e50f3ec55405af6c09da32e8baaf9be39ed466cf"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6458/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 196424,
+      "sha256": "34ea282883d51daa074e8a539f105efb6de36c08dad2c9743d8850711575f9f5"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6458/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 35971,
+      "sha256": "19f6e3610053681d48c3ad3dadc614bfdc9fa9e9e09399d18affcad8d97e4074"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6458/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 403,
+      "sha256": "0cb06552e9277b8e9f057da0be93d4fe7e92a6866010e0557dffd68274b4cb20"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6458/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 32734,
+      "sha256": "4ace6291c0bc3c3e56627d2fb41339146428c5409ea665f04b9e964c192f44d0"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6458/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 44951,
+      "sha256": "ca1e48ac61cffff06816d661d2a56a0f9e8a0c72f92d0a6ba5cc0bbedf820ebc"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6458/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 492,
+      "sha256": "3672b3ac5d88d01fa6b2ae99295969bcd5f922f6ebaf9a6595cb10fd2f45c52d"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_3286/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 12312,
+      "sha256": "7fd900ffc9b6b00b48a1b1bdfa69158ccc82369ef0401b3d5d4302d7dbc98e6e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_3286/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 90623,
+      "sha256": "7871fe843c2db14b97142cccb1f115ce34e2f4a9bd0ed8057e93085c2c0a4ac3"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_3286/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 16322,
+      "sha256": "5537c75899bfec462677527aa334bd0c6e4b8a430684a9281115719882a6b69d"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_3286/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 403,
+      "sha256": "bc115c5ec11af77befccb2361c3b9a8acee4f25682a7baf0ef6497ee68471a5b"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_3286/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 13047,
+      "sha256": "0451b684aadfa93808313661ba6eb029df960545f9f73af66530455d1316130f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_3286/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 20204,
+      "sha256": "8fc0fd26ed9d3f9493d6c163e90c79537b09a3f168e446dc2501761a35cdafa7"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_3286/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 492,
+      "sha256": "3fc9b1374228a083317744548628b454e5008ca4e6f3622af7c53cab7af9784a"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_12709/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 17892,
+      "sha256": "9b051310c484a406ffe5bfa1907d9aef9cbd6695ec2137029e8145760064deef"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_12709/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 110001,
+      "sha256": "ca2b84816a6ab5a4b10f28a2c982b2eba803cce20222fe79e1d11ad24cc6b59f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_12709/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 19927,
+      "sha256": "45e8dd52f662868b1147c183639bdf7d16d0af369e28546d0443975f06be30e6"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_12709/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 404,
+      "sha256": "ef66d78884a5d515b622e60b5492b86130a540c52244e86e7a51e6d69ec821ae"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_12709/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15791,
+      "sha256": "082f8efed2a45771afecbbfa3edd9bab6cb94aa49efb4a157a17a64db7be2077"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_12709/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 24756,
+      "sha256": "9bbe532e9ee006af510d2185ec21391a4c1a88946ffcbccff329ded25441242a"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_12709/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "d8713aa03582540e939e68b678005a59124b4b0318c33eae9b63d704514ece22"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_11969/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 24140,
+      "sha256": "9bd097defa6103f96b24d2772d737c08a1316a8d417ff75e59660052a640c20a"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_11969/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 148802,
+      "sha256": "84127ba06524f68699e1bd8c2117114b2453ac1b5e9d082d6a58d651b19bdfd4"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_11969/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 27208,
+      "sha256": "c6878101ccbdbb057891f3808c9846dea7da944ec07bdae223f449b33e55caec"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_11969/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 404,
+      "sha256": "27fd08690eafb15a226d834498285e76b658747d0a3d2ef37564506332f1ae18"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_11969/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 21453,
+      "sha256": "148f3e2c77b02a26ad2576b28c0a56a4bc6eeac436938e6129255807f9381cf8"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_11969/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 33899,
+      "sha256": "286dfd8d326042ed4ea46a4037f5a17000ac06b7ee7fc0ee652f935763b62ba1"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_11969/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "f32052de2d64e108aabde538eee8730b7a304be92a8f94c7c4b5c7f36e9cc201"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_22751/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 29401,
+      "sha256": "25278df57dd68f95392081cac6ba062b32885205641d980ec11f8630efb001c8"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_22751/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 181409,
+      "sha256": "ce1b5d60e6c0f87f66536a3b933de7c0fd212ee2b776b32b7b45702d0504a584"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_22751/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 33187,
+      "sha256": "1fcf2fb7da8a60285dfe46a1be90b2de4d87ae1d8f176bd9c717a00048ceea86"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_22751/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 404,
+      "sha256": "6ed6a0e259c55cc85913c5ab8bf2a29a4bcf526e3dc70b33940263f6320c8fd6"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_22751/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 25971,
+      "sha256": "bfc1b02c519bbb7d16d11876560358a32d9dcf0636ad7dcc02025cf5f0d6f1d9"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_22751/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 41214,
+      "sha256": "691bca9f7a4ed873ef4a17e69ddcc0b8ebd1c2ab4d2a96c9d8c8347ad86219a3"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_22751/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "4f723476397ecce65ab6ad0c48e05ab3ec910650a2ace462e7030f947ed72876"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_20977/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 17984,
+      "sha256": "cc742be3fbf95bb6fca8818c4257bb32a92d82349dfd1f975b63d77095171c05"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_20977/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 110193,
+      "sha256": "8f9fe834bd978748e753224aef99c27271b2ae88283967dcd3f18185c2b65d0f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_20977/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 20083,
+      "sha256": "3fa06825c3dd626c3583ba4772ad2c09105198f1700c636dbc934657836be1d2"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_20977/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 404,
+      "sha256": "e47cedccf733078b0b88a5e00227f0f9e0e999d1850fef6b57dd8a19fedf6b93"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_20977/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15815,
+      "sha256": "2aa9fb609cd0b7676206c33b3ef708f81ad44be340b221e4e76fca73b9e167db"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_20977/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 24860,
+      "sha256": "814c52d70a78f02dcecaf00d324622f858bf21987ceb433448c109b7c7f5b1cd"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_20977/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "9e9147caa33a7243ab4ca6ee7ca777960416593afc58bb16e4121b3555ca5187"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_23227/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 20952,
+      "sha256": "a4b7114c47d12db4afbf1084a1da164881759d638be48d55fc6de257e97b771f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23227/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 155775,
+      "sha256": "42902c4d55a6a7d543f6780defe4770e1c019c9b0d66b550175bf42247a97429"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23227/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 28330,
+      "sha256": "72e2485e76dbaf7d8dd7167a2706f0667702ce22f037632f2d1e39031b099452"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23227/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 404,
+      "sha256": "dbdc643bff21a759d1160512eeadb27e25e49a0a36e3ea94824eeb398a41d23e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23227/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 22144,
+      "sha256": "cf3dd4a07c791a642b4dd8d1dfd7ed82ce00884c07f7798eb23e0602e2e7dc78"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23227/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 35057,
+      "sha256": "2c1af635a6158cf728ffa7b8f47c219a0771cd2f4d5169a200bbaba972816ad0"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23227/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "d8abbb984e7895d4b54da2c99d38e9dbb995eff86c89f5240c97ee1e909dc9a9"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_13919/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 23767,
+      "sha256": "ca333cddf4a4e76c32e69e9cb6b4fcfeab8078432580b2c9235d9a819ee14abe"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_13919/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 174740,
+      "sha256": "863de73a6c96d44bee7ccaa027da01da815921e6312d1298aba719a08387d056"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_13919/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 31872,
+      "sha256": "2508e86b3b0ad04e8d6b3dc8b9532c035cef7663e154ceca9c194aac04697611"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_13919/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 438,
+      "sha256": "1e929408a1792b077ecda0c7bb0ba894744a5bd16ac5f8434dcaf41754926cc5"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_13919/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 24982,
+      "sha256": "cc87b8cfed80ec2ebb78a48ea72c7dd28ec58c014cbe40c2805fd6c7427cb285"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_13919/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 39684,
+      "sha256": "db4199ddb7016d07ff8a7ce89fb49f97b565141cbac58aa1eb0be7e81862989d"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_13919/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "07a24f1e4e2c57ac4ac4ac6eef236386a64e05cf96a1ada31391d87e82899bd5"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_28366/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 19615,
+      "sha256": "9a1431b274324e90de7eb7f1f810d5cada7924bcb95b22da736f594364c4f5e1"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_28366/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 120944,
+      "sha256": "c967e648d136dbc506d2a787f2f9dd6eb3d10f91b17c162e16263c3f80bf09ad"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_28366/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 21892,
+      "sha256": "cbd74a4526ee98dd9b780087b4d1e6ab3a27ee825802181a1927e5b8659d1fc5"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_28366/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 438,
+      "sha256": "ce47c512d8f4abec88bba3b10c4564989e339f12ac15afb1d939118c33c00900"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_28366/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 17295,
+      "sha256": "055d09ffb3293011d655e34871fbffa21121a95652bdba78fa43a56c3f631579"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_28366/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 27293,
+      "sha256": "80b4c6f3ffc74694cd8342516e927fac898d214bf5932f29d7de85cc175a61ec"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_28366/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "b8a5ec13cc3d4d6ce6ac066cc246c9cdfbc5b1dd6be6c7b0d24fdfc8b3490639"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_24642/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 20817,
+      "sha256": "a1fcc1097c65c84023e62a957fdb305a2227f16877c62021781367c1f6926577"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_24642/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 155313,
+      "sha256": "c295b94952cdaf64bd1db1f822ebe6f07eb96d80bca7f083bb76d8649e825cb5"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_24642/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 28142,
+      "sha256": "1e19c0a82e883c25615abdfbfe746b2f89a35cfecac8bc0a1c3a510b06684786"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_24642/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 438,
+      "sha256": "64a2655f82e0c93f76a12a9d99f7dd009c39b633d6b2de6000e139d8eb18e250"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_24642/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 22033,
+      "sha256": "645e4d484fe1c188c4ad975532c5d8975538b61baecb6a2ed2b5f44b36f1612f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_24642/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 34843,
+      "sha256": "1bb67b88afac57730e920fa919dc1bbaf62d1302b1c95379af2c86464137e2c1"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_24642/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "10b802b9062f3f81c49722e7d6cbbee1bfd41bb16ebb92d2fc5ae19477912f8e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_26854/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 18373,
+      "sha256": "1c591d8ea75e837baf9551e90ce10a8db3fb595c77f0e24eb641ec37e85a9956"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26854/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 107905,
+      "sha256": "57618bede0a8d3a592ffccf74c54e0fe29db39c2f83f1eb2e66de61c7200fb10"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26854/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 19404,
+      "sha256": "9294921fa64698246f40128d3e36ebec6e09a184db39eecafcea368effd48b05"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26854/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 438,
+      "sha256": "db898709658a004af66e75ae876b2a88339ac0d7fdae651f748f2223d9f2bb22"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26854/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 15363,
+      "sha256": "3d1e44c2460d384144531fb83c0a1c8509d49b4d8693e2ea65adb6bb8dcbc7a1"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26854/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 24078,
+      "sha256": "a529a4226d983b702ab1ad282ae24b061f5b182041ec8a0d27ed6f8f5382a09f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26854/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "77b589bfc1201e51fc84f56fafc83a8295ba9ea4fc582d6015713c704c57673d"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_1865/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 36090,
+      "sha256": "50f444964f6447be20df82e2776b0ecd257585ac7dd70c5ee8209955eeeda90f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_1865/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 202826,
+      "sha256": "3006724959e81175784fba95d818d91198d5980566b3d581304a9f6257bfdd67"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_1865/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 36920,
+      "sha256": "7630c2559b753a3035fe3a2dbc45657c48f647d862c8a5e1c5264fbf07ebea60"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_1865/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 437,
+      "sha256": "7101953b8c702161cf45a70ae7569eb44b820a009a9970b0be36745ebff71314"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_1865/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 30260,
+      "sha256": "a601f81487f271234d90a49f518abde5ae9cb6c8f241816ee6605f204b1b6189"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_1865/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 45879,
+      "sha256": "5da81e47e46a0b06fe02a646a2187bd867f7efbfe162119a94680a2bfd146bde"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_1865/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 492,
+      "sha256": "afed55a7935a567ea4c0136f9a8b3949f0e3d9b1104b1875db4224a41d0ee415"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_2718/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 19922,
+      "sha256": "d554adc510038810b12894e896c1af69d672d32dbb0ce656ab8e6c8ef7dfdf99"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_2718/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 146577,
+      "sha256": "00836c9d4fc3c5bbe15705399a1a7e7cd22f1dfe651419c5766375233d5c6f26"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_2718/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 26543,
+      "sha256": "f6f3b89b5d2def09389152013813448ed3429c5b464f553907572cc58dc51e85"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_2718/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 437,
+      "sha256": "40530f6585e1c65def33151e35a11cd35f8185ce03c35696ff20abfaa1a47e97"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_2718/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 20875,
+      "sha256": "a13b2e4cceb50f260b70c6517d9bec5c7137d2793105d59453ddbc3112d4b217"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_2718/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 32998,
+      "sha256": "f97f586ef4d3f3d8078084b9dd43fc9c1daa7cc85cbf9cb3edb31060be2c6cce"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_2718/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 492,
+      "sha256": "fd957cc3e1ab5a310f7b8b12495f578beafd11ef0c3272f848d19c8f1576ecd3"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_16773/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 27937,
+      "sha256": "074f179d8fb6e290039bec9320785d05389a35ab26529d23c42f5c862dc66156"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_16773/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 172757,
+      "sha256": "5ee124aa95ab6060a3f9cae294ddb0582717f4e75602a3e0c196c3d03aa49009"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_16773/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 31585,
+      "sha256": "408a8bef8feb5d84ef2fec514a1a0d364f9ddaab1de8faee932a41b1f4792d80"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_16773/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 438,
+      "sha256": "9e70109c88133f94877591010cffdf334b14bf4bdbf27077d71e0974286bd2cd"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_16773/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 24748,
+      "sha256": "1b184a9774829c47fa93129d880c4c2ac05c4522c615548b58e5a6ac099670c2"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_16773/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 39277,
+      "sha256": "6e1fd0e10fc89813e38e3351f59e0a78c5c3f547f33e1ff7599c175cf70a7b2a"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_16773/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "bbb6809f908c3a622ac8cf72dc94ef0c6eabe2f65fee93adb5fb1d4b850012af"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_21096/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 22905,
+      "sha256": "1a1fe13c961d090edd8c082ecd61fda1387c55cdd913122857c2b55ed953bc6d"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_21096/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 141206,
+      "sha256": "2b83faae99e0a981d090233a95a27681b1dcb7d066dea71e6b8d77af18e69499"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_21096/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 25566,
+      "sha256": "be531d4e867f3a2178dedee2766a348730d7ffe2b389a4cd60ba43d804a58472"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_21096/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 438,
+      "sha256": "116d08cba178c8e9a5f1964c0f03679e067f54310411c989431364973a85d093"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_21096/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 19626,
+      "sha256": "b4dadbef8ac078dd3418be945a7bf6d33edb28bfbe4551ef230c4136e3ef4904"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_21096/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 31405,
+      "sha256": "a256a06a93edef8dd97b807465be4084bd53e8922ec5e143e91cdc9d38045dcb"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_21096/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "22f76d47dc964d6ce3cf7d246fc94ee8bf1601c52ef0cde464028bfc1613493c"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_10906/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 18626,
+      "sha256": "f056e533e4dc983f67cca7a6a40c6c39e468cc6f4135cade19a6fbda9ba80184"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_10906/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 136233,
+      "sha256": "fed2c471a7a47f142f20f763f56225e093e1c93f9afb16051be595d2eb7857b9"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_10906/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 24847,
+      "sha256": "79e300df55e742e83cbf6fd59a738d86b32410ab57f9f356191627e01128d9b2"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_10906/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 438,
+      "sha256": "c89b73e1de382da9e5ed891775d4376332d1c1a3c79d97d92478bca7b101c5fa"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_10906/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 19554,
+      "sha256": "6dd191992b19e6a7ac6b6b56f96bd0842e518ef82e4e534c508a836c591744db"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_10906/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 30866,
+      "sha256": "00b6a636c1058b610dbb92b1591e0a66affca4fe8d905201cc35f119decefffd"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_10906/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 493,
+      "sha256": "47d49eedd7849f8f696e02a1753b26e188a09d31c6b8786e7ac7797b09ab440f"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_6643/input.json",
+      "role": "frozen_input_metadata_reference",
+      "bytes": 25281,
+      "sha256": "c797328ba39cdd146ad8572d2a04014cacf83c25abf4c11926431f8e6e166803"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6643/l1.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 157443,
+      "sha256": "d57d145140b205081866df40ed8ff87fd8282153ef5588d927ab112b74fc2f28"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6643/dense.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 28680,
+      "sha256": "751d0fd9276920e1b7de60bc827bd9cb93d37ad88d7fd4287db37129c229fe64"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6643/complete.json",
+      "role": "historical_QA5_legacy_preserved",
+      "bytes": 437,
+      "sha256": "772dd15d98e3ea1baa54237d0264b84cc44cdb90bcbdec94375f6c63dd5c359e"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6643/prediction.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 22569,
+      "sha256": "8d6a587eab4de75c2e3159f493ef9b775186d7226887a05d73d848f88cda35b9"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6643/dense.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 35749,
+      "sha256": "2045d9244e3c8cea49c5536c4758354f57c9085a4eb09509679b1349effc5002"
+    },
+    {
+      "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6643/complete.json",
+      "role": "historical_TG_single_preserved",
+      "bytes": 492,
+      "sha256": "c72204917e8a83504cb197b22b3c8e57fbfb17cefd25f31a579ef99b170271fd"
+    }
+  ],
+  "external_references": [
+    {
+      "title": "VideoJev official QA API",
+      "url": "https://huggingface.co/ZhuYuhan/VideoJev-4B/blob/main/USAGE.md"
+    },
+    {
+      "title": "Gemini Decision question types",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+    }
+  ]
+}

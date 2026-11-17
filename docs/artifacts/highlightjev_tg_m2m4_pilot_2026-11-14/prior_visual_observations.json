@@ -1,0 +1,12 @@
+{
+  "reviewer": "assistant visual audit, no independent human annotation",
+  "source": "42 frozen sampled frames, four preselected examples",
+  "observations": {
+    "qv_3359": "At26-28s the bandana is below the nose/mouth near chin/neck; at64-66s it covers nose/mouth. Gestures/open mouth are visible; no audio or causal emotion verification.",
+    "qv_5071": "116-118s includes a transition and then a seated woman with headphones, computer and subtitles;124-126s also satisfies visible content. Ground-truth boundary/importance remains a possible contributor.",
+    "mrhisum_video_16773": "100-105s ingredients and quantity board;200-205s cooking/serving;210-215s finished dish;60-65s stirring in pot. Visible information is real but not identical to benchmark highlight preference.",
+    "mrhisum_video_6643": "75-85s interview transitions and football/split-screen images;25-30s archival portrait, football figure and interview transition. No identity, spoken content or causal explanation inferred."
+  },
+  "new_model_calls": 0,
+  "labels_modified": false
+}

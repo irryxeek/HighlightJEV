@@ -1,0 +1,26 @@
+{
+  "client_date": "2026-11-13",
+  "tests_passed": 16,
+  "ruff": "passed",
+  "test_command": "CUDA_VISIBLE_DEVICES='' PYTHONPATH=src /ssd/linyifei/longvt-repro/env/inference/bin/python -m pytest -q tests/test_highlightjev_tg.py",
+  "source_sha256": "8842af20f8ee50f6159d11974f9e97df48d6fa3b6ad219fd16b7ce6b0330d27e",
+  "tests_sha256": "65013810e66567e9b10a3017a93f7c94f12dd89c703dfbada91df07b51230189",
+  "selected_first20_original_scope": true,
+  "old_L1_pixels_and_inputs_byte_identical": 20,
+  "qa_reference_formal_calls": 4960,
+  "tg_formal_calls": 20,
+  "tg_cache_checks": 40,
+  "exact_input_tokens_if_complete": 1069308,
+  "checks": [
+    "sigmoid vector is not softmax-normalized",
+    "full native temporal projection",
+    "missing bins rejected",
+    "repeat gate and fresh diagnostics separated",
+    "existing repair priority",
+    "owned worker time cap and zero retry",
+    "full frozen 20 scope and original L1 predictions preserved"
+  ],
+  "new_model_calls": 0,
+  "gpu_allocations": 0,
+  "tg_grounding_not_value_grades": true
+}

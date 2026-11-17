@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "profile": "memory40",
+      "cases": 40,
+      "methods": 7,
+      "passed": true
+    },
+    {
+      "profile": "verifier40",
+      "cases": 40,
+      "methods": 4,
+      "passed": true
+    },
+    {
+      "profile": "scoring50",
+      "cases": 50,
+      "methods": 5,
+      "passed": true
+    }
+  ],
+  "cpu_wall_seconds": 1.4218763359822333,
+  "new_experiment_model_calls": 0,
+  "new_gpu_seconds": 0,
+  "model_runtime_imported": false
+}

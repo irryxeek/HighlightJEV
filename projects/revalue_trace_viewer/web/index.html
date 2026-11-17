@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ReVALUE 视频定位实验的只读证据查看器：逐帧查看、事实引用与原始判断。">
+  <title>ReVALUE · 推理过程查看</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#workspace">跳转到样本详情</a>
+  <header class="topbar">
+    <div class="brand"><span class="brand-symbol">R<span>↗</span></span><span>ReVALUE<span class="brand-sub">RESEARCH WORKSPACE</span></span></div>
+    <div class="top-context"><span class="divider"></span>视频 Grounding <span class="slash">/</span> <strong>证据查看器</strong></div>
+    <span class="readonly"><span class="status-dot"></span><span id="run-status">读取实验 · 只读</span></span>
+    <button class="icon-button mobile-menu" id="menu-button" aria-label="打开样本列表" aria-expanded="false">☰</button>
+  </header>
+  <div class="app-shell">
+    <button class="sidebar-scrim" id="sidebar-scrim" aria-label="关闭样本列表" hidden></button>
+    <aside class="sidebar" id="sidebar" aria-label="样本浏览">
+      <nav class="dataset-tabs" aria-label="数据集"><a href="/" aria-current="page">QVHighlights</a><a href="/tvsum">TVSum</a></nav>
+      <div class="sidebar-heading"><div><p class="eyebrow">EXPERIMENT</p><h2>QVHighlights <span>train</span></h2></div><span class="version" id="run-version">verifier</span></div>
+      <p class="sidebar-description" id="run-model">REZE Direct + ReVALUE Verifier</p>
+      <div class="arm-controls" id="arm-filters" aria-label="选择Q或Q加V" hidden></div>
+      <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="搜索 QID、query 或视频 ID" autocomplete="off" aria-label="搜索样本"></label>
+      <div class="filter-grid" id="filters" aria-label="按结果筛选"></div>
+      <label class="comparison-filter" id="comparison-filter-label" hidden>Direct / GT 对照筛选<select id="comparison-filter" aria-label="按Direct对照结果筛选"></select></label>
+      <div class="list-heading"><span id="list-count">正在读取清单…</span><span>原清单顺序</span></div>
+      <div id="case-list" class="case-list" role="list" aria-label="候选区间列表"></div>
+      <div class="sidebar-footer"><span class="tiny-icon">◫</span><p id="cohort-note">固定实验清单</p></div>
+    </aside>
+    <main id="workspace" tabindex="-1">
+      <div class="page-heading"><div><p class="eyebrow">OBSERVE · TRACE · VERIFY</p><h1>推理过程查看</h1><p class="page-description" id="page-description">从输入画面到判断依据，让每一条引用有迹可循。</p><button id="open-videos" class="video-shortcut" type="button">▶ 播放 GT / Direct 片段</button><button id="open-comparison" class="comparison-shortcut" type="button">查看 Direct 对照 ↓</button></div><div class="run-date"><span id="run-date-label">冻结实验</span><strong id="run-date-value">—</strong><button id="refresh-data" class="text-button" type="button">刷新记录 ↻</button><span id="refresh-status" aria-live="polite"></span></div></div>
+      <div class="metric-grid" id="metrics" aria-label="实验概况"></div>
+      <section id="direct-comparison" class="direct-comparison panel" aria-labelledby="comparison-title">
+        <div class="comparison-heading"><div><h2 id="comparison-title">Direct → Verifier 对照</h2><p id="comparison-intro">核对原候选中的错误是否被发现，以及正确候选是否被误报。</p></div><label class="comparison-toggle"><input type="checkbox" id="show-comparison">显示对照与 GT</label></div>
+        <div id="comparison-content" hidden></div>
+      </section>
+      <div id="loading" class="loading-state" role="status"><span class="spinner"></span><p>正在读取已保存的推理记录…</p></div>
+      <div id="load-error" class="load-error" role="alert" hidden></div>
+      <section id="case-detail" hidden>
+        <div class="case-heading"><div class="case-label"><span class="case-kicker" id="case-id"></span><span id="case-verdict"></span><span class="review-mark" id="review-mark" hidden>已有助手审阅</span></div><div class="case-navigation"><button id="previous-case" class="icon-button" aria-label="上一个候选">←</button><span id="case-position"></span><button id="next-case" class="icon-button" aria-label="下一个候选">→</button></div></div>
+        <h2 class="query-title" id="query-title"></h2>
+        <div class="case-metadata" id="case-metadata"></div>
+        <div id="pair-switch" class="pair-switch" hidden></div>
+        <section id="video-comparison" class="video-comparison panel" hidden aria-label="GT与Direct视频片段对照"></section>
+        <div class="pipeline" id="pipeline" aria-label="实际处理流程"></div>
+        <section id="case-comparison" class="case-comparison" aria-label="本候选的Direct与Verifier对照" hidden></section>
+        <div class="detail-grid">
+          <section class="panel observation-panel" aria-label="模型输入帧">
+            <div class="panel-heading"><div><span class="section-index">01</span><h3>模型看到的画面</h3></div><span class="small-muted" id="frame-count"></span></div>
+            <div class="frame-stage" id="frame-stage"><img id="main-frame" alt="" decoding="async"><div class="frame-badges"><span id="frame-region"></span><span class="frame-id" id="frame-id"></span></div><button id="zoom-frame" class="zoom-button" aria-label="放大当前输入帧">⤢</button><div id="image-error" class="image-error" hidden>图片不可用，请查看来源信息。</div></div>
+            <div class="frame-controls"><div class="transport"><button class="icon-button" id="previous-frame" aria-label="上一帧">‹</button><button class="play-button" id="play-frames" aria-label="播放采样帧">▶ <span>播放采样帧</span></button><button class="icon-button" id="next-frame" aria-label="下一帧">›</button></div><span class="frame-position" id="frame-position"></span></div>
+            <div class="source-caption" id="source-caption"></div>
+            <div class="evidence-focus" id="evidence-focus" hidden><span id="evidence-focus-text"></span><button id="clear-evidence">取消高亮 ×</button></div>
+            <div class="timeline-section"><div class="timeline-toolbar"><span class="small-heading">时间轴 <span class="small-muted">/ 秒</span></span><div><button class="subtle-button" id="timeline-scale">切换全片</button><label class="toggle-label"><input id="show-gt" type="checkbox">显示 GT</label></div></div><div id="timeline" class="timeline" aria-label="候选和来源帧的时间位置"></div><div class="timeline-legend"><span><i class="legend-color candidate-color"></i>Direct 候选</span><span><i class="legend-dot"></i>实际输入帧</span><span id="gt-legend" hidden><i class="legend-color gt-color"></i>GT · 仅用于评价</span></div></div>
+            <div class="filmstrip-heading"><span class="small-heading">输入帧序列</span><div id="region-filters" class="region-filters" aria-label="按来源区域筛选帧"></div></div>
+            <div id="filmstrip" class="filmstrip" aria-label="输入帧缩略图"></div>
+            <p class="frame-footnote">仅回放当时输入的稀疏帧；帧间间隔不代表连续视频播放。</p>
+          </section>
+          <section class="panel reasoning-panel" aria-label="事实与判断证据">
+            <div class="panel-heading"><div><span class="section-index">02</span><h3>事实与判断</h3></div><span class="small-muted">同一次模型调用的输出</span></div>
+            <div class="tabs" id="tabs" role="tablist" aria-label="查看输出类别"></div>
+            <div id="contract-banner" class="contract-banner" hidden></div>
+            <div id="tab-content" class="tab-content" role="tabpanel" tabindex="0"></div>
+            <div class="reasoning-footer"><span>↗</span> 点击事实或帧引用，可定位左侧画面。</div>
+          </section>
+        </div>
+        <section class="evaluation-strip" id="evaluation-strip" hidden aria-label="离线评价对照"></section>
+        <footer class="workspace-footer"><span>模型生成的事实与解释不等于人工真值；引用合法也不代表内容正确。</span><button id="download-record" class="text-button">下载本条记录 ↓</button></footer>
+      </section>
+      <div id="empty-state" class="empty-state" hidden><span>⌕</span><h2>没有匹配的候选</h2><p>可以更换关键词，或清除结果筛选。</p><button id="clear-filters" class="primary-button">查看全部候选</button></div>
+    </main>
+  </div>
+  <dialog id="image-dialog"><div class="dialog-header"><span id="dialog-label"></span><button id="close-dialog" class="icon-button" aria-label="关闭大图">×</button></div><img id="dialog-image" alt="放大的原始输入帧"><p>原输入像素 · 不做插帧或增强</p></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript><div class="load-error">请启用 JavaScript 以查看样本和证据引用。</div></noscript>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

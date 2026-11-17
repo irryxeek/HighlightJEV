@@ -1,0 +1,227 @@
+{
+  "version": "L1_DECISION_TYPES_20261116_V1",
+  "status": "design_only",
+  "execution_authorized": false,
+  "current_turn_limits": {
+    "experiment_model_calls": 0,
+    "experiment_tokens": 0,
+    "gpu_allocations": 0,
+    "gpu_seconds": 0,
+    "experiment_worker_starts": 0
+  },
+  "scope": {
+    "stage": "L1 only",
+    "model": "/ssd/linyifei/highlightjev/models/VideoJev-4B",
+    "model_revision": "b614f1a6248ba1f169cd3bec9e4392758b566e5d",
+    "vendor_commit": "7f8b38aa7df67721303cdc61f06d8435f3c7db89",
+    "modalities": [
+      "sampled_video_frames"
+    ],
+    "window_seconds": 2,
+    "dimensions": [
+      "outcome",
+      "information",
+      "affect",
+      "kinetic",
+      "sensory"
+    ],
+    "query_specific_checks_dataset": "qv",
+    "families_per_window": {
+      "qv": 19,
+      "mrhisum": 17
+    },
+    "no_new_sampling_no_audio_no_ASR_no_independent_OCR_no_L2_L3_no_rewatch": true
+  },
+  "input_limits": {
+    "sampling_fps": 2.0,
+    "max_frames": 512,
+    "visual_tokens": 16384,
+    "context_tokens_per_question": 24576,
+    "prefix_time_policy": "preserve frozen official nominal sampling pair midpoints; decoded PTS are for observation audit"
+  },
+  "parser": {
+    "noul": {
+      "options": 2,
+      "yes_index": 0,
+      "no_index": 1,
+      "threshold": 0.7,
+      "ambiguous_program_state": "unresolved",
+      "calibrated": false
+    },
+    "score": {
+      "options": 6,
+      "numeric_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unknown_index": 5,
+      "unknown_if": "U is maximum including exact ties",
+      "raw_score": "sum(k*p[k] for k=0..4) / sum(p[0:5]) if U is not maximum; else null",
+      "mask_raw_when": "unobserved or technical_failure",
+      "usable_additional_requirements": [
+        "model_assessed_sufficient == yes",
+        "no temporal support gap applicable to this dimension",
+        "no confident presence/grade contradiction"
+      ]
+    },
+    "choice": {
+      "options": 8,
+      "order": [
+        "outcome",
+        "information",
+        "affect",
+        "kinetic",
+        "sensory",
+        "multiple_close",
+        "no_clear_value",
+        "unknown"
+      ],
+      "min_probability": 0.7,
+      "ties": "unresolved; preserve all tied indices",
+      "not_used_as_fusion_weights": true
+    },
+    "presence_score_conflict": [
+      "presence=yes and P(0)>=0.70",
+      "presence=no and sum(P(1..4))>=0.70"
+    ],
+    "query_eligibility": {
+      "eligible": "query_sufficient=yes and query_match=yes",
+      "ineligible": "query_sufficient=yes and query_match=no",
+      "unresolved": "all other qv combinations",
+      "not_applicable": "mrhisum generic request"
+    },
+    "missing_evidence_is_not_zero": true,
+    "temporal_support_policy": {
+      "zero_target_frames": "unobserved for all dimensions; no model grading requested, denominator retained",
+      "one_distinct_target_pts": "conservative temporal_support_limited for outcome, affect and kinetic usable scores; information and sensory still subject to model-assessed sufficiency",
+      "scope_of_claim": "Observation contract, not a theorem that one frame contains no action or emotion; raw score-only arm retained for audit."
+    },
+    "unknown_failure_states": [
+      "unknown",
+      "unobserved",
+      "conflict",
+      "technical_failure"
+    ]
+  },
+  "fusion": {
+    "primary": "B_decision_L1",
+    "primary_comparison": "B_decision_L1 minus A_score_only",
+    "arms": {
+      "A_score_only": "mean of available raw numeric expectations from the same new score questions; no additional noul gates",
+      "B_decision_L1": "mean of usable dimensions after evidence/conflict/input checks; qv ineligible=0, unresolved=null",
+      "QA4_max": "max of available raw numeric expectations from the same new score questions",
+      "QA5_legacy": "reuse historical original 0-5 predictions; not a single-intervention control",
+      "TG_single": "reuse historical single-query TG predictions"
+    },
+    "all_unknown": null,
+    "context_weights": "not used in this version; previous task remains paused",
+    "null_evaluation_sentinel": -1,
+    "retain_all_cases_and_windows_in_denominator": true,
+    "full_distributions_and_masks_preserved": true
+  },
+  "candidate_policy": {
+    "max_count": 16,
+    "temporal_coverage_slots": 2,
+    "unresolved_slots": 2,
+    "per_dimension_top_k": 2,
+    "candidate_yes_supplements_max": 2,
+    "deduplicate": "window_id; do not fill quota with repeats",
+    "coverage_selection": "nearest eligible window center to each half-video center; tie earlier time",
+    "unresolved_selection": "sha256(version + window_id) ascending",
+    "per_dimension_selection": "usable_score descending then start time",
+    "supplement_selection": "B known descending; unknown after known; then start time",
+    "known_query_ineligible_normal_candidates": false,
+    "allocation_order": [
+      "temporal_coverage",
+      "unresolved",
+      "dimension_order_top2",
+      "candidate_yes_supplements"
+    ],
+    "claim": "Candidate proposal only, not budgeted final clipping."
+  },
+  "batch_contract": {
+    "official_task": "choice",
+    "options_count": [
+      2,
+      6,
+      8
+    ],
+    "buckets": [
+      "video_prefix_hash",
+      "complete_suffix_token_length",
+      "options_count"
+    ],
+    "new_logic_preserves_old_seven_option_runner": true,
+    "independent_answers": true,
+    "share_mutable_cache_states": false,
+    "logical_request_count_per_question": 1,
+    "no_joint_mode": true
+  },
+  "future_budget_proposals": {
+    "P1_functional": {
+      "execution_authorized": false,
+      "formal_unique_questions": 108,
+      "serial_cached_plus_batch_attempts": 216,
+      "max_attempts": 216,
+      "max_fault_retries": 0,
+      "max_logical_input_tokens": 5308416,
+      "generated_tokens": 0,
+      "max_concurrent_gpus": 1,
+      "max_worker_starts": 1,
+      "max_worker_seconds": 900,
+      "max_gpu_seconds": 900,
+      "scope": "six selected windows only; no full-case metrics"
+    },
+    "P2_development40": {
+      "execution_authorized": false,
+      "formal_unique_questions": 61779,
+      "delayed_repeat_questions": 120,
+      "max_attempts": 61899,
+      "max_attempts_by_dataset": {
+        "qv": 28332,
+        "mrhisum": 33567
+      },
+      "max_fault_retries": 0,
+      "max_logical_input_tokens": 1521229824,
+      "max_logical_input_tokens_by_dataset": {
+        "qv": 696287232,
+        "mrhisum": 824942592
+      },
+      "generated_tokens": 0,
+      "max_worker_starts": 2,
+      "max_concurrent_gpus": 2,
+      "max_worker_seconds": 14400,
+      "max_gpu_seconds": 28800,
+      "reuse_P1": "Only exact-hash matching designated serial reference answers after validation passes; subtract calls; do not duplicate batch diagnostic answers as new samples."
+    }
+  },
+  "quality_gates": {
+    "finite_probabilities": true,
+    "probability_sum_tolerance": 1e-05,
+    "batch_serial_max_option_difference": 0.001,
+    "batch_serial_max_known_score_difference": 0.005,
+    "batch_serial_decision_flips_allowed": 0,
+    "prefix_mutation_allowed": false,
+    "no_automatic_fault_retry": true,
+    "stop_on_budget_or_contract_failure": true,
+    "stop_means": "Save all successes and failures, stop this worker condition, do not auto-expand budget or restart."
+  },
+  "not_frozen_yet": [
+    "runnable source and unit tests",
+    "all rendered and tokenized questions",
+    "cache and batch numerical validation",
+    "runtime GPU assignments and worker manifests",
+    "human review labels",
+    "future execution authorization"
+  ],
+  "comparability_limits": [
+    "New vs legacy QA changes window length and rubric together; not a pure question-type causal test.",
+    "A/B use identical score outputs; masks and decisions differ and must be audited.",
+    "Independent option probabilities are not calibrated highlight probabilities.",
+    "Selected cases are already used for development.",
+    "Unknown handling can change ranking and KTS F1 without better semantic judgment."
+  ]
+}

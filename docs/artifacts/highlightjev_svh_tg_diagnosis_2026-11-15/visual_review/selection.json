@@ -1,0 +1,128 @@
+{
+  "svh_ice_hockey_38": {
+    "selection": {
+      "key": "svh_ice_hockey_38",
+      "reason": "Largest existing mean-minus-single AP loss",
+      "posthoc_not_representative_accuracy_sample": true
+    },
+    "native_cells": [
+      {
+        "index": 80,
+        "roles": [
+          "max_top",
+          "promoted_unlabeled_top10"
+        ]
+      },
+      {
+        "index": 119,
+        "roles": [
+          "single_top"
+        ]
+      },
+      {
+        "index": 41,
+        "roles": [
+          "lost_positive_GT_ge25pct"
+        ]
+      }
+    ],
+    "posthoc_visual_review_not_independent_ground_truth": true
+  },
+  "svh_soccer_2": {
+    "selection": {
+      "key": "svh_soccer_2",
+      "reason": "Largest existing mean-minus-max AP gain; fusion sensitivity",
+      "posthoc_not_representative_accuracy_sample": true
+    },
+    "native_cells": [
+      {
+        "index": 168,
+        "roles": [
+          "max_top",
+          "single_top"
+        ]
+      },
+      {
+        "index": 207,
+        "roles": [
+          "lost_positive_GT_ge25pct"
+        ]
+      },
+      {
+        "index": 35,
+        "roles": [
+          "promoted_unlabeled_top10"
+        ]
+      }
+    ],
+    "posthoc_visual_review_not_independent_ground_truth": true
+  },
+  "svh_baseball_33": {
+    "selection": {
+      "key": "svh_baseball_33",
+      "reason": "Longest registered input; sparsity illustration",
+      "posthoc_not_representative_accuracy_sample": true
+    },
+    "native_cells": [
+      {
+        "index": 124,
+        "roles": [
+          "max_top"
+        ]
+      },
+      {
+        "index": 29,
+        "roles": [
+          "single_top"
+        ]
+      },
+      {
+        "index": 28,
+        "roles": [
+          "lost_positive_GT_ge25pct"
+        ]
+      },
+      {
+        "index": 129,
+        "roles": [
+          "promoted_unlabeled_top10"
+        ]
+      }
+    ],
+    "posthoc_visual_review_not_independent_ground_truth": true
+  },
+  "svh_rugby_27": {
+    "selection": {
+      "key": "svh_rugby_27",
+      "reason": "Largest existing mean-minus-single AP gain; counterexample",
+      "posthoc_not_representative_accuracy_sample": true
+    },
+    "native_cells": [
+      {
+        "index": 10,
+        "roles": [
+          "max_top"
+        ]
+      },
+      {
+        "index": 9,
+        "roles": [
+          "single_top"
+        ]
+      },
+      {
+        "index": 230,
+        "roles": [
+          "lost_positive_GT_ge25pct"
+        ]
+      },
+      {
+        "index": 117,
+        "roles": [
+          "promoted_unlabeled_top10"
+        ]
+      }
+    ],
+    "posthoc_visual_review_not_independent_ground_truth": true
+  }
+}

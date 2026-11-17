@@ -1,0 +1,124 @@
+{
+  "datasets": [
+    {
+      "key": "qv_5926",
+      "presence": {
+        "unresolved": 13,
+        "no": 2
+      },
+      "sufficiency": {
+        "unresolved": 10,
+        "yes": 1,
+        "no": 4
+      },
+      "score_unknown": 9,
+      "score_total": 15,
+      "conditional_calls": 53,
+      "full_reference_calls": 57,
+      "skipped_questions": 4,
+      "final_unknown_windows": 3,
+      "serial_all_questions_seconds": 8.262258048867807,
+      "conditional_seconds": 7.791584180900827
+    },
+    {
+      "key": "mrhisum_video_6643",
+      "presence": {
+        "unresolved": 2,
+        "yes": 13
+      },
+      "sufficiency": {
+        "yes": 13,
+        "unresolved": 2
+      },
+      "score_unknown": 4,
+      "score_total": 15,
+      "conditional_calls": 51,
+      "full_reference_calls": 51,
+      "skipped_questions": 0,
+      "final_unknown_windows": 0,
+      "serial_all_questions_seconds": 8.269721776945516,
+      "conditional_seconds": 8.268120456021279
+    }
+  ],
+  "sufficiency_yes_but_score_unknown": [
+    {
+      "key": "mrhisum_video_6643",
+      "window": "mrhisum_video_6643:c0021",
+      "bounds": [
+        42.0,
+        44.0
+      ],
+      "dimension": "information",
+      "presence": {
+        "probabilities": [
+          0.7374221086502075,
+          0.2625778913497925
+        ],
+        "state": "yes"
+      },
+      "sufficiency": {
+        "probabilities": [
+          0.7914910316467285,
+          0.20850898325443268
+        ],
+        "state": "yes"
+      },
+      "grade": {
+        "probabilities": [
+          0.15999944508075714,
+          0.1691305786371231,
+          0.14107972383499146,
+          0.0820944607257843,
+          0.20040589570999146,
+          0.24728985130786896
+        ],
+        "unknown": true,
+        "p_unknown": 0.24728985130786896,
+        "score": null
+      }
+    },
+    {
+      "key": "mrhisum_video_6643",
+      "window": "mrhisum_video_6643:c0054",
+      "bounds": [
+        108.0,
+        110.0
+      ],
+      "dimension": "information",
+      "presence": {
+        "probabilities": [
+          0.7274392247200012,
+          0.2725607752799988
+        ],
+        "state": "yes"
+      },
+      "sufficiency": {
+        "probabilities": [
+          0.7276890277862549,
+          0.2723109722137451
+        ],
+        "state": "yes"
+      },
+      "grade": {
+        "probabilities": [
+          0.15581589937210083,
+          0.1762087345123291,
+          0.24707451462745667,
+          0.07529444247484207,
+          0.060167767107486725,
+          0.2854386866092682
+        ],
+        "unknown": true,
+        "p_unknown": 0.2854386866092682,
+        "score": null
+      }
+    }
+  ],
+  "conditional_calls": 104,
+  "full_reference_calls": 108,
+  "calls_avoided_in_conditional_branch": 4,
+  "branch_request_reduction_percent": 3.7037037037037037,
+  "total_test_calls_including_diagnostics": 165,
+  "new_calls_for_this_cpu_analysis": 0,
+  "not_ground_truth_error_rate": true
+}

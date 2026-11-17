@@ -1,0 +1,127 @@
+{
+  "video_path": "/ssd/linyifei/highlightjev/vendor/VideoJev/studio/examples/eating_spaghetti.mp4",
+  "video_sha256": "252f63d13748f08acf56765c295506bfdb8bb73b822e93a33a57d73988814a71",
+  "frames": 20,
+  "fps": 2.0,
+  "requested_fps": 2.0,
+  "sampling_mode": "fixed_fps",
+  "grid_thw": [
+    10,
+    22,
+    40
+  ],
+  "tokens": 2200,
+  "score_times": [
+    0.25,
+    1.25,
+    2.25,
+    3.25,
+    4.25,
+    5.25,
+    6.25,
+    7.25,
+    8.25,
+    9.25
+  ],
+  "score_bounds": [
+    [
+      0.0,
+      0.75
+    ],
+    [
+      0.75,
+      1.75
+    ],
+    [
+      1.75,
+      2.75
+    ],
+    [
+      2.75,
+      3.75
+    ],
+    [
+      3.75,
+      4.75
+    ],
+    [
+      4.75,
+      5.75
+    ],
+    [
+      5.75,
+      6.75
+    ],
+    [
+      6.75,
+      7.75
+    ],
+    [
+      7.75,
+      8.75
+    ],
+    [
+      8.75,
+      10.0
+    ]
+  ],
+  "sampled_duration": 10.0,
+  "media_duration": 10.0,
+  "requested_times": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5
+  ],
+  "decoded_pts": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5
+  ],
+  "max_pts_drift_seconds": 0.0,
+  "prefix_time_policy": "official nominal sampling pair midpoints",
+  "raw_rgb_sha256": "3d0db56104f13f56244a85ec5ac048f8df500f372502598a5d6cdae9da6792ef",
+  "pixels_sha256": "89983bc368a15bf39cfc1a3f38f4c92f67f41076af11f3ef7485ed7fc4cf9e00",
+  "resolution": {
+    "max_frame_pixels": 409600,
+    "processed_hw": [
+      352,
+      640
+    ],
+    "visual_tokens": 2200
+  },
+  "model_manifest_sha256": "0ee2e87f9b100d77a9b4670b1ab6299e1bca2ba820aca051cde641ad10788898"
+}

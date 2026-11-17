@@ -1,0 +1,60 @@
+{
+  "phase": "running",
+  "completed": 47,
+  "total": 1888,
+  "reused": 0,
+  "pending_shards": [],
+  "progress": {
+    "0": {
+      "case": "mrhisum_video_29238",
+      "phase": "inference",
+      "completed": 12,
+      "total": 472,
+      "attempts": 36,
+      "time": 1794563535.4282494
+    },
+    "1": {
+      "case": "mrhisum_video_16601",
+      "phase": "cpu_input",
+      "completed": 13,
+      "total": 472,
+      "attempts": 39,
+      "time": 1794563536.718174
+    },
+    "2": {
+      "case": "mrhisum_video_31598",
+      "phase": "inference",
+      "completed": 10,
+      "total": 472,
+      "attempts": 30,
+      "time": 1794563537.1108043
+    },
+    "3": {
+      "case": "mrhisum_video_4115",
+      "phase": "inference",
+      "completed": 12,
+      "total": 472,
+      "attempts": 36,
+      "time": 1794563534.5429704
+    }
+  },
+  "workers": {
+    "0": {
+      "pid": 25694,
+      "gpu_uuid": "GPU-52bc8c91-36c3-e8a6-29d7-855731f40568"
+    },
+    "1": {
+      "pid": 25717,
+      "gpu_uuid": "GPU-e79c6a8a-f8b3-022f-cb1d-ae1d0ec8c6c0"
+    },
+    "2": {
+      "pid": 25736,
+      "gpu_uuid": "GPU-085557b9-ee2b-1d9f-0092-ff58c8f7e103"
+    },
+    "3": {
+      "pid": 25759,
+      "gpu_uuid": "GPU-9b39095c-bc69-aa41-f4f5-87c7832cb7b4"
+    }
+  },
+  "time": 1794563538.034727
+}

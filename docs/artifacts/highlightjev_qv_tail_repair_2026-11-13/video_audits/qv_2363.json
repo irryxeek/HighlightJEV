@@ -1,0 +1,56 @@
+{
+  "key": "qv_2363",
+  "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/Z-L9RjWBTHg_360.0_510.0.mp4",
+  "media_sha256": "76acfa2ab841d8312eaef8c51762f704f64e453057315a108f451b49ae14b276",
+  "header": {
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_type": "video",
+        "avg_frame_rate": "25/1",
+        "time_base": "1/12800",
+        "start_time": "0.000000",
+        "duration": "126.840000",
+        "nb_frames": "3171"
+      },
+      {
+        "index": 1,
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/44100",
+        "start_time": "0.000000",
+        "duration": "126.806009",
+        "nb_frames": "5463"
+      }
+    ],
+    "format": {
+      "start_time": "0.000000",
+      "duration": "126.840000"
+    }
+  },
+  "decoded_frames": 3171,
+  "header_frame_count_matches": true,
+  "first_absolute_pts_seconds": 0.0,
+  "last_relative_pts_seconds": 126.8,
+  "decoded_end_seconds": 126.84,
+  "max_frame_gap_seconds": 0.04000000000000625,
+  "missing_pts": 0,
+  "nonmonotonic_pts": 0,
+  "decode_error": null,
+  "header_video_duration_error_seconds": 0.0,
+  "tail_contract": {
+    "annotation_extent": 128,
+    "decoded_extent": 126.84,
+    "tail_difference_seconds": 1.1599999999999966,
+    "native_cells": 64,
+    "observed_native_cells": 64,
+    "last_cell_visible_seconds": 0.8400000000000034,
+    "last_cell_visible_fraction": 0.4200000000000017,
+    "entirely_unobserved_l1_windows_removed": 0,
+    "synthetic_frames": 0,
+    "timestamps_rescaled": false
+  },
+  "separate_official_copy": null,
+  "separate_official_copy_identical": null
+}

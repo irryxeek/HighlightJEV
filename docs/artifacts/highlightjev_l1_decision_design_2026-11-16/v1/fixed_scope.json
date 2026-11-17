@@ -1,0 +1,2195 @@
+{
+  "version": "L1_DECISION_TYPES_20261116_V1",
+  "execution_authorized": false,
+  "source_scope": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/scope.json",
+  "source_scope_sha256": "7bc80e6d339bf5c5c0b074a1fd5f53e7dfcb40e2a486f8ac54dd0a8fc7bb8200",
+  "scope_meaning": "Existing development QV20 / Mr.HiSum20; not a blind or full-dataset test. No existing authorization or budget is inherited.",
+  "cases": [
+    {
+      "key": "qv_2579",
+      "dataset": "qv",
+      "qid": 2579,
+      "vid": "NUsG9BgSes0_210.0_360.0",
+      "query": "A girl and her mother cooked while talking with each other on facetime.",
+      "query_condition": "A girl and her mother cooked while talking with each other on facetime.",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "NUsG9BgSes0",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/NUsG9BgSes0_210.0_360.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2579",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_2579",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2579",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_2579/input.json",
+      "input_metadata_sha256": "96c38e07501f3dead766dd6a5edca5c7e83ae10948c43555537b19433124d68c",
+      "input_metadata_copy": "source_inputs/qv_2579.json",
+      "declared_pixel_sha256": "1e2565f67e694005e9de76d36156e57656497aab2a0da5a9f3cf9b583776b0d7",
+      "declared_raw_rgb_sha256": "40d1413b670d6ebbb7f108ffb35e85b5ee048f5da987e6e52dde6c7bcc31052a",
+      "declared_media_sha256": "dc82896cf22fce5147f4cd47667bc02fd3312f5ed162104d9bc3f849d30d6a11",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2579/l1.json",
+            "sha256": "df4fe11ecb633304b7931d5edfe574e6d742a31e8d25f7ed4b7fbf056ea68f28"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2579/dense.json",
+            "sha256": "5c64727817770a300a20d0549a6a0aa304b6d89e9e06fb5e711379401fd97451"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2579/complete.json",
+            "sha256": "3e7433ed88e7fef4fd5f31648af850b0039d3042f1aab3171bb5a0ea6ee97687"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2579/prediction.json",
+            "sha256": "f39bb6431c33942b401edb961601c40a0d78955997523aef0a9ebbdfd2978247"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2579/dense.json",
+            "sha256": "e8af40e4c181870ba17a7f6ddea498458f45c95a8b09549d8d7e8371ede19e2c"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2579/complete.json",
+            "sha256": "33f3e04edfe2f899bc52b1a4e6b7782620893cb768553fb5fac653ee7c6884c2"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_5071",
+      "dataset": "qv",
+      "qid": 5071,
+      "vid": "NUsG9BgSes0_60.0_210.0",
+      "query": "A woman sitting in front of a desk wearing headphones and using her laptop",
+      "query_condition": "A woman sitting in front of a desk wearing headphones and using her laptop",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "NUsG9BgSes0",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/NUsG9BgSes0_60.0_210.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5071",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_5071",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5071",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_5071/input.json",
+      "input_metadata_sha256": "05f5e776ea0a805f75cc00943ecd1ed956e5f7578103641db47461deed457ce7",
+      "input_metadata_copy": "source_inputs/qv_5071.json",
+      "declared_pixel_sha256": "9ee443f820df2923060a320ee897391253b27cadfee634d592f21554ce51dfca",
+      "declared_raw_rgb_sha256": "f7d852181ff28e16b7c17dccb4b1df2146cfa139f96f6e3ac290194d0daf7f7c",
+      "declared_media_sha256": "5f76b07c95735fe617264b2c03b9c33ad94402afa52dac9e2e1f0e797087dc5d",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5071/l1.json",
+            "sha256": "bf0b50e76c9a0bd4d735324024d119f0843d2f65c598e3b7a29b44957dff3aa9"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5071/dense.json",
+            "sha256": "9e6325f66a74b04bd43c9934869140b3cd6f1d777fc1701bc6f74303d00fe72c"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5071/complete.json",
+            "sha256": "15c888c2f23982988ccb55422ae95ba6e2a175e4b7de399ee972bc07976872f9"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5071/prediction.json",
+            "sha256": "423ee50294396045f781515f2ca9ead425002b9c6946351e8687ba01d9f44c8f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5071/dense.json",
+            "sha256": "a26c9259ebca4801cccb3be4154a28763d55c56573fc35aa00f046a3a9126b5f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5071/complete.json",
+            "sha256": "6384065a2f18ddef037e1010e21b45cf4a3950a5346bf5ef0ff4ae4fe5309ad7"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_5342",
+      "dataset": "qv",
+      "qid": 5342,
+      "vid": "NUsG9BgSes0_360.0_510.0",
+      "query": "An Asian woman wearing a Boston t-shirt is in her home talking.",
+      "query_condition": "An Asian woman wearing a Boston t-shirt is in her home talking.",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "NUsG9BgSes0",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/NUsG9BgSes0_360.0_510.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5342",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_5342",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5342",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_5342/input.json",
+      "input_metadata_sha256": "dbc7fe58a81ba56e6be7908eafbf4d99bfdb1bf27b1bfc5543b1d3dcbaeb1e64",
+      "input_metadata_copy": "source_inputs/qv_5342.json",
+      "declared_pixel_sha256": "6415d32d3e410f02d26bbd948d8524f86e7fe40edd6b99b0c1a464be7781734a",
+      "declared_raw_rgb_sha256": "6d8c56421accd37d83846259c49b95149740ae4082929074159e3cd97cf6070b",
+      "declared_media_sha256": "e4ea5466ca2fa321cd8f726a6f1c4ebf78f3e2d67b7829f46ee4d9448e765b2c",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5342/l1.json",
+            "sha256": "723f1373018741af4a383aaad95bffea950b18002fe41dbb535ca305b6495c2b"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5342/dense.json",
+            "sha256": "606f5cb3f8f32fc7c68d33e4b29e31c5c7e35e10ac102ccb35d5459a5be39ef2"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5342/complete.json",
+            "sha256": "4b1b61bebc7ccae85318dc78894056f7e7906dd90911f58265491df2aafb78df"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5342/prediction.json",
+            "sha256": "65bc1f590f491c0463b8d2f35bd5b131ece99561da33b804419a37361a3ebbaa"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5342/dense.json",
+            "sha256": "94de7dbef0fd72f44682174dc7c3c5b462fd330367bc5badfa43b8e13706aa0e"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5342/complete.json",
+            "sha256": "d3f0034a6ecf8fe8433c58b86b5d14d377d124b5440529b1bb9b28a35bed3ef2"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_8636",
+      "dataset": "qv",
+      "qid": 8636,
+      "vid": "NUsG9BgSes0_660.0_810.0",
+      "query": "Woman holds up a green bottle.",
+      "query_condition": "Woman holds up a green bottle.",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "NUsG9BgSes0",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/NUsG9BgSes0_660.0_810.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8636",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_8636",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8636",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_8636/input.json",
+      "input_metadata_sha256": "5d2443210b67a6b0482679db4a1fe0c7557ed7b22f285b2da86bfd8eb22153c1",
+      "input_metadata_copy": "source_inputs/qv_8636.json",
+      "declared_pixel_sha256": "97b6355468e8a9a1a1be82e53d8a043b2e6ff43bae1e5f750970db0c017f9f3c",
+      "declared_raw_rgb_sha256": "906d0de4260e060976312013bf7290fde229eebc1caa68a3e554b5d93f7f93f0",
+      "declared_media_sha256": "7824b32324c36f2d46d672facf43f44bb0b3395e45c0290329a94bb43e745571",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8636/l1.json",
+            "sha256": "1b3b0223f36a35df599f5438b9fc24cf2ec5b1cd8240134bf92f09252b36cfb0"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8636/dense.json",
+            "sha256": "846d4de609714c9c2de796b5c19726be02955eafc25a88157a4c62c085d372e6"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8636/complete.json",
+            "sha256": "a75e4d5b146a0f4a507d2b206c4912912a7972349048191450f5f48099a44d2d"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8636/prediction.json",
+            "sha256": "31d50ce3e579be5d1505e5a89826af45d401f9eebfd57ae3d1d09eb280a51a6b"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8636/dense.json",
+            "sha256": "02d072b9dd4b80cbaf401ce2cd1ffa644844bd71143e683672f981e633ae9a97"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8636/complete.json",
+            "sha256": "2b7a9385fb98f60c100965cf02083b69358582b63c0ada8be22639f3c172d52b"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_8749",
+      "dataset": "qv",
+      "qid": 8749,
+      "vid": "NUsG9BgSes0_510.0_660.0",
+      "query": "Woman opens a cup of noodles and puts in water.",
+      "query_condition": "Woman opens a cup of noodles and puts in water.",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "NUsG9BgSes0",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/NUsG9BgSes0_510.0_660.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8749",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_8749",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8749",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_8749/input.json",
+      "input_metadata_sha256": "03e7de62800854bc853f8b6270b1fb5461da4897740a0edcfe156dd92bc5f5d2",
+      "input_metadata_copy": "source_inputs/qv_8749.json",
+      "declared_pixel_sha256": "c80d178d1bd6b7a0a44c34035c5b8ba9cc179d9556029968d69ca97875b41717",
+      "declared_raw_rgb_sha256": "f08c588d022354c2fca17a1da3942b6eb1f3a98a887299c8b96d63cada316700",
+      "declared_media_sha256": "9a04cd3e086f0f9d10ac8138c13a2068c7c41611b9fa0293653414bcd41caae1",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8749/l1.json",
+            "sha256": "4952d60c0f73897157cc0aa044af703f7689a4a4a3203885f390c6b525ec6171"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8749/dense.json",
+            "sha256": "ad68eaa99f88c613b2ab72b64a90fce57bf8fea46a0a9139542a63d7d8cabf65"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8749/complete.json",
+            "sha256": "afaf7013a43e8d9a56a8f6258b8dd745ab25836c4a32e2455c33f2ef3ad6e758"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8749/prediction.json",
+            "sha256": "1b1767fbc5074e252e431a28eed3e12a98ca6c280076e3f07ce1c4a298ae8015"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8749/dense.json",
+            "sha256": "6f44610f7e48e9c89a6d30b7b052d06602f6bf5f89ac470fe2df871ef3bd0088"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8749/complete.json",
+            "sha256": "2ce287da817254841c0d865d550d607f553c2ba6016909475eb3f2ca26979c28"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_2638",
+      "dataset": "qv",
+      "qid": 2638,
+      "vid": "bP5KfdFJzC4_60.0_210.0",
+      "query": "Woman in plaid shirt sits still by a red couch.",
+      "query_condition": "Woman in plaid shirt sits still by a red couch.",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "bP5KfdFJzC4",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/bP5KfdFJzC4_60.0_210.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2638",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_2638",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2638",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_2638/input.json",
+      "input_metadata_sha256": "050b99fe6ba2bfd45908785a3f583688dd436c6dedacd1edf7db5605d4bc6ca9",
+      "input_metadata_copy": "source_inputs/qv_2638.json",
+      "declared_pixel_sha256": "e5ab0e00644bc416e8af3b2388f7c7d6855d96b504db8544e64ef4864848cde0",
+      "declared_raw_rgb_sha256": "e9ee2c60bac1d62749472870f98d6c09a489f3cd066ddb35bf806c1e00ca396f",
+      "declared_media_sha256": "f4e71a2ebbc486b97433a4a1cf5d3a5009a023e8c2b6a74533c9b3f625aaaff9",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2638/l1.json",
+            "sha256": "1bda08aa58c97ba87a8a86f9c566ea8be2750d83286d3c13033ca32e3fea7373"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2638/dense.json",
+            "sha256": "18169ee81e808860898c694f831d8249f466a4c70130d3e0e108a9db7be67565"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2638/complete.json",
+            "sha256": "82490525daaa4dfd3e868806432663c844b447850d316f4b0021b7e6710173d9"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2638/prediction.json",
+            "sha256": "0c652ba6daad56340e8178abd5ba0201678d6b8272415b0fbafc3467f4ad7964"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2638/dense.json",
+            "sha256": "c21d8c127e1b6186a9fe7da7bfdcb8715eeb34a856a8deedd5d59184a74452c5"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2638/complete.json",
+            "sha256": "34683d8763625d5f2c98bd6b8e45124b6b8ab7acb178f85670875f9187340b4e"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_5979",
+      "dataset": "qv",
+      "qid": 5979,
+      "vid": "bP5KfdFJzC4_210.0_360.0",
+      "query": "A video showing how to prepare a dish with beans",
+      "query_condition": "A video showing how to prepare a dish with beans",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "bP5KfdFJzC4",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/bP5KfdFJzC4_210.0_360.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5979",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_5979",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5979",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_5979/input.json",
+      "input_metadata_sha256": "07ec9b8be0d53814c0319039684007a082c597e99236dad2abe64f2fda2d4474",
+      "input_metadata_copy": "source_inputs/qv_5979.json",
+      "declared_pixel_sha256": "2b35cd46ef689123adadba9ff60820cf8477f6fda0ef7553cef0cb1628dbea85",
+      "declared_raw_rgb_sha256": "2a2407b7f8a5c751bafc7782d69730438ede41eb30ccaa09c0e82c7ee681fd0c",
+      "declared_media_sha256": "3f0ce90bae1ea3a7e387121bd7435cb733578632d8e6b1ae86f82c635159a98a",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5979/l1.json",
+            "sha256": "e8adb96e1d5953351622e5dfda3ae16a939d42f497e1f5b63aa0912131e9f04e"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5979/dense.json",
+            "sha256": "26d05176c6747a3f23a6d52b073eb62edc2fdec8b4da20991f8724b2de0aa6ea"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5979/complete.json",
+            "sha256": "9feceb2e42f2bb34ea1322d347542a7828301f7bdecb0c94ead0551a32daa521"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5979/prediction.json",
+            "sha256": "b9ba6f4cd2a00334b68a83a46c68bcf64470e527d9faa987b46858a0c67ec03c"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5979/dense.json",
+            "sha256": "91120375dd4f9625f7b5e1d189076688dbbd8aa84b87b3c1f140c29db3a07691"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5979/complete.json",
+            "sha256": "5c288366508deccb5586d3053df623cd8531da954fd76f06c74a49841675786a"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_6223",
+      "dataset": "qv",
+      "qid": 6223,
+      "vid": "bP5KfdFJzC4_360.0_510.0",
+      "query": "A woman in plaid black and white is showing images to her kid on her laptop",
+      "query_condition": "A woman in plaid black and white is showing images to her kid on her laptop",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "bP5KfdFJzC4",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/bP5KfdFJzC4_360.0_510.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_6223",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_6223",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_6223",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_6223/input.json",
+      "input_metadata_sha256": "8d3211b83f36f23a1dec2b4b9918cb2a234c04b78fc5c573bc09dbab1e588be4",
+      "input_metadata_copy": "source_inputs/qv_6223.json",
+      "declared_pixel_sha256": "8bb7a0d8aa374fd25e3574ced8511a7dc711d2e895de24e3417ff45827e36ac9",
+      "declared_raw_rgb_sha256": "3fd302c612075803d83478772b2b7b473c76a0a01f2133bbec418d5525d149d6",
+      "declared_media_sha256": "0ac0333964a0f8b1aa50df72861685c9e819db4edab3ff51333837b446461100",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_6223/l1.json",
+            "sha256": "d83f086a42a09598a85aae5b2575d4a657fa74a310dde76ee2dbb7c9e5a41f70"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_6223/dense.json",
+            "sha256": "29bd96db9ed7b9dca15faea814e4cbf1af7e0db0032633e2c037dc7c1d7d155b"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_6223/complete.json",
+            "sha256": "22b26b76427c8b1812fef0d5afd49ab6b95a084aa345edeef79a0f926267fa6a"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_6223/prediction.json",
+            "sha256": "3d53b85bbcc8ab877a7e31427dbbbf91ae472067356210d3b82ec977b7e49e49"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_6223/dense.json",
+            "sha256": "148a9b87cca275208046e66d193f46e63c19412879df365214aed6ec0f4723b3"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_6223/complete.json",
+            "sha256": "6ffd1f6fa8b8a98bf2bc2e79c658d1f07772ac8b78565e25ada50e014f1cf577"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_8737",
+      "dataset": "qv",
+      "qid": 8737,
+      "vid": "bP5KfdFJzC4_660.0_810.0",
+      "query": "A family is playing basketball together on a green court outside.",
+      "query_condition": "A family is playing basketball together on a green court outside.",
+      "duration": 126,
+      "annotation_duration": 126,
+      "source_video": "bP5KfdFJzC4",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/bP5KfdFJzC4_660.0_810.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8737",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_8737",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8737",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_8737/input.json",
+      "input_metadata_sha256": "93c1aec173712d07eee6bb8bf847da574aebe34783064f02d216f9f760945f0d",
+      "input_metadata_copy": "source_inputs/qv_8737.json",
+      "declared_pixel_sha256": "45bd4da379da6ba411da0ba1fab19df3aa72f92cac023c05739eb595f3f26b3a",
+      "declared_raw_rgb_sha256": "7d435d0d62c4978235106fb08c7d075c7c1d15ae3981e7a4eae10e3061c7e912",
+      "declared_media_sha256": "74638ac4e0986dcd95ef6059ccfb9ad235077e38130e8084ef082e49321d3f01",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8737/l1.json",
+            "sha256": "3de28a77fdc5e8e6002194565a3f8d3045c8624d8dc8cc3e6a5b9796ea9636fe"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8737/dense.json",
+            "sha256": "3d31a566f019a7137d53e7a5014fe3e5416f3e42bffbdfa1b19c6b3311edaad4"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8737/complete.json",
+            "sha256": "9cdc2b36d820d4f3e9a97436355dc60650effc3ea9d7ef98e19b1113b180dd0c"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8737/prediction.json",
+            "sha256": "ffc70657f47be3fc2daac6cd7d7a40024f865696bda357562c99ebe055df55d4"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8737/dense.json",
+            "sha256": "d87bfe251329c176c953b4893669c5787f3ce969843d7767251192112520dfa4"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8737/complete.json",
+            "sha256": "7e1741821ae1deff4a4d4f070b54a7fab343d1d5a5f2d022d0c3558606c33c38"
+          }
+        ]
+      },
+      "window_count": 63
+    },
+    {
+      "key": "qv_8783",
+      "dataset": "qv",
+      "qid": 8783,
+      "vid": "bP5KfdFJzC4_510.0_660.0",
+      "query": "A kid in blue hoodie is sitting with a paper in front of him and then he starts to writing on the paper",
+      "query_condition": "A kid in blue hoodie is sitting with a paper in front of him and then he starts to writing on the paper",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "bP5KfdFJzC4",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/bP5KfdFJzC4_510.0_660.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8783",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_8783",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8783",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_8783/input.json",
+      "input_metadata_sha256": "85ae2cd6347da3adee630e7c5d7e0139949f82e8788ad18f5eb1c4b1910bd9a2",
+      "input_metadata_copy": "source_inputs/qv_8783.json",
+      "declared_pixel_sha256": "5f2bdb3a298edd6c13c77ea0e83fed397b9f269959308d7a75583635b1b9c392",
+      "declared_raw_rgb_sha256": "c7b2926f3758376d913e26ab1ad21013618d8624505d794df5ec4ba760b8cf9d",
+      "declared_media_sha256": "cd85f1ca41d00e4d569c6dcbead5b91fb028b91fdebd40330f2aa6c229290432",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8783/l1.json",
+            "sha256": "6d1d79b7241a1cee3015882145b7ab3b31628884ceb9139c411b14fff8d3a748"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8783/dense.json",
+            "sha256": "2e873a009d962a0875182891ccf51fc7e69b31f8b56954799f3c6af591a91285"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8783/complete.json",
+            "sha256": "2a7b2217a449f8c7f6bd7a14c2df7a3bf93f58171fcf78c0ca37665ce3b2f52d"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8783/prediction.json",
+            "sha256": "e52333d9d6e6fd250eccbf52ec8642e7fbd3caf8e1d71b1a99c8298c0fc0a85a"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8783/dense.json",
+            "sha256": "d0a456abfbbe2e384c6f0dca57d8d17ec055151eb039e8f915bffc0f01dd122f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8783/complete.json",
+            "sha256": "fe659e56c29b6a5779261011a8cd4702fdecec40a3dd2ead20b0d6f85fe0c248"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_781",
+      "dataset": "qv",
+      "qid": 781,
+      "vid": "nY42UppPhhg_60.0_210.0",
+      "query": "Man talks to the camera while fiddling with his mask.",
+      "query_condition": "Man talks to the camera while fiddling with his mask.",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "nY42UppPhhg",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/nY42UppPhhg_60.0_210.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_781",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_781",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_781",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_781/input.json",
+      "input_metadata_sha256": "4987d04a1df60b8d48d720401a564401d550b7487b1250d610f18a7f85414080",
+      "input_metadata_copy": "source_inputs/qv_781.json",
+      "declared_pixel_sha256": "a86800de909580f81c679e62520b249bf2c24e00fd64cb2017963ab03f9bd0f2",
+      "declared_raw_rgb_sha256": "24572bb5a2d91a234e3d5ca2f4e023987807872482bd7e390f2b83045120df9b",
+      "declared_media_sha256": "52baf37d878de73f06c4aad56b6be4c66c9a0a738edbad3a312cc9eb1619efcc",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_781/l1.json",
+            "sha256": "9d3c2758671a891a9f3483b6ac11634566bb67bbf98e0a0c59d7cd90956d0c28"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_781/dense.json",
+            "sha256": "fd67406ad6a0a541f10ccd6c24f4ef06016ac89a5b38adc4f3fdfb0f2e12325c"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_781/complete.json",
+            "sha256": "94081f27b10cf119e6af957e189c280d76ec83c724b5c3ceee0cc10eda0f10c2"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_781/prediction.json",
+            "sha256": "1bf411df4908eec409f2832b80f7c1265f36d00e23cc7003003da61c5aa76f1e"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_781/dense.json",
+            "sha256": "b60c29ba0f40baedb2f0ff4bb90461fa4cd000ca7619b0b179fd6d42e1f659e1"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_781/complete.json",
+            "sha256": "ed19b08a42d3b8c023444f063d2df39fdb55134fcc85346d1c91439881747688"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_3359",
+      "dataset": "qv",
+      "qid": 3359,
+      "vid": "nY42UppPhhg_210.0_360.0",
+      "query": "Man wears a bandana around his face while out and about.",
+      "query_condition": "Man wears a bandana around his face while out and about.",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "nY42UppPhhg",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/nY42UppPhhg_210.0_360.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3359",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_3359",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3359",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_3359/input.json",
+      "input_metadata_sha256": "686cd856c715feb1c962f3f0e81ee3cc85b2ec1f5c616c94976f40787c276375",
+      "input_metadata_copy": "source_inputs/qv_3359.json",
+      "declared_pixel_sha256": "1239b756eff67f79ada66f8b448b8bf5cd12c9735915dbed611fa08c2b351b59",
+      "declared_raw_rgb_sha256": "882c87be9f6ccfbff443c333366ab2577183e7df0e54a51abecbd573a8d7fd5d",
+      "declared_media_sha256": "30fd4c705723a9ff72ee50e73ad82b0678c9592d45f4bf50658c492555298aca",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3359/l1.json",
+            "sha256": "26241b5da7f0c7a428c6e13c3886237da937eb944258cc6f4ff0907bc34eabb9"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3359/dense.json",
+            "sha256": "a3a63609adf0a900741adbecf4b40e79d45f6be34f1a10439eac9e2f2742103d"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3359/complete.json",
+            "sha256": "1f806d498434cf5e3f0c8859f4dc28182373d6dd424526b3742e0acf65b1639b"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3359/prediction.json",
+            "sha256": "ea270049df6d38ab819a92f0daa93b96ab3285d8af6ce86b4bb0cb71166cfabc"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3359/dense.json",
+            "sha256": "287e87807e768578b62006ad449300b66dc2fb40cfe66cca641cfb5b7839e34e"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3359/complete.json",
+            "sha256": "144921d6de3219465fb4797a533348ea51270a22f6efbc23dde205083367ce35"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_3503",
+      "dataset": "qv",
+      "qid": 3503,
+      "vid": "nY42UppPhhg_360.0_510.0",
+      "query": "A man talking from a beach",
+      "query_condition": "A man talking from a beach",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "nY42UppPhhg",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/nY42UppPhhg_360.0_510.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3503",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_3503",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3503",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_3503/input.json",
+      "input_metadata_sha256": "3bf1f33489a13555b78f801740b53fafe3d6ea4bf3e7180b5210c5a2a07b4fdc",
+      "input_metadata_copy": "source_inputs/qv_3503.json",
+      "declared_pixel_sha256": "acf9323ab79b92a595ef031026ae0dd81ae5aa418c925498763fb38a5e0b6f62",
+      "declared_raw_rgb_sha256": "7504dc7d7e50ece3f0be526a032ba3b3d1d1a8285683bac74a8edbe820987326",
+      "declared_media_sha256": "fe6b3b9f39d6d0878bec722824078148c031467fb6b2b2b1b62ecaf770534a56",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3503/l1.json",
+            "sha256": "846c1913a707bd8537dbb874a18084d258634f164f68c1be3424765e69e54051"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3503/dense.json",
+            "sha256": "4e184dbf9250485eff00e7c7065659909567e250956251e73a3fcc7829f39876"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_3503/complete.json",
+            "sha256": "6c6a086085cf2be3dad377be76be23c61bf7db17f76b500a5e506b361262441e"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3503/prediction.json",
+            "sha256": "b37fc81a2f6342c293d929c20d74896ad46881c92c79befbbe3d74f482952cad"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3503/dense.json",
+            "sha256": "90f2f175a0df94e35b3ee57ab0ead6b134a721d1ea2d76cc4999e49fce450865"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_3503/complete.json",
+            "sha256": "d973ffa2c17946d1bd808ad23ee46eae4a23892c06250d72c5b338acbd3491d0"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_4625",
+      "dataset": "qv",
+      "qid": 4625,
+      "vid": "RoripwjYFp8_210.0_360.0",
+      "query": "A woman wearing glasses eating something at a street market",
+      "query_condition": "A woman wearing glasses eating something at a street market",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "RoripwjYFp8",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/RoripwjYFp8_210.0_360.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_4625",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_4625",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_4625",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_4625/input.json",
+      "input_metadata_sha256": "da025989c7893021eeb3a91402e2919b7a2c2bf1b461d4ff024e7bb94cfdd262",
+      "input_metadata_copy": "source_inputs/qv_4625.json",
+      "declared_pixel_sha256": "11ff68c7e83364867d2da4f405a8ffdccb77c145725b19d42c99fcc4985aee28",
+      "declared_raw_rgb_sha256": "715a6ea03b264dc70926d6bdb0cae137025d451706dcdaefef1156bfca187cd6",
+      "declared_media_sha256": "4b39b15158dc20c0bc6f1758a9239c8f3eed20ba4a90953338eec2246fa8f1f0",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_4625/l1.json",
+            "sha256": "c6ef9cb6835ed820c4efdfd8c99397e99144e3ba4a829a509a187b3c0bd3ecd3"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_4625/dense.json",
+            "sha256": "96c2baf76d972ef86943454ca54d5e4fd2fd320787eb7b1380d91949e4a7f265"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_4625/complete.json",
+            "sha256": "0a1dfbf6d74f4e36b62248a756d75d577486f5c4b4bc16cce641f3e65c20c6ae"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_4625/prediction.json",
+            "sha256": "f51acecad95a85a1045db2a802bb5203e36cabe6bca47f55a27b9d551f0b9464"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_4625/dense.json",
+            "sha256": "c5367b957e65798066fdca5851ae07915a040acf73865e6a80eaf568d3e0eae5"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_4625/complete.json",
+            "sha256": "c2e9a2c593ee0a1fa0f71619cf6166161c18e841f6a6f73d058ca98245fc8abe"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_7803",
+      "dataset": "qv",
+      "qid": 7803,
+      "vid": "RoripwjYFp8_360.0_510.0",
+      "query": "Man in gray top walks from outside to inside.",
+      "query_condition": "Man in gray top walks from outside to inside.",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "RoripwjYFp8",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/RoripwjYFp8_360.0_510.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_7803",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_7803",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_7803",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_7803/input.json",
+      "input_metadata_sha256": "256e8296736f018e9ea03ba947297fa3c3064f0a7f1d1b32c32ec8457b26dbfd",
+      "input_metadata_copy": "source_inputs/qv_7803.json",
+      "declared_pixel_sha256": "a7705178cda3f17424f02da8914451b54f8d0dbc3bf25649e8755fc46cf9e970",
+      "declared_raw_rgb_sha256": "7be21c713e84f0d8afd5c43f06649427c12a6d8103e2fb9a0f7e3cd48becabcf",
+      "declared_media_sha256": "0f93e485c3f194beaa5d0793993be32c4fca464631f848cd66d85c68f7e68223",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_7803/l1.json",
+            "sha256": "51eb2a0ebf4cbe4811a6fe5c2bfa60cb302c9ade38596e11a3b90a0e49c62fb0"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_7803/dense.json",
+            "sha256": "153d5d11f7e7e0856463e45d24620cec00c35a8ba5b72f773315758df4b5c8f5"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_7803/complete.json",
+            "sha256": "796254d8e5afe7f2209ba64c738399b4f8b8fd4fb327432bb3f4551dd5e2057f"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_7803/prediction.json",
+            "sha256": "ef139341aa900bac41d2690973f6567521eec0708fad26178030af310c6725f6"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_7803/dense.json",
+            "sha256": "092fa3c7be6dda1837a83e7e5aa9378f88cd3b0a36797d56e3eb3b6a008f498d"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_7803/complete.json",
+            "sha256": "1202b8af0bb931d4bd1f918ccb70aa89dd63bebbff7f49fdc6e76ca33f395f4e"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_8056",
+      "dataset": "qv",
+      "qid": 8056,
+      "vid": "RoripwjYFp8_60.0_210.0",
+      "query": "Chef makes pizza and cuts it up.",
+      "query_condition": "Chef makes pizza and cuts it up.",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "RoripwjYFp8",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/RoripwjYFp8_60.0_210.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8056",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_8056",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8056",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_8056/input.json",
+      "input_metadata_sha256": "2244de02055aa9e08e366f172a3fb2798b25b07e0d4d510292a5780fce24e104",
+      "input_metadata_copy": "source_inputs/qv_8056.json",
+      "declared_pixel_sha256": "bba79829f70ba1d3028105a1c1684293b4fe52a14262e5e7d2b56f77efbee342",
+      "declared_raw_rgb_sha256": "0a5843d125e4193978209aa95c24a5056b8e5e22fd6219f764faa1e1cd9f4ca4",
+      "declared_media_sha256": "e847dbe79219afc6d70225117684a7e03563e1580b6f455ece13f89747cb5a50",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8056/l1.json",
+            "sha256": "964c32f17cb864678fb09dacb9d39ba135372797f6c709d24e00891b86dc4098"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8056/dense.json",
+            "sha256": "3b791ef957a3dc6a6bc6ff513ad0e21a98b00b7718a99f1edf5b02f7e7150ff7"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_8056/complete.json",
+            "sha256": "ad79caa2a6ef6013c4ce0faad382340000e7c4f7aeda414e923cf6196e08beab"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8056/prediction.json",
+            "sha256": "705d5c144411e6348536fcec889488013c7897b35e7efc8515880737d3927da5"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8056/dense.json",
+            "sha256": "9c2492ef172f2e9a31544df29c73e8191eaa35abd8c579c86fe49a0493080555"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_8056/complete.json",
+            "sha256": "6c0bc5590b5800761c82df0f5793c20e6da9197f56b6b4d2523e0e094a72f0b4"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_2321",
+      "dataset": "qv",
+      "qid": 2321,
+      "vid": "r7A-cfBq2Xw_210.0_360.0",
+      "query": "A girl opening post office mails in a car",
+      "query_condition": "A girl opening post office mails in a car",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "r7A-cfBq2Xw",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/r7A-cfBq2Xw_210.0_360.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2321",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_2321",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2321",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_2321/input.json",
+      "input_metadata_sha256": "1f390718dd398f28e1b570fcc10310951d2f22f1652038c19590d8fe97206cbc",
+      "input_metadata_copy": "source_inputs/qv_2321.json",
+      "declared_pixel_sha256": "fa476553998dc832e888871438b902dbf34e521393b1ba3af59ed1a727d3d122",
+      "declared_raw_rgb_sha256": "47e088d180dd04303dccc9e9482842af6aa581f66dae7fc3bd5b4d5efc262965",
+      "declared_media_sha256": "125c392413ade326fce0884e7462e438f0c68d84a9ef84cfe5b5e29da32b5614",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2321/l1.json",
+            "sha256": "4d9a81d206c0d8a0d34201dc71291384e04967d6485a8b7794f984f189d585d7"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2321/dense.json",
+            "sha256": "7b5de582c08092189e664cd9815da499316a7c4cd740e70cb0730fe732f1c79a"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2321/complete.json",
+            "sha256": "c973e09ad07aea851e2d7a0531ba7f00b2a9e1d732f07f34426c00efa4e5af13"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2321/prediction.json",
+            "sha256": "0aec39e739b3d6b9af2854204ba1e36168a477fd2c468ab3c24b3940e6f48124"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2321/dense.json",
+            "sha256": "0889083c297f3c9bfc2d32166190ce4d183176726cca4e0bfef29bda8a30ec7e"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2321/complete.json",
+            "sha256": "53ea9bc972cb798a2ce56254629a80452194f63826ef633dbb478cda8325bd47"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_2343",
+      "dataset": "qv",
+      "qid": 2343,
+      "vid": "r7A-cfBq2Xw_360.0_510.0",
+      "query": "Blonde girl talks in her car parked in a lot.",
+      "query_condition": "Blonde girl talks in her car parked in a lot.",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "r7A-cfBq2Xw",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/r7A-cfBq2Xw_360.0_510.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2343",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_2343",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2343",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_2343/input.json",
+      "input_metadata_sha256": "46b1efbf1f015eef7d355e63bb3cd4cf8891795b4eac86f9427c64946a448ed8",
+      "input_metadata_copy": "source_inputs/qv_2343.json",
+      "declared_pixel_sha256": "7603db7d17344c629cd66dbe04eb8695d40d9929fbb0157c091aa2b44e065066",
+      "declared_raw_rgb_sha256": "c5034ab7877365f0d6d2b79ed7a7c7cebbf64acf80a5e933c519f16bee455893",
+      "declared_media_sha256": "ca087699993d6aeee9c20ba7d37ccbd8e4c29511f7313b8619a3469a7843231c",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2343/l1.json",
+            "sha256": "d24b5b19dd0513f4a1235fa3d78fb1db7584bafd3038de28c3a637dbe7b03088"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2343/dense.json",
+            "sha256": "691ba4fa7007b4a5b681970711a1d912189b3b8215b074c4d17c4ac86422d22c"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_2343/complete.json",
+            "sha256": "3cef9ed21f4aa0152cac8bc653a835eeb70a80eb4ec4ba20ffcf5a7a6d518f69"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2343/prediction.json",
+            "sha256": "51227384bf15a890a7aac112c1c37e48ee7d7f57e29026f5cc91e74aacfc52d4"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2343/dense.json",
+            "sha256": "b81b8fa5152aa98af4ffa39b7f695531f7b67198cf9ee60a1e81769d7a35f6ff"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_2343/complete.json",
+            "sha256": "9b73beb67d5026cb262dede74bc0c4b0adc0d0ca2917633b780c4c6e1c680543"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_5926",
+      "dataset": "qv",
+      "qid": 5926,
+      "vid": "r7A-cfBq2Xw_60.0_210.0",
+      "query": "Woman in parked car holds up a blue water bottle",
+      "query_condition": "Woman in parked car holds up a blue water bottle",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "r7A-cfBq2Xw",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/r7A-cfBq2Xw_60.0_210.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5926",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_5926",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5926",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_5926/input.json",
+      "input_metadata_sha256": "8ba76b34bff988d233cc796f606805a6fcef93b8d0a05ccf30086ae51b617085",
+      "input_metadata_copy": "source_inputs/qv_5926.json",
+      "declared_pixel_sha256": "2a9987bd55e49357f0d8ce9ac73c6efc0c8fecfc16105e0bd3da06be0ac24042",
+      "declared_raw_rgb_sha256": "ce79f7c98dcc9a67ea326d0a7feac48ac636a3150e53306933c9346f0f4f5219",
+      "declared_media_sha256": "5fa82b18ff327745ec9aa2bef6cacc4e83f5ec60f694394d89663ea000c5882b",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5926/l1.json",
+            "sha256": "49802d5b291cafd7470acd1efd53f4782f6154fe7b542f62deb8294efdefdf5f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5926/dense.json",
+            "sha256": "aaee40617a473e131c73fc31230f075db2c10c095f416d9817b618fdad5768da"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_5926/complete.json",
+            "sha256": "2448eb8975937a331c4f26907dc32c11e0fc7b270bbb993a156689709794e2f5"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5926/prediction.json",
+            "sha256": "030331f4479dffb8bed95356df97b0c2eb148019a0a294e4f2d4b45961718225"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5926/dense.json",
+            "sha256": "fbcf51908763fa56551da18b3bd5256a82e9a8515a39526a7f06572d828da1a9"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_5926/complete.json",
+            "sha256": "4ca6b8ed68b0111ab98b88fcdef0ff8ac12aa96a332013b3d1d0c32834664958"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "qv_9760",
+      "dataset": "qv",
+      "qid": 9760,
+      "vid": "pA6Z-qYhSNg_60.0_210.0",
+      "query": "Different types of meat products are being cut, shaped and prepared.",
+      "query_condition": "Different types of meat products are being cut, shaped and prepared.",
+      "duration": 150,
+      "annotation_duration": 150,
+      "source_video": "pA6Z-qYhSNg",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/QVHighlights/videos_full/videos/pA6Z-qYhSNg_60.0_210.0.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_9760",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/qv_9760",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_9760",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/qv_9760/input.json",
+      "input_metadata_sha256": "bb8cddc9fda7fa68a745988d4c6273b0e6b4c79e0653e93780389b6dc73260f6",
+      "input_metadata_copy": "source_inputs/qv_9760.json",
+      "declared_pixel_sha256": "7e2797e99fa58cbb03d0653e39456ab7fd789dc92330f013be0c8745a9f19129",
+      "declared_raw_rgb_sha256": "289c29bf82c19b99a7cf1dba43dbbcdbc6fa1d71c7cf64c679c0cdb88b9049d5",
+      "declared_media_sha256": "c84660fd4ebd8c23a2a7364174b1e819fec8b0e1cb8b9d9cd86f9e429cbdf66c",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_9760/l1.json",
+            "sha256": "28565ebde053e80042fcc8efa5c40cec4b194fe7bb7f452c5ffdd6a68beda2f3"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_9760/dense.json",
+            "sha256": "cef0e3a7da46d2349fa1484055ab38958b178996ce4f1a3ca0d5cfecb4167e22"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/qv_9760/complete.json",
+            "sha256": "1f898ed329d03e433636e20ef4c016f5a60f0b982783765bac5e04d056381685"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_9760/prediction.json",
+            "sha256": "012043857177735655c0b563985de3ed4da2143e4506c1e11d92a0022591860f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_9760/dense.json",
+            "sha256": "c2795e5f790f4351ea51b45c2cdb9f2cf709bb062a1bc49291b6dba6df137599"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_qv1550_20261113_v1/cases/qv_9760/complete.json",
+            "sha256": "edda5c477c7c358cc3ae572619978bcac42d699d610fd8b950decbec60156591"
+          }
+        ]
+      },
+      "window_count": 75
+    },
+    {
+      "key": "mrhisum_video_23234",
+      "dataset": "mrhisum",
+      "qid": "video_23234",
+      "vid": "video_23234",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 160,
+      "annotation_duration": 160,
+      "source_video": "video_23234",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_23234.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23234",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_23234",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23234",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_23234/input.json",
+      "input_metadata_sha256": "bcb1bf079f7c5912850fa41d2e29445b44fc8bcc9ba284b986e2463ab4ffa262",
+      "input_metadata_copy": "source_inputs/mrhisum_video_23234.json",
+      "declared_pixel_sha256": "ab082c6efae2f63cfe14b05a6537638f5e2d6a206e4154cd71074c5c40a91227",
+      "declared_raw_rgb_sha256": "69609aaa67e5f3ff2a63331f746121691075fd09f5d0a98fdbb48b5149c3fa92",
+      "declared_media_sha256": "d02edfed6c9bb647fafed57984f94ae8f905b176f207321cb9ffecdb4ec0a7b6",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23234/l1.json",
+            "sha256": "531485edacd370bf66d2dbd6ec7b0922729cffc5b5a0ee25105808fa8162d442"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23234/dense.json",
+            "sha256": "b2b7c50f7a4df43b785d4d0adaf0549dcacc2e39e2305d14c285fe550cac141c"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23234/complete.json",
+            "sha256": "a3c3d7ccb6e9f5251809f7075c89a8b03b0d8b0a34a7293eadbc408e873fc398"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23234/prediction.json",
+            "sha256": "de8f8f176cc864810166c6868a3f7758479338f43ff965e3c04f65088026b5e8"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23234/dense.json",
+            "sha256": "9a5244bdee4fe443130198d0f681a63100bd47e06290682003d0afc18c2d52b3"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23234/complete.json",
+            "sha256": "08d8d25cb2cc96a8d1cc3a84faf54f07d688ff45565627edcd8775b8e22b6306"
+          }
+        ]
+      },
+      "window_count": 80
+    },
+    {
+      "key": "mrhisum_video_26502",
+      "dataset": "mrhisum",
+      "qid": "video_26502",
+      "vid": "video_26502",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 159,
+      "annotation_duration": 159,
+      "source_video": "video_26502",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_26502.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26502",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_26502",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26502",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_26502/input.json",
+      "input_metadata_sha256": "29af8e88c1f22fba3b4a031fe3bd45bacb3e68cdf71aa943ae9296190fd319e9",
+      "input_metadata_copy": "source_inputs/mrhisum_video_26502.json",
+      "declared_pixel_sha256": "1cf587e1a8a97c6c9df2765ff58fff6218e4b1a3cce8958f59e005f40a69198d",
+      "declared_raw_rgb_sha256": "bac0a6d764bd481b08dade6414832901b9076abf3f618e2b69df287e554e4fde",
+      "declared_media_sha256": "cb21966665ebcacf9a8e9fbcc778ceb78d998519eb01e29de2b7e89e15839cd5",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26502/l1.json",
+            "sha256": "efed35d6e9e4be71acb51189c3db8b003713612b3ba43086a88d87e830295e55"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26502/dense.json",
+            "sha256": "b236bfb9e0b5180c1e8d83e650583e0499f3b14ea4087974e8b3407f7473907d"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26502/complete.json",
+            "sha256": "328bf692805882617c000ea1c435bde43592537cdb8ffc791a488e2b4e3c80bf"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26502/prediction.json",
+            "sha256": "521a6d3d336990e823c9b0283f4cec187a9ec7d6bddf92152ec495d6da7d676f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26502/dense.json",
+            "sha256": "97b6474a4e099425504c242a386592dae26c6cd8d11232111b9aa9946c3bb58f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26502/complete.json",
+            "sha256": "4bd495b711b1af495c3a2f427ce43233c4395fcab9a8bcf87cfa4b9e773d90a8"
+          }
+        ]
+      },
+      "window_count": 80
+    },
+    {
+      "key": "mrhisum_video_9757",
+      "dataset": "mrhisum",
+      "qid": "video_9757",
+      "vid": "video_9757",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 144,
+      "annotation_duration": 144,
+      "source_video": "video_9757",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_9757.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_9757",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_9757",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_9757",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_9757/input.json",
+      "input_metadata_sha256": "6386dab5e60c1c168258d6b63ce4b21482425dcc4318827669d605eeae082446",
+      "input_metadata_copy": "source_inputs/mrhisum_video_9757.json",
+      "declared_pixel_sha256": "1d2afa692770a950831dce3aa73747e28e20d3caadf2612ad8ff21d3d7cdbae6",
+      "declared_raw_rgb_sha256": "6b0a2c5e857b82bcbee52c678588e931a52bfb1cd4c94f06487c0691bb665719",
+      "declared_media_sha256": "6a947ab267e3e8e7ec0983f8e1ad386fc3c58bce580c249d1d69b230b3e39b42",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_9757/l1.json",
+            "sha256": "745ac759270efe668449b372550f50a6ef587172f3cb56d0175604c21fad84ea"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_9757/dense.json",
+            "sha256": "3bdcb295fbfa67b15374dc7cb50032a3b6dede2682c50f5640bc96db5b55d31b"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_9757/complete.json",
+            "sha256": "8831d733abd50088e37ef8985964add2c6fe4c0dca9330c86ebdc746bbb44da8"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_9757/prediction.json",
+            "sha256": "4d5d1f216dff81e4191a555dc990783b160ee1f7340aebdc67e09aa72211f868"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_9757/dense.json",
+            "sha256": "d632f5f07f5a36c20665e7a62f64227862b82e9dc7949a030237313a8d4cddc2"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_9757/complete.json",
+            "sha256": "9a629d628d4adda3bd1eb1517cec156ba9f149e2b999bbccd91c953cac69c092"
+          }
+        ]
+      },
+      "window_count": 72
+    },
+    {
+      "key": "mrhisum_video_6458",
+      "dataset": "mrhisum",
+      "qid": "video_6458",
+      "vid": "video_6458",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 273,
+      "annotation_duration": 273,
+      "source_video": "video_6458",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_6458.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6458",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_6458",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6458",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_6458/input.json",
+      "input_metadata_sha256": "98f6b2e42859f66e2f91b7e6e50f3ec55405af6c09da32e8baaf9be39ed466cf",
+      "input_metadata_copy": "source_inputs/mrhisum_video_6458.json",
+      "declared_pixel_sha256": "4d23a4752af8c0d368d0826b68f3bf5a64e3bb472d82b4dcd82e1cd797184232",
+      "declared_raw_rgb_sha256": "6640b7de31e8d4a96e821443f1aa4cbabb592217c9023786d2939a1a31b74239",
+      "declared_media_sha256": "f346db96640c14f8950b765722bc18928c563214be21d113401997ae620da6d1",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6458/l1.json",
+            "sha256": "34ea282883d51daa074e8a539f105efb6de36c08dad2c9743d8850711575f9f5"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6458/dense.json",
+            "sha256": "19f6e3610053681d48c3ad3dadc614bfdc9fa9e9e09399d18affcad8d97e4074"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6458/complete.json",
+            "sha256": "0cb06552e9277b8e9f057da0be93d4fe7e92a6866010e0557dffd68274b4cb20"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6458/prediction.json",
+            "sha256": "4ace6291c0bc3c3e56627d2fb41339146428c5409ea665f04b9e964c192f44d0"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6458/dense.json",
+            "sha256": "ca1e48ac61cffff06816d661d2a56a0f9e8a0c72f92d0a6ba5cc0bbedf820ebc"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6458/complete.json",
+            "sha256": "3672b3ac5d88d01fa6b2ae99295969bcd5f922f6ebaf9a6595cb10fd2f45c52d"
+          }
+        ]
+      },
+      "window_count": 137
+    },
+    {
+      "key": "mrhisum_video_3286",
+      "dataset": "mrhisum",
+      "qid": "video_3286",
+      "vid": "video_3286",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 125,
+      "annotation_duration": 125,
+      "source_video": "video_3286",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_3286.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_3286",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_3286",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_3286",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_3286/input.json",
+      "input_metadata_sha256": "7fd900ffc9b6b00b48a1b1bdfa69158ccc82369ef0401b3d5d4302d7dbc98e6e",
+      "input_metadata_copy": "source_inputs/mrhisum_video_3286.json",
+      "declared_pixel_sha256": "e70edbf31c1745e38dd7c06a36143aa4618022a7866a1e738eca3570954953c9",
+      "declared_raw_rgb_sha256": "ea4b23de1e7abae3aedea63a7b46701a547bf37b76a34ad3029b9c9a5b175b08",
+      "declared_media_sha256": "20a446fdee63ad95444cbb25736c5f0ba91a8da8efa3e7414bd4ef78a3fda836",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_3286/l1.json",
+            "sha256": "7871fe843c2db14b97142cccb1f115ce34e2f4a9bd0ed8057e93085c2c0a4ac3"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_3286/dense.json",
+            "sha256": "5537c75899bfec462677527aa334bd0c6e4b8a430684a9281115719882a6b69d"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_3286/complete.json",
+            "sha256": "bc115c5ec11af77befccb2361c3b9a8acee4f25682a7baf0ef6497ee68471a5b"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_3286/prediction.json",
+            "sha256": "0451b684aadfa93808313661ba6eb029df960545f9f73af66530455d1316130f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_3286/dense.json",
+            "sha256": "8fc0fd26ed9d3f9493d6c163e90c79537b09a3f168e446dc2501761a35cdafa7"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_3286/complete.json",
+            "sha256": "3fc9b1374228a083317744548628b454e5008ca4e6f3622af7c53cab7af9784a"
+          }
+        ]
+      },
+      "window_count": 63
+    },
+    {
+      "key": "mrhisum_video_12709",
+      "dataset": "mrhisum",
+      "qid": "video_12709",
+      "vid": "video_12709",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 152,
+      "annotation_duration": 152,
+      "source_video": "video_12709",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_12709.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_12709",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_12709",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_12709",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_12709/input.json",
+      "input_metadata_sha256": "9b051310c484a406ffe5bfa1907d9aef9cbd6695ec2137029e8145760064deef",
+      "input_metadata_copy": "source_inputs/mrhisum_video_12709.json",
+      "declared_pixel_sha256": "cc8b044686d5a25056475fc0c6c1b8fce68c59b3969cf2b13b76163abf6b65af",
+      "declared_raw_rgb_sha256": "09ccd1a043ba2c8bd0e81704eb21978fff4aaefd07e9a81fa08feb29e7f380ca",
+      "declared_media_sha256": "fc3d6d5424bcd2e5a78f00f9f8e3de04edd61432992dbd64e34415c41a656cef",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_12709/l1.json",
+            "sha256": "ca2b84816a6ab5a4b10f28a2c982b2eba803cce20222fe79e1d11ad24cc6b59f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_12709/dense.json",
+            "sha256": "45e8dd52f662868b1147c183639bdf7d16d0af369e28546d0443975f06be30e6"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_12709/complete.json",
+            "sha256": "ef66d78884a5d515b622e60b5492b86130a540c52244e86e7a51e6d69ec821ae"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_12709/prediction.json",
+            "sha256": "082f8efed2a45771afecbbfa3edd9bab6cb94aa49efb4a157a17a64db7be2077"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_12709/dense.json",
+            "sha256": "9bbe532e9ee006af510d2185ec21391a4c1a88946ffcbccff329ded25441242a"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_12709/complete.json",
+            "sha256": "d8713aa03582540e939e68b678005a59124b4b0318c33eae9b63d704514ece22"
+          }
+        ]
+      },
+      "window_count": 76
+    },
+    {
+      "key": "mrhisum_video_11969",
+      "dataset": "mrhisum",
+      "qid": "video_11969",
+      "vid": "video_11969",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 207,
+      "annotation_duration": 207,
+      "source_video": "video_11969",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_11969.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_11969",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_11969",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_11969",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_11969/input.json",
+      "input_metadata_sha256": "9bd097defa6103f96b24d2772d737c08a1316a8d417ff75e59660052a640c20a",
+      "input_metadata_copy": "source_inputs/mrhisum_video_11969.json",
+      "declared_pixel_sha256": "957d29a4c2ee6f22b37550c78cf255cf5222753658b78351c1cb51c5031c1c3a",
+      "declared_raw_rgb_sha256": "815ce86a97968716fea38604f50c35373535078a0d1f3dedcb65bcd01c78f6d0",
+      "declared_media_sha256": "4b95cdd8a8a8975ed90785202a092eecd6f970c6c5be0ac72eb7702c6c034241",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_11969/l1.json",
+            "sha256": "84127ba06524f68699e1bd8c2117114b2453ac1b5e9d082d6a58d651b19bdfd4"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_11969/dense.json",
+            "sha256": "c6878101ccbdbb057891f3808c9846dea7da944ec07bdae223f449b33e55caec"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_11969/complete.json",
+            "sha256": "27fd08690eafb15a226d834498285e76b658747d0a3d2ef37564506332f1ae18"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_11969/prediction.json",
+            "sha256": "148f3e2c77b02a26ad2576b28c0a56a4bc6eeac436938e6129255807f9381cf8"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_11969/dense.json",
+            "sha256": "286dfd8d326042ed4ea46a4037f5a17000ac06b7ee7fc0ee652f935763b62ba1"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_11969/complete.json",
+            "sha256": "f32052de2d64e108aabde538eee8730b7a304be92a8f94c7c4b5c7f36e9cc201"
+          }
+        ]
+      },
+      "window_count": 104
+    },
+    {
+      "key": "mrhisum_video_22751",
+      "dataset": "mrhisum",
+      "qid": "video_22751",
+      "vid": "video_22751",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 252,
+      "annotation_duration": 252,
+      "source_video": "video_22751",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_22751.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_22751",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_22751",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_22751",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_22751/input.json",
+      "input_metadata_sha256": "25278df57dd68f95392081cac6ba062b32885205641d980ec11f8630efb001c8",
+      "input_metadata_copy": "source_inputs/mrhisum_video_22751.json",
+      "declared_pixel_sha256": "2ed792c8fbbf377dd96204207f603c80027a180bf4969476ccbbc1c58b9e5b89",
+      "declared_raw_rgb_sha256": "287647842e27fc04d6a6405bb3daf29883a0142dad7258c934a4f71831339f3e",
+      "declared_media_sha256": "cda1ca1d525ef91f051713d6ebeb533ae9465d7b1ecdff80d6363d1f0dcf3d98",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_22751/l1.json",
+            "sha256": "ce1b5d60e6c0f87f66536a3b933de7c0fd212ee2b776b32b7b45702d0504a584"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_22751/dense.json",
+            "sha256": "1fcf2fb7da8a60285dfe46a1be90b2de4d87ae1d8f176bd9c717a00048ceea86"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_22751/complete.json",
+            "sha256": "6ed6a0e259c55cc85913c5ab8bf2a29a4bcf526e3dc70b33940263f6320c8fd6"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_22751/prediction.json",
+            "sha256": "bfc1b02c519bbb7d16d11876560358a32d9dcf0636ad7dcc02025cf5f0d6f1d9"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_22751/dense.json",
+            "sha256": "691bca9f7a4ed873ef4a17e69ddcc0b8ebd1c2ab4d2a96c9d8c8347ad86219a3"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_22751/complete.json",
+            "sha256": "4f723476397ecce65ab6ad0c48e05ab3ec910650a2ace462e7030f947ed72876"
+          }
+        ]
+      },
+      "window_count": 126
+    },
+    {
+      "key": "mrhisum_video_20977",
+      "dataset": "mrhisum",
+      "qid": "video_20977",
+      "vid": "video_20977",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 153,
+      "annotation_duration": 153,
+      "source_video": "video_20977",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_20977.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_20977",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_20977",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_20977",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_20977/input.json",
+      "input_metadata_sha256": "cc742be3fbf95bb6fca8818c4257bb32a92d82349dfd1f975b63d77095171c05",
+      "input_metadata_copy": "source_inputs/mrhisum_video_20977.json",
+      "declared_pixel_sha256": "ef1221d2c47fd4089a670d6b11bcd12e85caee38e2709320d2cd4e373f64cf8f",
+      "declared_raw_rgb_sha256": "c4c755c2113804edb937f4903a57056e1ff87763aad0172ff13543630d815117",
+      "declared_media_sha256": "90012bbe809805da83ed51f5625d340aaa42358ffde07cdb7f803ca9d8961211",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_20977/l1.json",
+            "sha256": "8f9fe834bd978748e753224aef99c27271b2ae88283967dcd3f18185c2b65d0f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_20977/dense.json",
+            "sha256": "3fa06825c3dd626c3583ba4772ad2c09105198f1700c636dbc934657836be1d2"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_20977/complete.json",
+            "sha256": "e47cedccf733078b0b88a5e00227f0f9e0e999d1850fef6b57dd8a19fedf6b93"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_20977/prediction.json",
+            "sha256": "2aa9fb609cd0b7676206c33b3ef708f81ad44be340b221e4e76fca73b9e167db"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_20977/dense.json",
+            "sha256": "814c52d70a78f02dcecaf00d324622f858bf21987ceb433448c109b7c7f5b1cd"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_20977/complete.json",
+            "sha256": "9e9147caa33a7243ab4ca6ee7ca777960416593afc58bb16e4121b3555ca5187"
+          }
+        ]
+      },
+      "window_count": 77
+    },
+    {
+      "key": "mrhisum_video_23227",
+      "dataset": "mrhisum",
+      "qid": "video_23227",
+      "vid": "video_23227",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 215,
+      "annotation_duration": 215,
+      "source_video": "video_23227",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_23227.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23227",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_23227",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23227",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_23227/input.json",
+      "input_metadata_sha256": "a4b7114c47d12db4afbf1084a1da164881759d638be48d55fc6de257e97b771f",
+      "input_metadata_copy": "source_inputs/mrhisum_video_23227.json",
+      "declared_pixel_sha256": "c57e6fd0360ac5d2edbc3b6a990d8ed08fefebf75bf22ef0a754a7da0cd4dbfa",
+      "declared_raw_rgb_sha256": "1155177fc8fef451897d897b8d277f84ffdee8a1a7d10bc9fc79cc4db0d3c5ff",
+      "declared_media_sha256": "4a0effc8cf0734cbce72a8d2e6e913231dc383c77e1d28bf68c2dd5ed7df61ad",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23227/l1.json",
+            "sha256": "42902c4d55a6a7d543f6780defe4770e1c019c9b0d66b550175bf42247a97429"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23227/dense.json",
+            "sha256": "72e2485e76dbaf7d8dd7167a2706f0667702ce22f037632f2d1e39031b099452"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_23227/complete.json",
+            "sha256": "dbdc643bff21a759d1160512eeadb27e25e49a0a36e3ea94824eeb398a41d23e"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23227/prediction.json",
+            "sha256": "cf3dd4a07c791a642b4dd8d1dfd7ed82ce00884c07f7798eb23e0602e2e7dc78"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23227/dense.json",
+            "sha256": "2c1af635a6158cf728ffa7b8f47c219a0771cd2f4d5169a200bbaba972816ad0"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_23227/complete.json",
+            "sha256": "d8abbb984e7895d4b54da2c99d38e9dbb995eff86c89f5240c97ee1e909dc9a9"
+          }
+        ]
+      },
+      "window_count": 108
+    },
+    {
+      "key": "mrhisum_video_13919",
+      "dataset": "mrhisum",
+      "qid": "video_13919",
+      "vid": "video_13919",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 242,
+      "annotation_duration": 242,
+      "source_video": "video_13919",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_13919.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_13919",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_13919",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_13919",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_13919/input.json",
+      "input_metadata_sha256": "ca333cddf4a4e76c32e69e9cb6b4fcfeab8078432580b2c9235d9a819ee14abe",
+      "input_metadata_copy": "source_inputs/mrhisum_video_13919.json",
+      "declared_pixel_sha256": "27b4a3967fc712bdb838678c60195623763a6863b6f1c11798398f94b6dec357",
+      "declared_raw_rgb_sha256": "6765758aead46c90b802cb39f069725c374f61ac5b52689f7b9a9d5e89dbf1e5",
+      "declared_media_sha256": "05c7d989bdd838e265a76c8dcd75f20cf3b409c45e47834a8377b23ae8374155",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_13919/l1.json",
+            "sha256": "863de73a6c96d44bee7ccaa027da01da815921e6312d1298aba719a08387d056"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_13919/dense.json",
+            "sha256": "2508e86b3b0ad04e8d6b3dc8b9532c035cef7663e154ceca9c194aac04697611"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_13919/complete.json",
+            "sha256": "1e929408a1792b077ecda0c7bb0ba894744a5bd16ac5f8434dcaf41754926cc5"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_13919/prediction.json",
+            "sha256": "cc87b8cfed80ec2ebb78a48ea72c7dd28ec58c014cbe40c2805fd6c7427cb285"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_13919/dense.json",
+            "sha256": "db4199ddb7016d07ff8a7ce89fb49f97b565141cbac58aa1eb0be7e81862989d"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_13919/complete.json",
+            "sha256": "07a24f1e4e2c57ac4ac4ac6eef236386a64e05cf96a1ada31391d87e82899bd5"
+          }
+        ]
+      },
+      "window_count": 121
+    },
+    {
+      "key": "mrhisum_video_28366",
+      "dataset": "mrhisum",
+      "qid": "video_28366",
+      "vid": "video_28366",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 167,
+      "annotation_duration": 167,
+      "source_video": "video_28366",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_28366.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_28366",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_28366",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_28366",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_28366/input.json",
+      "input_metadata_sha256": "9a1431b274324e90de7eb7f1f810d5cada7924bcb95b22da736f594364c4f5e1",
+      "input_metadata_copy": "source_inputs/mrhisum_video_28366.json",
+      "declared_pixel_sha256": "55d4e4942fdb4dcace88527a5b58b9b1d585b14b7d0f222dd01ebb9b1b27f1e6",
+      "declared_raw_rgb_sha256": "8c04e96e8a13f14cd13066968a8224d529f21a3e4c00ec86da80acc5d76ff164",
+      "declared_media_sha256": "17b6b94e9351b51fecd79d8a4715717c27e1c3e65abfdd9fe9091f353cf55a5e",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_28366/l1.json",
+            "sha256": "c967e648d136dbc506d2a787f2f9dd6eb3d10f91b17c162e16263c3f80bf09ad"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_28366/dense.json",
+            "sha256": "cbd74a4526ee98dd9b780087b4d1e6ab3a27ee825802181a1927e5b8659d1fc5"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_28366/complete.json",
+            "sha256": "ce47c512d8f4abec88bba3b10c4564989e339f12ac15afb1d939118c33c00900"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_28366/prediction.json",
+            "sha256": "055d09ffb3293011d655e34871fbffa21121a95652bdba78fa43a56c3f631579"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_28366/dense.json",
+            "sha256": "80b4c6f3ffc74694cd8342516e927fac898d214bf5932f29d7de85cc175a61ec"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_28366/complete.json",
+            "sha256": "b8a5ec13cc3d4d6ce6ac066cc246c9cdfbc5b1dd6be6c7b0d24fdfc8b3490639"
+          }
+        ]
+      },
+      "window_count": 84
+    },
+    {
+      "key": "mrhisum_video_24642",
+      "dataset": "mrhisum",
+      "qid": "video_24642",
+      "vid": "video_24642",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 214,
+      "annotation_duration": 214,
+      "source_video": "video_24642",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_24642.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_24642",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_24642",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_24642",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_24642/input.json",
+      "input_metadata_sha256": "a1fcc1097c65c84023e62a957fdb305a2227f16877c62021781367c1f6926577",
+      "input_metadata_copy": "source_inputs/mrhisum_video_24642.json",
+      "declared_pixel_sha256": "8a9a41fd4b74ecd40f0d0a37f8edad0b0e52fb1bed48f70c4845e3db4cd38c92",
+      "declared_raw_rgb_sha256": "d8b6029bc1a1721407dd711c1457cc1d5132838f5eb2de22022ae472326b74eb",
+      "declared_media_sha256": "850fbcf3977ff996802b36275f9c58f7c7c6af6ead592e75e49b5c55e6be51ec",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_24642/l1.json",
+            "sha256": "c295b94952cdaf64bd1db1f822ebe6f07eb96d80bca7f083bb76d8649e825cb5"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_24642/dense.json",
+            "sha256": "1e19c0a82e883c25615abdfbfe746b2f89a35cfecac8bc0a1c3a510b06684786"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_24642/complete.json",
+            "sha256": "64a2655f82e0c93f76a12a9d99f7dd009c39b633d6b2de6000e139d8eb18e250"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_24642/prediction.json",
+            "sha256": "645e4d484fe1c188c4ad975532c5d8975538b61baecb6a2ed2b5f44b36f1612f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_24642/dense.json",
+            "sha256": "1bb67b88afac57730e920fa919dc1bbaf62d1302b1c95379af2c86464137e2c1"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_24642/complete.json",
+            "sha256": "10b802b9062f3f81c49722e7d6cbbee1bfd41bb16ebb92d2fc5ae19477912f8e"
+          }
+        ]
+      },
+      "window_count": 107
+    },
+    {
+      "key": "mrhisum_video_26854",
+      "dataset": "mrhisum",
+      "qid": "video_26854",
+      "vid": "video_26854",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 148,
+      "annotation_duration": 148,
+      "source_video": "video_26854",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_26854.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26854",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_26854",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26854",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_26854/input.json",
+      "input_metadata_sha256": "1c591d8ea75e837baf9551e90ce10a8db3fb595c77f0e24eb641ec37e85a9956",
+      "input_metadata_copy": "source_inputs/mrhisum_video_26854.json",
+      "declared_pixel_sha256": "8573bb4e30470b8b3119e573f01b4a194b65c0856996804100928111e77d4da9",
+      "declared_raw_rgb_sha256": "0fc347e85a3425ee2c8ea94ec144c18a1d8ebc048f42c3555864c489107f7a4d",
+      "declared_media_sha256": "5b38a1c6be6e16336379e995e04fa1b949a0d4df9a5a0d5ce914a31895b1a573",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26854/l1.json",
+            "sha256": "57618bede0a8d3a592ffccf74c54e0fe29db39c2f83f1eb2e66de61c7200fb10"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26854/dense.json",
+            "sha256": "9294921fa64698246f40128d3e36ebec6e09a184db39eecafcea368effd48b05"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_26854/complete.json",
+            "sha256": "db898709658a004af66e75ae876b2a88339ac0d7fdae651f748f2223d9f2bb22"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26854/prediction.json",
+            "sha256": "3d1e44c2460d384144531fb83c0a1c8509d49b4d8693e2ea65adb6bb8dcbc7a1"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26854/dense.json",
+            "sha256": "a529a4226d983b702ab1ad282ae24b061f5b182041ec8a0d27ed6f8f5382a09f"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_26854/complete.json",
+            "sha256": "77b589bfc1201e51fc84f56fafc83a8295ba9ea4fc582d6015713c704c57673d"
+          }
+        ]
+      },
+      "window_count": 74
+    },
+    {
+      "key": "mrhisum_video_1865",
+      "dataset": "mrhisum",
+      "qid": "video_1865",
+      "vid": "video_1865",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 280,
+      "annotation_duration": 280,
+      "source_video": "video_1865",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_1865.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_1865",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_1865",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_1865",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_1865/input.json",
+      "input_metadata_sha256": "50f444964f6447be20df82e2776b0ecd257585ac7dd70c5ee8209955eeeda90f",
+      "input_metadata_copy": "source_inputs/mrhisum_video_1865.json",
+      "declared_pixel_sha256": "febe91c9c732a31b05116c02095d5fff2b47268035eafcff4cf4a725103e52d5",
+      "declared_raw_rgb_sha256": "0e8e3186af84c97d3912cacc52f56c67de9a7de8b38ef8037dfaa87b797d33bb",
+      "declared_media_sha256": "50f45f2daf8ecf7e4bb3717acf4376aaa6a98177c0e156b7eedf817fe925facb",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_1865/l1.json",
+            "sha256": "3006724959e81175784fba95d818d91198d5980566b3d581304a9f6257bfdd67"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_1865/dense.json",
+            "sha256": "7630c2559b753a3035fe3a2dbc45657c48f647d862c8a5e1c5264fbf07ebea60"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_1865/complete.json",
+            "sha256": "7101953b8c702161cf45a70ae7569eb44b820a009a9970b0be36745ebff71314"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_1865/prediction.json",
+            "sha256": "a601f81487f271234d90a49f518abde5ae9cb6c8f241816ee6605f204b1b6189"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_1865/dense.json",
+            "sha256": "5da81e47e46a0b06fe02a646a2187bd867f7efbfe162119a94680a2bfd146bde"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_1865/complete.json",
+            "sha256": "afed55a7935a567ea4c0136f9a8b3949f0e3d9b1104b1875db4224a41d0ee415"
+          }
+        ]
+      },
+      "window_count": 140
+    },
+    {
+      "key": "mrhisum_video_2718",
+      "dataset": "mrhisum",
+      "qid": "video_2718",
+      "vid": "video_2718",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 202,
+      "annotation_duration": 202,
+      "source_video": "video_2718",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_2718.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_2718",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_2718",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_2718",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_2718/input.json",
+      "input_metadata_sha256": "d554adc510038810b12894e896c1af69d672d32dbb0ce656ab8e6c8ef7dfdf99",
+      "input_metadata_copy": "source_inputs/mrhisum_video_2718.json",
+      "declared_pixel_sha256": "bf0d3b8562a1396dc104d2295ef2c72acb4df75b2e12afd1e390ddb872fed9a6",
+      "declared_raw_rgb_sha256": "76a70681a4bc3eacd2a95002495da8df3b69204a494e9078b93f5d9c133bc184",
+      "declared_media_sha256": "6f7c6d99fe764ac091abd02be0fac12e00d319500d00d1c85b28dc8de1c71b18",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_2718/l1.json",
+            "sha256": "00836c9d4fc3c5bbe15705399a1a7e7cd22f1dfe651419c5766375233d5c6f26"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_2718/dense.json",
+            "sha256": "f6f3b89b5d2def09389152013813448ed3429c5b464f553907572cc58dc51e85"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_2718/complete.json",
+            "sha256": "40530f6585e1c65def33151e35a11cd35f8185ce03c35696ff20abfaa1a47e97"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_2718/prediction.json",
+            "sha256": "a13b2e4cceb50f260b70c6517d9bec5c7137d2793105d59453ddbc3112d4b217"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_2718/dense.json",
+            "sha256": "f97f586ef4d3f3d8078084b9dd43fc9c1daa7cc85cbf9cb3edb31060be2c6cce"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_2718/complete.json",
+            "sha256": "fd957cc3e1ab5a310f7b8b12495f578beafd11ef0c3272f848d19c8f1576ecd3"
+          }
+        ]
+      },
+      "window_count": 101
+    },
+    {
+      "key": "mrhisum_video_16773",
+      "dataset": "mrhisum",
+      "qid": "video_16773",
+      "vid": "video_16773",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 240,
+      "annotation_duration": 240,
+      "source_video": "video_16773",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_16773.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_16773",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_16773",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_16773",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_16773/input.json",
+      "input_metadata_sha256": "074f179d8fb6e290039bec9320785d05389a35ab26529d23c42f5c862dc66156",
+      "input_metadata_copy": "source_inputs/mrhisum_video_16773.json",
+      "declared_pixel_sha256": "69de0aa723920bcc5425c7227f341f810d8423018a8219a7e6fda7cd3bf65c75",
+      "declared_raw_rgb_sha256": "cbd7f4dbe7a1a031494e68f8ad3258fbb8ebd6d631a83bd570be0a2552f950d5",
+      "declared_media_sha256": "f8d4b7a4ab1ec817e588b897b72c54e6ba6f78dbe645774ed1a02c04ef736290",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_16773/l1.json",
+            "sha256": "5ee124aa95ab6060a3f9cae294ddb0582717f4e75602a3e0c196c3d03aa49009"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_16773/dense.json",
+            "sha256": "408a8bef8feb5d84ef2fec514a1a0d364f9ddaab1de8faee932a41b1f4792d80"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_16773/complete.json",
+            "sha256": "9e70109c88133f94877591010cffdf334b14bf4bdbf27077d71e0974286bd2cd"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_16773/prediction.json",
+            "sha256": "1b184a9774829c47fa93129d880c4c2ac05c4522c615548b58e5a6ac099670c2"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_16773/dense.json",
+            "sha256": "6e1fd0e10fc89813e38e3351f59e0a78c5c3f547f33e1ff7599c175cf70a7b2a"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_16773/complete.json",
+            "sha256": "bbb6809f908c3a622ac8cf72dc94ef0c6eabe2f65fee93adb5fb1d4b850012af"
+          }
+        ]
+      },
+      "window_count": 120
+    },
+    {
+      "key": "mrhisum_video_21096",
+      "dataset": "mrhisum",
+      "qid": "video_21096",
+      "vid": "video_21096",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 194,
+      "annotation_duration": 194,
+      "source_video": "video_21096",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_21096.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_21096",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_21096",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_21096",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_21096/input.json",
+      "input_metadata_sha256": "1a1fe13c961d090edd8c082ecd61fda1387c55cdd913122857c2b55ed953bc6d",
+      "input_metadata_copy": "source_inputs/mrhisum_video_21096.json",
+      "declared_pixel_sha256": "e0845048af130062fe03fb5a4e9e10053106c1c889f0ebbc04f87fc69e7d83b2",
+      "declared_raw_rgb_sha256": "0274e4f8112a4ae98ef8a8570c293ec69c7b717afbbec12182dbdaa3886b0c5b",
+      "declared_media_sha256": "bf215a2bfbd69707ef472d45ac4e03018c551169f8b8f03ddb30c7489a48a1c8",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_21096/l1.json",
+            "sha256": "2b83faae99e0a981d090233a95a27681b1dcb7d066dea71e6b8d77af18e69499"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_21096/dense.json",
+            "sha256": "be531d4e867f3a2178dedee2766a348730d7ffe2b389a4cd60ba43d804a58472"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_21096/complete.json",
+            "sha256": "116d08cba178c8e9a5f1964c0f03679e067f54310411c989431364973a85d093"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_21096/prediction.json",
+            "sha256": "b4dadbef8ac078dd3418be945a7bf6d33edb28bfbe4551ef230c4136e3ef4904"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_21096/dense.json",
+            "sha256": "a256a06a93edef8dd97b807465be4084bd53e8922ec5e143e91cdc9d38045dcb"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_21096/complete.json",
+            "sha256": "22f76d47dc964d6ce3cf7d246fc94ee8bf1601c52ef0cde464028bfc1613493c"
+          }
+        ]
+      },
+      "window_count": 97
+    },
+    {
+      "key": "mrhisum_video_10906",
+      "dataset": "mrhisum",
+      "qid": "video_10906",
+      "vid": "video_10906",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 189,
+      "annotation_duration": 189,
+      "source_video": "video_10906",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_10906.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_10906",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_10906",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_10906",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_10906/input.json",
+      "input_metadata_sha256": "f056e533e4dc983f67cca7a6a40c6c39e468cc6f4135cade19a6fbda9ba80184",
+      "input_metadata_copy": "source_inputs/mrhisum_video_10906.json",
+      "declared_pixel_sha256": "c2e71020562bb1b76a27571dd458c92760fc833c4a1018067cb33ab40a321c57",
+      "declared_raw_rgb_sha256": "56927fda05c0c97d6e1a3d4ae7899ec1a90daa4179a97fa4f3910738bea4d7f1",
+      "declared_media_sha256": "783774410a653578ed89eaa911149389a8a58f077e98193f1d281211b1eabf51",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_10906/l1.json",
+            "sha256": "fed2c471a7a47f142f20f763f56225e093e1c93f9afb16051be595d2eb7857b9"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_10906/dense.json",
+            "sha256": "79e300df55e742e83cbf6fd59a738d86b32410ab57f9f356191627e01128d9b2"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_10906/complete.json",
+            "sha256": "c89b73e1de382da9e5ed891775d4376332d1c1a3c79d97d92478bca7b101c5fa"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_10906/prediction.json",
+            "sha256": "6dd191992b19e6a7ac6b6b56f96bd0842e518ef82e4e534c508a836c591744db"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_10906/dense.json",
+            "sha256": "00b6a636c1058b610dbb92b1591e0a66affca4fe8d905201cc35f119decefffd"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_10906/complete.json",
+            "sha256": "47d49eedd7849f8f696e02a1753b26e188a09d31c6b8786e7ac7797b09ab440f"
+          }
+        ]
+      },
+      "window_count": 95
+    },
+    {
+      "key": "mrhisum_video_6643",
+      "dataset": "mrhisum",
+      "qid": "video_6643",
+      "vid": "video_6643",
+      "query": "Highlight of this video.",
+      "query_condition": "Highlight of this video.",
+      "duration": 218,
+      "annotation_duration": 218,
+      "source_video": "video_6643",
+      "video_path": "/ssd/linyifei/longvt-repro/benchmark_data/MR.HiSum/raw/videos/video_6643.mp4",
+      "qa_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6643",
+      "qa_input_source": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/inputs/mrhisum_video_6643",
+      "single_tg_source": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6643",
+      "input_metadata_original_path": "/ssd/linyifei/highlightjev/runs/tg_context_qv20_mr20_20261116_v1/inputs/mrhisum_video_6643/input.json",
+      "input_metadata_sha256": "c797328ba39cdd146ad8572d2a04014cacf83c25abf4c11926431f8e6e166803",
+      "input_metadata_copy": "source_inputs/mrhisum_video_6643.json",
+      "declared_pixel_sha256": "dfc0c34f50acf1544b08a519258631dbf100ad7d2cb40c2d72dcc820f33c388c",
+      "declared_raw_rgb_sha256": "53167f94d6a74876381d2367db22f1c44e005ab4b3cddfb016cf0fc3f122e12b",
+      "declared_media_sha256": "1e483de3979cf7f117225dc434235ec18ccf2a68b0380288247a51de3f28a423",
+      "prefix_time_policy": "official nominal sampling pair midpoints",
+      "historical_controls": {
+        "QA5_legacy": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6643/l1.json",
+            "sha256": "d57d145140b205081866df40ed8ff87fd8282153ef5588d927ab112b74fc2f28"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6643/dense.json",
+            "sha256": "751d0fd9276920e1b7de60bc827bd9cb93d37ad88d7fd4287db37129c229fe64"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/l1_full_qv1550_mr1888_20261113_fast_v1/cases/mrhisum_video_6643/complete.json",
+            "sha256": "772dd15d98e3ea1baa54237d0264b84cc44cdb90bcbdec94375f6c63dd5c359e"
+          }
+        ],
+        "TG_single": [
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6643/prediction.json",
+            "sha256": "8d6a587eab4de75c2e3159f493ef9b775186d7226887a05d73d848f88cda35b9"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6643/dense.json",
+            "sha256": "2045d9244e3c8cea49c5536c4758354f57c9085a4eb09509679b1349effc5002"
+          },
+          {
+            "path": "/ssd/linyifei/highlightjev/runs/tg_full_mr1888_20261113_v1/cases/mrhisum_video_6643/complete.json",
+            "sha256": "c72204917e8a83504cb197b22b3c8e57fbfb17cefd25f31a579ef99b170271fd"
+          }
+        ]
+      },
+      "window_count": 109
+    }
+  ],
+  "counts": {
+    "qv": {
+      "cases": 20,
+      "windows": 1488,
+      "empty_windows": 0,
+      "limited_windows": 0
+    },
+    "mrhisum": {
+      "cases": 20,
+      "windows": 1971,
+      "empty_windows": 0,
+      "limited_windows": 3
+    }
+  },
+  "functional_selection_rule": "sha256(version + ':' + key) minimum per dataset; floor(N * (0.2, 0.5, 0.8))",
+  "functional_selection": [
+    {
+      "dataset": "qv",
+      "case_key": "qv_5926",
+      "selection_hash": "009ccdc87bed3082b7b19b54bada2e68853e0483d6c793cc5825da54ec91235f",
+      "window_ids": [
+        "qv_5926:c0015",
+        "qv_5926:c0037",
+        "qv_5926:c0060"
+      ],
+      "windows": [
+        [
+          30.0,
+          32.0
+        ],
+        [
+          74.0,
+          76.0
+        ],
+        [
+          120.0,
+          122.0
+        ]
+      ]
+    },
+    {
+      "dataset": "mrhisum",
+      "case_key": "mrhisum_video_6643",
+      "selection_hash": "054b535c6844c33603a5199005a7e82e44eb18992f63ddb49f4c207a5776cc0d",
+      "window_ids": [
+        "mrhisum_video_6643:c0021",
+        "mrhisum_video_6643:c0054",
+        "mrhisum_video_6643:c0087"
+      ],
+      "windows": [
+        [
+          42.0,
+          44.0
+        ],
+        [
+          108.0,
+          110.0
+        ],
+        [
+          174.0,
+          176.0
+        ]
+      ]
+    }
+  ],
+  "pixel_hashes_status": "Declared by previously frozen input metadata; this document preparation did not decode or rehash pixels."
+}

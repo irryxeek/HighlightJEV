@@ -1,0 +1,24 @@
+{
+  "source_run": "/ssd/linyifei/highlightjev/runs/event_rank_full_qv1550_mr1888_20261117_v1",
+  "new_model_calls": 0,
+  "new_gpu_allocations": 0,
+  "old_accounting_exact": true,
+  "torn_tails": [],
+  "cost": {
+    "attempts": 83519,
+    "successes": 83519,
+    "failed": 0,
+    "unresolved": 0,
+    "logical_input_tokens": 1447475609,
+    "phases": {
+      "event_merge": 9007,
+      "event_relative": 74512
+    },
+    "ledgers_sha256": {
+      "/ssd/linyifei/highlightjev/runs/event_rank_full_qv1550_mr1888_20261117_v1/shard_0/requests.jsonl": "87f82c1be93e377f4b74cb36d2f2f2ed2a4ab54032223c932eb0720c5ce98ad3",
+      "/ssd/linyifei/highlightjev/runs/event_rank_full_qv1550_mr1888_20261117_v1/shard_1/requests.jsonl": "9b9586073513c096fb0427344680df0b0cf809b2dc13f1879d78abd9435de2ec",
+      "/ssd/linyifei/highlightjev/runs/event_rank_full_qv1550_mr1888_20261117_v1/shard_2/requests.jsonl": "8cab2c0e11ca27d866f4b43651c65ac8cde13cf4dd3c50614364568a540605af",
+      "/ssd/linyifei/highlightjev/runs/event_rank_full_qv1550_mr1888_20261117_v1/shard_3/requests.jsonl": "303b71e2361c277b41a718b50a35dec6c2492851798abf18b2d8e2061b1ade5a"
+    }
+  }
+}

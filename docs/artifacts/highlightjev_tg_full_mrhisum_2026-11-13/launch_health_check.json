@@ -1,0 +1,37 @@
+{
+  "time": 1794563564.2241304,
+  "phase": "running",
+  "completed": 62,
+  "total": 1888,
+  "request_counts": {
+    "started": 191,
+    "complete": 188
+  },
+  "by_shard": {
+    "shard_0": {
+      "started": 49,
+      "complete": 48
+    },
+    "shard_1": {
+      "started": 49,
+      "complete": 48
+    },
+    "shard_2": {
+      "started": 42,
+      "complete": 42
+    },
+    "shard_3": {
+      "started": 51,
+      "complete": 50
+    }
+  },
+  "failures": [],
+  "worker_pids": [
+    25694,
+    25717,
+    25736,
+    25759
+  ],
+  "all_workers_alive": true,
+  "elapsed_seconds": 140.33361983299255
+}

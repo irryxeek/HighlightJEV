@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReVALUE · TVSum 样本对比</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/tvsum.css?v=20261110-gt-timeline">
+</head>
+<body class="tvsum-page">
+  <a class="skip-link" href="#workspace">跳转到样本详情</a>
+  <header class="topbar">
+    <div class="brand"><span class="brand-symbol">R<span>↗</span></span><span>ReVALUE<span class="brand-sub">RESEARCH WORKSPACE</span></span></div>
+    <div class="top-context"><span class="divider"></span>TVSum <span class="slash">/</span> <strong>高光与记忆对比</strong></div>
+    <span class="readonly"><span class="status-dot"></span>已完成实验 · 只读</span>
+    <button class="icon-button mobile-menu" id="tvsum-menu" aria-label="打开视频列表" aria-expanded="false">☰</button>
+  </header>
+  <div class="app-shell">
+    <button class="sidebar-scrim" id="tvsum-scrim" aria-label="关闭视频列表" hidden></button>
+    <aside class="sidebar" id="sidebar" aria-label="TVSum 视频浏览">
+      <nav class="dataset-tabs" aria-label="数据集"><a href="/">QVHighlights</a><a href="/tvsum" aria-current="page">TVSum</a></nav>
+      <div class="sidebar-heading"><div><p class="eyebrow">HIGHLIGHT COMPARISON</p><h2>TVSum <span>50 视频</span></h2></div></div>
+      <p class="sidebar-description" id="tvsum-model">正在读取实验批次…</p>
+      <label class="tvsum-scope-label">实验批次<select id="tvsum-experiment" aria-label="选择TVSum实验批次"></select></label>
+      <label class="tvsum-scope-label">查看范围<select id="tvsum-scope" aria-label="选择TVSum实验范围"></select></label>
+      <label class="tvsum-scope-label">汇总指标<select id="tvsum-metric" aria-label="选择评价指标"><option value="Top5_AP">Top-5 mAP · 原 UMT</option><option value="mAP15">mAP15 · 完整排序补充</option><option value="mAP50">mAP50 · 完整排序补充</option></select></label>
+      <label class="search-box"><input id="tvsum-search" type="search" placeholder="搜索视频 ID" aria-label="搜索TVSum视频" autocomplete="off"></label>
+      <div class="list-heading"><span id="tvsum-count">正在读取…</span><span>固定清单</span></div>
+      <div id="tvsum-list" class="case-list" role="list" aria-label="TVSum样本列表"></div>
+      <div class="sidebar-footer">按原清单显示完整分母；这些视频已用于开发。不同批次的模型、帧和导出方式不同。</div>
+    </aside>
+    <main id="workspace" tabindex="-1">
+      <div class="page-heading"><div><p class="eyebrow">OBSERVE · COMPARE · TRACE</p><h1>TVSum 样本对比</h1><p class="page-description" id="tvsum-description">对照选片结果，追溯实际读取的事实与价值证据。</p></div><div class="run-date"><span>当前实验批次</span><strong id="tvsum-date">正在读取…</strong></div></div>
+      <div id="tvsum-summary" class="metric-grid" aria-label="当前完整范围的Top-5 mAP"></div>
+      <p class="tvsum-boundary" id="tvsum-metric-note">Top-5 mAP 沿用 UMT。mAP15 / mAP50 是完整排序的补充评价：2秒格、20人GT均值的最高15% / 50%为正例，不是IoU阈值。各指标均为百分数。</p>
+      <div id="tvsum-error" class="load-error" role="alert" hidden></div>
+      <div id="tvsum-loading" class="loading-state" role="status"><span class="spinner"></span><p>正在读取冻结实验产物…</p></div>
+      <section id="tvsum-detail" hidden>
+        <div class="tvsum-case-title"><div><p class="eyebrow" id="tvsum-cohort"></p><h2 id="tvsum-vid"></h2></div><button id="tvsum-download" class="text-button">下载本视频记录 ↓</button></div>
+        <div class="tvsum-task"><span>原任务文本</span><blockquote id="tvsum-query"></blockquote><p>通用高光任务；五类价值为可选视角，不要求全部成立。未提供音频。</p></div>
+        <section class="panel tvsum-ground-truth" aria-label="官方重要性标注参考">
+          <div class="panel-heading"><div><span class="section-index">GT</span><h3>官方重要性标注参考</h3></div><label class="tvsum-inline-label">参考范围<select id="tvsum-gt-mode" aria-label="官方评分参考范围"><option value="GT15">均分最高15% · 相邻片段合并</option><option value="GT_top5">均分最高5个2秒片段</option><option value="GT50">均分最高50% · 相邻片段合并</option><option value="GT_all">全部2秒标注片段</option></select></label></div>
+          <p class="tvsum-note" id="tvsum-gt-description"></p>
+          <div class="tvsum-gt-chart-wrap"><div id="tvsum-gt-chart" class="tvsum-gt-chart" aria-label="全视频官方20人平均重要性评分"></div></div>
+          <div class="tvsum-gt-axis"><span>0 秒</span><span>重要性评分 1–5 · 点击柱形查看原始20人评分并播放</span><span id="tvsum-gt-end"></span></div>
+          <div id="tvsum-gt-intervals" class="tvsum-gt-intervals" aria-label="按官方评分导出的参考片段"></div>
+          <p id="tvsum-gt-detail" class="tvsum-gt-detail" aria-live="polite"></p>
+          <details class="tvsum-gt-source"><summary>标注来源与参考片段生成规则</summary><p id="tvsum-gt-source"></p><a href="https://github.com/yalesong/tvsum" target="_blank" rel="noopener noreferrer">TVSum 官方标注说明 ↗</a></details>
+        </section>
+        <section class="panel tvsum-results" aria-label="本视频各方法结果">
+          <div class="panel-heading"><div><span class="section-index">01</span><h3>同一视频 · 各方法结果</h3></div><span class="small-muted" id="tvsum-duration"></span></div>
+          <div class="tvsum-table-wrap"><table id="tvsum-results-table" class="comparison-table"><thead><tr><th>方法</th><th>Top-5 AP</th><th>AP15</th><th>AP50</th><th>评价实际 Top-5（秒）</th><th>模型推荐 / 输出形式</th></tr></thead><tbody></tbody></table></div>
+          <p class="tvsum-note">AP 与评价选片顺序直接读取已完成的评价。推荐中的同 tier 为并列；分数移位、原有同分及导出规则可能改变最终 Top-5。点击区间在右侧播放器查看。</p>
+        </section>
+        <section class="panel tvsum-playback" aria-label="原视频高光片段对比">
+          <div class="panel-heading"><div><span class="section-index">02</span><h3>原视频片段对照</h3></div><label class="tvsum-inline-label">播放内容<select id="tvsum-play-mode"><option value="native">评价实际 Top-5</option><option value="recommended">模型原始推荐</option></select></label></div>
+          <div class="tvsum-players">
+            <article class="tvsum-player"><label>官方标注 / 参照方法<select id="tvsum-left-arm"></select></label><video id="tvsum-left-video" controls muted playsinline preload="metadata"></video><select id="tvsum-left-clip" aria-label="左侧高光区间"></select><p id="tvsum-left-note" class="tvsum-note"></p></article>
+            <article class="tvsum-player"><label>查看方法与证据<select id="tvsum-right-arm"></select></label><video id="tvsum-right-video" controls muted playsinline preload="metadata"></video><select id="tvsum-right-clip" aria-label="右侧高光区间"></select><p id="tvsum-right-note" class="tvsum-note"></p></article>
+          </div>
+          <p class="tvsum-note">播放已有原视频，并在所选区间终点暂停；下方仅展示当时模型输入的旧采样帧。视频连续画面没有送入本轮新推理。</p>
+          <p class="tvsum-note tvsum-timeline-legend">金色时间轴：由官方评分导出的参考片段，点击在左侧播放。其余颜色：各模型评价Top-5，点击在右侧播放。</p>
+          <div id="tvsum-timeline" class="tvsum-timeline" aria-label="官方评分参考与各模型选片的时间分布"></div>
+        </section>
+        <div class="tvsum-evidence-grid">
+          <section class="panel tvsum-observation" aria-label="真实输入帧">
+            <div class="panel-heading"><div><span class="section-index">03</span><h3>模型看到的画面</h3></div><span id="tvsum-frame-count" class="small-muted"></span></div>
+            <img id="tvsum-frame" alt="冻结的模型输入帧">
+            <p id="tvsum-frame-caption" class="tvsum-note"></p>
+            <div id="tvsum-frames" class="tvsum-filmstrip" aria-label="输入帧缩略图"></div>
+            <p class="tvsum-note">此处为已保存的输入缓存。选择“逐次记录”可定位本次调用的实际输入帧；记忆批次缓存同时包含建库与选片用帧。观察点之间不保证动作连续发生。</p>
+          </section>
+          <section class="panel tvsum-evidence" aria-label="选片理由与实际输入记忆">
+            <div class="panel-heading"><div><span class="section-index">04</span><h3 id="tvsum-evidence-title">判断依据</h3></div></div>
+            <div id="tvsum-tabs" class="tabs" role="tablist" aria-label="证据类别"></div>
+            <div id="tvsum-evidence-content" class="tvsum-evidence-content" role="tabpanel" tabindex="0"></div>
+          </section>
+        </div>
+        <p class="tvsum-boundary">文字事实和价值判断来自模型，尚无独立人工语义核验。窗口评分组只生成单token概率，不提供文字理由；核验组显示原始invalid，不修写失败。此查看器只读取已完成产物。</p>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="/tvsum.js?v=20261117-evidence-playback"></script>
+</body>
+</html>

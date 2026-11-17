@@ -1,0 +1,92 @@
+{
+  "captured_unix": 1794559425.9112978,
+  "completed_case_receipts": 94,
+  "reused": 20,
+  "new_completed": 74,
+  "status": {
+    "phase": "running",
+    "completed": 94,
+    "total": 1550,
+    "reused": 20,
+    "pending_shards": [],
+    "progress": {
+      "0": {
+        "case": "qv_5256",
+        "phase": "cpu_input",
+        "completed": 19,
+        "total": 383,
+        "attempts": 57,
+        "time": 1794559423.9801733
+      },
+      "1": {
+        "case": "qv_7527",
+        "phase": "cpu_input",
+        "completed": 19,
+        "total": 383,
+        "attempts": 57,
+        "time": 1794559423.5029655
+      },
+      "2": {
+        "case": "qv_298",
+        "phase": "cpu_input",
+        "completed": 18,
+        "total": 382,
+        "attempts": 54,
+        "time": 1794559422.847653
+      },
+      "3": {
+        "case": "qv_2851",
+        "phase": "inference",
+        "completed": 18,
+        "total": 382,
+        "attempts": 54,
+        "time": 1794559422.9315813
+      }
+    },
+    "workers": {
+      "0": {
+        "pid": 48726,
+        "gpu_uuid": "GPU-52bc8c91-36c3-e8a6-29d7-855731f40568"
+      },
+      "1": {
+        "pid": 48744,
+        "gpu_uuid": "GPU-e79c6a8a-f8b3-022f-cb1d-ae1d0ec8c6c0"
+      },
+      "2": {
+        "pid": 48757,
+        "gpu_uuid": "GPU-085557b9-ee2b-1d9f-0092-ff58c8f7e103"
+      },
+      "3": {
+        "pid": 48782,
+        "gpu_uuid": "GPU-9b39095c-bc69-aa41-f4f5-87c7832cb7b4"
+      }
+    },
+    "time": 1794559424.281092
+  },
+  "ledgers": [
+    {
+      "shard": 0,
+      "started": 57,
+      "complete": 57,
+      "failed": 0
+    },
+    {
+      "shard": 1,
+      "started": 58,
+      "complete": 57,
+      "failed": 0
+    },
+    {
+      "shard": 2,
+      "started": 55,
+      "complete": 55,
+      "failed": 0
+    },
+    {
+      "shard": 3,
+      "started": 57,
+      "complete": 56,
+      "failed": 0
+    }
+  ]
+}

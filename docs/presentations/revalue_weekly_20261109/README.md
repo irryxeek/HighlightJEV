@@ -8,9 +8,9 @@ PPT内保留3张原生可编辑图表、5张原生表格、16页备注及5张精
 
 ## 制作与核验材料
 
-- [页面源文件](svg_output/)与[自包含SVG预览](svg_final/)；后者便于直接查看。
-- [版式与内容设计](design_spec.md)、[设计锁定](spec_lock.md)、[归档来源报告](sources/)。
-- [证据帧](images/)、[帧来源与像素哈希](analysis/evidence_assets.json)、[图片使用清单](analysis/image_analysis.csv)。
+- [页面源文件](svg_output)与[自包含SVG预览](svg_final)；后者便于直接查看。
+- [版式与内容设计](design_spec.md)、[设计锁定](spec_lock.md)、[归档来源报告](sources)。
+- [证据帧](images)、[帧来源与像素哈希](analysis/evidence_assets.json)、[图片使用清单](analysis/image_analysis.csv)。
 - [交付收据](validation/delivery_receipt.json)、[页面质量检查](validation/svg_quality_report.json)、[图表数值检查](validation/chart_verification.md)。
 
 ## 结果与证据边界

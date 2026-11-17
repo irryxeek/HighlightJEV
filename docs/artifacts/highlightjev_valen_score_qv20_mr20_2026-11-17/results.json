@@ -1,0 +1,4133 @@
+{
+  "status": "complete",
+  "completed": 40,
+  "denominators": {
+    "qv": 20,
+    "mrhisum": 20
+  },
+  "missing": [],
+  "summary": {
+    "qv": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 34.911743467954246,
+        "VeryGood_Hit1": 60.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 34.80003874034202,
+        "VeryGood_Hit1": 60.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 34.017212218379115,
+        "VeryGood_Hit1": 65.0
+      },
+      "information": {
+        "VeryGood_mAP": 36.471129510062504,
+        "VeryGood_Hit1": 65.0
+      },
+      "affect": {
+        "VeryGood_mAP": 30.368603081845663,
+        "VeryGood_Hit1": 45.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 31.579675524071206,
+        "VeryGood_Hit1": 60.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 29.31759048122504,
+        "VeryGood_Hit1": 45.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 44.81924099253232,
+        "VeryGood_Hit1": 70.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 51.97666815889278,
+        "VeryGood_Hit1": 90.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 49.66161902002033,
+        "VeryGood_Hit1": 80.0
+      }
+    },
+    "mrhisum": {
+      "Valen_score_max": {
+        "mAP50": 64.99478287142034,
+        "mAP15": 27.93729346762435,
+        "F1": 60.41111353710519
+      },
+      "Valen_score_mean": {
+        "mAP50": 65.82700279607465,
+        "mAP15": 28.54572601169328,
+        "F1": 58.79729690580028
+      },
+      "outcome": {
+        "mAP50": 65.493982905938,
+        "mAP15": 28.37848880043494,
+        "F1": 58.67766995026908
+      },
+      "information": {
+        "mAP50": 61.22556927616781,
+        "mAP15": 26.238892645301412,
+        "F1": 56.22427335156375
+      },
+      "affect": {
+        "mAP50": 63.74286941936258,
+        "mAP15": 29.23292038044496,
+        "F1": 52.406280736674304
+      },
+      "kinetic": {
+        "mAP50": 63.569881426824566,
+        "mAP15": 24.05029042278758,
+        "F1": 57.0325035020947
+      },
+      "sensory": {
+        "mAP50": 61.306048526072665,
+        "mAP15": 24.044584286483786,
+        "F1": 55.64769780206249
+      },
+      "QA5": {
+        "mAP50": 67.28967316664242,
+        "mAP15": 28.313173546668548,
+        "F1": 56.01033368273793
+      },
+      "TG_single": {
+        "mAP50": 64.66673407669317,
+        "mAP15": 25.86224392147515,
+        "F1": 36.91416973294271
+      },
+      "TG5_max": {
+        "mAP50": 63.57873609626472,
+        "mAP15": 26.546075716572325,
+        "F1": 41.60414305095852
+      }
+    }
+  },
+  "per_case": {
+    "qv_2579": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 11.668689108573554,
+        "VeryGood_Hit1": 0.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 22.824097857016945,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 27.171717171717173,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 11.169080244710498,
+        "VeryGood_Hit1": 0.0
+      },
+      "affect": {
+        "VeryGood_mAP": 5.825518613242398,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 25.414682539682538,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 20.012748689219276,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 24.42852821709446,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 22.5577026301664,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 15.584415584415584,
+        "VeryGood_Hit1": 0.0
+      }
+    },
+    "qv_5071": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 4.8025525525525525,
+        "VeryGood_Hit1": 0.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 5.4025974025974035,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 7.2079772079772075,
+        "VeryGood_Hit1": 0.0
+      },
+      "information": {
+        "VeryGood_mAP": 7.35930735930736,
+        "VeryGood_Hit1": 0.0
+      },
+      "affect": {
+        "VeryGood_mAP": 3.622389306599833,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 4.722222222222222,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 3.893719806763286,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 16.666666666666664,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 30.833333333333336,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 18.51851851851852,
+        "VeryGood_Hit1": 0.0
+      }
+    },
+    "qv_5342": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 45.05693852686006,
+        "VeryGood_Hit1": 0.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 41.51725059610974,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 31.1781929688907,
+        "VeryGood_Hit1": 0.0
+      },
+      "information": {
+        "VeryGood_mAP": 45.7888589443558,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 46.62498862498863,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 30.831427631968094,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 25.281305781305786,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 67.2099618415408,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 73.10047508809117,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 61.90196320277621,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_8636": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 59.57714799820063,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 56.66829109811565,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 53.41059403559404,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 59.57714799820063,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 61.05961576549811,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 48.48935015601681,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 53.29239095017496,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 61.706349206349195,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 66.66666666666666,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 64.52991452991454,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_8749": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 61.07142857142858,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 54.54674293960008,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 61.07142857142858,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 46.44680094259925,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 4.937595129375952,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 51.13378684807256,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 46.07709750566893,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 50.0,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 60.0,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 60.0,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_2638": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 18.503367003367003,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 14.10383597883598,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 10.448933782267115,
+        "VeryGood_Hit1": 0.0
+      },
+      "information": {
+        "VeryGood_mAP": 13.40365983223126,
+        "VeryGood_Hit1": 0.0
+      },
+      "affect": {
+        "VeryGood_mAP": 19.039682539682538,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 12.280418385876295,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 9.722825300332898,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 5.480480480480479,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 4.829401319127347,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 12.261904761904763,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_5979": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 34.92635088872764,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 33.46965662128471,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 35.52306997428949,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 35.4020300154573,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 18.743055555555554,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 33.80111053075833,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 30.35143667110915,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 34.20375049416457,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 34.74389402279116,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 30.55346579736824,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_6223": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 29.75628196232199,
+        "VeryGood_Hit1": 0.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 40.144006956106715,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 29.371985157699438,
+        "VeryGood_Hit1": 0.0
+      },
+      "information": {
+        "VeryGood_mAP": 35.81930415263749,
+        "VeryGood_Hit1": 0.0
+      },
+      "affect": {
+        "VeryGood_mAP": 58.72183747333089,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 33.05079846477696,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 55.843677632083434,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 65.73075526506898,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 49.93558776167471,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 61.04806934594168,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_8737": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 32.5,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 31.42361111111111,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 30.606617647058826,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 30.833333333333336,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 26.515151515151516,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 30.694444444444446,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 27.525252525252526,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 28.531746031746035,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 32.870370370370374,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 31.547619047619047,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_8783": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 79.32293729001259,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 78.68727247118605,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 80.58859739397512,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 78.14672476171548,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 80.80879712926674,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 79.04544297064162,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 76.81371387501899,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 84.22076213943282,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 87.37555037555038,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 85.99116301136503,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_781": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 25.453540274968844,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 17.222222222222218,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 12.904194820271666,
+        "VeryGood_Hit1": 0.0
+      },
+      "information": {
+        "VeryGood_mAP": 34.427959217875184,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 14.444444444444446,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 13.169845913235953,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 5.777777777777779,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 28.524136927498272,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 63.41991341991342,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 63.75661375661375,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_3359": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 8.253968253968253,
+        "VeryGood_Hit1": 0.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 10.416666666666668,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 12.037037037037036,
+        "VeryGood_Hit1": 0.0
+      },
+      "information": {
+        "VeryGood_mAP": 8.421052631578947,
+        "VeryGood_Hit1": 0.0
+      },
+      "affect": {
+        "VeryGood_mAP": 10.37037037037037,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 18.055555555555554,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 10.087719298245613,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 13.095238095238097,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 35.8974358974359,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 13.888888888888888,
+        "VeryGood_Hit1": 0.0
+      }
+    },
+    "qv_3503": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 32.383900482515145,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 28.433116591011327,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 31.529094483894344,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 32.65963029090883,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 21.753000086333422,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 28.07730923564689,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 20.579937604498465,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 50.18622156545508,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 56.64731123709452,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 59.50120866787534,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_4625": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 28.47222222222222,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 24.953917050691246,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 18.888888888888886,
+        "VeryGood_Hit1": 0.0
+      },
+      "information": {
+        "VeryGood_mAP": 16.96590174531351,
+        "VeryGood_Hit1": 0.0
+      },
+      "affect": {
+        "VeryGood_mAP": 37.10012210012209,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 24.020649915386752,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 17.42581361685135,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_7803": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 14.374925727866902,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 14.965723487462618,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 21.226105593752653,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 23.45417194268144,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 6.6765213106676535,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 14.552642502894845,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 8.565323565323563,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 29.53951845256193,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 59.88888888888888,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 65.29137529137529,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_8056": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 27.22649572649573,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 27.420634920634917,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 29.214285714285715,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 28.030303030303028,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 4.45151280517134,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 29.338624338624335,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 26.719638242894057,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 32.47474747474748,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 36.48148148148149,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 36.94444444444444,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_2321": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 16.521614493750718,
+        "VeryGood_Hit1": 0.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 22.078962949687106,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 28.21836362407945,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 16.083536702036152,
+        "VeryGood_Hit1": 0.0
+      },
+      "affect": {
+        "VeryGood_mAP": 15.897393573539587,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 26.058225021142995,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 26.17660274706115,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 14.330637915543573,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 19.316768542774735,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 17.05422969279955,
+        "VeryGood_Hit1": 0.0
+      }
+    },
+    "qv_2343": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 60.16510872491172,
+        "VeryGood_Hit1": 0.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 60.9680793824114,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 51.01729756461214,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 80.72512198370322,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 69.27759797531546,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 41.07868971040327,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 32.162369031934254,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 99.29774331948244,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 99.6655518394649,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 100.0,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_5926": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 57.77248677248677,
+        "VeryGood_Hit1": 0.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 59.657407407407405,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 58.39316239316239,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 70.61471861471861,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 89.38888888888889,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 42.77106908685855,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 55.12554112554113,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 96.66666666666667,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 96.66666666666667,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 95.55555555555556,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_9760": {
+      "Valen_score_max": {
+        "VeryGood_mAP": 50.42491277785396,
+        "VeryGood_Hit1": 100.0
+      },
+      "Valen_score_mean": {
+        "VeryGood_mAP": 51.09668109668108,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 50.33670033670033,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 54.09394645758282,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 12.113578429367903,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 45.00721500721501,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 34.91691787744419,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 47.42424242424243,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 61.969696969696976,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_max": {
+        "VeryGood_mAP": 52.63636363636364,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "mrhisum_video_23234": {
+      "Valen_score_max": {
+        "mAP50": 90.14201076701076,
+        "mAP15": 47.5,
+        "F1": 54.16666305555568
+      },
+      "Valen_score_mean": {
+        "mAP50": 77.8304910827794,
+        "mAP15": 46.78101503759399,
+        "F1": 29.166664722222286
+      },
+      "outcome": {
+        "mAP50": 52.99622992855384,
+        "mAP15": 14.494301994301996,
+        "F1": 37.49999750000008
+      },
+      "information": {
+        "mAP50": 65.42671257406164,
+        "mAP15": 27.619047619047617,
+        "F1": 29.16666472222228
+      },
+      "affect": {
+        "mAP50": 90.14201076701076,
+        "mAP15": 47.5,
+        "F1": 45.833330277777875
+      },
+      "kinetic": {
+        "mAP50": 47.475719104080085,
+        "mAP15": 14.547859547859549,
+        "F1": 37.499997500000084
+      },
+      "sensory": {
+        "mAP50": 58.88690753798145,
+        "mAP15": 26.16758241758242,
+        "F1": 66.66666222222236
+      },
+      "QA5": {
+        "mAP50": 88.61188676097399,
+        "mAP15": 81.66666666666667,
+        "F1": 29.166664722222286
+      },
+      "TG_single": {
+        "mAP50": 87.59923531033589,
+        "mAP15": 88.75,
+        "F1": 37.49999750000011
+      },
+      "TG5_max": {
+        "mAP50": 84.38138430056533,
+        "mAP15": 81.25,
+        "F1": 66.66666222222236
+      }
+    },
+    "mrhisum_video_26502": {
+      "Valen_score_max": {
+        "mAP50": 58.0705322978615,
+        "mAP15": 18.211622255739904,
+        "F1": 47.8260836502836
+      },
+      "Valen_score_mean": {
+        "mAP50": 49.76524178392063,
+        "mAP15": 12.863411493629709,
+        "F1": 47.8260836502836
+      },
+      "outcome": {
+        "mAP50": 60.40452937541409,
+        "mAP15": 19.233193277310924,
+        "F1": 60.869561009451765
+      },
+      "information": {
+        "mAP50": 57.74734573608322,
+        "mAP15": 12.605519480519481,
+        "F1": 47.8260836502836
+      },
+      "affect": {
+        "mAP50": 45.753568790566604,
+        "mAP15": 10.690092165898617,
+        "F1": 47.8260836502836
+      },
+      "kinetic": {
+        "mAP50": 47.1591225072577,
+        "mAP15": 10.850155279503106,
+        "F1": 47.8260836502836
+      },
+      "sensory": {
+        "mAP50": 61.11191493483237,
+        "mAP15": 21.56084656084656,
+        "F1": 47.8260836502836
+      },
+      "QA5": {
+        "mAP50": 87.84317092221505,
+        "mAP15": 38.07539682539682,
+        "F1": 43.47825786389411
+      },
+      "TG_single": {
+        "mAP50": 85.18847182014751,
+        "mAP15": 17.028186274509803,
+        "F1": 60.8695610094518
+      },
+      "TG5_max": {
+        "mAP50": 94.4665750915751,
+        "mAP15": 18.647741147741147,
+        "F1": 73.91303836862004
+      }
+    },
+    "mrhisum_video_9757": {
+      "Valen_score_max": {
+        "mAP50": 75.50854349837101,
+        "mAP15": 50.40064102564102,
+        "F1": 66.66666209523811
+      },
+      "Valen_score_mean": {
+        "mAP50": 65.2536274293793,
+        "mAP15": 25.192307692307693,
+        "F1": 66.66666209523811
+      },
+      "outcome": {
+        "mAP50": 75.43720984897455,
+        "mAP15": 43.392857142857146,
+        "F1": 66.66666209523811
+      },
+      "information": {
+        "mAP50": 85.46868805797378,
+        "mAP15": 43.214285714285715,
+        "F1": 80.9523754013606
+      },
+      "affect": {
+        "mAP50": 41.918631374376716,
+        "mAP15": 11.923583662714096,
+        "F1": 38.0952354829932
+      },
+      "kinetic": {
+        "mAP50": 62.40018651921571,
+        "mAP15": 24.33191808191808,
+        "F1": 66.66666209523811
+      },
+      "sensory": {
+        "mAP50": 48.983715575544416,
+        "mAP15": 15.531655844155845,
+        "F1": 52.38094878911568
+      },
+      "QA5": {
+        "mAP50": 64.10195697098617,
+        "mAP15": 22.929292929292927,
+        "F1": 66.66666209523811
+      },
+      "TG_single": {
+        "mAP50": 71.04499492104533,
+        "mAP15": 31.04166666666666,
+        "F1": 9.523808870748315
+      },
+      "TG5_max": {
+        "mAP50": 67.60242733457018,
+        "mAP15": 43.03571428571429,
+        "F1": 33.33333104761911
+      }
+    },
+    "mrhisum_video_6458": {
+      "Valen_score_max": {
+        "mAP50": 76.1668837353276,
+        "mAP15": 36.43698485589218,
+        "F1": 67.499995393125
+      },
+      "Valen_score_mean": {
+        "mAP50": 79.49068724645865,
+        "mAP15": 41.714511953194,
+        "F1": 67.499995393125
+      },
+      "outcome": {
+        "mAP50": 71.77959740227455,
+        "mAP15": 34.212246302029584,
+        "F1": 52.49999641687498
+      },
+      "information": {
+        "mAP50": 65.75192365981424,
+        "mAP15": 18.12199631593014,
+        "F1": 57.49999607562501
+      },
+      "affect": {
+        "mAP50": 70.22950954106304,
+        "mAP15": 23.041666666666664,
+        "F1": 42.49999709937499
+      },
+      "kinetic": {
+        "mAP50": 74.32336356589853,
+        "mAP15": 37.154928546057576,
+        "F1": 54.999996246250014
+      },
+      "sensory": {
+        "mAP50": 51.026575616788286,
+        "mAP15": 17.466617800843327,
+        "F1": 32.49999778187498
+      },
+      "QA5": {
+        "mAP50": 82.54214312140462,
+        "mAP15": 44.57782714361662,
+        "F1": 67.499995393125
+      },
+      "TG_single": {
+        "mAP50": 67.93774553188805,
+        "mAP15": 43.17832664980886,
+        "F1": 24.99999829374999
+      },
+      "TG5_max": {
+        "mAP50": 73.86802454771448,
+        "mAP15": 25.2231179553161,
+        "F1": 14.99999897624999
+      }
+    },
+    "mrhisum_video_3286": {
+      "Valen_score_max": {
+        "mAP50": 90.73280423280423,
+        "mAP15": 53.333333333333336,
+        "F1": 72.22221720679046
+      },
+      "Valen_score_mean": {
+        "mAP50": 91.30608974358975,
+        "mAP15": 58.88888888888888,
+        "F1": 66.66666203703733
+      },
+      "outcome": {
+        "mAP50": 88.54361188920014,
+        "mAP15": 48.888888888888886,
+        "F1": 83.33332754629646
+      },
+      "information": {
+        "mAP50": 81.17697020328599,
+        "mAP15": 80.55555555555556,
+        "F1": 72.22221720679046
+      },
+      "affect": {
+        "mAP50": 92.08333333333333,
+        "mAP15": 86.66666666666667,
+        "F1": 66.66666203703733
+      },
+      "kinetic": {
+        "mAP50": 93.44444444444446,
+        "mAP15": 42.06349206349207,
+        "F1": 66.66666203703733
+      },
+      "sensory": {
+        "mAP50": 88.7204415954416,
+        "mAP15": 63.888888888888886,
+        "F1": 72.22221720679046
+      },
+      "QA5": {
+        "mAP50": 95.66666666666667,
+        "mAP15": 19.0,
+        "F1": 72.22221720679045
+      },
+      "TG_single": {
+        "mAP50": 74.08290984377942,
+        "mAP15": 8.580368906455863,
+        "F1": 33.333331018518614
+      },
+      "TG5_max": {
+        "mAP50": 93.33765771265772,
+        "mAP15": 49.99999999999999,
+        "F1": 72.22221720679045
+      }
+    },
+    "mrhisum_video_12709": {
+      "Valen_score_max": {
+        "mAP50": 66.04811854811854,
+        "mAP15": 14.821428571428571,
+        "F1": 72.72726770247945
+      },
+      "Valen_score_mean": {
+        "mAP50": 70.97272172272172,
+        "mAP15": 14.37780969030969,
+        "F1": 86.36363039669436
+      },
+      "outcome": {
+        "mAP50": 64.86039684952728,
+        "mAP15": 14.879481931112364,
+        "F1": 72.72726770247945
+      },
+      "information": {
+        "mAP50": 77.823794562925,
+        "mAP15": 18.99524087024087,
+        "F1": 86.36363039669436
+      },
+      "affect": {
+        "mAP50": 64.48042705297607,
+        "mAP15": 15.229677729677729,
+        "F1": 72.72726770247947
+      },
+      "kinetic": {
+        "mAP50": 74.30965820671702,
+        "mAP15": 13.864989177489178,
+        "F1": 72.72726770247945
+      },
+      "sensory": {
+        "mAP50": 55.09749655690369,
+        "mAP15": 13.370370370370368,
+        "F1": 45.45454231404965
+      },
+      "QA5": {
+        "mAP50": 60.33560883560883,
+        "mAP15": 17.888888888888886,
+        "F1": 60.4651120043268
+      },
+      "TG_single": {
+        "mAP50": 65.37553187553188,
+        "mAP15": 17.144660894660895,
+        "F1": 63.63635923966954
+      },
+      "TG5_max": {
+        "mAP50": 75.44043337696588,
+        "mAP15": 40.476190476190474,
+        "F1": 72.72726770247947
+      }
+    },
+    "mrhisum_video_11969": {
+      "Valen_score_max": {
+        "mAP50": 68.87742187347818,
+        "mAP15": 31.301587301587297,
+        "F1": 48.38709354318425
+      },
+      "Valen_score_mean": {
+        "mAP50": 67.41452729420091,
+        "mAP15": 32.969187675070025,
+        "F1": 48.38709354318425
+      },
+      "outcome": {
+        "mAP50": 72.15989698110178,
+        "mAP15": 36.99074074074073,
+        "F1": 58.06451225182109
+      },
+      "information": {
+        "mAP50": 44.287763684534944,
+        "mAP15": 15.711098049460121,
+        "F1": 45.161287306971936
+      },
+      "affect": {
+        "mAP50": 72.29102003611408,
+        "mAP15": 54.34704184704186,
+        "F1": 58.06451225182106
+      },
+      "kinetic": {
+        "mAP50": 68.6226164717003,
+        "mAP15": 31.653743234203002,
+        "F1": 58.06451225182109
+      },
+      "sensory": {
+        "mAP50": 70.17327565803176,
+        "mAP15": 18.462964173301604,
+        "F1": 48.38709354318421
+      },
+      "QA5": {
+        "mAP50": 73.35260401011979,
+        "mAP15": 45.43290043290043,
+        "F1": 48.38709354318425
+      },
+      "TG_single": {
+        "mAP50": 59.359236040673515,
+        "mAP15": 33.53174603174603,
+        "F1": 58.06451225182116
+      },
+      "TG5_max": {
+        "mAP50": 65.0384248025077,
+        "mAP15": 32.984625668449205,
+        "F1": 35.48386859833515
+      }
+    },
+    "mrhisum_video_22751": {
+      "Valen_score_max": {
+        "mAP50": 52.688502631873476,
+        "mAP15": 23.40830762013028,
+        "F1": 54.05405037253476
+      },
+      "Valen_score_mean": {
+        "mAP50": 54.003582847243905,
+        "mAP15": 20.433606838607865,
+        "F1": 54.05405037253476
+      },
+      "outcome": {
+        "mAP50": 53.09964596749162,
+        "mAP15": 20.753385118719063,
+        "F1": 59.45945540978825
+      },
+      "information": {
+        "mAP50": 47.83361498826266,
+        "mAP15": 25.418038183015142,
+        "F1": 54.05405037253476
+      },
+      "affect": {
+        "mAP50": 71.69895149186645,
+        "mAP15": 22.513263678677216,
+        "F1": 40.54053777940111
+      },
+      "kinetic": {
+        "mAP50": 50.9610660881785,
+        "mAP15": 17.238358248210464,
+        "F1": 40.54053777940108
+      },
+      "sensory": {
+        "mAP50": 57.451904192105715,
+        "mAP15": 13.371130700292152,
+        "F1": 32.43243022352087
+      },
+      "QA5": {
+        "mAP50": 60.24461951797833,
+        "mAP15": 16.699201419698316,
+        "F1": 35.13513274214761
+      },
+      "TG_single": {
+        "mAP50": 44.11655865795059,
+        "mAP15": 11.11468213640562,
+        "F1": 16.21621511176043
+      },
+      "TG5_max": {
+        "mAP50": 42.114215092360624,
+        "mAP15": 12.371249781964067,
+        "F1": 8.108107555880213
+      }
+    },
+    "mrhisum_video_20977": {
+      "Valen_score_max": {
+        "mAP50": 64.89998367645427,
+        "mAP15": 9.979166666666666,
+        "F1": 86.36363035743808
+      },
+      "Valen_score_mean": {
+        "mAP50": 50.85046274176709,
+        "mAP15": 9.921536796536797,
+        "F1": 86.36363035743808
+      },
+      "outcome": {
+        "mAP50": 53.832165679352386,
+        "mAP15": 10.790007094354921,
+        "F1": 86.36363035743811
+      },
+      "information": {
+        "mAP50": 65.96679464326523,
+        "mAP15": 9.847132034632034,
+        "F1": 72.72726766942155
+      },
+      "affect": {
+        "mAP50": 68.37442737287938,
+        "mAP15": 17.69736842105263,
+        "F1": 68.18181344008272
+      },
+      "kinetic": {
+        "mAP50": 42.9942673819104,
+        "mAP15": 11.742690058479532,
+        "F1": 86.3636303574381
+      },
+      "sensory": {
+        "mAP50": 38.24906543944548,
+        "mAP15": 10.82579185520362,
+        "F1": 69.76743689561933
+      },
+      "QA5": {
+        "mAP50": 67.04143273880115,
+        "mAP15": 14.744373560163032,
+        "F1": 72.72726766942156
+      },
+      "TG_single": {
+        "mAP50": 49.486420442302794,
+        "mAP15": 10.882635882635883,
+        "F1": 13.636362688016549
+      },
+      "TG5_max": {
+        "mAP50": 57.45035007418908,
+        "mAP15": 13.693181818181818,
+        "F1": 9.0909084586777
+      }
+    },
+    "mrhisum_video_23227": {
+      "Valen_score_max": {
+        "mAP50": 77.80375983229663,
+        "mAP15": 31.994312876665816,
+        "F1": 74.99999496093747
+      },
+      "Valen_score_mean": {
+        "mAP50": 84.03503204715201,
+        "mAP15": 40.476190476190474,
+        "F1": 65.62499559082029
+      },
+      "outcome": {
+        "mAP50": 86.90674337840085,
+        "mAP15": 38.53988603988604,
+        "F1": 59.37499601074217
+      },
+      "information": {
+        "mAP50": 71.48989944815982,
+        "mAP15": 24.76719576719577,
+        "F1": 46.87499685058592
+      },
+      "affect": {
+        "mAP50": 79.5780282369109,
+        "mAP15": 47.86353137746326,
+        "F1": 62.49999580078125
+      },
+      "kinetic": {
+        "mAP50": 89.03173078291825,
+        "mAP15": 32.846638655462186,
+        "F1": 68.74999538085936
+      },
+      "sensory": {
+        "mAP50": 69.96265584070902,
+        "mAP15": 32.160432160432165,
+        "F1": 65.62499559082028
+      },
+      "QA5": {
+        "mAP50": 85.03828518671415,
+        "mAP15": 55.650871459695,
+        "F1": 65.62499559082028
+      },
+      "TG_single": {
+        "mAP50": 73.88796733746628,
+        "mAP15": 23.899787791664217,
+        "F1": 43.74999706054689
+      },
+      "TG5_max": {
+        "mAP50": 78.40712579218562,
+        "mAP15": 39.857690202517794,
+        "F1": 62.49999580078124
+      }
+    },
+    "mrhisum_video_13919": {
+      "Valen_score_max": {
+        "mAP50": 52.222779395672205,
+        "mAP15": 25.12762528982971,
+        "F1": 77.77777254938277
+      },
+      "Valen_score_mean": {
+        "mAP50": 57.81255469854011,
+        "mAP15": 31.56299840510367,
+        "F1": 77.77777254938277
+      },
+      "outcome": {
+        "mAP50": 65.22969957749008,
+        "mAP15": 48.171212002130765,
+        "F1": 66.66666218518529
+      },
+      "information": {
+        "mAP50": 41.083386738108956,
+        "mAP15": 14.351086642269696,
+        "F1": 83.33332773148153
+      },
+      "affect": {
+        "mAP50": 37.610021938774494,
+        "mAP15": 10.763748064635491,
+        "F1": 66.66666218518523
+      },
+      "kinetic": {
+        "mAP50": 63.96211938230986,
+        "mAP15": 41.220238095238095,
+        "F1": 58.333329412037116
+      },
+      "sensory": {
+        "mAP50": 58.03554346861984,
+        "mAP15": 32.70329141757713,
+        "F1": 77.77777254938279
+      },
+      "QA5": {
+        "mAP50": 52.6180990388631,
+        "mAP15": 25.492394246151008,
+        "F1": 74.99999495833343
+      },
+      "TG_single": {
+        "mAP50": 76.32209146498276,
+        "mAP15": 45.44173733566653,
+        "F1": 49.999996638889016
+      },
+      "TG5_max": {
+        "mAP50": 63.03169620872994,
+        "mAP15": 29.08884766027623,
+        "F1": 58.33332941203713
+      }
+    },
+    "mrhisum_video_28366": {
+      "Valen_score_max": {
+        "mAP50": 53.82955708936444,
+        "mAP15": 12.458963031853058,
+        "F1": 39.99999732800008
+      },
+      "Valen_score_mean": {
+        "mAP50": 64.35193588110015,
+        "mAP15": 12.897886427298195,
+        "F1": 39.99999732800007
+      },
+      "outcome": {
+        "mAP50": 67.15246255753155,
+        "mAP15": 13.932296189567555,
+        "F1": 47.999996793600005
+      },
+      "information": {
+        "mAP50": 51.031257185739996,
+        "mAP15": 24.554353054353054,
+        "F1": 47.999996793600005
+      },
+      "affect": {
+        "mAP50": 51.75121021516982,
+        "mAP15": 12.897886427298195,
+        "F1": 23.99999839680005
+      },
+      "kinetic": {
+        "mAP50": 68.30143832281657,
+        "mAP15": 14.827905491698596,
+        "F1": 27.99999812960005
+      },
+      "sensory": {
+        "mAP50": 70.5619422455116,
+        "mAP15": 14.875592438252285,
+        "F1": 47.999996793600005
+      },
+      "QA5": {
+        "mAP50": 57.84905333169264,
+        "mAP15": 12.636561866125758,
+        "F1": 39.99999732800007
+      },
+      "TG_single": {
+        "mAP50": 62.75223597862816,
+        "mAP15": 14.363062829487511,
+        "F1": 15.99999893120003
+      },
+      "TG5_max": {
+        "mAP50": 52.43248409078345,
+        "mAP15": 14.177502579979361,
+        "F1": 15.99999893120003
+      }
+    },
+    "mrhisum_video_24642": {
+      "Valen_score_max": {
+        "mAP50": 55.892733965194765,
+        "mAP15": 35.64087721064465,
+        "F1": 52.307688863432
+      },
+      "Valen_score_mean": {
+        "mAP50": 63.66971934489343,
+        "mAP15": 45.96636002886003,
+        "F1": 52.30768886343197
+      },
+      "outcome": {
+        "mAP50": 60.3274664969146,
+        "mAP15": 29.850501801721315,
+        "F1": 49.23076598911246
+      },
+      "information": {
+        "mAP50": 61.70191368866411,
+        "mAP15": 45.009157509157504,
+        "F1": 52.30768886343197
+      },
+      "affect": {
+        "mAP50": 66.74419430456328,
+        "mAP15": 43.58058608058608,
+        "F1": 61.538457486390584
+      },
+      "kinetic": {
+        "mAP50": 61.77544729277478,
+        "mAP15": 36.272828127666834,
+        "F1": 52.30768886343197
+      },
+      "sensory": {
+        "mAP50": 55.18150197893639,
+        "mAP15": 30.532506888760725,
+        "F1": 52.30768886343197
+      },
+      "QA5": {
+        "mAP50": 70.29707777258518,
+        "mAP15": 10.64968094236387,
+        "F1": 36.92307449183435
+      },
+      "TG_single": {
+        "mAP50": 37.42570386575898,
+        "mAP15": 9.250715085188409,
+        "F1": 30.769228743195278
+      },
+      "TG5_max": {
+        "mAP50": 45.201876873204704,
+        "mAP15": 9.321763778528124,
+        "F1": 36.92307449183435
+      }
+    },
+    "mrhisum_video_26854": {
+      "Valen_score_max": {
+        "mAP50": 62.037805584267645,
+        "mAP15": 31.259590792838875,
+        "F1": 49.99999663636373
+      },
+      "Valen_score_mean": {
+        "mAP50": 64.88463388463389,
+        "mAP15": 42.53663003663004,
+        "F1": 49.99999663636373
+      },
+      "outcome": {
+        "mAP50": 62.22263336178878,
+        "mAP15": 50.701992753623195,
+        "F1": 49.99999663636373
+      },
+      "information": {
+        "mAP50": 65.19808261913525,
+        "mAP15": 35.86309523809524,
+        "F1": 27.272725438016572
+      },
+      "affect": {
+        "mAP50": 61.16088437992463,
+        "mAP15": 42.03703703703704,
+        "F1": 49.99999663636373
+      },
+      "kinetic": {
+        "mAP50": 62.96983887572123,
+        "mAP15": 31.91176470588235,
+        "F1": 49.99999663636373
+      },
+      "sensory": {
+        "mAP50": 67.89135802469136,
+        "mAP15": 31.9047619047619,
+        "F1": 49.99999663636373
+      },
+      "QA5": {
+        "mAP50": 48.53169018803693,
+        "mAP15": 11.659125188536953,
+        "F1": 49.99999663636373
+      },
+      "TG_single": {
+        "mAP50": 60.91535205574362,
+        "mAP15": 14.606060606060606,
+        "F1": 22.727271198347132
+      },
+      "TG5_max": {
+        "mAP50": 57.558460675127336,
+        "mAP15": 13.73346560846561,
+        "F1": 40.90908815702486
+      }
+    },
+    "mrhisum_video_1865": {
+      "Valen_score_max": {
+        "mAP50": 50.22851764188515,
+        "mAP15": 12.94968083387201,
+        "F1": 54.761901111111094
+      },
+      "Valen_score_mean": {
+        "mAP50": 56.60323383015322,
+        "mAP15": 11.750978931813284,
+        "F1": 61.904757777777746
+      },
+      "outcome": {
+        "mAP50": 49.674311015008875,
+        "mAP15": 10.854121426418986,
+        "F1": 45.23809222222221
+      },
+      "information": {
+        "mAP50": 57.354458851126246,
+        "mAP15": 10.277280892103429,
+        "F1": 54.761901111111094
+      },
+      "affect": {
+        "mAP50": 62.01639687427347,
+        "mAP15": 20.4317384004884,
+        "F1": 49.99999666666665
+      },
+      "kinetic": {
+        "mAP50": 51.068612440582704,
+        "mAP15": 11.095723799569445,
+        "F1": 54.761901111111094
+      },
+      "sensory": {
+        "mAP50": 70.08303769183567,
+        "mAP15": 35.928046218487395,
+        "F1": 69.0476144444444
+      },
+      "QA5": {
+        "mAP50": 65.64183729527255,
+        "mAP15": 23.144956773246246,
+        "F1": 69.04761444444442
+      },
+      "TG_single": {
+        "mAP50": 57.46317987283145,
+        "mAP15": 21.709491075589753,
+        "F1": 9.523808888888897
+      },
+      "TG5_max": {
+        "mAP50": 40.46123733952399,
+        "mAP15": 12.003901107674693,
+        "F1": 23.809522222222228
+      }
+    },
+    "mrhisum_video_2718": {
+      "Valen_score_max": {
+        "mAP50": 75.14097521719474,
+        "mAP15": 23.380582831802343,
+        "F1": 66.66666217777781
+      },
+      "Valen_score_mean": {
+        "mAP50": 76.4418139050492,
+        "mAP15": 21.1001961001961,
+        "F1": 56.66666285111111
+      },
+      "outcome": {
+        "mAP50": 81.69013429381077,
+        "mAP15": 24.960317460317462,
+        "F1": 53.33332974222223
+      },
+      "information": {
+        "mAP50": 72.81391739852907,
+        "mAP15": 31.853548226097246,
+        "F1": 56.66666285111111
+      },
+      "affect": {
+        "mAP50": 58.64040386697168,
+        "mAP15": 12.640362010312172,
+        "F1": 46.666663524444466
+      },
+      "kinetic": {
+        "mAP50": 71.0791292041292,
+        "mAP15": 19.434593184593187,
+        "F1": 66.66666217777781
+      },
+      "sensory": {
+        "mAP50": 75.71943662065614,
+        "mAP15": 20.269712220931734,
+        "F1": 66.6666621777778
+      },
+      "QA5": {
+        "mAP50": 75.65223479095431,
+        "mAP15": 16.5858497870693,
+        "F1": 66.66666217777782
+      },
+      "TG_single": {
+        "mAP50": 56.99998269538641,
+        "mAP15": 10.366180294464968,
+        "F1": 39.9999973066667
+      },
+      "TG5_max": {
+        "mAP50": 52.842650419690294,
+        "mAP15": 10.236850559872074,
+        "F1": 33.33333108888891
+      }
+    },
+    "mrhisum_video_16773": {
+      "Valen_score_max": {
+        "mAP50": 51.261721917234325,
+        "mAP15": 15.67034045119599,
+        "F1": 61.11110703703702
+      },
+      "Valen_score_mean": {
+        "mAP50": 55.6147945530466,
+        "mAP15": 19.32817182817183,
+        "F1": 61.11110703703702
+      },
+      "outcome": {
+        "mAP50": 57.367073189622445,
+        "mAP15": 22.1031746031746,
+        "F1": 66.66666222222221
+      },
+      "information": {
+        "mAP50": 48.9074122469012,
+        "mAP15": 20.700113378684808,
+        "F1": 61.11110703703702
+      },
+      "affect": {
+        "mAP50": 59.81235537787839,
+        "mAP15": 24.170979986197377,
+        "F1": 52.77777425925928
+      },
+      "kinetic": {
+        "mAP50": 57.74065319463073,
+        "mAP15": 21.110601992954937,
+        "F1": 66.6666622222222
+      },
+      "sensory": {
+        "mAP50": 53.854660742493806,
+        "mAP15": 14.499027960224058,
+        "F1": 58.33332944444442
+      },
+      "QA5": {
+        "mAP50": 58.86526398875927,
+        "mAP15": 13.581581117295405,
+        "F1": 80.55555018518517
+      },
+      "TG_single": {
+        "mAP50": 70.22525443190169,
+        "mAP15": 15.551267733480199,
+        "F1": 33.33333111111118
+      },
+      "TG5_max": {
+        "mAP50": 46.74108226581105,
+        "mAP15": 15.900938658291597,
+        "F1": 27.777775925925916
+      }
+    },
+    "mrhisum_video_21096": {
+      "Valen_score_max": {
+        "mAP50": 60.36642068435092,
+        "mAP15": 22.63957307060755,
+        "F1": 75.86206389060663
+      },
+      "Valen_score_mean": {
+        "mAP50": 61.7537532311589,
+        "mAP15": 24.118425147836913,
+        "F1": 75.86206389060663
+      },
+      "outcome": {
+        "mAP50": 63.28928247988455,
+        "mAP15": 27.285258601048074,
+        "F1": 75.86206389060663
+      },
+      "information": {
+        "mAP50": 59.66389427740215,
+        "mAP15": 32.94117647058823,
+        "F1": 75.86206389060663
+      },
+      "affect": {
+        "mAP50": 62.94793135432919,
+        "mAP15": 22.163382594417076,
+        "F1": 75.86206389060666
+      },
+      "kinetic": {
+        "mAP50": 58.56602726349471,
+        "mAP15": 29.95559038662487,
+        "F1": 75.86206389060663
+      },
+      "sensory": {
+        "mAP50": 56.838884578211044,
+        "mAP15": 21.758620689655174,
+        "F1": 75.86206389060663
+      },
+      "QA5": {
+        "mAP50": 32.51406589294594,
+        "mAP15": 8.686829686829686,
+        "F1": 62.06896136504169
+      },
+      "TG_single": {
+        "mAP50": 33.1511756336286,
+        "mAP15": 10.496723648020984,
+        "F1": 79.31033952199786
+      },
+      "TG5_max": {
+        "mAP50": 59.90693437149079,
+        "mAP15": 16.010038545332662,
+        "F1": 75.86206389060663
+      }
+    },
+    "mrhisum_video_10906": {
+      "Valen_score_max": {
+        "mAP50": 61.1560482080431,
+        "mAP15": 47.66339869281046,
+        "F1": 28.571426642857183
+      },
+      "Valen_score_mean": {
+        "mAP50": 61.025863053376185,
+        "mAP15": 39.08744588744589,
+        "F1": 28.571426642857183
+      },
+      "outcome": {
+        "mAP50": 56.37945918435936,
+        "mAP15": 37.18560606060606,
+        "F1": 28.571426642857183
+      },
+      "information": {
+        "mAP50": 59.28039033492076,
+        "mAP15": 20.610948191593355,
+        "F1": 28.571426642857183
+      },
+      "affect": {
+        "mAP50": 68.47363641839361,
+        "mAP15": 45.96503496503497,
+        "F1": 46.428568294642915
+      },
+      "kinetic": {
+        "mAP50": 57.52186198738289,
+        "mAP15": 18.896358543417367,
+        "F1": 28.571426642857183
+      },
+      "sensory": {
+        "mAP50": 53.829074049988165,
+        "mAP15": 23.37719298245614,
+        "F1": 28.57142664285718
+      },
+      "QA5": {
+        "mAP50": 58.04307416127295,
+        "mAP15": 65.5952380952381,
+        "F1": 28.571426642857183
+      },
+      "TG_single": {
+        "mAP50": 66.34983876752392,
+        "mAP15": 64.52380952380952,
+        "F1": 60.71428161607161
+      },
+      "TG5_max": {
+        "mAP50": 51.0297426929069,
+        "mAP15": 27.54631927212573,
+        "F1": 35.7142833035715
+      }
+    },
+    "mrhisum_video_6643": {
+      "Valen_score_max": {
+        "mAP50": 56.82053663160307,
+        "mAP15": 14.567852639947333,
+        "F1": 56.249996167968746
+      },
+      "Valen_score_mean": {
+        "mAP50": 63.45928960032812,
+        "mAP15": 18.94696089818041,
+        "F1": 53.124996380859365
+      },
+      "outcome": {
+        "mAP50": 66.52710866205776,
+        "mAP15": 20.350306579889157,
+        "F1": 53.124996380859365
+      },
+      "information": {
+        "mAP50": 44.50316462446196,
+        "mAP15": 11.761983713203225,
+        "F1": 43.74999701953125
+      },
+      "affect": {
+        "mAP50": 49.150445659875516,
+        "mAP15": 12.534759827033664,
+        "F1": 31.24999787109374
+      },
+      "kinetic": {
+        "mAP50": 67.6903255003276,
+        "mAP15": 19.985431235431236,
+        "F1": 59.37499595507809
+      },
+      "sensory": {
+        "mAP50": 64.46157817272577,
+        "mAP15": 22.236652236652237,
+        "F1": 53.12499638085935
+      },
+      "QA5": {
+        "mAP50": 61.00269214099683,
+        "mAP15": 21.56583390419597,
+        "F1": 49.99999659374999
+      },
+      "TG_single": {
+        "mAP50": 93.65079498635647,
+        "mAP15": 25.783769063180827,
+        "F1": 34.37499765820312
+      },
+      "TG5_max": {
+        "mAP50": 70.26193886273452,
+        "mAP15": 25.362375224825595,
+        "F1": 34.37499765820313
+      }
+    }
+  },
+  "paired_max_minus": {
+    "qv": {
+      "QA5": {
+        "VeryGood_mAP": {
+          "mean_pp": -9.907497524578089,
+          "bootstrap_95ci_pp": [
+            -16.530804513728068,
+            -5.230913408489831
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 6,
+          "worse": 14,
+          "unchanged": 0
+        },
+        "VeryGood_Hit1": {
+          "mean_pp": -10.0,
+          "bootstrap_95ci_pp": [
+            -38.888888888888886,
+            22.22222222222222
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 3,
+          "worse": 5,
+          "unchanged": 12
+        }
+      },
+      "TG_single": {
+        "VeryGood_mAP": {
+          "mean_pp": -17.06492469093854,
+          "bootstrap_95ci_pp": [
+            -26.664639672112035,
+            -8.66473259689569
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 3,
+          "worse": 17,
+          "unchanged": 0
+        },
+        "VeryGood_Hit1": {
+          "mean_pp": -30.0,
+          "bootstrap_95ci_pp": [
+            -54.54545454545455,
+            -5.0
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 1,
+          "worse": 7,
+          "unchanged": 12
+        }
+      },
+      "TG5_max": {
+        "VeryGood_mAP": {
+          "mean_pp": -14.749875552066095,
+          "bootstrap_95ci_pp": [
+            -24.24399103720912,
+            -7.955715610106757
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 4,
+          "worse": 16,
+          "unchanged": 0
+        },
+        "VeryGood_Hit1": {
+          "mean_pp": -20.0,
+          "bootstrap_95ci_pp": [
+            -38.888888888888886,
+            -5.0
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 0,
+          "worse": 4,
+          "unchanged": 16
+        }
+      }
+    },
+    "mrhisum": {
+      "QA5": {
+        "mAP50": {
+          "mean_pp": -2.294890295222095,
+          "bootstrap_95ci_pp": [
+            -7.1522535303146215,
+            2.7592514463223767
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 6,
+          "worse": 14,
+          "unchanged": 0
+        },
+        "mAP15": {
+          "mean_pp": -0.37588007904419846,
+          "bootstrap_95ci_pp": [
+            -7.825466108684478,
+            7.311280890325956
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 8,
+          "worse": 12,
+          "unchanged": 0
+        },
+        "F1": {
+          "mean_pp": 4.400779854367282,
+          "bootstrap_95ci_pp": [
+            -0.09465214910823551,
+            8.85738609584779
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 10,
+          "worse": 2,
+          "unchanged": 8
+        }
+      },
+      "TG_single": {
+        "mAP50": {
+          "mean_pp": 0.32804879472716275,
+          "bootstrap_95ci_pp": [
+            -6.992631499630671,
+            7.233215401733374
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 13,
+          "worse": 7,
+          "unchanged": 0
+        },
+        "mAP15": {
+          "mean_pp": 2.075049546149196,
+          "bootstrap_95ci_pp": [
+            -5.863343713207037,
+            9.84830043170783
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 10,
+          "worse": 10,
+          "unchanged": 0
+        },
+        "F1": {
+          "mean_pp": 23.496943804162488,
+          "bootstrap_95ci_pp": [
+            13.15985814027476,
+            33.89067577536306
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 16,
+          "worse": 4,
+          "unchanged": 0
+        }
+      },
+      "TG5_max": {
+        "mAP50": {
+          "mean_pp": 1.4160467751555927,
+          "bootstrap_95ci_pp": [
+            -4.154962922500687,
+            6.227863390769144
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 14,
+          "worse": 6,
+          "unchanged": 0
+        },
+        "mAP15": {
+          "mean_pp": 1.3912177510520243,
+          "bootstrap_95ci_pp": [
+            -5.155478671600735,
+            7.295379650686546
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 10,
+          "worse": 10,
+          "unchanged": 0
+        },
+        "F1": {
+          "mean_pp": 18.806970486146678,
+          "bootstrap_95ci_pp": [
+            9.016995014041722,
+            29.477931729448894
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 14,
+          "worse": 3,
+          "unchanged": 3
+        }
+      }
+    }
+  },
+  "score_shapes": {
+    "qv_2579": {
+      "Valen_score_max": {
+        "min": 0.42852932599200344,
+        "max": 2.164903994460427,
+        "std": 0.4080426063065015,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.23486974700915483,
+        "max": 1.2497148910000822,
+        "std": 0.24900687589655615,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.02302328436272582,
+        "max": 1.7189526386844325,
+        "std": 0.5748355339659753,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.19926532073890893,
+        "max": 2.164903994460427,
+        "std": 0.4637046638676468,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.07339907141722772,
+        "max": 1.294431693317819,
+        "std": 0.31789183424737927,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.06826859169387066,
+        "max": 1.587151536081001,
+        "std": 0.3183112920823392,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.059420338422122285,
+        "max": 1.102928580179513,
+        "std": 0.2541614576564701,
+        "unique": 75
+      }
+    },
+    "qv_5071": {
+      "Valen_score_max": {
+        "min": 0.26920407004097624,
+        "max": 1.7731007923962012,
+        "std": 0.3202151640572851,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.14407839534048386,
+        "max": 1.1554730770781148,
+        "std": 0.21297566156117287,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.021987625270251117,
+        "max": 1.554513572093573,
+        "std": 0.39217058576800606,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.10277531039912488,
+        "max": 1.7731007923962012,
+        "std": 0.3078907265779372,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.022643220290669924,
+        "max": 0.6904438967042755,
+        "std": 0.14726394215111543,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.1519686232801299,
+        "max": 1.33091303515031,
+        "std": 0.2685753178010104,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.07161672144586281,
+        "max": 0.9928499183253964,
+        "std": 0.16233587580139194,
+        "unique": 75
+      }
+    },
+    "qv_5342": {
+      "Valen_score_max": {
+        "min": 0.31897994750818504,
+        "max": 2.136122133340326,
+        "std": 0.43530490871558725,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.20245380147640257,
+        "max": 1.2131693612873566,
+        "std": 0.22888910584550642,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.06853148995417975,
+        "max": 2.136122133340326,
+        "std": 0.317916987094505,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.1680622815639533,
+        "max": 1.317029617966922,
+        "std": 0.3008900552761624,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.07495314666977462,
+        "max": 1.7967082683861668,
+        "std": 0.4851209309137979,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.07247514762425154,
+        "max": 1.1465532898215924,
+        "std": 0.23842767781717555,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.07118746943134559,
+        "max": 0.6069401352808599,
+        "std": 0.11944533403741008,
+        "unique": 75
+      }
+    },
+    "qv_8636": {
+      "Valen_score_max": {
+        "min": 0.1574552909443782,
+        "max": 3.216820307853342,
+        "std": 0.5102983202706531,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.1318709324883101,
+        "max": 2.27527386859375,
+        "std": 0.3703133239937479,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.052832249686635926,
+        "max": 2.370981549914412,
+        "std": 0.42134337944921774,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.15019589404366251,
+        "max": 2.4023064072523566,
+        "std": 0.44180178143833565,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.14545352549671198,
+        "max": 1.1862787196171647,
+        "std": 0.22017121485130253,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.1338192354925177,
+        "max": 3.216820307853342,
+        "std": 0.48771607181059573,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.10339378153592182,
+        "max": 2.199982358331475,
+        "std": 0.34705521856135046,
+        "unique": 75
+      }
+    },
+    "qv_8749": {
+      "Valen_score_max": {
+        "min": 0.11164705688111877,
+        "max": 2.58059077919051,
+        "std": 0.6742842613400517,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.08048840767329546,
+        "max": 1.5772622283888054,
+        "std": 0.3536950915116459,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.013065229429649631,
+        "max": 2.58059077919051,
+        "std": 0.747905450768205,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.07870300833934239,
+        "max": 1.9795294961041063,
+        "std": 0.41700081863178373,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.02025032237215628,
+        "max": 0.3153691230873804,
+        "std": 0.06204263228412344,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.10176204330206824,
+        "max": 2.252922818054011,
+        "std": 0.47968749175355047,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.049850436349544294,
+        "max": 1.0203979927951097,
+        "std": 0.19368169419790812,
+        "unique": 75
+      }
+    },
+    "qv_2638": {
+      "Valen_score_max": {
+        "min": 0.16405171415536035,
+        "max": 0.9601291550301334,
+        "std": 0.1752682031282443,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.05954260473007069,
+        "max": 0.5381851991485548,
+        "std": 0.10092162035914606,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.03165884400908676,
+        "max": 0.369474718203992,
+        "std": 0.06012119412093853,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.030568367473062373,
+        "max": 0.6307743663275378,
+        "std": 0.13874913509089146,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.16405171415536035,
+        "max": 0.9601291550301334,
+        "std": 0.17312300008469544,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.04216681269927426,
+        "max": 0.6125994159566722,
+        "std": 0.1020001861205951,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.022622290304645222,
+        "max": 0.2818082391437742,
+        "std": 0.052609205401651885,
+        "unique": 75
+      }
+    },
+    "qv_5979": {
+      "Valen_score_max": {
+        "min": 0.1721741191950151,
+        "max": 1.920721214912722,
+        "std": 0.54757540565761,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.11252472669784883,
+        "max": 1.2142005782550536,
+        "std": 0.3277660065343719,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.06516440115451175,
+        "max": 1.920721214912722,
+        "std": 0.6144069868956753,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.16691378462440923,
+        "max": 1.8446129520156513,
+        "std": 0.4938181469437019,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.03607334191443778,
+        "max": 0.46007476432712235,
+        "std": 0.09725678148609576,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.09047226211190063,
+        "max": 1.2631179319411985,
+        "std": 0.33943600486243963,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.0668647403225402,
+        "max": 1.2094596270919777,
+        "std": 0.3119286088003698,
+        "unique": 75
+      }
+    },
+    "qv_6223": {
+      "Valen_score_max": {
+        "min": 0.30871787744525514,
+        "max": 2.7326317894710384,
+        "std": 0.5261150897112259,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.26186951539976094,
+        "max": 1.8922738957807703,
+        "std": 0.35912109706230233,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.21889530040846988,
+        "max": 2.7326317894710384,
+        "std": 0.6158924116149472,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.25425636817295383,
+        "max": 1.95684317432285,
+        "std": 0.38779424275899493,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.3054439043481261,
+        "max": 1.6432681368264404,
+        "std": 0.2876932555975389,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.20386873744263626,
+        "max": 2.324534093780679,
+        "std": 0.4389007865610923,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.09345297899874663,
+        "max": 1.5298190404860934,
+        "std": 0.24617214187305692,
+        "unique": 75
+      }
+    },
+    "qv_8737": {
+      "Valen_score_max": {
+        "min": 0.15341566524657,
+        "max": 2.2041841901882906,
+        "std": 0.4841310857741158,
+        "unique": 63
+      },
+      "Valen_score_mean": {
+        "min": 0.08130218964934817,
+        "max": 1.5864121277268548,
+        "std": 0.3382063789510103,
+        "unique": 63
+      },
+      "outcome": {
+        "min": 0.013599049413864403,
+        "max": 1.9444041847935178,
+        "std": 0.4975626517527026,
+        "unique": 63
+      },
+      "information": {
+        "min": 0.04373323722843247,
+        "max": 2.2041841901882906,
+        "std": 0.4774151908898917,
+        "unique": 63
+      },
+      "affect": {
+        "min": 0.016851343138892513,
+        "max": 0.910478954766507,
+        "std": 0.2207472275008741,
+        "unique": 63
+      },
+      "kinetic": {
+        "min": 0.13738447518874353,
+        "max": 1.876505937397602,
+        "std": 0.3603181538165674,
+        "unique": 63
+      },
+      "sensory": {
+        "min": 0.05845619902283526,
+        "max": 0.9964873714883566,
+        "std": 0.18830314068052448,
+        "unique": 63
+      }
+    },
+    "qv_8783": {
+      "Valen_score_max": {
+        "min": 0.23236597173656454,
+        "max": 1.7088223959447253,
+        "std": 0.35479693003069557,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.14175505224272647,
+        "max": 1.2757842165646927,
+        "std": 0.23100730473263664,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.10502085856271526,
+        "max": 1.4884698350656276,
+        "std": 0.32210701767144606,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.16447761483726914,
+        "max": 1.6397601580503691,
+        "std": 0.3079163593896737,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.0911987369700794,
+        "max": 1.2896544315173688,
+        "std": 0.19507348681643738,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.23236597173656454,
+        "max": 1.7088223959447253,
+        "std": 0.34092308209758787,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.0958468797419036,
+        "max": 1.1874182947926635,
+        "std": 0.1945081392475055,
+        "unique": 75
+      }
+    },
+    "qv_781": {
+      "Valen_score_max": {
+        "min": 0.27545886970762756,
+        "max": 1.4395141021911513,
+        "std": 0.3085052013048198,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.17753107542256488,
+        "max": 1.1147611558478143,
+        "std": 0.2198611291025219,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.1239104160384151,
+        "max": 1.0497615731901278,
+        "std": 0.2602628053633163,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.1864794783580654,
+        "max": 1.4395141021911513,
+        "std": 0.31315874912154573,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.12177127455560953,
+        "max": 1.335962756638874,
+        "std": 0.31462916925739065,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.125960738581989,
+        "max": 1.3892079578612524,
+        "std": 0.26984375391223725,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.17721297387669704,
+        "max": 0.8994918774071077,
+        "std": 0.17025746928447463,
+        "unique": 75
+      }
+    },
+    "qv_3359": {
+      "Valen_score_max": {
+        "min": 0.09318566170128778,
+        "max": 1.4213063774715602,
+        "std": 0.3232514432820305,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.05820921673274857,
+        "max": 0.9684972122871736,
+        "std": 0.24557323234715056,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.044876794709383584,
+        "max": 0.7599007116633338,
+        "std": 0.189925218461007,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.07547775457489522,
+        "max": 1.3832981008374154,
+        "std": 0.3167214238814073,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.010795795206740245,
+        "max": 0.9010577465391867,
+        "std": 0.23473812543321967,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.049117161772726826,
+        "max": 0.8192447121583937,
+        "std": 0.20481016573496205,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.08579125359886652,
+        "max": 1.4213063774715602,
+        "std": 0.31966058251984547,
+        "unique": 75
+      }
+    },
+    "qv_3503": {
+      "Valen_score_max": {
+        "min": 0.2191749092420974,
+        "max": 1.7979188707055693,
+        "std": 0.41405125511141677,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.11870882856524209,
+        "max": 1.3640638951847073,
+        "std": 0.295615676223073,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.11991824720126569,
+        "max": 1.4329360966897222,
+        "std": 0.3286399925721861,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.10876882235938727,
+        "max": 1.7979188707055693,
+        "std": 0.4411650215817564,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.048897251164397075,
+        "max": 1.3932591409444393,
+        "std": 0.37078582245806085,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.09531363639848797,
+        "max": 1.2529365030046367,
+        "std": 0.23790426292833344,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.17686853429021115,
+        "max": 1.2425855327357913,
+        "std": 0.2298535823256341,
+        "unique": 75
+      }
+    },
+    "qv_4625": {
+      "Valen_score_max": {
+        "min": 0.14051543976946929,
+        "max": 1.5809978031874756,
+        "std": 0.4329199885093438,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.07406499254587276,
+        "max": 1.169243497575851,
+        "std": 0.3153498317200358,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.02318158736016216,
+        "max": 1.453478322008238,
+        "std": 0.369856452064527,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.06215951245197376,
+        "max": 1.4540546226784772,
+        "std": 0.3847978094356055,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.04410933454132774,
+        "max": 1.5019376915259126,
+        "std": 0.42303608838021833,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.10035908860643084,
+        "max": 1.5809978031874756,
+        "std": 0.303332934046465,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.11921092906280996,
+        "max": 0.9450297861583857,
+        "std": 0.22789429918026138,
+        "unique": 75
+      }
+    },
+    "qv_7803": {
+      "Valen_score_max": {
+        "min": 0.27738097740192613,
+        "max": 1.4167150660267154,
+        "std": 0.2390642847291614,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.21383452333936873,
+        "max": 0.9771796666124395,
+        "std": 0.15671986756978382,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.20560980940447504,
+        "max": 1.4167150660267154,
+        "std": 0.2388220111540093,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.23494295413708371,
+        "max": 1.2557642815882417,
+        "std": 0.21976454455451502,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.06493700244976049,
+        "max": 1.307790110525525,
+        "std": 0.24222805600679484,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.2070333173185845,
+        "max": 1.2256012332294852,
+        "std": 0.2200395232283584,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.13761369387589398,
+        "max": 0.6609652503914117,
+        "std": 0.11599935834713505,
+        "unique": 75
+      }
+    },
+    "qv_8056": {
+      "Valen_score_max": {
+        "min": 0.15889508781752634,
+        "max": 2.511439115608102,
+        "std": 0.4835008360375045,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.11277149511380866,
+        "max": 2.0618148349992516,
+        "std": 0.3540816643067784,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.010268802661619314,
+        "max": 2.511439115608102,
+        "std": 0.5434854668778911,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.0633699161634963,
+        "max": 2.3316286492819556,
+        "std": 0.4195532171845046,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.04317383565746965,
+        "max": 1.1020551448179134,
+        "std": 0.2454532866921636,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.15889508781752634,
+        "max": 2.504190701116551,
+        "std": 0.41214400108903354,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.14515232811787734,
+        "max": 2.433301849164663,
+        "std": 0.36238501709596627,
+        "unique": 75
+      }
+    },
+    "qv_2321": {
+      "Valen_score_max": {
+        "min": 0.5063705989617251,
+        "max": 3.0601323911267397,
+        "std": 0.4977691830933523,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.3018263641940583,
+        "max": 1.9853831830875663,
+        "std": 0.33973761711603956,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.16590518876350435,
+        "max": 1.8869867005547039,
+        "std": 0.41378948633490303,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.3078472947798552,
+        "max": 1.8943061317281635,
+        "std": 0.36453356813107507,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.24072296679083752,
+        "max": 3.0601323911267397,
+        "std": 0.5285320933326018,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.19437379796691237,
+        "max": 1.7290596910893128,
+        "std": 0.31526496052661024,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.12403964465922324,
+        "max": 2.2550805267586576,
+        "std": 0.3612972903285049,
+        "unique": 75
+      }
+    },
+    "qv_2343": {
+      "Valen_score_max": {
+        "min": 0.3463814016009884,
+        "max": 1.910565224161937,
+        "std": 0.38774273891520217,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.18634424929685234,
+        "max": 1.0799881161480145,
+        "std": 0.200443274034167,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.04367892403275643,
+        "max": 1.6133292373920125,
+        "std": 0.2768044055164965,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.21287513850186174,
+        "max": 1.6227322629226837,
+        "std": 0.34754596224854967,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.08772333331233559,
+        "max": 1.641535101529255,
+        "std": 0.33890263026879913,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.12110803903176627,
+        "max": 1.910565224161937,
+        "std": 0.3374545629191086,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.07348326144158332,
+        "max": 1.0926787578044643,
+        "std": 0.20741581584081684,
+        "unique": 75
+      }
+    },
+    "qv_5926": {
+      "Valen_score_max": {
+        "min": 0.2290481003530741,
+        "max": 2.093113432520631,
+        "std": 0.3673164730233774,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.1310540346373457,
+        "max": 1.491252393566592,
+        "std": 0.2570646479966339,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.04982227279842552,
+        "max": 0.9873256800694162,
+        "std": 0.17624028509685613,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.11452451740662116,
+        "max": 1.46341728138861,
+        "std": 0.26165052495325175,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.2290481003530741,
+        "max": 1.2064010709486759,
+        "std": 0.19039526210043667,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.11884829226785433,
+        "max": 2.093113432520631,
+        "std": 0.3915884357117502,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.1123249331075467,
+        "max": 1.879160928607813,
+        "std": 0.32167394122199966,
+        "unique": 75
+      }
+    },
+    "qv_9760": {
+      "Valen_score_max": {
+        "min": 0.13387786593832254,
+        "max": 2.001397784681439,
+        "std": 0.5010346954476562,
+        "unique": 75
+      },
+      "Valen_score_mean": {
+        "min": 0.097234339992847,
+        "max": 1.3519278765147529,
+        "std": 0.3187704867822564,
+        "unique": 75
+      },
+      "outcome": {
+        "min": 0.020453428844037946,
+        "max": 1.912020652648919,
+        "std": 0.4671968698748748,
+        "unique": 75
+      },
+      "information": {
+        "min": 0.05127584175036605,
+        "max": 2.001397784681439,
+        "std": 0.5046401728221236,
+        "unique": 75
+      },
+      "affect": {
+        "min": 0.01604628125699354,
+        "max": 0.5376655366036133,
+        "std": 0.11248355085638938,
+        "unique": 75
+      },
+      "kinetic": {
+        "min": 0.12866987216612913,
+        "max": 1.5660240120190907,
+        "std": 0.3425916214173282,
+        "unique": 75
+      },
+      "sensory": {
+        "min": 0.10198549418759764,
+        "max": 1.7432355043685792,
+        "std": 0.392503448064121,
+        "unique": 75
+      }
+    },
+    "mrhisum_video_23234": {
+      "Valen_score_max": {
+        "min": 0.5100442015781029,
+        "max": 3.0965710738777825,
+        "std": 0.47300020830125933,
+        "unique": 54
+      },
+      "Valen_score_mean": {
+        "min": 0.19754998702848328,
+        "max": 1.2949499295891644,
+        "std": 0.19437492919871652,
+        "unique": 54
+      },
+      "outcome": {
+        "min": 0.060050940716892647,
+        "max": 1.4430590216249155,
+        "std": 0.2746365554699875,
+        "unique": 54
+      },
+      "information": {
+        "min": 0.02727659634587251,
+        "max": 1.7506694056689545,
+        "std": 0.353221880700593,
+        "unique": 54
+      },
+      "affect": {
+        "min": 0.09265116956932698,
+        "max": 3.0965710738777825,
+        "std": 0.5453507877912303,
+        "unique": 54
+      },
+      "kinetic": {
+        "min": 0.16199037819033754,
+        "max": 1.2586224380678215,
+        "std": 0.21871639472746385,
+        "unique": 54
+      },
+      "sensory": {
+        "min": 0.07333321449917726,
+        "max": 1.2984924858302898,
+        "std": 0.21173808378326497,
+        "unique": 54
+      }
+    },
+    "mrhisum_video_26502": {
+      "Valen_score_max": {
+        "min": 0.07403424317098023,
+        "max": 1.4838923984835801,
+        "std": 0.19940591642779132,
+        "unique": 53
+      },
+      "Valen_score_mean": {
+        "min": 0.03030543054131124,
+        "max": 0.5560747833224832,
+        "std": 0.07853831660989877,
+        "unique": 53
+      },
+      "outcome": {
+        "min": 0.011719462464883737,
+        "max": 0.11149733297972347,
+        "std": 0.01324270675068647,
+        "unique": 53
+      },
+      "information": {
+        "min": 0.002492995979094977,
+        "max": 0.24901744191107894,
+        "std": 0.033182476695632006,
+        "unique": 53
+      },
+      "affect": {
+        "min": 0.011358995929473328,
+        "max": 0.45191455507704414,
+        "std": 0.07422179568767653,
+        "unique": 53
+      },
+      "kinetic": {
+        "min": 0.03817598480647219,
+        "max": 0.48405218816098905,
+        "std": 0.09548553343195153,
+        "unique": 53
+      },
+      "sensory": {
+        "min": 0.07403424317098023,
+        "max": 1.4838923984835801,
+        "std": 0.19899288895123698,
+        "unique": 53
+      }
+    },
+    "mrhisum_video_9757": {
+      "Valen_score_max": {
+        "min": 0.10672615063235169,
+        "max": 2.054343816526657,
+        "std": 0.5451722349804129,
+        "unique": 48
+      },
+      "Valen_score_mean": {
+        "min": 0.051618688372774155,
+        "max": 1.197450802697136,
+        "std": 0.2774454721682972,
+        "unique": 48
+      },
+      "outcome": {
+        "min": 0.024685039678650926,
+        "max": 1.3947080458327907,
+        "std": 0.36002107886480283,
+        "unique": 48
+      },
+      "information": {
+        "min": 0.02274707507912423,
+        "max": 1.909092469414536,
+        "std": 0.584478981333899,
+        "unique": 48
+      },
+      "affect": {
+        "min": 0.030675900755885208,
+        "max": 0.9223042445682459,
+        "std": 0.18625839803131625,
+        "unique": 48
+      },
+      "kinetic": {
+        "min": 0.06453279119068425,
+        "max": 1.381071894134386,
+        "std": 0.24632234328888303,
+        "unique": 48
+      },
+      "sensory": {
+        "min": 0.10672615063235169,
+        "max": 2.054343816526657,
+        "std": 0.37025242636304995,
+        "unique": 48
+      }
+    },
+    "mrhisum_video_6458": {
+      "Valen_score_max": {
+        "min": 0.6047487424836873,
+        "max": 2.641321268429573,
+        "std": 0.3874083422165989,
+        "unique": 91
+      },
+      "Valen_score_mean": {
+        "min": 0.26689462171092143,
+        "max": 1.5932625309414676,
+        "std": 0.2945675836110635,
+        "unique": 91
+      },
+      "outcome": {
+        "min": 0.11005703858525406,
+        "max": 2.120454988133628,
+        "std": 0.4936658948506089,
+        "unique": 91
+      },
+      "information": {
+        "min": 0.08117056236953758,
+        "max": 2.104172909445629,
+        "std": 0.3939353812524294,
+        "unique": 91
+      },
+      "affect": {
+        "min": 0.09328430453085841,
+        "max": 1.560592564563069,
+        "std": 0.27100704449554797,
+        "unique": 91
+      },
+      "kinetic": {
+        "min": 0.16697964305795332,
+        "max": 2.5075593031329886,
+        "std": 0.5578524914999425,
+        "unique": 91
+      },
+      "sensory": {
+        "min": 0.07728893182239313,
+        "max": 2.641321268429573,
+        "std": 0.3551647404488163,
+        "unique": 91
+      }
+    },
+    "mrhisum_video_3286": {
+      "Valen_score_max": {
+        "min": 0.42360513777084485,
+        "max": 3.208860473334358,
+        "std": 0.7414505949659909,
+        "unique": 42
+      },
+      "Valen_score_mean": {
+        "min": 0.2511151675460675,
+        "max": 2.1588973834663268,
+        "std": 0.4931712339972199,
+        "unique": 42
+      },
+      "outcome": {
+        "min": 0.27055155646431056,
+        "max": 1.873053572312325,
+        "std": 0.34139270382356357,
+        "unique": 42
+      },
+      "information": {
+        "min": 0.050551261331703075,
+        "max": 1.286970030564283,
+        "std": 0.33070459776769023,
+        "unique": 42
+      },
+      "affect": {
+        "min": 0.0861557026028074,
+        "max": 2.438344470352516,
+        "std": 0.5165874029462296,
+        "unique": 42
+      },
+      "kinetic": {
+        "min": 0.35006339548552634,
+        "max": 3.0625267667087446,
+        "std": 0.6761813598234047,
+        "unique": 42
+      },
+      "sensory": {
+        "min": 0.41557328305938457,
+        "max": 3.208860473334358,
+        "std": 0.728959888353295,
+        "unique": 42
+      }
+    },
+    "mrhisum_video_12709": {
+      "Valen_score_max": {
+        "min": 0.3149591595870345,
+        "max": 3.2928350953558057,
+        "std": 0.6603311362137922,
+        "unique": 51
+      },
+      "Valen_score_mean": {
+        "min": 0.15741746206898388,
+        "max": 2.2600414933214887,
+        "std": 0.4662289324209834,
+        "unique": 51
+      },
+      "outcome": {
+        "min": 0.09946915949288879,
+        "max": 3.2928350953558057,
+        "std": 0.8134961243581901,
+        "unique": 51
+      },
+      "information": {
+        "min": 0.10956713486703308,
+        "max": 3.171520164539888,
+        "std": 0.7111653074734939,
+        "unique": 51
+      },
+      "affect": {
+        "min": 0.02937917510610167,
+        "max": 0.6364216786914404,
+        "std": 0.1697264565406352,
+        "unique": 51
+      },
+      "kinetic": {
+        "min": 0.2149765323164295,
+        "max": 2.267177564023283,
+        "std": 0.5359855677300227,
+        "unique": 51
+      },
+      "sensory": {
+        "min": 0.3149591595870345,
+        "max": 1.932252963997028,
+        "std": 0.428082880185387,
+        "unique": 51
+      }
+    },
+    "mrhisum_video_11969": {
+      "Valen_score_max": {
+        "min": 0.25447181336728486,
+        "max": 3.5801479945228607,
+        "std": 0.7819516584978815,
+        "unique": 69
+      },
+      "Valen_score_mean": {
+        "min": 0.08732051179774578,
+        "max": 1.95901217338067,
+        "std": 0.4085029648633902,
+        "unique": 69
+      },
+      "outcome": {
+        "min": 0.013156859354214477,
+        "max": 2.690407305597098,
+        "std": 0.5480797847803865,
+        "unique": 69
+      },
+      "information": {
+        "min": 0.04661930337653417,
+        "max": 2.676428424508008,
+        "std": 0.3835904432541576,
+        "unique": 69
+      },
+      "affect": {
+        "min": 0.05170895059217752,
+        "max": 3.5801479945228607,
+        "std": 0.6708187941011624,
+        "unique": 69
+      },
+      "kinetic": {
+        "min": 0.07064563229851788,
+        "max": 3.129285678665239,
+        "std": 0.9887143034158289,
+        "unique": 69
+      },
+      "sensory": {
+        "min": 0.15121236604265842,
+        "max": 2.0620476257563976,
+        "std": 0.3769772241790382,
+        "unique": 69
+      }
+    },
+    "mrhisum_video_22751": {
+      "Valen_score_max": {
+        "min": 0.6701977385911599,
+        "max": 3.506559784549286,
+        "std": 0.5871890489197695,
+        "unique": 84
+      },
+      "Valen_score_mean": {
+        "min": 0.266021052988593,
+        "max": 2.2214305845747586,
+        "std": 0.38786062394273874,
+        "unique": 84
+      },
+      "outcome": {
+        "min": 0.08856214627438078,
+        "max": 3.506559784549286,
+        "std": 0.7090352942276653,
+        "unique": 84
+      },
+      "information": {
+        "min": 0.11712033434762127,
+        "max": 3.025654675466016,
+        "std": 0.5974195000688188,
+        "unique": 84
+      },
+      "affect": {
+        "min": 0.0553255378426715,
+        "max": 1.7919993245522123,
+        "std": 0.2967282539550974,
+        "unique": 84
+      },
+      "kinetic": {
+        "min": 0.2866502078366631,
+        "max": 2.5453640482796063,
+        "std": 0.46046691397550826,
+        "unique": 84
+      },
+      "sensory": {
+        "min": 0.2789786832332252,
+        "max": 2.1598978663767356,
+        "std": 0.41593416236697933,
+        "unique": 84
+      }
+    },
+    "mrhisum_video_20977": {
+      "Valen_score_max": {
+        "min": 0.18983140180887736,
+        "max": 4.465352830442893,
+        "std": 0.9604558756180132,
+        "unique": 51
+      },
+      "Valen_score_mean": {
+        "min": 0.1398427635565062,
+        "max": 2.282466970341313,
+        "std": 0.4954231826850428,
+        "unique": 51
+      },
+      "outcome": {
+        "min": 0.0859699238700268,
+        "max": 3.428326066540623,
+        "std": 0.9438549435463272,
+        "unique": 51
+      },
+      "information": {
+        "min": 0.1422814648076983,
+        "max": 4.465352830442893,
+        "std": 0.9982697881205481,
+        "unique": 51
+      },
+      "affect": {
+        "min": 0.052138608608037894,
+        "max": 1.2770476771252164,
+        "std": 0.18740747035079824,
+        "unique": 51
+      },
+      "kinetic": {
+        "min": 0.18983140180887736,
+        "max": 1.964843539659499,
+        "std": 0.43862975298058365,
+        "unique": 51
+      },
+      "sensory": {
+        "min": 0.18335312172767748,
+        "max": 1.5598179409371529,
+        "std": 0.31665647849220274,
+        "unique": 51
+      }
+    },
+    "mrhisum_video_23227": {
+      "Valen_score_max": {
+        "min": 0.07265977289789874,
+        "max": 3.0628913979021544,
+        "std": 0.6741464491034542,
+        "unique": 72
+      },
+      "Valen_score_mean": {
+        "min": 0.031009497238160367,
+        "max": 1.8950096272716521,
+        "std": 0.45044151241679836,
+        "unique": 72
+      },
+      "outcome": {
+        "min": 0.003977412478821306,
+        "max": 2.928078464893628,
+        "std": 0.7152234874557583,
+        "unique": 72
+      },
+      "information": {
+        "min": 0.0031268299387742894,
+        "max": 2.289493379501017,
+        "std": 0.5110811347589056,
+        "unique": 72
+      },
+      "affect": {
+        "min": 0.0030117511919339895,
+        "max": 1.9584679790403323,
+        "std": 0.3228019406879437,
+        "unique": 72
+      },
+      "kinetic": {
+        "min": 0.06999130875603016,
+        "max": 2.1461857518076837,
+        "std": 0.5396562869677858,
+        "unique": 72
+      },
+      "sensory": {
+        "min": 0.07265977289789874,
+        "max": 3.0628913979021544,
+        "std": 0.521774149188615,
+        "unique": 72
+      }
+    },
+    "mrhisum_video_13919": {
+      "Valen_score_max": {
+        "min": 0.29118690091759936,
+        "max": 2.1079630538722425,
+        "std": 0.4352814973858393,
+        "unique": 81
+      },
+      "Valen_score_mean": {
+        "min": 0.1760752327422554,
+        "max": 1.5653243400158072,
+        "std": 0.3144694127433116,
+        "unique": 81
+      },
+      "outcome": {
+        "min": 0.08734186691841309,
+        "max": 1.6856988748246478,
+        "std": 0.4093958296755139,
+        "unique": 81
+      },
+      "information": {
+        "min": 0.17044428558740807,
+        "max": 2.1079630538722425,
+        "std": 0.4253404980296046,
+        "unique": 81
+      },
+      "affect": {
+        "min": 0.048471241523282915,
+        "max": 1.5019845348355991,
+        "std": 0.3619857911295603,
+        "unique": 81
+      },
+      "kinetic": {
+        "min": 0.13698359622254846,
+        "max": 2.0491117880190144,
+        "std": 0.44158940246726264,
+        "unique": 81
+      },
+      "sensory": {
+        "min": 0.19198319653638102,
+        "max": 1.7276758573940643,
+        "std": 0.37509854557919664,
+        "unique": 81
+      }
+    },
+    "mrhisum_video_28366": {
+      "Valen_score_max": {
+        "min": 0.7966371022157778,
+        "max": 3.9277307830502632,
+        "std": 0.5884137649357672,
+        "unique": 56
+      },
+      "Valen_score_mean": {
+        "min": 0.5116328850540923,
+        "max": 2.3457476972411464,
+        "std": 0.3963771776180024,
+        "unique": 56
+      },
+      "outcome": {
+        "min": 0.16897095614202456,
+        "max": 1.9321788270203313,
+        "std": 0.3848468666364117,
+        "unique": 56
+      },
+      "information": {
+        "min": 0.35907779458151434,
+        "max": 1.7220394012360352,
+        "std": 0.29697544423206046,
+        "unique": 56
+      },
+      "affect": {
+        "min": 0.7966371022157778,
+        "max": 3.9277307830502632,
+        "std": 0.5974309646180278,
+        "unique": 56
+      },
+      "kinetic": {
+        "min": 0.2655303245921795,
+        "max": 2.667501946535869,
+        "std": 0.6010173224439576,
+        "unique": 56
+      },
+      "sensory": {
+        "min": 0.15419562160447076,
+        "max": 2.7242663664190188,
+        "std": 0.5383120076978009,
+        "unique": 56
+      }
+    },
+    "mrhisum_video_24642": {
+      "Valen_score_max": {
+        "min": 0.3128147647700016,
+        "max": 1.5873622577329214,
+        "std": 0.24167112847788083,
+        "unique": 72
+      },
+      "Valen_score_mean": {
+        "min": 0.18895942997823817,
+        "max": 1.0392243493381277,
+        "std": 0.1831156107866759,
+        "unique": 72
+      },
+      "outcome": {
+        "min": 0.21082347189711134,
+        "max": 1.0624486495535121,
+        "std": 0.1817707033298808,
+        "unique": 72
+      },
+      "information": {
+        "min": 0.12429619638503334,
+        "max": 1.1783605402327224,
+        "std": 0.25090999119389396,
+        "unique": 72
+      },
+      "affect": {
+        "min": 0.021584817042937944,
+        "max": 0.3205688262101276,
+        "std": 0.08381694034971165,
+        "unique": 72
+      },
+      "kinetic": {
+        "min": 0.3128147647700016,
+        "max": 1.4811914062144662,
+        "std": 0.24061814324697176,
+        "unique": 72
+      },
+      "sensory": {
+        "min": 0.250480740826336,
+        "max": 1.5873622577329214,
+        "std": 0.28165185555670735,
+        "unique": 72
+      }
+    },
+    "mrhisum_video_26854": {
+      "Valen_score_max": {
+        "min": 0.3496618258656789,
+        "max": 4.026288472156497,
+        "std": 0.7601980889574931,
+        "unique": 50
+      },
+      "Valen_score_mean": {
+        "min": 0.18395015349442678,
+        "max": 2.7370615134483898,
+        "std": 0.5337905438679185,
+        "unique": 50
+      },
+      "outcome": {
+        "min": 0.1047030676276608,
+        "max": 3.3174802212705754,
+        "std": 0.6111349433721381,
+        "unique": 50
+      },
+      "information": {
+        "min": 0.024743566800407187,
+        "max": 1.4457778778835042,
+        "std": 0.27157361429700677,
+        "unique": 50
+      },
+      "affect": {
+        "min": 0.11581585891714363,
+        "max": 3.651225351837086,
+        "std": 0.8059507898918026,
+        "unique": 50
+      },
+      "kinetic": {
+        "min": 0.3248264482612433,
+        "max": 4.026288472156497,
+        "std": 0.7965670179349952,
+        "unique": 50
+      },
+      "sensory": {
+        "min": 0.26064482540674483,
+        "max": 2.382336060150607,
+        "std": 0.46826857311582926,
+        "unique": 50
+      }
+    },
+    "mrhisum_video_1865": {
+      "Valen_score_max": {
+        "min": 0.26696924151636603,
+        "max": 2.375573018685626,
+        "std": 0.5327350320528305,
+        "unique": 94
+      },
+      "Valen_score_mean": {
+        "min": 0.20083711982466887,
+        "max": 1.7447491713543495,
+        "std": 0.31553090060762823,
+        "unique": 94
+      },
+      "outcome": {
+        "min": 0.13754019896993344,
+        "max": 2.375573018685626,
+        "std": 0.6202274288583429,
+        "unique": 94
+      },
+      "information": {
+        "min": 0.11574022050280738,
+        "max": 1.8376910899817425,
+        "std": 0.3424225708204261,
+        "unique": 94
+      },
+      "affect": {
+        "min": 0.1009882889106389,
+        "max": 1.4582458973263246,
+        "std": 0.3167047283148886,
+        "unique": 94
+      },
+      "kinetic": {
+        "min": 0.20053913467193504,
+        "max": 1.6501329155437503,
+        "std": 0.36983335400434353,
+        "unique": 94
+      },
+      "sensory": {
+        "min": 0.26696924151636603,
+        "max": 2.2632777433000166,
+        "std": 0.30976146094225804,
+        "unique": 94
+      }
+    },
+    "mrhisum_video_2718": {
+      "Valen_score_max": {
+        "min": 0.2921668471100613,
+        "max": 2.2240006953618847,
+        "std": 0.3559213516102553,
+        "unique": 68
+      },
+      "Valen_score_mean": {
+        "min": 0.13260890065356923,
+        "max": 1.374812366120468,
+        "std": 0.2918209475325766,
+        "unique": 68
+      },
+      "outcome": {
+        "min": 0.02872557198251183,
+        "max": 1.3246464520567602,
+        "std": 0.3109847450866765,
+        "unique": 68
+      },
+      "information": {
+        "min": 0.024451004621478128,
+        "max": 1.2679550010591742,
+        "std": 0.3019970508801741,
+        "unique": 68
+      },
+      "affect": {
+        "min": 0.038750310383342874,
+        "max": 1.3820367912826073,
+        "std": 0.307133840384405,
+        "unique": 68
+      },
+      "kinetic": {
+        "min": 0.1810473231003069,
+        "max": 1.674669631996165,
+        "std": 0.3109809812364702,
+        "unique": 68
+      },
+      "sensory": {
+        "min": 0.21477194584114048,
+        "max": 2.2240006953618847,
+        "std": 0.3731045151901964,
+        "unique": 68
+      }
+    },
+    "mrhisum_video_16773": {
+      "Valen_score_max": {
+        "min": 0.7361136629300966,
+        "max": 2.6580622354367467,
+        "std": 0.45104611451655463,
+        "unique": 80
+      },
+      "Valen_score_mean": {
+        "min": 0.3505942584656119,
+        "max": 1.7483108271857546,
+        "std": 0.3129917038275335,
+        "unique": 80
+      },
+      "outcome": {
+        "min": 0.1973152456857729,
+        "max": 2.6580622354367467,
+        "std": 0.5957326847067638,
+        "unique": 80
+      },
+      "information": {
+        "min": 0.23153790935308205,
+        "max": 2.233365236721527,
+        "std": 0.4828058988093227,
+        "unique": 80
+      },
+      "affect": {
+        "min": 0.0574386849501687,
+        "max": 2.2851190671738375,
+        "std": 0.4762168065470716,
+        "unique": 80
+      },
+      "kinetic": {
+        "min": 0.2959595114537219,
+        "max": 2.1437866604813776,
+        "std": 0.38391038951999484,
+        "unique": 80
+      },
+      "sensory": {
+        "min": 0.32184094330045493,
+        "max": 2.56672395928369,
+        "std": 0.46228851842759716,
+        "unique": 80
+      }
+    },
+    "mrhisum_video_21096": {
+      "Valen_score_max": {
+        "min": 0.07871961996040246,
+        "max": 1.5584867556949666,
+        "std": 0.19634293627785068,
+        "unique": 65
+      },
+      "Valen_score_mean": {
+        "min": 0.043665342886649874,
+        "max": 0.8411292483094088,
+        "std": 0.10524374158911534,
+        "unique": 65
+      },
+      "outcome": {
+        "min": 0.021768502706100333,
+        "max": 0.4791178564727231,
+        "std": 0.06357222417283451,
+        "unique": 65
+      },
+      "information": {
+        "min": 0.011038557601780668,
+        "max": 0.7478851412293672,
+        "std": 0.08983433964030565,
+        "unique": 65
+      },
+      "affect": {
+        "min": 0.036110579483324114,
+        "max": 0.645839541142434,
+        "std": 0.10819226794071815,
+        "unique": 65
+      },
+      "kinetic": {
+        "min": 0.06454951327195037,
+        "max": 0.7743169470075534,
+        "std": 0.10387936025052744,
+        "unique": 65
+      },
+      "sensory": {
+        "min": 0.07871961996040246,
+        "max": 1.5584867556949666,
+        "std": 0.19293112362037865,
+        "unique": 65
+      }
+    },
+    "mrhisum_video_10906": {
+      "Valen_score_max": {
+        "min": 0.49868698885932966,
+        "max": 2.336483095001199,
+        "std": 0.38588208306569366,
+        "unique": 63
+      },
+      "Valen_score_mean": {
+        "min": 0.2268613678496015,
+        "max": 1.3293258696660577,
+        "std": 0.2529207892517423,
+        "unique": 63
+      },
+      "outcome": {
+        "min": 0.10575441275203212,
+        "max": 2.336483095001199,
+        "std": 0.5020982807918101,
+        "unique": 63
+      },
+      "information": {
+        "min": 0.49868698885932966,
+        "max": 2.1275224157900148,
+        "std": 0.3353782471778848,
+        "unique": 63
+      },
+      "affect": {
+        "min": 0.029172061039522926,
+        "max": 0.6775972764637139,
+        "std": 0.13405185209267573,
+        "unique": 63
+      },
+      "kinetic": {
+        "min": 0.1386756279286426,
+        "max": 1.534228016523063,
+        "std": 0.3197009609056211,
+        "unique": 63
+      },
+      "sensory": {
+        "min": 0.20942591061748678,
+        "max": 1.6491592044417955,
+        "std": 0.29707452606820384,
+        "unique": 63
+      }
+    },
+    "mrhisum_video_6643": {
+      "Valen_score_max": {
+        "min": 0.6293771010339689,
+        "max": 3.9808941024972753,
+        "std": 0.7623575217996035,
+        "unique": 73
+      },
+      "Valen_score_mean": {
+        "min": 0.29748396557233303,
+        "max": 2.9635085316068634,
+        "std": 0.5588267606695857,
+        "unique": 73
+      },
+      "outcome": {
+        "min": 0.03377757308871186,
+        "max": 3.4496912731018368,
+        "std": 0.6913933854790566,
+        "unique": 73
+      },
+      "information": {
+        "min": 0.06419737491750319,
+        "max": 2.0938755540251432,
+        "std": 0.41596454345778766,
+        "unique": 73
+      },
+      "affect": {
+        "min": 0.16449582457267725,
+        "max": 3.336724543042762,
+        "std": 0.7114272221398218,
+        "unique": 73
+      },
+      "kinetic": {
+        "min": 0.10802833555011315,
+        "max": 3.9808941024972753,
+        "std": 0.9515616667077477,
+        "unique": 73
+      },
+      "sensory": {
+        "min": 0.09997776832014582,
+        "max": 2.628171220188358,
+        "std": 0.5952041606204588,
+        "unique": 73
+      }
+    }
+  },
+  "costs": [
+    {
+      "shard": 0,
+      "attempts": 182,
+      "tokens": 2317924,
+      "score_readouts_attempted": 2705,
+      "completed": 182,
+      "failed": 0,
+      "torn": null,
+      "sha256": "469596bc125cdb61e33161298f8ca0d7e2b63607b939b38b6dfbc6c37de58ffd"
+    },
+    {
+      "shard": 1,
+      "attempts": 183,
+      "tokens": 2336352,
+      "score_readouts_attempted": 2705,
+      "completed": 183,
+      "failed": 0,
+      "torn": null,
+      "sha256": "594973b5ee2cdb2d9cf45cb39090ebd9f5e4f0b8c4aebf99e57bc39a51b20f5d"
+    },
+    {
+      "shard": 2,
+      "attempts": 204,
+      "tokens": 2655416,
+      "score_readouts_attempted": 3025,
+      "completed": 204,
+      "failed": 0,
+      "torn": null,
+      "sha256": "6242f81157d03ecd3e4af457bac05a7aae94e839ce2613f5b34f88deef82d330"
+    },
+    {
+      "shard": 3,
+      "attempts": 211,
+      "tokens": 2800243,
+      "score_readouts_attempted": 3110,
+      "completed": 211,
+      "failed": 0,
+      "torn": null,
+      "sha256": "be2fc94504b10b1e4fe5b41f130fbd66a2486d18ca96fc2ee6dfa88689402979"
+    }
+  ],
+  "worker_lifecycle": {
+    "exits": {
+      "0": {
+        "worker_pid": 61211,
+        "worker_identity": {
+          "pid": 61211,
+          "uid": 1021,
+          "start_ticks": 164460743,
+          "boot_id": "7366e8ff-a29e-48b8-90b1-b83ae310b057",
+          "argv": [
+            "/ssd/linyifei/highlightjev/env_torch28/bin/python",
+            "-m",
+            "highlightjev.valen_score_pilot",
+            "worker",
+            "--root",
+            "/ssd/linyifei/highlightjev/runs/valen_score_qv20_mr20_20261117_v1",
+            "--shard",
+            "0"
+          ],
+          "cwd": "/home/linyifei/MERIT"
+        },
+        "gpu": 0,
+        "exit_code": 0,
+        "worker_lifecycle_seconds": 335.6347485219594
+      },
+      "1": {
+        "worker_pid": 61725,
+        "worker_identity": {
+          "pid": 61725,
+          "uid": 1021,
+          "start_ticks": 164463431,
+          "boot_id": "7366e8ff-a29e-48b8-90b1-b83ae310b057",
+          "argv": [
+            "/ssd/linyifei/highlightjev/env_torch28/bin/python",
+            "-m",
+            "highlightjev.valen_score_pilot",
+            "worker",
+            "--root",
+            "/ssd/linyifei/highlightjev/runs/valen_score_qv20_mr20_20261117_v1",
+            "--shard",
+            "1"
+          ],
+          "cwd": "/home/linyifei/MERIT"
+        },
+        "gpu": 1,
+        "exit_code": 0,
+        "worker_lifecycle_seconds": 318.77379465987906
+      },
+      "2": {
+        "worker_pid": 61738,
+        "worker_identity": {
+          "pid": 61738,
+          "uid": 1021,
+          "start_ticks": 164463598,
+          "boot_id": "7366e8ff-a29e-48b8-90b1-b83ae310b057",
+          "argv": [
+            "/ssd/linyifei/highlightjev/env_torch28/bin/python",
+            "-m",
+            "highlightjev.valen_score_pilot",
+            "worker",
+            "--root",
+            "/ssd/linyifei/highlightjev/runs/valen_score_qv20_mr20_20261117_v1",
+            "--shard",
+            "2"
+          ],
+          "cwd": "/home/linyifei/MERIT"
+        },
+        "gpu": 2,
+        "exit_code": 0,
+        "worker_lifecycle_seconds": 372.16384342010133
+      },
+      "3": {
+        "worker_pid": 61770,
+        "worker_identity": {
+          "pid": 61770,
+          "uid": 1021,
+          "start_ticks": 164463774,
+          "boot_id": "7366e8ff-a29e-48b8-90b1-b83ae310b057",
+          "argv": [
+            "/ssd/linyifei/highlightjev/env_torch28/bin/python",
+            "-m",
+            "highlightjev.valen_score_pilot",
+            "worker",
+            "--root",
+            "/ssd/linyifei/highlightjev/runs/valen_score_qv20_mr20_20261117_v1",
+            "--shard",
+            "3"
+          ],
+          "cwd": "/home/linyifei/MERIT"
+        },
+        "gpu": 3,
+        "exit_code": 0,
+        "worker_lifecycle_seconds": 385.42011484503746
+      }
+    },
+    "status": "exited"
+  },
+  "comparison_limits": "Different checkpoint, head, tokenizer/template, absence of U, shared question context and spatial resolution; not a head-only ablation",
+  "completed_old_predictions_rerun": 0
+}

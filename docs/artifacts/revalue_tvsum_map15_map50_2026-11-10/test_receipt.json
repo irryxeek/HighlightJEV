@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-10T16:16:33.581879+08:00",
+  "command": [
+    "/ssd/linyifei/longvt-repro/env/inference/bin/python",
+    "-m",
+    "unittest",
+    "-v",
+    "test_metrics.py"
+  ],
+  "exit_code": 0,
+  "output": "test_ap_cross_check_on_random_ties (test_metrics.MetricsTests) ... ok\ntest_consensus_and_annotators_distinct (test_metrics.MetricsTests) ... ok\ntest_constant_and_prediction_ties (test_metrics.MetricsTests) ... ok\ntest_floor_and_gt_only (test_metrics.MetricsTests) ... ok\ntest_gt_tie_rule_and_sensitivity (test_metrics.MetricsTests) ... ok\ntest_invalid_input_rejected (test_metrics.MetricsTests) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.113s\n\nOK\n",
+  "files_sha256": {
+    "metrics.py": "41346f402adff6a8700ea9afb8a4272dfba0bd5037ea74e9497361e08c270299",
+    "test_metrics.py": "a90acabcfdc7e0095df0785d06399ec708eefcc746678ddd0741443daa5ffe01"
+  },
+  "initial_test_issue": "assertEqual for float mean 99.99999999999999 corrected to assertAlmostEqual; metric code unchanged"
+}

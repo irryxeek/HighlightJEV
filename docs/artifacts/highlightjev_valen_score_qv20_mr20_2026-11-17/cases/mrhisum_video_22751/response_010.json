@@ -1,0 +1,317 @@
+{
+  "w00030:outcome": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.3256646427404699,
+      "1": 0.1016443634598865,
+      "2": 0.26260895314384947,
+      "3": 0.22585915651987382,
+      "4": 0.04515217932965298,
+      "5": 0.03907070480626733
+    },
+    "score": 1.6804019806571555,
+    "legend": {
+      "0": "0: No additional event progress or outcome contribution.",
+      "1": "1: Repeated preparation or background setup only.",
+      "2": "2: A recognizable local advance in the event.",
+      "3": "3: A key step that affects what happens next.",
+      "4": "4: An important outcome or a clear turning point.",
+      "5": "5: The outcome or turning point determining the main event's course."
+    },
+    "confidence": 0.0
+  },
+  "w00030:information": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.12451391771715763,
+      "1": 0.3726751850349518,
+      "2": 0.25465732032750266,
+      "3": 0.14941997743357996,
+      "4": 0.04747568651404337,
+      "5": 0.051257912972764656
+    },
+    "score": 1.776442068910694,
+    "legend": {
+      "0": "0: No new useful information; identity or branding alone adds no contribution.",
+      "1": "1: A small supporting detail.",
+      "2": "2: Useful new information, but not a key detail.",
+      "3": "3: An explanation or comparison necessary to understand the process.",
+      "4": "4: Information that substantially changes understanding of the event.",
+      "5": "5: The key answer to the main question or a revelation of its core change."
+    },
+    "confidence": 0.31635339710332744
+  },
+  "w00030:affect": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.836902951506439,
+      "1": 0.03169134582542225,
+      "2": 0.09833489476115355,
+      "3": 0.012825151602906646,
+      "4": 0.012644231296442083,
+      "5": 0.007601425007636552
+    },
+    "score": 0.3554206403804004,
+    "legend": {
+      "0": "0: No additional emotional contribution to watching this event.",
+      "1": "1: A polite smile or routine reaction.",
+      "2": "2: A clear but ordinary reaction attributable to the event.",
+      "3": "3: A sustained, meaningful and clearly attributable reaction.",
+      "4": "4: An intense key reaction with clear event attribution.",
+      "5": "5: The reaction forming the emotional climax of the main event."
+    },
+    "confidence": 0.7630529064130664
+  },
+  "w00030:kinetic": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.3265042343690053,
+      "1": 0.1959061350729981,
+      "2": 0.2618363696789586,
+      "3": 0.09917763556404895,
+      "4": 0.03797719040830279,
+      "5": 0.07859843490668622
+    },
+    "score": 1.5620127172897043,
+    "legend": {
+      "0": "0: Ordinary movement or repetition without additional contribution.",
+      "1": "1: Routine execution or preparation.",
+      "2": "2: A distinctive technical part of an action.",
+      "3": "3: A key action or a clear difference in execution.",
+      "4": "4: Outstanding execution, difficulty or an action climax.",
+      "5": "5: The core action moment determining this event's highlight value."
+    },
+    "confidence": 0.0
+  },
+  "w00030:sensory": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.5869011244074738,
+      "1": 0.03862018651718077,
+      "2": 0.20722910434881905,
+      "3": 0.05081892379376867,
+      "4": 0.032253867195691316,
+      "5": 0.08417679373706641
+    },
+    "score": 1.1554346040642223,
+    "legend": {
+      "0": "0: Ordinary clear imagery without additional visual contribution.",
+      "1": "1: A routine decorative visual change.",
+      "2": "2: A specific visual detail worth noticing.",
+      "3": "3: A striking presentation relevant to the event.",
+      "4": "4: An unusual visual change with substantial viewing contribution.",
+      "5": "5: The visual presentation itself is an irreplaceable core of the event."
+    },
+    "confidence": 0.2297102639571852
+  },
+  "w00031:outcome": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.5254937654733123,
+      "1": 0.0850178176108578,
+      "2": 0.25000516691413144,
+      "3": 0.09759478785351836,
+      "4": 0.019831238300857847,
+      "5": 0.02205722384732232
+    },
+    "score": 1.0674235874397187,
+    "legend": {
+      "0": "0: No additional event progress or outcome contribution.",
+      "1": "1: Repeated preparation or background setup only.",
+      "2": "2: A recognizable local advance in the event.",
+      "3": "3: A key step that affects what happens next.",
+      "4": "4: An important outcome or a clear turning point.",
+      "5": "5: The outcome or turning point determining the main event's course."
+    },
+    "confidence": 0.2883842750401876
+  },
+  "w00031:information": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.401819247705225,
+      "1": 0.3369001471097745,
+      "2": 0.14521844957504818,
+      "3": 0.07429329384139274,
+      "4": 0.02077318832775382,
+      "5": 0.02099567344080586
+    },
+    "score": 1.0382880482990937,
+    "legend": {
+      "0": "0: No new useful information; identity or branding alone adds no contribution.",
+      "1": "1: A small supporting detail.",
+      "2": "2: Useful new information, but not a key detail.",
+      "3": "3: An explanation or comparison necessary to understand the process.",
+      "4": "4: Information that substantially changes understanding of the event.",
+      "5": "5: The key answer to the main question or a revelation of its core change."
+    },
+    "confidence": 0.30780796780060415
+  },
+  "w00031:affect": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.9604783282728615,
+      "1": 0.007867843214229148,
+      "2": 0.02568303231549151,
+      "3": 0.002221782010621222,
+      "4": 0.0022246724201618554,
+      "5": 0.0015243417666347741
+    },
+    "score": 0.08241965239089713,
+    "legend": {
+      "0": "0: No additional emotional contribution to watching this event.",
+      "1": "1: A polite smile or routine reaction.",
+      "2": "2: A clear but ordinary reaction attributable to the event.",
+      "3": "3: A sustained, meaningful and clearly attributable reaction.",
+      "4": "4: An intense key reaction with clear event attribution.",
+      "5": "5: The reaction forming the emotional climax of the main event."
+    },
+    "confidence": 0.9450535650727352
+  },
+  "w00031:kinetic": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.49498224721388395,
+      "1": 0.22625519100301283,
+      "2": 0.1846943322213207,
+      "3": 0.04683180332600113,
+      "4": 0.01709329414025168,
+      "5": 0.03014313209552972
+    },
+    "score": 0.9552281024623129,
+    "legend": {
+      "0": "0: Ordinary movement or repetition without additional contribution.",
+      "1": "1: Routine execution or preparation.",
+      "2": "2: A distinctive technical part of an action.",
+      "3": "3: A key action or a clear difference in execution.",
+      "4": "4: Outstanding execution, difficulty or an action climax.",
+      "5": "5: The core action moment determining this event's highlight value."
+    },
+    "confidence": 0.3631812650251247
+  },
+  "w00031:sensory": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.7961023421152208,
+      "1": 0.025110467621628108,
+      "2": 0.11070217425716301,
+      "3": 0.02337069797218741,
+      "4": 0.013394348342756001,
+      "5": 0.03131996969104476
+    },
+    "score": 0.5268041518787642,
+    "legend": {
+      "0": "0: Ordinary clear imagery without additional visual contribution.",
+      "1": "1: A routine decorative visual change.",
+      "2": "2: A specific visual detail worth noticing.",
+      "3": "3: A striking presentation relevant to the event.",
+      "4": "4: An unusual visual change with substantial viewing contribution.",
+      "5": "5: The visual presentation itself is an irreplaceable core of the event."
+    },
+    "confidence": 0.648797232080824
+  },
+  "w00032:outcome": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.30731468900485587,
+      "1": 0.06592443239725808,
+      "2": 0.3049943644438192,
+      "3": 0.1616739441160178,
+      "4": 0.08393596891290801,
+      "5": 0.0761566011251411
+    },
+    "score": 1.8774618749102874,
+    "legend": {
+      "0": "0: No additional event progress or outcome contribution.",
+      "1": "1: Repeated preparation or background setup only.",
+      "2": "2: A recognizable local advance in the event.",
+      "3": "3: A key step that affects what happens next.",
+      "4": "4: An important outcome or a clear turning point.",
+      "5": "5: The outcome or turning point determining the main event's course."
+    },
+    "confidence": 0.0
+  },
+  "w00032:information": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.29486633887675784,
+      "1": 0.248949332579591,
+      "2": 0.20051163508323588,
+      "3": 0.14402900035608834,
+      "4": 0.049367371327236335,
+      "5": 0.06227632177709049
+    },
+    "score": 1.5909106980087258,
+    "legend": {
+      "0": "0: No new useful information; identity or branding alone adds no contribution.",
+      "1": "1: A small supporting detail.",
+      "2": "2: Useful new information, but not a key detail.",
+      "3": "3: An explanation or comparison necessary to understand the process.",
+      "4": "4: Information that substantially changes understanding of the event.",
+      "5": "5: The key answer to the main question or a revelation of its core change."
+    },
+    "confidence": 0.0
+  },
+  "w00032:affect": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.9563334546506497,
+      "1": 0.009161246019496475,
+      "2": 0.027368236263763283,
+      "3": 0.0024815668968548297,
+      "4": 0.0025399655778487753,
+      "5": 0.0021155305913868197
+    },
+    "score": 0.09207993450591673,
+    "legend": {
+      "0": "0: No additional emotional contribution to watching this event.",
+      "1": "1: A polite smile or routine reaction.",
+      "2": "2: A clear but ordinary reaction attributable to the event.",
+      "3": "3: A sustained, meaningful and clearly attributable reaction.",
+      "4": "4: An intense key reaction with clear event attribution.",
+      "5": "5: The reaction forming the emotional climax of the main event."
+    },
+    "confidence": 0.9386133769960555
+  },
+  "w00032:kinetic": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.42289907066868654,
+      "1": 0.25927328208033673,
+      "2": 0.1867722854053633,
+      "3": 0.07372833198420761,
+      "4": 0.017715632589714522,
+      "5": 0.03961139727169133
+    },
+    "score": 1.122922365561001,
+    "legend": {
+      "0": "0: Ordinary movement or repetition without additional contribution.",
+      "1": "1: Routine execution or preparation.",
+      "2": "2: A distinctive technical part of an action.",
+      "3": "3: A key action or a clear difference in execution.",
+      "4": "4: Outstanding execution, difficulty or an action climax.",
+      "5": "5: The core action moment determining this event's highlight value."
+    },
+    "confidence": 0.25138508962599937
+  },
+  "w00032:sensory": {
+    "type": "score",
+    "probabilities": {
+      "0": 0.7520765834656099,
+      "1": 0.03680023729227432,
+      "2": 0.1330292637401281,
+      "3": 0.030565380471388418,
+      "4": 0.01725341477947787,
+      "5": 0.030275120251121394
+    },
+    "score": 0.6149441665602142,
+    "legend": {
+      "0": "0: Ordinary clear imagery without additional visual contribution.",
+      "1": "1: A routine decorative visual change.",
+      "2": "2: A specific visual detail worth noticing.",
+      "3": "3: A striking presentation relevant to the event.",
+      "4": "4: An unusual visual change with substantial viewing contribution.",
+      "5": "5: The visual presentation itself is an irreplaceable core of the event."
+    },
+    "confidence": 0.5900372222931904
+  }
+}

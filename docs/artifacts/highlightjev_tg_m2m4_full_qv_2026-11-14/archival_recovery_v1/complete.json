@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "time": 1794642245.922085,
+  "original_controller_receipt_preserved": true,
+  "cause": "The final stdout JSON treated Path.stat().st_size (an integer) as a callable after successful archive/report writes.",
+  "repair": "Fix the future archiver source; validate existing report/archive, without rerunning inference, evaluation or overwriting the original failure.",
+  "regression_test": "1 passed in 0.04s",
+  "ruff": "All checks passed",
+  "archive_members_verified": 24850,
+  "archive_sha256": "265fb207103c815f8e7e8afb25b88ab7d852ec76103928876d55f20206d49749",
+  "archive_bytes": 80778779,
+  "results_sha256": "a1d550e3247ec71f85571b0741b772b9d235c537641f1dc590bb55a959d6994b",
+  "ledger_hashes_unchanged": {
+    "/ssd/linyifei/highlightjev/runs/tg_m2m4_full_qv1550_20261114_v1/shard_0/requests.jsonl": "8e898ffdb512900fac4cf616638021ae68d162c6921accd54543d24e68869bb4",
+    "/ssd/linyifei/highlightjev/runs/tg_m2m4_full_qv1550_20261114_v1/shard_1/requests.jsonl": "2abe28697f3041c1a9a1f37d1fe5fffd70da86ab907b73cd19adf82f9ac295f2",
+    "/ssd/linyifei/highlightjev/runs/tg_m2m4_full_qv1550_20261114_v1/shard_2/requests.jsonl": "dc9727a43d19b0d57cc81039e9e51cee7a815418035d108c632210ac080149da",
+    "/ssd/linyifei/highlightjev/runs/tg_m2m4_full_qv1550_20261114_v1/shard_3/requests.jsonl": "07fa8c3f16688e79c0dde36e38ac79abccc147d7b8e4ef06d03600fefdebd219"
+  },
+  "frozen_input_and_source_hashes_unchanged": true,
+  "new_model_calls": 0,
+  "new_model_tokens": 0,
+  "gpu_allocations": 0,
+  "gpu_seconds": 0,
+  "model_worker_starts": 0
+}

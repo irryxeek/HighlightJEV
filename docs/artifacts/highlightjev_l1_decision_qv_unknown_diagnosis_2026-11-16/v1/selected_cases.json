@@ -1,0 +1,1901 @@
+[
+  {
+    "key": "qv_8737",
+    "window_id": "qv_8737:c0000",
+    "start": 0.0,
+    "end": 2.0,
+    "match_yes": 0.9269728064537048,
+    "suff_yes": 0.406747043132782,
+    "match_state": "yes",
+    "suff_state": "unresolved",
+    "blocker": "suff_only",
+    "prequery_value": 0.6487026172581193,
+    "final": null,
+    "known_dimensions": 3,
+    "value_U_dimensions": 2,
+    "relevant_annotation": true,
+    "VeryGood_votes": 1,
+    "target_frames": 4,
+    "query": "A family is playing basketball together on a green court outside.",
+    "source_video": "bP5KfdFJzC4",
+    "full_dimension_outputs": {
+      "outcome": {
+        "presence": {
+          "probabilities": [
+            0.24629513919353485,
+            0.753704845905304
+          ],
+          "state": "no"
+        },
+        "route": "skipped_negative",
+        "sufficiency": null,
+        "grade": null,
+        "raw_score": null,
+        "fusion_value": 0.0,
+        "conflict": false,
+        "score_origin": "presence_gate",
+        "status": "skipped_negative"
+      },
+      "information": {
+        "presence": {
+          "probabilities": [
+            0.5319176316261292,
+            0.46808233857154846
+          ],
+          "state": "unresolved"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9684047698974609,
+            0.03159524127840996
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.19097138941287994,
+            0.08755216002464294,
+            0.09251584857702255,
+            0.03358262777328491,
+            0.12284591794013977,
+            0.47253215312957764
+          ],
+          "unknown": true,
+          "p_unknown": 0.47253215312957764,
+          "score": null
+        },
+        "raw_score": null,
+        "fusion_value": null,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "unknown"
+      },
+      "affect": {
+        "presence": {
+          "probabilities": [
+            0.38141384720802307,
+            0.6185861229896545
+          ],
+          "state": "unresolved"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9113128185272217,
+            0.08868721127510071
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.11369359493255615,
+            0.13005517423152924,
+            0.14343702793121338,
+            0.05219221115112305,
+            0.006181652657687664,
+            0.5544403195381165
+          ],
+          "unknown": true,
+          "p_unknown": 0.5544403195381165,
+          "score": null
+        },
+        "raw_score": null,
+        "fusion_value": null,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "unknown"
+      },
+      "kinetic": {
+        "presence": {
+          "probabilities": [
+            0.2402515560388565,
+            0.7597485184669495
+          ],
+          "state": "no"
+        },
+        "route": "skipped_negative",
+        "sufficiency": null,
+        "grade": null,
+        "raw_score": null,
+        "fusion_value": 0.0,
+        "conflict": false,
+        "score_origin": "presence_gate",
+        "status": "skipped_negative"
+      },
+      "sensory": {
+        "presence": {
+          "probabilities": [
+            0.47110047936439514,
+            0.5288994908332825
+          ],
+          "state": "unresolved"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9125359654426575,
+            0.08746405690908432
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.24264274537563324,
+            0.013482274487614632,
+            0.326989084482193,
+            0.05831080302596092,
+            0.19761952757835388,
+            0.16095565259456635
+          ],
+          "unknown": false,
+          "p_unknown": 0.16095565259456635,
+          "score": 1.9461078517743577
+        },
+        "raw_score": 1.9461078517743577,
+        "fusion_value": 1.9461078517743577,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      }
+    },
+    "counterfactual_scores": {
+      "original_070": null,
+      "suff_060_match_070": null,
+      "suff_050_match_070": null,
+      "suff_off_match_070": 0.6487026172581193,
+      "match_off_suff_070": null,
+      "both_060": null,
+      "both_050": null,
+      "both_off_value_only": 0.6487026172581193,
+      "match_probability_only": 0.9269728064537048,
+      "suff_probability_only": 0.406747043132782
+    },
+    "annotation_relevant_windows": [
+      [
+        0,
+        16
+      ]
+    ]
+  },
+  {
+    "key": "qv_8737",
+    "window_id": "qv_8737:c0003",
+    "start": 6.0,
+    "end": 8.0,
+    "match_yes": 0.9855749607086182,
+    "suff_yes": 0.9576493501663208,
+    "match_state": "yes",
+    "suff_state": "yes",
+    "blocker": "neither",
+    "prequery_value": 1.9701989175170471,
+    "final": 1.9701989175170471,
+    "known_dimensions": 4,
+    "value_U_dimensions": 1,
+    "relevant_annotation": true,
+    "VeryGood_votes": 1,
+    "target_frames": 4,
+    "query": "A family is playing basketball together on a green court outside.",
+    "source_video": "bP5KfdFJzC4",
+    "full_dimension_outputs": {
+      "outcome": {
+        "presence": {
+          "probabilities": [
+            0.7258101105690002,
+            0.274189829826355
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9711281657218933,
+            0.02887185662984848
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.11699244379997253,
+            0.6165016293525696,
+            0.13045893609523773,
+            0.028361357748508453,
+            0.012157710269093513,
+            0.09552785754203796
+          ],
+          "unknown": false,
+          "p_unknown": 0.09552785754203796,
+          "score": 1.117927729645397
+        },
+        "raw_score": 1.117927729645397,
+        "fusion_value": 1.117927729645397,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "information": {
+        "presence": {
+          "probabilities": [
+            0.6900429725646973,
+            0.30995699763298035
+          ],
+          "state": "unresolved"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9709466099739075,
+            0.029053326696157455
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.12400630116462708,
+            0.07820826023817062,
+            0.12887199223041534,
+            0.04376353323459625,
+            0.16309316456317902,
+            0.46205681562423706
+          ],
+          "unknown": true,
+          "p_unknown": 0.46205681562423706,
+          "score": null
+        },
+        "raw_score": null,
+        "fusion_value": null,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "unknown"
+      },
+      "affect": {
+        "presence": {
+          "probabilities": [
+            0.7714072465896606,
+            0.22859276831150055
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9574868083000183,
+            0.042513158172369
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.08268634974956512,
+            0.2424110472202301,
+            0.31160297989845276,
+            0.07887051999568939,
+            0.006300717126578093,
+            0.27812835574150085
+          ],
+          "unknown": false,
+          "p_unknown": 0.27812835574150085,
+          "score": 1.5618171066154836
+        },
+        "raw_score": 1.5618171066154836,
+        "fusion_value": 1.5618171066154836,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "kinetic": {
+        "presence": {
+          "probabilities": [
+            0.8007779717445374,
+            0.19922204315662384
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9691952466964722,
+            0.030804676935076714
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.12548282742500305,
+            0.02764243632555008,
+            0.18583151698112488,
+            0.01495411153882742,
+            0.4774332344532013,
+            0.1686558574438095
+          ],
+          "unknown": false,
+          "p_unknown": 0.1686558574438095,
+          "score": 2.8314396734763907
+        },
+        "raw_score": 2.8314396734763907,
+        "fusion_value": 2.8314396734763907,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "sensory": {
+        "presence": {
+          "probabilities": [
+            0.8217145800590515,
+            0.17828544974327087
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9771614670753479,
+            0.022838469594717026
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.11609809845685959,
+            0.006577762775123119,
+            0.4785524904727936,
+            0.07819585502147675,
+            0.2525169849395752,
+            0.06805874407291412
+          ],
+          "unknown": false,
+          "p_unknown": 0.06805874407291412,
+          "score": 2.369611160330918
+        },
+        "raw_score": 2.369611160330918,
+        "fusion_value": 2.369611160330918,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      }
+    },
+    "counterfactual_scores": {
+      "original_070": 1.9701989175170471,
+      "suff_060_match_070": 1.9701989175170471,
+      "suff_050_match_070": 1.9701989175170471,
+      "suff_off_match_070": 1.9701989175170471,
+      "match_off_suff_070": 1.9701989175170471,
+      "both_060": 1.9701989175170471,
+      "both_050": 1.9701989175170471,
+      "both_off_value_only": 1.9701989175170471,
+      "match_probability_only": 0.9855749607086182,
+      "suff_probability_only": 0.9576493501663208
+    },
+    "annotation_relevant_windows": [
+      [
+        0,
+        16
+      ]
+    ]
+  },
+  {
+    "key": "qv_8737",
+    "window_id": "qv_8737:c0008",
+    "start": 16.0,
+    "end": 18.0,
+    "match_yes": 0.814630925655365,
+    "suff_yes": 0.6740765571594238,
+    "match_state": "yes",
+    "suff_state": "unresolved",
+    "blocker": "suff_only",
+    "prequery_value": 1.834645030706259,
+    "final": null,
+    "known_dimensions": 4,
+    "value_U_dimensions": 1,
+    "relevant_annotation": false,
+    "VeryGood_votes": 0,
+    "target_frames": 4,
+    "query": "A family is playing basketball together on a green court outside.",
+    "source_video": "bP5KfdFJzC4",
+    "full_dimension_outputs": {
+      "outcome": {
+        "presence": {
+          "probabilities": [
+            0.6839261054992676,
+            0.3160738945007324
+          ],
+          "state": "unresolved"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9467027187347412,
+            0.053297258913517
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.11526792496442795,
+            0.4673175513744354,
+            0.1485021561384201,
+            0.05541057884693146,
+            0.023435596376657486,
+            0.19006620347499847
+          ],
+          "unknown": false,
+          "p_unknown": 0.19006620347499847,
+          "score": 1.2646662924299075
+        },
+        "raw_score": 1.2646662924299075,
+        "fusion_value": 1.2646662924299075,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "information": {
+        "presence": {
+          "probabilities": [
+            0.6674664616584778,
+            0.3325335681438446
+          ],
+          "state": "unresolved"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9542905688285828,
+            0.04570949450135231
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.17659923434257507,
+            0.08500075340270996,
+            0.12391098588705063,
+            0.034654680639505386,
+            0.1184016540646553,
+            0.46143272519111633
+          ],
+          "unknown": true,
+          "p_unknown": 0.46143272519111633,
+          "score": null
+        },
+        "raw_score": null,
+        "fusion_value": null,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "unknown"
+      },
+      "affect": {
+        "presence": {
+          "probabilities": [
+            0.7459881901741028,
+            0.2540118098258972
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9463745355606079,
+            0.05362552031874657
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.07449370622634888,
+            0.2356828898191452,
+            0.3048838675022125,
+            0.08035417646169662,
+            0.007920769974589348,
+            0.2966645061969757
+          ],
+          "unknown": false,
+          "p_unknown": 0.2966645061969757,
+          "score": 1.5898477713961066
+        },
+        "raw_score": 1.5898477713961066,
+        "fusion_value": 1.5898477713961066,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "kinetic": {
+        "presence": {
+          "probabilities": [
+            0.7067976593971252,
+            0.29320234060287476
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9433338046073914,
+            0.056666240096092224
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.26230886578559875,
+            0.0230295117944479,
+            0.1313900351524353,
+            0.016324980184435844,
+            0.34081336855888367,
+            0.22613319754600525
+          ],
+          "unknown": false,
+          "p_unknown": 0.22613319754600525,
+          "score": 2.194225261270971
+        },
+        "raw_score": 2.194225261270971,
+        "fusion_value": 2.194225261270971,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "sensory": {
+        "presence": {
+          "probabilities": [
+            0.7796199917793274,
+            0.2203800529241562
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.957996666431427,
+            0.04200335964560509
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.12689556181430817,
+            0.008072861470282078,
+            0.47397369146347046,
+            0.0756085216999054,
+            0.2249300330877304,
+            0.09051931649446487
+          ],
+          "unknown": false,
+          "p_unknown": 0.09051931649446487,
+          "score": 2.2898407977280506
+        },
+        "raw_score": 2.2898407977280506,
+        "fusion_value": 2.2898407977280506,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      }
+    },
+    "counterfactual_scores": {
+      "original_070": null,
+      "suff_060_match_070": 1.834645030706259,
+      "suff_050_match_070": 1.834645030706259,
+      "suff_off_match_070": 1.834645030706259,
+      "match_off_suff_070": null,
+      "both_060": 1.834645030706259,
+      "both_050": 1.834645030706259,
+      "both_off_value_only": 1.834645030706259,
+      "match_probability_only": 0.814630925655365,
+      "suff_probability_only": 0.6740765571594238
+    },
+    "annotation_relevant_windows": [
+      [
+        0,
+        16
+      ]
+    ]
+  },
+  {
+    "key": "qv_7803",
+    "window_id": "qv_7803:c0015",
+    "start": 30.0,
+    "end": 32.0,
+    "match_yes": 0.7842222452163696,
+    "suff_yes": 0.6490432620048523,
+    "match_state": "yes",
+    "suff_state": "unresolved",
+    "blocker": "suff_only",
+    "prequery_value": 1.2726526784120327,
+    "final": null,
+    "known_dimensions": 4,
+    "value_U_dimensions": 0,
+    "relevant_annotation": true,
+    "VeryGood_votes": 1,
+    "target_frames": 4,
+    "query": "Man in gray top walks from outside to inside.",
+    "source_video": "RoripwjYFp8",
+    "full_dimension_outputs": {
+      "outcome": {
+        "presence": {
+          "probabilities": [
+            0.8153054118156433,
+            0.1846945881843567
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9430689811706543,
+            0.05693107470870018
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.05361505597829819,
+            0.5565627813339233,
+            0.22389592230319977,
+            0.030675450339913368,
+            0.004818507935851812,
+            0.13043224811553955
+          ],
+          "unknown": false,
+          "p_unknown": 0.13043224811553955,
+          "score": 1.2829995706476742
+        },
+        "raw_score": 1.2829995706476742,
+        "fusion_value": 1.2829995706476742,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "information": {
+        "presence": {
+          "probabilities": [
+            0.8911249041557312,
+            0.1088751032948494
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9121699929237366,
+            0.08783004432916641
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.175721675157547,
+            0.4285297691822052,
+            0.1186087355017662,
+            0.038212135434150696,
+            0.019210008904337883,
+            0.21971766650676727
+          ],
+          "unknown": false,
+          "p_unknown": 0.21971766650676727,
+          "score": 1.0986070753382646
+        },
+        "raw_score": 1.0986070753382646,
+        "fusion_value": 1.0986070753382646,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "affect": {
+        "presence": {
+          "probabilities": [
+            0.7120579481124878,
+            0.2879420220851898
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9500530958175659,
+            0.04994693025946617
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.24548675119876862,
+            0.3431232273578644,
+            0.1395726352930069,
+            0.023122072219848633,
+            0.0014769139233976603,
+            0.24721838533878326
+          ],
+          "unknown": false,
+          "p_unknown": 0.24721838533878326,
+          "score": 0.9266198460531003
+        },
+        "raw_score": 0.9266198460531003,
+        "fusion_value": 0.9266198460531003,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "kinetic": {
+        "presence": {
+          "probabilities": [
+            0.8332319259643555,
+            0.1667681187391281
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9608768820762634,
+            0.03912315145134926
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.7637823224067688,
+            0.026646798476576805,
+            0.024573441594839096,
+            0.0019309865310788155,
+            0.04940614104270935,
+            0.13366025686264038
+          ],
+          "unknown": false,
+          "p_unknown": 0.13366025686264038,
+          "score": 0.32228836868085614
+        },
+        "raw_score": 0.32228836868085614,
+        "fusion_value": null,
+        "conflict": true,
+        "score_origin": "model_score",
+        "status": "conflict"
+      },
+      "sensory": {
+        "presence": {
+          "probabilities": [
+            0.8478495478630066,
+            0.1521504819393158
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.931686282157898,
+            0.06831368803977966
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.20451083779335022,
+            0.03320235759019852,
+            0.40849289298057556,
+            0.08158600330352783,
+            0.09120560437440872,
+            0.18100228905677795
+          ],
+          "unknown": false,
+          "p_unknown": 0.18100228905677795,
+          "score": 1.7823842216090915
+        },
+        "raw_score": 1.7823842216090915,
+        "fusion_value": 1.7823842216090915,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      }
+    },
+    "counterfactual_scores": {
+      "original_070": null,
+      "suff_060_match_070": 1.2726526784120327,
+      "suff_050_match_070": 1.2726526784120327,
+      "suff_off_match_070": 1.2726526784120327,
+      "match_off_suff_070": null,
+      "both_060": 1.2726526784120327,
+      "both_050": 1.2726526784120327,
+      "both_off_value_only": 1.2726526784120327,
+      "match_probability_only": 0.7842222452163696,
+      "suff_probability_only": 0.6490432620048523
+    },
+    "annotation_relevant_windows": [
+      [
+        26,
+        46
+      ]
+    ]
+  },
+  {
+    "key": "qv_2321",
+    "window_id": "qv_2321:c0039",
+    "start": 78.0,
+    "end": 80.0,
+    "match_yes": 0.8755232691764832,
+    "suff_yes": 0.6744224429130554,
+    "match_state": "yes",
+    "suff_state": "unresolved",
+    "blocker": "suff_only",
+    "prequery_value": 1.8923916701201293,
+    "final": null,
+    "known_dimensions": 5,
+    "value_U_dimensions": 0,
+    "relevant_annotation": true,
+    "VeryGood_votes": 2,
+    "target_frames": 4,
+    "query": "A girl opening post office mails in a car",
+    "source_video": "r7A-cfBq2Xw",
+    "full_dimension_outputs": {
+      "outcome": {
+        "presence": {
+          "probabilities": [
+            0.9021997451782227,
+            0.09780031442642212
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9500178098678589,
+            0.04998219385743141
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.016475435346364975,
+            0.34902140498161316,
+            0.3743093013763428,
+            0.1230325996875763,
+            0.028135377913713455,
+            0.10902587324380875
+          ],
+          "unknown": false,
+          "p_unknown": 0.10902587324380875,
+          "score": 1.7725310805691057
+        },
+        "raw_score": 1.7725310805691057,
+        "fusion_value": 1.7725310805691057,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "information": {
+        "presence": {
+          "probabilities": [
+            0.8819953203201294,
+            0.11800473183393478
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9089204668998718,
+            0.09107954055070877
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.08262478560209274,
+            0.6627552509307861,
+            0.07020840793848038,
+            0.04248995706439018,
+            0.0649859830737114,
+            0.07693561166524887
+          ],
+          "unknown": false,
+          "p_unknown": 0.07693561166524887,
+          "score": 1.2898188795351342
+        },
+        "raw_score": 1.2898188795351342,
+        "fusion_value": 1.2898188795351342,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "affect": {
+        "presence": {
+          "probabilities": [
+            0.7864830493927002,
+            0.2135169506072998
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9358357787132263,
+            0.06416422873735428
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.0582856722176075,
+            0.21453295648097992,
+            0.4575319290161133,
+            0.14511853456497192,
+            0.021277321502566338,
+            0.1032535657286644
+          ],
+          "unknown": false,
+          "p_unknown": 0.1032535657286644,
+          "score": 1.8400538645689857
+        },
+        "raw_score": 1.8400538645689857,
+        "fusion_value": 1.8400538645689857,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "kinetic": {
+        "presence": {
+          "probabilities": [
+            0.9128462672233582,
+            0.08715369552373886
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9463440179824829,
+            0.053655955940485
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.05134861543774605,
+            0.09466759860515594,
+            0.41632047295570374,
+            0.03490031510591507,
+            0.29935750365257263,
+            0.1034054234623909
+          ],
+          "unknown": false,
+          "p_unknown": 0.1034054234623909,
+          "score": 2.48656387043331
+        },
+        "raw_score": 2.48656387043331,
+        "fusion_value": 2.48656387043331,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "sensory": {
+        "presence": {
+          "probabilities": [
+            0.9163433313369751,
+            0.08365663886070251
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9499680399894714,
+            0.05003201961517334
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.08864225447177887,
+            0.19591468572616577,
+            0.28434574604034424,
+            0.1510193645954132,
+            0.1425667256116867,
+            0.13751119375228882
+          ],
+          "unknown": false,
+          "p_unknown": 0.13751119375228882,
+          "score": 2.0729906554941113
+        },
+        "raw_score": 2.0729906554941113,
+        "fusion_value": 2.0729906554941113,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      }
+    },
+    "counterfactual_scores": {
+      "original_070": null,
+      "suff_060_match_070": 1.8923916701201293,
+      "suff_050_match_070": 1.8923916701201293,
+      "suff_off_match_070": 1.8923916701201293,
+      "match_off_suff_070": null,
+      "both_060": 1.8923916701201293,
+      "both_050": 1.8923916701201293,
+      "both_off_value_only": 1.8923916701201293,
+      "match_probability_only": 0.8755232691764832,
+      "suff_probability_only": 0.6744224429130554
+    },
+    "annotation_relevant_windows": [
+      [
+        40,
+        90
+      ]
+    ]
+  },
+  {
+    "key": "qv_2321",
+    "window_id": "qv_2321:c0048",
+    "start": 96.0,
+    "end": 98.0,
+    "match_yes": 0.902615487575531,
+    "suff_yes": 0.7900304198265076,
+    "match_state": "yes",
+    "suff_state": "yes",
+    "blocker": "neither",
+    "prequery_value": 2.6327575806274344,
+    "final": 2.6327575806274344,
+    "known_dimensions": 5,
+    "value_U_dimensions": 0,
+    "relevant_annotation": false,
+    "VeryGood_votes": 0,
+    "target_frames": 4,
+    "query": "A girl opening post office mails in a car",
+    "source_video": "r7A-cfBq2Xw",
+    "full_dimension_outputs": {
+      "outcome": {
+        "presence": {
+          "probabilities": [
+            0.9272223114967346,
+            0.07277774810791016
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9658976793289185,
+            0.034102343022823334
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.008505115285515785,
+            0.15830285847187042,
+            0.2730286419391632,
+            0.34184733033180237,
+            0.125680074095726,
+            0.09263598173856735
+          ],
+          "unknown": false,
+          "p_unknown": 0.09263598173856735,
+          "score": 2.460558695531268
+        },
+        "raw_score": 2.460558695531268,
+        "fusion_value": 2.460558695531268,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "information": {
+        "presence": {
+          "probabilities": [
+            0.8905890583992004,
+            0.10941096395254135
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9288861155509949,
+            0.07111392170190811
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.06400148570537567,
+            0.1869911104440689,
+            0.09993638098239899,
+            0.109107106924057,
+            0.3707965910434723,
+            0.16916730999946594
+          ],
+          "unknown": false,
+          "p_unknown": 0.16916730999946594,
+          "score": 2.6447823048029586
+        },
+        "raw_score": 2.6447823048029586,
+        "fusion_value": 2.6447823048029586,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "affect": {
+        "presence": {
+          "probabilities": [
+            0.9324046969413757,
+            0.06759531795978546
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.967275857925415,
+            0.03272411227226257
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.010302843526005745,
+            0.1031549721956253,
+            0.644378662109375,
+            0.18717168271541595,
+            0.030238525941967964,
+            0.024753250181674957
+          ],
+          "unknown": false,
+          "p_unknown": 0.024753250181674957,
+          "score": 2.127032551935966
+        },
+        "raw_score": 2.127032551935966,
+        "fusion_value": 2.127032551935966,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "kinetic": {
+        "presence": {
+          "probabilities": [
+            0.9061264395713806,
+            0.0938735231757164
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9605793952941895,
+            0.03942066803574562
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.037136178463697433,
+            0.01206403411924839,
+            0.157216414809227,
+            0.05419386923313141,
+            0.6461410522460938,
+            0.09324844926595688
+          ],
+          "unknown": false,
+          "p_unknown": 0.09324844926595688,
+          "score": 3.3897297272302733
+        },
+        "raw_score": 3.3897297272302733,
+        "fusion_value": 3.3897297272302733,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "sensory": {
+        "presence": {
+          "probabilities": [
+            0.9058586359024048,
+            0.0941414013504982
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9683130383491516,
+            0.031686924397945404
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.10273129492998123,
+            0.024859687313437462,
+            0.28817179799079895,
+            0.225176140666008,
+            0.24160267412662506,
+            0.11745844036340714
+          ],
+          "unknown": false,
+          "p_unknown": 0.11745844036340714,
+          "score": 2.5416846236367063
+        },
+        "raw_score": 2.5416846236367063,
+        "fusion_value": 2.5416846236367063,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      }
+    },
+    "counterfactual_scores": {
+      "original_070": 2.6327575806274344,
+      "suff_060_match_070": 2.6327575806274344,
+      "suff_050_match_070": 2.6327575806274344,
+      "suff_off_match_070": 2.6327575806274344,
+      "match_off_suff_070": 2.6327575806274344,
+      "both_060": 2.6327575806274344,
+      "both_050": 2.6327575806274344,
+      "both_off_value_only": 2.6327575806274344,
+      "match_probability_only": 0.902615487575531,
+      "suff_probability_only": 0.7900304198265076
+    },
+    "annotation_relevant_windows": [
+      [
+        40,
+        90
+      ]
+    ]
+  },
+  {
+    "key": "qv_2321",
+    "window_id": "qv_2321:c0054",
+    "start": 108.0,
+    "end": 110.0,
+    "match_yes": 0.8600568771362305,
+    "suff_yes": 0.6959771513938904,
+    "match_state": "yes",
+    "suff_state": "unresolved",
+    "blocker": "suff_only",
+    "prequery_value": 2.486107402962087,
+    "final": null,
+    "known_dimensions": 5,
+    "value_U_dimensions": 0,
+    "relevant_annotation": false,
+    "VeryGood_votes": 0,
+    "target_frames": 4,
+    "query": "A girl opening post office mails in a car",
+    "source_video": "r7A-cfBq2Xw",
+    "full_dimension_outputs": {
+      "outcome": {
+        "presence": {
+          "probabilities": [
+            0.8722531199455261,
+            0.12774690985679626
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9631981253623962,
+            0.036801934242248535
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.01577114872634411,
+            0.17093515396118164,
+            0.24025771021842957,
+            0.33064520359039307,
+            0.10955673456192017,
+            0.1328340619802475
+          ],
+          "unknown": false,
+          "p_unknown": 0.1328340619802475,
+          "score": 2.4004783869529818
+        },
+        "raw_score": 2.4004783869529818,
+        "fusion_value": 2.4004783869529818,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "information": {
+        "presence": {
+          "probabilities": [
+            0.8357276320457458,
+            0.16427238285541534
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9244978427886963,
+            0.07550215721130371
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.12261491268873215,
+            0.17902688682079315,
+            0.10211769491434097,
+            0.09717962145805359,
+            0.33032917976379395,
+            0.1687317192554474
+          ],
+          "unknown": false,
+          "p_unknown": 0.1687317192554474,
+          "score": 2.4012919421259347
+        },
+        "raw_score": 2.4012919421259347,
+        "fusion_value": 2.4012919421259347,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "affect": {
+        "presence": {
+          "probabilities": [
+            0.89298015832901,
+            0.10701984167098999
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9669314622879028,
+            0.03306857869029045
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.020730679854750633,
+            0.12873424589633942,
+            0.5423415303230286,
+            0.20399139821529388,
+            0.0612061470746994,
+            0.042995989322662354
+          ],
+          "unknown": false,
+          "p_unknown": 0.042995989322662354,
+          "score": 2.163226158444681
+        },
+        "raw_score": 2.163226158444681,
+        "fusion_value": 2.163226158444681,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "kinetic": {
+        "presence": {
+          "probabilities": [
+            0.8451969027519226,
+            0.15480314195156097
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9597108364105225,
+            0.04028911143541336
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.1135922223329544,
+            0.015059893019497395,
+            0.13009591400623322,
+            0.047159548848867416,
+            0.5554975271224976,
+            0.1385948359966278
+          ],
+          "unknown": false,
+          "p_unknown": 0.1385948359966278,
+          "score": 3.063274712143159
+        },
+        "raw_score": 3.063274712143159,
+        "fusion_value": 3.063274712143159,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "sensory": {
+        "presence": {
+          "probabilities": [
+            0.8506177067756653,
+            0.1493823230266571
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9702975749969482,
+            0.029702404513955116
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.1458824872970581,
+            0.02657022327184677,
+            0.2644376754760742,
+            0.15967944264411926,
+            0.24950045347213745,
+            0.15392974019050598
+          ],
+          "unknown": false,
+          "p_unknown": 0.15392974019050598,
+          "score": 2.402265815143678
+        },
+        "raw_score": 2.402265815143678,
+        "fusion_value": 2.402265815143678,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      }
+    },
+    "counterfactual_scores": {
+      "original_070": null,
+      "suff_060_match_070": 2.486107402962087,
+      "suff_050_match_070": 2.486107402962087,
+      "suff_off_match_070": 2.486107402962087,
+      "match_off_suff_070": null,
+      "both_060": 2.486107402962087,
+      "both_050": 2.486107402962087,
+      "both_off_value_only": 2.486107402962087,
+      "match_probability_only": 0.8600568771362305,
+      "suff_probability_only": 0.6959771513938904
+    },
+    "annotation_relevant_windows": [
+      [
+        40,
+        90
+      ]
+    ]
+  },
+  {
+    "key": "qv_5926",
+    "window_id": "qv_5926:c0001",
+    "start": 2.0,
+    "end": 4.0,
+    "match_yes": 0.9956685304641724,
+    "suff_yes": 0.9716141819953918,
+    "match_state": "yes",
+    "suff_state": "yes",
+    "blocker": "neither",
+    "prequery_value": 1.6167488903026215,
+    "final": 1.6167488903026215,
+    "known_dimensions": 5,
+    "value_U_dimensions": 0,
+    "relevant_annotation": true,
+    "VeryGood_votes": 3,
+    "target_frames": 4,
+    "query": "Woman in parked car holds up a blue water bottle",
+    "source_video": "r7A-cfBq2Xw",
+    "full_dimension_outputs": {
+      "outcome": {
+        "presence": {
+          "probabilities": [
+            0.8245226144790649,
+            0.17547743022441864
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9831551313400269,
+            0.016844850033521652
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.2769274115562439,
+            0.38378170132637024,
+            0.21553926169872284,
+            0.05309685319662094,
+            0.004994724877178669,
+            0.0656600371003151
+          ],
+          "unknown": false,
+          "p_unknown": 0.0656600371003151,
+          "score": 1.0639914101899965
+        },
+        "raw_score": 1.0639914101899965,
+        "fusion_value": 1.0639914101899965,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "information": {
+        "presence": {
+          "probabilities": [
+            0.7581457495689392,
+            0.2418542355298996
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9645026922225952,
+            0.035497281700372696
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.22126857936382294,
+            0.44585949182510376,
+            0.08952980488538742,
+            0.03366731479763985,
+            0.056192923337221146,
+            0.1534818857908249
+          ],
+          "unknown": false,
+          "p_unknown": 0.1534818857908249,
+          "score": 1.1230624878309055
+        },
+        "raw_score": 1.1230624878309055,
+        "fusion_value": 1.1230624878309055,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "affect": {
+        "presence": {
+          "probabilities": [
+            0.7937808036804199,
+            0.20621922612190247
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9772084951400757,
+            0.022791488096117973
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.21437975764274597,
+            0.32492873072624207,
+            0.34800443053245544,
+            0.05825328826904297,
+            0.0018097240244969726,
+            0.052624087780714035
+          ],
+          "unknown": false,
+          "p_unknown": 0.052624087780714035,
+          "score": 1.2697560842388431
+        },
+        "raw_score": 1.2697560842388431,
+        "fusion_value": 1.2697560842388431,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "kinetic": {
+        "presence": {
+          "probabilities": [
+            0.8349738121032715,
+            0.16502615809440613
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.983553409576416,
+            0.016446618363261223
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.10524697601795197,
+            0.028787629678845406,
+            0.4207163155078888,
+            0.009575908072292805,
+            0.36496442556381226,
+            0.0707087442278862
+          ],
+          "unknown": false,
+          "p_unknown": 0.0707087442278862,
+          "score": 2.5382846065530527
+        },
+        "raw_score": 2.5382846065530527,
+        "fusion_value": 2.5382846065530527,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "sensory": {
+        "presence": {
+          "probabilities": [
+            0.9105207920074463,
+            0.08947918564081192
+          ],
+          "state": "yes"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.9896144270896912,
+            0.010385609231889248
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.17733821272850037,
+            0.017583591863512993,
+            0.5043201446533203,
+            0.08796178549528122,
+            0.18525320291519165,
+            0.02754303440451622
+          ],
+          "unknown": false,
+          "p_unknown": 0.02754303440451622,
+          "score": 2.0886498627003096
+        },
+        "raw_score": 2.0886498627003096,
+        "fusion_value": 2.0886498627003096,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      }
+    },
+    "counterfactual_scores": {
+      "original_070": 1.6167488903026215,
+      "suff_060_match_070": 1.6167488903026215,
+      "suff_050_match_070": 1.6167488903026215,
+      "suff_off_match_070": 1.6167488903026215,
+      "match_off_suff_070": 1.6167488903026215,
+      "both_060": 1.6167488903026215,
+      "both_050": 1.6167488903026215,
+      "both_off_value_only": 1.6167488903026215,
+      "match_probability_only": 0.9956685304641724,
+      "suff_probability_only": 0.9716141819953918
+    },
+    "annotation_relevant_windows": [
+      [
+        0,
+        14
+      ]
+    ]
+  },
+  {
+    "key": "qv_5926",
+    "window_id": "qv_5926:c0015",
+    "start": 30.0,
+    "end": 32.0,
+    "match_yes": 0.12157545983791351,
+    "suff_yes": 0.056712180376052856,
+    "match_state": "no",
+    "suff_state": "no",
+    "blocker": "suff_only",
+    "prequery_value": 1.0724719174613468,
+    "final": null,
+    "known_dimensions": 1,
+    "value_U_dimensions": 1,
+    "relevant_annotation": false,
+    "VeryGood_votes": 0,
+    "target_frames": 4,
+    "query": "Woman in parked car holds up a blue water bottle",
+    "source_video": "r7A-cfBq2Xw",
+    "full_dimension_outputs": {
+      "outcome": {
+        "presence": {
+          "probabilities": [
+            0.48177021741867065,
+            0.5182297825813293
+          ],
+          "state": "unresolved"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.4285096526145935,
+            0.5714903473854065
+          ],
+          "state": "unresolved"
+        },
+        "grade": {
+          "probabilities": [
+            0.43126899003982544,
+            0.10369524359703064,
+            0.0688517689704895,
+            0.030348509550094604,
+            0.005496642552316189,
+            0.36033889651298523
+          ],
+          "unknown": false,
+          "p_unknown": 0.36033889651298523,
+          "score": 0.5540916120791792
+        },
+        "raw_score": 0.5540916120791792,
+        "fusion_value": null,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "unknown"
+      },
+      "information": {
+        "presence": {
+          "probabilities": [
+            0.4025949537754059,
+            0.5974050164222717
+          ],
+          "state": "unresolved"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.5238469839096069,
+            0.47615301609039307
+          ],
+          "state": "unresolved"
+        },
+        "grade": {
+          "probabilities": [
+            0.4971676766872406,
+            0.14504395425319672,
+            0.031148208305239677,
+            0.010784648358821869,
+            0.015685977414250374,
+            0.30016958713531494
+          ],
+          "unknown": false,
+          "p_unknown": 0.30016958713531494,
+          "score": 0.43215927387362385
+        },
+        "raw_score": 0.43215927387362385,
+        "fusion_value": null,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "unknown"
+      },
+      "affect": {
+        "presence": {
+          "probabilities": [
+            0.5855357050895691,
+            0.4144642651081085
+          ],
+          "state": "unresolved"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.7043691873550415,
+            0.2956307828426361
+          ],
+          "state": "yes"
+        },
+        "grade": {
+          "probabilities": [
+            0.24893489480018616,
+            0.2939160168170929,
+            0.19234684109687805,
+            0.053128574043512344,
+            0.0025490536354482174,
+            0.2091246396303177
+          ],
+          "unknown": false,
+          "p_unknown": 0.2091246396303177,
+          "score": 1.0724719174613468
+        },
+        "raw_score": 1.0724719174613468,
+        "fusion_value": 1.0724719174613468,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "scored"
+      },
+      "kinetic": {
+        "presence": {
+          "probabilities": [
+            0.41948404908180237,
+            0.5805159211158752
+          ],
+          "state": "unresolved"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.4330211579799652,
+            0.5669788718223572
+          ],
+          "state": "unresolved"
+        },
+        "grade": {
+          "probabilities": [
+            0.40891698002815247,
+            0.03082462027668953,
+            0.09362652152776718,
+            0.008588602766394615,
+            0.1005522608757019,
+            0.3574909567832947
+          ],
+          "unknown": false,
+          "p_unknown": 0.3574909567832947,
+          "score": 1.0055151441296835
+        },
+        "raw_score": 1.0055151441296835,
+        "fusion_value": null,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "unknown"
+      },
+      "sensory": {
+        "presence": {
+          "probabilities": [
+            0.43592947721481323,
+            0.564070463180542
+          ],
+          "state": "unresolved"
+        },
+        "route": "continue",
+        "sufficiency": {
+          "probabilities": [
+            0.3142123818397522,
+            0.6857876181602478
+          ],
+          "state": "unresolved"
+        },
+        "grade": {
+          "probabilities": [
+            0.29290255904197693,
+            0.04345245286822319,
+            0.1517225056886673,
+            0.04717966169118881,
+            0.1039011999964714,
+            0.36084163188934326
+          ],
+          "unknown": true,
+          "p_unknown": 0.36084163188934326,
+          "score": null
+        },
+        "raw_score": null,
+        "fusion_value": null,
+        "conflict": false,
+        "score_origin": "model_score",
+        "status": "unknown"
+      }
+    },
+    "counterfactual_scores": {
+      "original_070": null,
+      "suff_060_match_070": null,
+      "suff_050_match_070": null,
+      "suff_off_match_070": 0.0,
+      "match_off_suff_070": null,
+      "both_060": null,
+      "both_050": null,
+      "both_off_value_only": 1.0724719174613468,
+      "match_probability_only": 0.12157545983791351,
+      "suff_probability_only": 0.056712180376052856
+    },
+    "annotation_relevant_windows": [
+      [
+        0,
+        14
+      ]
+    ]
+  }
+]

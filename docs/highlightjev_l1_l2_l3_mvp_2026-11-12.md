@@ -3,6 +3,7 @@
 - 日期：2026-11-12；版本：`highlightjev_l123_mvp_v1_2`（补充 v6 精简图稿；候选规则与调用成本边界沿用 v1.1）。
 - 最新范围：按用户意见，暂缓 Agent 调度、证据与理由生成、按需工具回看，优先打通 L1、L2、L3 和结果导出。
 - 状态：设计收缩，尚未完成实现或模型验证。本版图文发布不运行实验，不动用任何既有实验额度。
+- 后续实现补充：用户已授权开始实现；官方 10 秒示例的 Cached 与 L1–L2–L3 已完成最小功能验证，见[实现记录](highlightjev_implementation_2026-11-12.md)。本设计文档的图文发布边界保留；数据集对照仍需单独冻结输入和预算。
 - [此前完整方案](highlightjev_agent_framework_plan_2026-11-12.md)和[v5 图稿](../projects/videojev_agent_framework_20261112_v5/README.md)保留为后续扩展设计，不再作为首版必须全部实现的清单。
 - [原稿审查与详细修订报告](highlightjev_l1_l2_l3_revised_report_2026-11-12.md)提供五维六档锚点、L2/L3 输入约束、逐层对照与待冻结清单；此处保留阅读概览。
 - [v6 精简框架图与说明](../projects/videojev_l123_framework_20261112_v6/README.md)：当前三层主线的可编辑 SVG、矢量 PDF 和 PNG。

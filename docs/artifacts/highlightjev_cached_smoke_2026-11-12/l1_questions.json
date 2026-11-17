@@ -1,0 +1,282 @@
+[
+  {
+    "id": "L1:w00000:outcome",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [0.000, 3.000) seconds. How much does this interval contribute through outcome? Select one level.",
+    "options": [
+      "0: No additional event progress or outcome contribution.",
+      "1: Repeated preparation or background setup only.",
+      "2: A recognizable local advance in the event.",
+      "3: A key step that affects what happens next.",
+      "4: An important outcome or a clear turning point.",
+      "5: The outcome or turning point determining the main event's course.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00000:information",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [0.000, 3.000) seconds. How much does this interval contribute through information? Select one level.",
+    "options": [
+      "0: No new useful information; identity or branding alone adds no contribution.",
+      "1: A small supporting detail.",
+      "2: Useful new information, but not a key detail.",
+      "3: An explanation or comparison necessary to understand the process.",
+      "4: Information that substantially changes understanding of the event.",
+      "5: The key answer to the main question or a revelation of its core change.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00000:affect",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [0.000, 3.000) seconds. How much does this interval contribute through affect? Select one level.",
+    "options": [
+      "0: No additional emotional contribution to watching this event.",
+      "1: A polite smile or routine reaction.",
+      "2: A clear but ordinary reaction attributable to the event.",
+      "3: A sustained, meaningful and clearly attributable reaction.",
+      "4: An intense key reaction with clear event attribution.",
+      "5: The reaction forming the emotional climax of the main event.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00000:kinetic",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [0.000, 3.000) seconds. How much does this interval contribute through kinetic? Select one level.",
+    "options": [
+      "0: Ordinary movement or repetition without additional contribution.",
+      "1: Routine execution or preparation.",
+      "2: A distinctive technical part of an action.",
+      "3: A key action or a clear difference in execution.",
+      "4: Outstanding execution, difficulty or an action climax.",
+      "5: The core action moment determining this event's highlight value.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00000:sensory",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [0.000, 3.000) seconds. How much does this interval contribute through sensory? Select one level.",
+    "options": [
+      "0: Ordinary clear imagery without additional visual contribution.",
+      "1: A routine decorative visual change.",
+      "2: A specific visual detail worth noticing.",
+      "3: A striking presentation relevant to the event.",
+      "4: An unusual visual change with substantial viewing contribution.",
+      "5: The visual presentation itself is an irreplaceable core of the event.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00001:outcome",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [3.000, 6.000) seconds. How much does this interval contribute through outcome? Select one level.",
+    "options": [
+      "0: No additional event progress or outcome contribution.",
+      "1: Repeated preparation or background setup only.",
+      "2: A recognizable local advance in the event.",
+      "3: A key step that affects what happens next.",
+      "4: An important outcome or a clear turning point.",
+      "5: The outcome or turning point determining the main event's course.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00001:information",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [3.000, 6.000) seconds. How much does this interval contribute through information? Select one level.",
+    "options": [
+      "0: No new useful information; identity or branding alone adds no contribution.",
+      "1: A small supporting detail.",
+      "2: Useful new information, but not a key detail.",
+      "3: An explanation or comparison necessary to understand the process.",
+      "4: Information that substantially changes understanding of the event.",
+      "5: The key answer to the main question or a revelation of its core change.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00001:affect",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [3.000, 6.000) seconds. How much does this interval contribute through affect? Select one level.",
+    "options": [
+      "0: No additional emotional contribution to watching this event.",
+      "1: A polite smile or routine reaction.",
+      "2: A clear but ordinary reaction attributable to the event.",
+      "3: A sustained, meaningful and clearly attributable reaction.",
+      "4: An intense key reaction with clear event attribution.",
+      "5: The reaction forming the emotional climax of the main event.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00001:kinetic",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [3.000, 6.000) seconds. How much does this interval contribute through kinetic? Select one level.",
+    "options": [
+      "0: Ordinary movement or repetition without additional contribution.",
+      "1: Routine execution or preparation.",
+      "2: A distinctive technical part of an action.",
+      "3: A key action or a clear difference in execution.",
+      "4: Outstanding execution, difficulty or an action climax.",
+      "5: The core action moment determining this event's highlight value.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00001:sensory",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [3.000, 6.000) seconds. How much does this interval contribute through sensory? Select one level.",
+    "options": [
+      "0: Ordinary clear imagery without additional visual contribution.",
+      "1: A routine decorative visual change.",
+      "2: A specific visual detail worth noticing.",
+      "3: A striking presentation relevant to the event.",
+      "4: An unusual visual change with substantial viewing contribution.",
+      "5: The visual presentation itself is an irreplaceable core of the event.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00002:outcome",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [6.000, 9.000) seconds. How much does this interval contribute through outcome? Select one level.",
+    "options": [
+      "0: No additional event progress or outcome contribution.",
+      "1: Repeated preparation or background setup only.",
+      "2: A recognizable local advance in the event.",
+      "3: A key step that affects what happens next.",
+      "4: An important outcome or a clear turning point.",
+      "5: The outcome or turning point determining the main event's course.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00002:information",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [6.000, 9.000) seconds. How much does this interval contribute through information? Select one level.",
+    "options": [
+      "0: No new useful information; identity or branding alone adds no contribution.",
+      "1: A small supporting detail.",
+      "2: Useful new information, but not a key detail.",
+      "3: An explanation or comparison necessary to understand the process.",
+      "4: Information that substantially changes understanding of the event.",
+      "5: The key answer to the main question or a revelation of its core change.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00002:affect",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [6.000, 9.000) seconds. How much does this interval contribute through affect? Select one level.",
+    "options": [
+      "0: No additional emotional contribution to watching this event.",
+      "1: A polite smile or routine reaction.",
+      "2: A clear but ordinary reaction attributable to the event.",
+      "3: A sustained, meaningful and clearly attributable reaction.",
+      "4: An intense key reaction with clear event attribution.",
+      "5: The reaction forming the emotional climax of the main event.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00002:kinetic",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [6.000, 9.000) seconds. How much does this interval contribute through kinetic? Select one level.",
+    "options": [
+      "0: Ordinary movement or repetition without additional contribution.",
+      "1: Routine execution or preparation.",
+      "2: A distinctive technical part of an action.",
+      "3: A key action or a clear difference in execution.",
+      "4: Outstanding execution, difficulty or an action climax.",
+      "5: The core action moment determining this event's highlight value.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00002:sensory",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [6.000, 9.000) seconds. How much does this interval contribute through sensory? Select one level.",
+    "options": [
+      "0: Ordinary clear imagery without additional visual contribution.",
+      "1: A routine decorative visual change.",
+      "2: A specific visual detail worth noticing.",
+      "3: A striking presentation relevant to the event.",
+      "4: An unusual visual change with substantial viewing contribution.",
+      "5: The visual presentation itself is an irreplaceable core of the event.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00003:outcome",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [9.000, 10.000) seconds. How much does this interval contribute through outcome? Select one level.",
+    "options": [
+      "0: No additional event progress or outcome contribution.",
+      "1: Repeated preparation or background setup only.",
+      "2: A recognizable local advance in the event.",
+      "3: A key step that affects what happens next.",
+      "4: An important outcome or a clear turning point.",
+      "5: The outcome or turning point determining the main event's course.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00003:information",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [9.000, 10.000) seconds. How much does this interval contribute through information? Select one level.",
+    "options": [
+      "0: No new useful information; identity or branding alone adds no contribution.",
+      "1: A small supporting detail.",
+      "2: Useful new information, but not a key detail.",
+      "3: An explanation or comparison necessary to understand the process.",
+      "4: Information that substantially changes understanding of the event.",
+      "5: The key answer to the main question or a revelation of its core change.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00003:affect",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [9.000, 10.000) seconds. How much does this interval contribute through affect? Select one level.",
+    "options": [
+      "0: No additional emotional contribution to watching this event.",
+      "1: A polite smile or routine reaction.",
+      "2: A clear but ordinary reaction attributable to the event.",
+      "3: A sustained, meaningful and clearly attributable reaction.",
+      "4: An intense key reaction with clear event attribution.",
+      "5: The reaction forming the emotional climax of the main event.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00003:kinetic",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [9.000, 10.000) seconds. How much does this interval contribute through kinetic? Select one level.",
+    "options": [
+      "0: Ordinary movement or repetition without additional contribution.",
+      "1: Routine execution or preparation.",
+      "2: A distinctive technical part of an action.",
+      "3: A key action or a clear difference in execution.",
+      "4: Outstanding execution, difficulty or an action climax.",
+      "5: The core action moment determining this event's highlight value.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  },
+  {
+    "id": "L1:w00003:sensory",
+    "task": "choice",
+    "query": "Use the full video's sampled visual context as background. Judge ONLY the target interval, not an exciting event elsewhere. Assess its contribution to keeping it as a highlight of this video. Equal scores are allowed. Presence, topic relevance and raw intensity alone do not imply high value. Do not infer unheard speech or audio. An important failure can contribute highly; an attempt is not success. Zero means no additional contribution, not that an object or action does not exist. Target interval: [9.000, 10.000) seconds. How much does this interval contribute through sensory? Select one level.",
+    "options": [
+      "0: Ordinary clear imagery without additional visual contribution.",
+      "1: A routine decorative visual change.",
+      "2: A specific visual detail worth noticing.",
+      "3: A striking presentation relevant to the event.",
+      "4: An unusual visual change with substantial viewing contribution.",
+      "5: The visual presentation itself is an irreplaceable core of the event.",
+      "U: Cannot judge this contribution from the sampled visual context or the required modality is absent."
+    ]
+  }
+]

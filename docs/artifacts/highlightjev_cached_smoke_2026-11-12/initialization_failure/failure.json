@@ -1,0 +1,8 @@
+{
+  "error": "TypeError('Object of type set is not JSON serializable')",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/linyifei/MERIT-based-method/src/highlightjev/run.py\", line 135, in worker\n    write_json(root / \"model_load_receipt.json\", backend.load_audit | {\n  File \"/home/linyifei/MERIT-based-method/src/highlightjev/contracts.py\", line 28, in write_json\n    Path(path).write_text(json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False) + \"\\n\")\n  File \"/usr/lib/python3.10/json/__init__.py\", line 238, in dumps\n    **kw).encode(obj)\n  File \"/usr/lib/python3.10/json/encoder.py\", line 201, in encode\n    chunks = list(chunks)\n  File \"/usr/lib/python3.10/json/encoder.py\", line 431, in _iterencode\n    yield from _iterencode_dict(o, _current_indent_level)\n  File \"/usr/lib/python3.10/json/encoder.py\", line 405, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.10/json/encoder.py\", line 405, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.10/json/encoder.py\", line 438, in _iterencode\n    o = _default(o)\n  File \"/usr/lib/python3.10/json/encoder.py\", line 179, in default\n    raise TypeError(f'Object of type {o.__class__.__name__} '\nTypeError: Object of type set is not JSON serializable\n",
+  "attempts": 0,
+  "successes": 0,
+  "logical_input_tokens": 0,
+  "automatic_retry": false
+}

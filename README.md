@@ -1,12 +1,34 @@
 # HighlightJEV：视频高光检测与预算选片
 
-当前首版采用 VideoJev-4B 官方 Cached，按 **L1 五维窗口评分 → L2 事件合并复评 → L3 有限同类比较 → 预算选片**推进。评分为 0–5 六档＋未知，暂缓 Agent、证据/理由生成、工具回看、多模态适配与边界搜索；实现与效果仍待验证。仓库于 2026-11-12 从 `MERIT-based-method` 更名为 [HighlightJEV](https://github.com/irryxeek/HighlightJEV)，同时保留下述 MERIT / REZE 历史实验。
+**最新组会汇报（2026-11-17）：[HighlightJEV PPT，16页](docs/presentations/HighlightJEV_组会汇报_2026-11-17.pptx) · [逐页讲稿](docs/presentations/HighlightJEV_组会汇报_2026-11-17_讲稿.md) · [制作工程与预览](projects/highlightjev_results_20261117/README.md)。** 包含全量对照、事件流程、原帧案例与下一步讨论；3张原生图表、5张原生表格，16页均有讲稿。
+
+**当前阶段结果：[完整汇总](docs/highlightjev_current_experiment_results_2026-11-17.md)。** QV val1550、Mr.HiSum可用test1888及SVHighlights35已完成；QV单query TG mAP45.90，Mr加权QA mAP50为60.96。最新全片事件首次评分仅在QV20/Mr20完成，尚未确认精度收益，见[结果与边界](docs/highlightjev_full_event_first_qv20_mr20_results_2026-11-17.md)。下方历史启动条目保留当时状态，当前结论以汇总和各轮最终报告为准。
+
+**代码审阅修复（2026-11-17）：[四项修复、CPU 回归与 Git 工作区同步记录](docs/project_code_review_fixes_2026-11-17.md)。** 前端证据联动与重播、截断账本处理、PID 复用检查已修复；本轮未重跑实验。
+
+**原生 TG / QV20 已准备（2026-11-13）：[协议与队列入口](docs/highlightjev_tg_qv20_protocol_2026-11-13.md)。** 同旧L1像素、原query，20次正式TG＋40次缓存诊断；保留已有QA结果，等空卡执行。
+
+**QV 原 L1 阶段结果（2026-11-13）：[评价报告](docs/highlightjev_qv_interim_results_2026-11-13.md)。** 全1550（26条失败暂计零）mAP 42.56 / Hit@1 67.81；共同有效1524 mAP 43.28，对REZE 42.84，未确认提升；26条补齐尚未完成。
+
+**QV 26 条输入失败修复（2026-11-13）：[诊断、修复与补齐入口](docs/highlightjev_qv_tail_failure_repair_2026-11-13.md)。** 全部通过完整解码与 CPU 输入验证；保留原成功结果，单独排队补齐，不重跑已完成样本。
+
+**L1 推理优化续跑（2026-11-13）：[验证与运行入口](docs/highlightjev_l1_inference_optimization_2026-11-13.md)。** 已保留203条旧完整结果；batch4/8出现概率及未知差异，正式采用优化单题Cached，输入和评分规则不变。
+
+**原 L1 全量已启动（2026-11-13）：[启动记录](docs/highlightjev_l1_full_execution_2026-11-13.md) · [冻结协议](docs/highlightjev_l1_full_protocol_2026-11-13.md)。** QV val1550＋Mr.HiSum可用test1888；仅原L1，复用10条旧结果，GPU0–3后台运行、逐视频保存并自动评价。此处为启动快照，尚无全量结果。
+
+**M2/M4 价值提示词配对结果（2026-11-12）：[完整报告](docs/highlightjev_l1_m2_m4_prompt_results_2026-11-12.md)。** 同模型、同帧 QV20 mAP 41.20 → 38.49，Mr.HiSum10 mAP50 76.48 → 75.03；均未确认改善。30/30 完成，官方 Cached 内比较；跨未缓存路径数值差异与停机续跑账本单列保留。
+
+当前首版采用 VideoJev-4B 官方 Cached，按 **L1 五维窗口评分 → L2 事件合并复评 → L3 有限同类比较 → 预算选片**推进。评分为 0–5 六档＋未知，暂缓 Agent、证据/理由生成、工具回看、多模态适配与边界搜索。新实现位于 [`src/highlightjev`](src/highlightjev)，使用方式与功能验证见[实现记录](docs/highlightjev_implementation_2026-11-12.md)；L1 的首轮数据集结果见下文。仓库于 2026-11-12 从 `MERIT-based-method` 更名为 [HighlightJEV](https://github.com/irryxeek/HighlightJEV)，同时保留下述 MERIT / REZE 历史实验。
+
+**L1 两数据集小样本完成（2026-11-12）：[结果报告](docs/highlightjev_l1_qv_mrhisum_results_2026-11-12.md) · [协议与运行入口](docs/highlightjev_l1_qv_mrhisum_protocol_2026-11-12.md)。** QV20 train 开发样本 VeryGood mAP 41.20（REZE 40.06），区间跨零；Mr.HiSum10 mAP50 76.48（REZE 63.87）。30/30 完整，8,100 次调用零重试；非全量或单变量价值消融，未运行 L2/L3。
 
 本项目从 MERIT 的三键记忆检索、时序邻域过滤和完整时间轴高光评分出发，保存 QVHighlights 适配实验及后续零样本对照。原论文评估视频问答，**MERIT 原适配并非复现论文已有的 QVHighlights 分数**。下方运行命令对应原 MERIT 主实验；REZE 最新结果单独归档。
 
 **发布约定：以后每次推送更新，一并同步新增或修改的实验报告、结果分析、研究方案和文档索引。** 详见[报告同步发布约定](docs/report_publication_workflow.md)和[本次同步清单](docs/report_publication_manifest.json)。
 
 **资源约定：[后续新运行可使用任意空闲 GPU](docs/gpu_resource_policy_2026-10-25.md)。** 可独立拆分的任务优先多卡并行，已有冻结运行保留原配置。
+
+**首版功能已打通（2026-11-12）：[实现与验证记录](docs/highlightjev_implementation_2026-11-12.md)。** 官方 10 秒视频完成 L1 五维评分、L2 合并复评、L3 双向比较及 5 秒预算输出；31/31 次 QA 成功，25 项 CPU 测试通过。缓存间隔重问一致；尚未运行 TVSum 精度对照。
 
 **HighlightJEV 精简框架（2026-11-12 v6）：[修订报告](docs/highlightjev_l1_l2_l3_revised_report_2026-11-12.md) · [方案概览](docs/highlightjev_l1_l2_l3_mvp_2026-11-12.md) · [图稿与说明](projects/videojev_l123_framework_20261112_v6/README.md) · [可编辑 SVG](projects/videojev_l123_framework_20261112_v6/highlightjev_l123_framework_v6.svg) · [矢量 PDF](projects/videojev_l123_framework_20261112_v6/highlightjev_l123_framework_v6.pdf) · [PNG 预览](projects/videojev_l123_framework_20261112_v6/highlightjev_l123_framework_v6.png)。** 三层独立读取同一视觉缓存，合并后重新评分，双向确认同一赢家才改序；预算输出由固定程序完成。保留原稿审查、五维分级规则和逐层验证安排；本次为图文发布，没有新增实验结果。
 

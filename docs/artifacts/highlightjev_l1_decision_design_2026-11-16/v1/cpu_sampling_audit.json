@@ -1,0 +1,307 @@
+{
+  "version": "L1_DECISION_TYPES_20261116_V1",
+  "method": "Pure Python integer window construction and decoded_pts membership; no pixel decoding, labels, model imports or GPU.",
+  "totals": {
+    "qv": {
+      "cases": 20,
+      "windows": 1488,
+      "empty_windows": 0,
+      "limited_windows": 0
+    },
+    "mrhisum": {
+      "cases": 20,
+      "windows": 1971,
+      "empty_windows": 0,
+      "limited_windows": 3
+    }
+  },
+  "per_case": {
+    "qv_2579": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_5071": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_5342": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_8636": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_8749": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_2638": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_5979": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_6223": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_8737": {
+      "dataset": "qv",
+      "windows": 63,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 252
+    },
+    "qv_8783": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_781": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_3359": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_3503": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_4625": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_7803": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_8056": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_2321": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_2343": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_5926": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "qv_9760": {
+      "dataset": "qv",
+      "windows": 75,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 300
+    },
+    "mrhisum_video_23234": {
+      "dataset": "mrhisum",
+      "windows": 80,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 320
+    },
+    "mrhisum_video_26502": {
+      "dataset": "mrhisum",
+      "windows": 80,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 318
+    },
+    "mrhisum_video_9757": {
+      "dataset": "mrhisum",
+      "windows": 72,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 288
+    },
+    "mrhisum_video_6458": {
+      "dataset": "mrhisum",
+      "windows": 137,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 1,
+      "frames": 512
+    },
+    "mrhisum_video_3286": {
+      "dataset": "mrhisum",
+      "windows": 63,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 250
+    },
+    "mrhisum_video_12709": {
+      "dataset": "mrhisum",
+      "windows": 76,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 304
+    },
+    "mrhisum_video_11969": {
+      "dataset": "mrhisum",
+      "windows": 104,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 414
+    },
+    "mrhisum_video_22751": {
+      "dataset": "mrhisum",
+      "windows": 126,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 504
+    },
+    "mrhisum_video_20977": {
+      "dataset": "mrhisum",
+      "windows": 77,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 1,
+      "frames": 306
+    },
+    "mrhisum_video_23227": {
+      "dataset": "mrhisum",
+      "windows": 108,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 430
+    },
+    "mrhisum_video_13919": {
+      "dataset": "mrhisum",
+      "windows": 121,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 484
+    },
+    "mrhisum_video_28366": {
+      "dataset": "mrhisum",
+      "windows": 84,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 1,
+      "frames": 334
+    },
+    "mrhisum_video_24642": {
+      "dataset": "mrhisum",
+      "windows": 107,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 428
+    },
+    "mrhisum_video_26854": {
+      "dataset": "mrhisum",
+      "windows": 74,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 296
+    },
+    "mrhisum_video_1865": {
+      "dataset": "mrhisum",
+      "windows": 140,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 512
+    },
+    "mrhisum_video_2718": {
+      "dataset": "mrhisum",
+      "windows": 101,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 404
+    },
+    "mrhisum_video_16773": {
+      "dataset": "mrhisum",
+      "windows": 120,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 480
+    },
+    "mrhisum_video_21096": {
+      "dataset": "mrhisum",
+      "windows": 97,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 388
+    },
+    "mrhisum_video_10906": {
+      "dataset": "mrhisum",
+      "windows": 95,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 378
+    },
+    "mrhisum_video_6643": {
+      "dataset": "mrhisum",
+      "windows": 109,
+      "empty": 0,
+      "fewer_than_two_distinct_pts": 0,
+      "frames": 436
+    }
+  },
+  "not_verified": [
+    "semantic evidence sufficiency",
+    "attention to target frames",
+    "token-level question fit",
+    "batch numerical equivalence",
+    "recomputed pixel hashes"
+  ]
+}

@@ -6,12 +6,12 @@
 
 | 方法 / 数据集 | 实现入口 | 配置 / 输入 | 已有结果与范围 |
 |---|---|---|---|
-| MERIT / QVHighlights | [`src/merit_qvh/`](../src/merit_qvh/) | [`main_gpu_v1.json`](../configs/main_gpu_v1.json) | [原适配](merit_qvhighlights_adaptation.md)，完整 val 1,550 |
+| MERIT / QVHighlights | [`src/merit_qvh/`](../src/merit_qvh) | [`main_gpu_v1.json`](../configs/main_gpu_v1.json) | [原适配](merit_qvhighlights_adaptation.md)，完整 val 1,550 |
 | MERIT 密集初始化 / 局部复评 | [`hd_adapter`](../experiments/hd_adapter/README.md) | [`hd_adapter.example.json`](../configs/hd_adapter.example.json) | [适配记录](merit_hd_adapter_implementation_2026-10-16.md)，固定 train100 |
 | 高光记忆、证据与读取实验 | [`highlight_evidence`](../experiments/highlight_evidence/README.md) | [四类 cue](../configs/highlight_value_schema.example.json)、父运行缓存 | [结果总汇](reproduction_results_summary_2026-10-19.md)，固定 train20；R2 未运行 |
 | CLIP / VTG-GPT / QVHighlights | [`零样本工作区`](../baselines/zeroshot/README.md) | `baselines/zeroshot/configs/` | [基线报告](zeroshot_baselines/RESULTS_2026-10-19.md)，完整 val 1,550 |
 | REZE B0 / QVHighlights | [`launch_reze.py`](../baselines/zeroshot/scripts/launch_reze.py) | [`reze_protocol_v2.json`](../baselines/zeroshot/configs/reze_protocol_v2.json) | [基线报告](zeroshot_baselines/REZE_RESULTS_2026-10-19.md)，完整 val 1,550 |
-| REZE P_abs / P_pair | [`全量运行器`](../baselines/zeroshot/experiments/reze_fullval/runner.py)、[`比较模块`](../baselines/zeroshot/experiments/reze_evidence/) | [`计划模板`](../configs/reze_evidence_fullval_v1.example.json)、完成的 B0 原始记录 | [全量报告](reze_fullval_results_2026-10-20.md)，完整 val 1,550 |
+| REZE P_abs / P_pair | [`全量运行器`](../baselines/zeroshot/experiments/reze_fullval/runner.py)、[`比较模块`](../baselines/zeroshot/experiments/reze_evidence) | [`计划模板`](../configs/reze_evidence_fullval_v1.example.json)、完成的 B0 原始记录 | [全量报告](reze_fullval_results_2026-10-20.md)，完整 val 1,550 |
 | REZE / QFVS | [`reze_qfvs`](../baselines/zeroshot/experiments/reze_qfvs/README.md) | `--scope pilot4` / `full180` | [报告](reze_qfvs_analysis_2026-10-20.md)，仅四查询完成 |
 | REZE / MR.HiSum | [`reze_mrhisum`](../baselines/zeroshot/experiments/reze_mrhisum/README.md) | `--count 100` / `--all-verified` | [全量可用集报告](reze_mrhisum_full_execution_2026-10-21.md)，1,888 / 2,000 |
 | REZE / TVSum | [`reze_tvsum`](../baselines/zeroshot/experiments/reze_tvsum/README.md) | 固定 UMT 标注、val10 / all50 | [报告](reze_tvsum_execution_2026-10-22.md)，50 条完成 |

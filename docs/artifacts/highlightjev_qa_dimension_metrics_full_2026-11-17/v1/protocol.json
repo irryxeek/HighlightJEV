@@ -1,0 +1,63 @@
+{
+  "scope": {
+    "qv": {
+      "split": "validation",
+      "queries": 1550
+    },
+    "mrhisum": {
+      "split": "test_available",
+      "videos": 1888,
+      "official_test": 2000,
+      "unavailable": 112
+    }
+  },
+  "model": "VideoJev-4B official Cached, original L1 QA",
+  "grade": "0..5 plus U; original seven-option conditional expectation, U wins ties",
+  "source_windows_seconds": 3,
+  "arms": [
+    "outcome",
+    "information",
+    "affect",
+    "kinetic",
+    "sensory",
+    "QA5_max",
+    "TG_single"
+  ],
+  "projection": "Original dense_export, overlap weighted; QV2s / Mr1s, unknown sentinel -1 retained",
+  "qv_repaired_tails": [
+    "qv_6240",
+    "qv_7527",
+    "qv_10046",
+    "qv_8967",
+    "qv_2363",
+    "qv_9173",
+    "qv_7264",
+    "qv_9207",
+    "qv_9471",
+    "qv_533",
+    "qv_9284",
+    "qv_9657",
+    "qv_2518",
+    "qv_6288",
+    "qv_8981",
+    "qv_8661",
+    "qv_9229",
+    "qv_8900",
+    "qv_10006",
+    "qv_7348",
+    "qv_9376",
+    "qv_8609",
+    "qv_8874",
+    "qv_5985",
+    "qv_9171",
+    "qv_8663"
+  ],
+  "tail_policy": "Use real temporal support; existing annotation_grid export only, no invented prediction",
+  "metrics": "QV VeryGood mAP/Hit1; Mr official 5s AP50/AP15, original KTS15% summary F1",
+  "subset_policy": "Every row in both frozen full scopes; no selection by labels or predictions",
+  "new_model_calls": 0,
+  "new_tokens": 0,
+  "new_GPU_seconds": 0,
+  "CUDA_VISIBLE_DEVICES": "",
+  "GPU_allocations": 0
+}

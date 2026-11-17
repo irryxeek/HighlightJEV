@@ -8,7 +8,7 @@
 - [12 页 PDF 预览](../ReVALUE_Grounding实验进展_2026-10-28至10-30.pdf)
 - [配套工作总结](../../progress_after_meeting_2026-10-27_to_2026-10-30.md)
 - [完整逐页讲稿](speaker_notes.md)，同时已嵌入 PPT。
-- [可编辑 SVG 页面](svg_output/)、[原帧素材](images/)、[设计说明](design_spec.md)、[设计锁](spec_lock.md)。
+- [可编辑 SVG 页面](svg_output)、[原帧素材](images)、[设计说明](design_spec.md)、[设计锁](spec_lock.md)。
 
 ## 汇报内容
 

@@ -1,0 +1,339 @@
+{
+  "status": "complete",
+  "cases": 30,
+  "formal_questions": 8040,
+  "cache_check_questions": 60,
+  "attempts": 8100,
+  "retries": 0,
+  "worker_starts": 4,
+  "gpu_seconds": 1931.4639808319043,
+  "gpu_hours": 0.5365177724533068,
+  "longest_worker_seconds": 565.3364067219663,
+  "logical_input_tokens": 135640037,
+  "generated_tokens": 0,
+  "peak_torch_allocated_bytes": 12780130816,
+  "cache": {
+    "videos": 30,
+    "hits": 8040,
+    "misses": 30,
+    "repeat_max_abs_error": 0.0,
+    "fresh_max_abs_error": 0.00825035572052002
+  },
+  "diagnostics": {
+    "qv": {
+      "videos": 20,
+      "windows": 993,
+      "all_unknown_windows": 29,
+      "dimension_unknowns": {
+        "outcome": 59,
+        "information": 304,
+        "affect": 232,
+        "kinetic": 514,
+        "sensory": 467
+      },
+      "dominant": {
+        "sensory": 123,
+        "kinetic": 400,
+        "affect": 172,
+        "information": 155,
+        "all_unknown": 29,
+        "outcome": 114
+      },
+      "cases": {
+        "qv_9429": {
+          "query": "Rescuers helping people who were affected",
+          "score_range": [
+            1.499726984964392,
+            4.200679510207713
+          ],
+          "all_unknown": 4
+        },
+        "qv_5172": {
+          "query": "Two young girls sitting on pool chairs",
+          "score_range": [
+            0.03312075822250355,
+            4.636761720432402
+          ],
+          "all_unknown": 1
+        },
+        "qv_5370": {
+          "query": "Boy in gray top is playing with action figure.",
+          "score_range": [
+            0.42026738042474876,
+            4.337180101004062
+          ],
+          "all_unknown": 0
+        },
+        "qv_10272": {
+          "query": "Brunette woman wears glasses during a interview.",
+          "score_range": [
+            1.8299545191718076,
+            3.8498174684652846
+          ],
+          "all_unknown": 0
+        },
+        "qv_8963": {
+          "query": "Woman talks to the camera in a white nyc sweatshirt.",
+          "score_range": [
+            0.37962446657310644,
+            4.011801753226549
+          ],
+          "all_unknown": 0
+        },
+        "qv_1058": {
+          "query": "Two black women sit and talk in a bedroom.",
+          "score_range": [
+            0.11716794215978082,
+            4.127816680606228
+          ],
+          "all_unknown": 0
+        },
+        "qv_881": {
+          "query": "People stand by the pool in swimsuits before jumping in.",
+          "score_range": [
+            2.918438225671463,
+            4.440282158159763
+          ],
+          "all_unknown": 0
+        },
+        "qv_8025": {
+          "query": "There are statues of various Simpsons characters.",
+          "score_range": [
+            0.2159527569244217,
+            4.176915053125779
+          ],
+          "all_unknown": 0
+        },
+        "qv_9196": {
+          "query": "A reporter in a winter beanie, scarf and jacket is reporting near a large embankment of snow.",
+          "score_range": [
+            0.21605865831993135,
+            4.564819419368272
+          ],
+          "all_unknown": 0
+        },
+        "qv_5073": {
+          "query": "Woman makes herself some cereal.",
+          "score_range": [
+            0.032925491459139214,
+            3.3329185854988763
+          ],
+          "all_unknown": 0
+        },
+        "qv_764": {
+          "query": "A woman waits at an airport then walks to her plane.",
+          "score_range": [
+            0.27044590176911987,
+            3.71258047520633
+          ],
+          "all_unknown": 0
+        },
+        "qv_7795": {
+          "query": "Man holds up his phone on the bus.",
+          "score_range": [
+            0.034769924609232006,
+            4.658958578038409
+          ],
+          "all_unknown": 0
+        },
+        "qv_5967": {
+          "query": "Dresses laid out on a bed are shown.",
+          "score_range": [
+            0.06074326137120242,
+            4.160369960876121
+          ],
+          "all_unknown": 8
+        },
+        "qv_6468": {
+          "query": "Two blonde women wearing white eat at a restaurant table overlooking the beach.",
+          "score_range": [
+            0.1979542759625119,
+            4.593075033686186
+          ],
+          "all_unknown": 0
+        },
+        "qv_1910": {
+          "query": "A family taking a boat to enjoy the sea view with babies",
+          "score_range": [
+            0.24026632784232196,
+            4.589488640391089
+          ],
+          "all_unknown": 0
+        },
+        "qv_7050": {
+          "query": "A lady in a white T-shirt is driving while talking about a house.",
+          "score_range": [
+            1.2321811023819385,
+            3.724459202030252
+          ],
+          "all_unknown": 0
+        },
+        "qv_10249": {
+          "query": "Man and woman have a interview in a library.",
+          "score_range": [
+            0.03360479256883718,
+            4.326067889661569
+          ],
+          "all_unknown": 16
+        },
+        "qv_9841": {
+          "query": "The queen is wearing a pink satin shirt.",
+          "score_range": [
+            0.011032560933744506,
+            3.9314986369027287
+          ],
+          "all_unknown": 0
+        },
+        "qv_7971": {
+          "query": "Woman is walking down the street in a teal top.",
+          "score_range": [
+            0.16595003003665001,
+            4.045086387310815
+          ],
+          "all_unknown": 0
+        },
+        "qv_3202": {
+          "query": "A young woman shows how to wear a Galo tribe conical traditional basket",
+          "score_range": [
+            0.04301449439541458,
+            4.271050947706847
+          ],
+          "all_unknown": 0
+        }
+      }
+    },
+    "mrhisum": {
+      "videos": 10,
+      "windows": 615,
+      "all_unknown_windows": 0,
+      "dimension_unknowns": {
+        "outcome": 2,
+        "information": 0,
+        "affect": 4,
+        "kinetic": 60,
+        "sensory": 15
+      },
+      "dominant": {
+        "affect": 114,
+        "outcome": 183,
+        "kinetic": 150,
+        "sensory": 79,
+        "information": 89
+      },
+      "cases": {
+        "mrhisum_video_23234": {
+          "query": "Highlight of this video.",
+          "score_range": [
+            2.150279016235733,
+            3.7025570608739726
+          ],
+          "all_unknown": 0
+        },
+        "mrhisum_video_26502": {
+          "query": "Highlight of this video.",
+          "score_range": [
+            0.19427649465081284,
+            1.3223446985178273
+          ],
+          "all_unknown": 0
+        },
+        "mrhisum_video_9757": {
+          "query": "Highlight of this video.",
+          "score_range": [
+            0.8867865961584018,
+            4.513300038209764
+          ],
+          "all_unknown": 0
+        },
+        "mrhisum_video_6458": {
+          "query": "Highlight of this video.",
+          "score_range": [
+            1.2949528187458614,
+            4.122178585076982
+          ],
+          "all_unknown": 0
+        },
+        "mrhisum_video_3286": {
+          "query": "Highlight of this video.",
+          "score_range": [
+            1.8273628079714583,
+            4.000323916824835
+          ],
+          "all_unknown": 0
+        },
+        "mrhisum_video_12709": {
+          "query": "Highlight of this video.",
+          "score_range": [
+            1.420952874978075,
+            3.7788502693369312
+          ],
+          "all_unknown": 0
+        },
+        "mrhisum_video_11969": {
+          "query": "Highlight of this video.",
+          "score_range": [
+            0.7492518743489348,
+            4.227738365382036
+          ],
+          "all_unknown": 0
+        },
+        "mrhisum_video_22751": {
+          "query": "Highlight of this video.",
+          "score_range": [
+            1.8377776626918059,
+            3.9238678015295587
+          ],
+          "all_unknown": 0
+        },
+        "mrhisum_video_20977": {
+          "query": "Highlight of this video.",
+          "score_range": [
+            1.1092519825419118,
+            4.064845162868232
+          ],
+          "all_unknown": 0
+        },
+        "mrhisum_video_23227": {
+          "query": "Highlight of this video.",
+          "score_range": [
+            0.007840902610924407,
+            3.632915561033324
+          ],
+          "all_unknown": 0
+        }
+      }
+    }
+  },
+  "source_hashes_intact": true,
+  "all_worker_pids_exited": true,
+  "ledger_hashes": {
+    "0": "4b225c4d1ed099f5c43dd55124777ace47fb7a702073ba1450f88564d24c31df",
+    "1": "2228a9c942ff153ba68658766a02796cf10b65969a7c2d0b4313fe605b339d90",
+    "2": "12511c751f3c918f25a78a35c84b54daf98daaff5d15cb20d01277ed6ac9441a",
+    "3": "97bb1f1331f8a792334617530b7c8b1c44c429742f82f41ff80de54a0e27979f"
+  },
+  "results_sha256": "ab0980b78fade0f0bf2138f0024419b0fd6a6cd49add1b9f64b7363e439b7c0d",
+  "cpu_preparation_failure": {
+    "source": "../l1_qv20_mrhisum10_20261112_v1",
+    "model_calls": 0,
+    "gpu_seconds": 0,
+    "receipt_sha256": "5b5f6dcda926656e28ab8bfe2a7ac5f19b2b03eb76a800352354b251413b3c23"
+  },
+  "cpu_evaluation": {
+    "first_attempt": "missing h5py import; original evaluation.log retained",
+    "fix": "used existing h5py3.15.1 from /ssd/linyifei/longvt-repro/pdr_mem/tools/qfvs_inspection via PYTHONPATH; no package installed",
+    "script_changed": false,
+    "new_model_calls": 0,
+    "log_sha256": "241d264b37899d8e6904814c29aa2de956d7fd7ecd0671878ebebbcfd68f93e3"
+  },
+  "resource_caps": {
+    "max_attempts": 8100,
+    "max_logical_input_tokens": 199065600,
+    "max_worker_starts": 4,
+    "max_concurrent_gpus": 4,
+    "max_seconds_per_worker": 2700,
+    "max_gpu_seconds_total": 10800
+  },
+  "budget_owner": "independent L1 dataset pilot; no prior allowances transferred",
+  "gpu_after": "0, GPU-52bc8c91-36c3-e8a6-29d7-855731f40568, 15, 0\n1, GPU-e79c6a8a-f8b3-022f-cb1d-ae1d0ec8c6c0, 15, 0\n2, GPU-085557b9-ee2b-1d9f-0092-ff58c8f7e103, 15, 0\n3, GPU-9b39095c-bc69-aa41-f4f5-87c7832cb7b4, 15, 0\n4, GPU-d10eb394-a7a8-6d84-1093-59199e1e3844, 21197, 0\n5, GPU-36b85f2d-f15f-dfd0-8077-2ba366acfdad, 21197, 0\n6, GPU-ad65fcb4-2ea3-97af-810d-0fd7a4c9c433, 21197, 0\n7, GPU-fc25b561-af72-ca7b-fe62-ba0d3a097fd9, 21197, 0\n"
+}

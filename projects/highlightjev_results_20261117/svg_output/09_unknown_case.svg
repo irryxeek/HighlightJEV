@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24" data-pptx-page-role="content">
+<rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="heading" data-pptx-bounds="56 30 1168 100"><text x="56" y="54" fill="#217F87" font-size="18">08 / 失败案例 · qv_5730</text><text x="56" y="113" fill="#18344B" font-size="40" font-weight="bold">只有动作可评分，反而排到第 1</text></g>
+<g id="original-evidence" data-pptx-bounds="56 170 600 484"><image href="../images/qv_5730.jpg" x="56" y="170" width="600" height="484" preserveAspectRatio="xMidYMid meet"/></g>
+<g id="requested-moment" data-pptx-bounds="704 170 520 186"><text x="704" y="201" fill="#18344B" font-size="28" font-weight="bold">请求：男子指向步道路牌</text><text x="704" y="254" fill="#217F87">96–98s：动作 4.590</text><text x="704" y="299" fill="#243846">五维融合 <tspan font-weight="bold">2.775</tspan> → 排名 17</text><text x="704" y="340" fill="#647787" font-size="18">各维已知分数参与加权，局部峰值被稀释。</text></g>
+<g id="wrong-moment" data-pptx-bounds="704 380 520 138"><line x1="704" y1="381" x2="1224" y2="381" stroke="#D4DFE5" stroke-width="1"/><text x="704" y="420" fill="#CC6A2D">82–84s：对镜讲话，其余维度为 U</text><text x="704" y="465" fill="#243846">动作 = 融合 <tspan font-weight="bold" fill="#B74442">4.035</tspan> → 排名 1</text><text x="704" y="506" fill="#647787" font-size="18">未知维度移除后，剩余一维被重归一化。</text></g>
+<g id="unknown-implication" data-pptx-bounds="704 552 520 105"><rect x="704" y="552" width="520" height="105" fill="#F2F5F7"/><text x="724" y="590" fill="#18344B">80 条加权 Top-1 仅一维已知</text><text x="724" y="628" fill="#647787" font-size="18">其中 76 条未命中；不能据此把全部 U 置零。</text></g>
+<g id="footer" data-pptx-role="footer" data-pptx-bounds="56 671 1168 28" font-size="14" fill="#647787"><text x="56" y="690">来源：QA 全量加权诊断（11.17）；原图完整保留，视觉释义沿用已有助手审阅</text><text x="1224" y="690" text-anchor="end">09 / 16</text></g>
+</svg>

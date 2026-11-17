@@ -1,0 +1,26 @@
+{
+  "checked_at": 1794905470.8430238,
+  "cpu_tests_passed": 60,
+  "focused_new_tests": 10,
+  "test_files": [
+    "tests/test_highlightjev_valen_score.py",
+    "tests/test_highlightjev.py",
+    "tests/test_highlightjev_recovery.py"
+  ],
+  "test_interpreter": "/ssd/linyifei/longvt-repro/env/inference/bin/python",
+  "ruff_checks": [
+    "F821",
+    "F822",
+    "F823",
+    "E9",
+    "I"
+  ],
+  "ruff_passed": true,
+  "prepared_cases": 40,
+  "raw_rgb_and_pts_matched_prior_cases": 40,
+  "calls": 780,
+  "score_readouts": 11545,
+  "input_tokens": 10109935,
+  "max_context_tokens": 14017,
+  "cpu_preparation_model_calls": 0
+}

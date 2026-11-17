@@ -1,0 +1,53 @@
+{
+  "protocol": "highlightjev_official_cached_smoke_v1",
+  "scope": "functional, not benchmark accuracy",
+  "vendor": "/ssd/linyifei/highlightjev/vendor/VideoJev",
+  "upstream_commit": "7f8b38aa7df67721303cdc61f06d8435f3c7db89",
+  "model": "/ssd/linyifei/highlightjev/models/VideoJev-4B",
+  "model_revision": "b614f1a6248ba1f169cd3bec9e4392758b566e5d",
+  "level": 3,
+  "context": 8192,
+  "pipeline": {
+    "window_seconds": 3.0,
+    "top_per_dimension": 2,
+    "coverage_count": 2,
+    "unknown_count": 1,
+    "max_candidates": 16,
+    "max_merge_questions": 8,
+    "max_merge_seconds": 12.0,
+    "max_comparison_pairs": 2
+  },
+  "prompt_sha256": "d96425ae4281159d37644a875a9aabdebe8dc2ffd5043869910637c927d79f89",
+  "input_sha256": "0fc24210606f85b35e20114c4043387c2eebdf159673170f04f2a48f30b0257e",
+  "pixels_file_sha256": "e0cf6ccb0247cda856fb8f9f37cc9d5010a77a1dddde299d373e16d5e4c4e5fc",
+  "model_manifest_sha256": "0ee2e87f9b100d77a9b4670b1ab6299e1bca2ba820aca051cde641ad10788898",
+  "source_files": {
+    "/home/linyifei/MERIT-based-method/src/highlightjev/__init__.py": "0fb8c366406a95b755c7cacb2eead7e4d51be7dcbd7cd31962cd13234e1c5d37",
+    "/home/linyifei/MERIT-based-method/src/highlightjev/contracts.py": "6d58d1784224659c188f885a11ad92c85af96e32e69d1ec0f9699c9dce12e760",
+    "/home/linyifei/MERIT-based-method/src/highlightjev/official.py": "dd85f54a135795e0032038e6d18d7dc6692648027869520be1290804fba77653",
+    "/home/linyifei/MERIT-based-method/src/highlightjev/pipeline.py": "f8895f3b663d2c30e200f0974fe0ed2a470de45d61632912385d669b2dd579ea",
+    "/home/linyifei/MERIT-based-method/src/highlightjev/prepare.py": "29c1703017c8831efe4ea19ef009b68e4d0baa5a53ad713724eb4ce636de1540",
+    "/home/linyifei/MERIT-based-method/src/highlightjev/prompts.py": "21571e5510611835cea9d61fbeb02071478e5ea2b567904339d6fa88bd99ec64",
+    "/home/linyifei/MERIT-based-method/src/highlightjev/run.py": "760aa4888dc3fa83376b039f1df29f3efee6bb14a1227321dd0dbf6db87b8b72"
+  },
+  "budget_seconds": 5.0,
+  "max_attempts": 40,
+  "max_logical_input_tokens": 327680,
+  "max_worker_seconds": 900,
+  "max_worker_starts": 1,
+  "max_retries": 0,
+  "worst_case_questions": 39,
+  "execution_authorized": true,
+  "authorization": "User requested implementation and pipeline bring-up",
+  "budget_owner": "independent implementation functional smoke; no historical experiment allowance",
+  "stop_on": [
+    "technical failure",
+    "context overflow",
+    "invalid probabilities",
+    "budget exhaustion",
+    "cached-repeat max error > 1e-5",
+    "cached-versus-fresh max error > 0.01"
+  ],
+  "dense_export": "L1 overlap weighted 2s; unknown/technical missing uses -1 sentinel with masks",
+  "l2_l3_dense_export": "not implemented; interval and budget outputs only"
+}

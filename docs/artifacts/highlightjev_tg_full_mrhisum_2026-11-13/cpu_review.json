@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "review_mode": "CPU static review, focused regression tests, synthetic native-metric smoke",
+  "tests": {
+    "passed": 42,
+    "pytest_command": "CUDA_VISIBLE_DEVICES='' /ssd/linyifei/longvt-repro/env/inference/bin/python -m pytest tests/test_highlightjev_tg.py tests/test_highlightjev_tg_full.py tests/test_highlightjev_tg_mr_full.py -q",
+    "ruff": "passed"
+  },
+  "native_backend_and_pixels": {
+    "official.py": true,
+    "tg_pilot.py": true,
+    "run.py": true,
+    "exact_pixel_reconstruction_unchanged": true
+  },
+  "input_contracts": {
+    "queries": 1888,
+    "new_queries": 1888,
+    "exact_new_logical_tokens_if_complete": 108760821,
+    "max_input_tokens": 21133,
+    "new_model_calls": 0,
+    "gpu_allocations": 0
+  },
+  "synthetic_native_metrics": {
+    "mAP50": 100.0,
+    "mAP15": 100.0,
+    "F1": 0.0,
+    "dataset_labels_opened": false,
+    "cuda_initialized": false
+  },
+  "reviewed_contracts": [
+    "1888 unique fixed video IDs and original order; 112 unavailable preserved",
+    "uniform historical generic query, explicit TG decision task; no five-dimensional expansion",
+    "raw sigmoid curves projected to one-second cells with real tail coverage",
+    "native five-second HD evaluator and original secondary summary selector",
+    "historical baseline metrics reconstructed after worker exit and checked against completed results",
+    "four owned workers only; no retry; standalone budget; exclusive queue guard",
+    "every completed prediction persisted before removing only local derived pixel scratch"
+  ],
+  "shared_runner_changes": [
+    "inject MR scope verifier and module dispatch",
+    "parameterize score grid from frozen row, retaining QV two-second behavior",
+    "status counters derive from frozen independent experiment scope"
+  ],
+  "new_model_calls": 0,
+  "new_experiment_tokens": 0,
+  "gpu_allocations": 0,
+  "sources_sha256": {
+    "/home/linyifei/MERIT/src/highlightjev/tg_full.py": "1cfce3702d51556faa309c3fba473d40a091ef7aa8acc9ffa527143cf1c25351",
+    "/home/linyifei/MERIT/src/highlightjev/tg_mr_full.py": "30c34d77e036969263597f880e63353b3f13adeb01344d62bf82784666da6d0b",
+    "/home/linyifei/MERIT/tests/test_highlightjev_tg_full.py": "f38c7ace9aa9a6d4802ec2fd57905bf083fa34f5e4e01e4502d18f04fa2eb3fb",
+    "/home/linyifei/MERIT/tests/test_highlightjev_tg_mr_full.py": "8a3a419411d681f7c08c3750be9c4c01f2c04d1335cdebebf66d8ef0e1e433c8"
+  }
+}

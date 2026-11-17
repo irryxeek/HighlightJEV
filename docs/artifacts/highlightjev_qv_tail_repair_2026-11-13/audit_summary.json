@@ -1,0 +1,36 @@
+{
+  "count": 26,
+  "all_decodes_complete": true,
+  "all_26_same_native_clip_count": true,
+  "min_tail_gap": 0.26240000000001373,
+  "max_tail_gap": 1.5862068965517153,
+  "unobserved_l1_windows": {
+    "qv_9173": 1,
+    "qv_7264": 1,
+    "qv_9284": 1,
+    "qv_7348": 1,
+    "qv_9171": 1
+  },
+  "legacy_caption_tail_audit_overlap": [
+    "qv_7527",
+    "qv_2363",
+    "qv_9173",
+    "qv_7264",
+    "qv_9284",
+    "qv_9657",
+    "qv_8661",
+    "qv_8900",
+    "qv_10006",
+    "qv_7348",
+    "qv_8609",
+    "qv_5985",
+    "qv_8663"
+  ],
+  "legacy_audit_sha256": "73edc7f735c3cca016a02b62332cf01d06004c807547f9a3c16e3cade2e90e9b",
+  "official_code_evidence": "/ssd/linyifei/longvt-repro/benchmark_sources/moment_detr/standalone_eval/eval.py:212",
+  "conclusion": "The 0.25s guard falsely rejected complete native grids with partial final cells; data and evaluator extents differ",
+  "limits": "No claim that every dataset duration follows this rounding convention; this verifies these 26 cases",
+  "model_calls": 0,
+  "gpu_allocations": 0,
+  "time": 1794549513.9681842
+}

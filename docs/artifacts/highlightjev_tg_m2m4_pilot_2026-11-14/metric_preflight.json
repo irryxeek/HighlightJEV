@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "interpreter": "/ssd/linyifei/longvt-repro/env/inference/bin/python",
+  "h5py": {
+    "file": "/ssd/linyifei/longvt-repro/pdr_mem/tools/qfvs_inspection/h5py/__init__.py",
+    "version": "3.15.1"
+  },
+  "qv_evaluator": "/ssd/linyifei/longvt-repro/benchmark_sources/moment_detr/standalone_eval/eval.py",
+  "synthetic_AP50": 100.0,
+  "synthetic_AP15": 100.0,
+  "synthetic_summary_F1": 0.0,
+  "real_labels_opened": false,
+  "cuda_initialized": false,
+  "new_model_calls": 0
+}

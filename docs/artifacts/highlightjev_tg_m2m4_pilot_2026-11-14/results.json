@@ -1,0 +1,4710 @@
+{
+  "completed": 40,
+  "denominators": {
+    "qv": 20,
+    "mrhisum": 20
+  },
+  "summary": {
+    "qv": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 48.65400357330794,
+        "VeryGood_Hit1": 75.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 49.66161902002033,
+        "VeryGood_Hit1": 80.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 51.97666815889278,
+        "VeryGood_Hit1": 90.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 44.81924099253232,
+        "VeryGood_Hit1": 70.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 49.52859338646225,
+        "VeryGood_Hit1": 85.0
+      },
+      "information": {
+        "VeryGood_mAP": 49.767617753700605,
+        "VeryGood_Hit1": 80.0
+      },
+      "affect": {
+        "VeryGood_mAP": 47.98112337006661,
+        "VeryGood_Hit1": 80.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 49.10384584641345,
+        "VeryGood_Hit1": 80.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 49.97717077627189,
+        "VeryGood_Hit1": 75.0
+      }
+    },
+    "mrhisum": {
+      "TG5_M2M4_max": {
+        "mAP50": 61.65332797093864,
+        "mAP15": 24.42486605969662,
+        "F1": 50.585767674922906
+      },
+      "TG5_original_max": {
+        "mAP50": 63.57873609626472,
+        "mAP15": 26.546075716572325,
+        "F1": 41.60414305095852
+      },
+      "TG_single": {
+        "mAP50": 64.66673407669317,
+        "mAP15": 25.86224392147515,
+        "F1": 36.91416973294271
+      },
+      "QA5": {
+        "mAP50": 67.28967316664242,
+        "mAP15": 28.313173546668548,
+        "F1": 56.01033368273793
+      },
+      "outcome": {
+        "mAP50": 66.75938611395961,
+        "mAP15": 26.44921724218426,
+        "F1": 37.80313307247663
+      },
+      "information": {
+        "mAP50": 58.35421376031093,
+        "mAP15": 25.675824758980024,
+        "F1": 40.82840718058271
+      },
+      "affect": {
+        "mAP50": 64.47068079709513,
+        "mAP15": 26.521848837183665,
+        "F1": 38.71480990946047
+      },
+      "kinetic": {
+        "mAP50": 62.921132266524204,
+        "mAP15": 21.291598976383398,
+        "F1": 31.479495076484994
+      },
+      "sensory": {
+        "mAP50": 58.12479127188842,
+        "mAP15": 23.397572710164788,
+        "F1": 39.181046865240624
+      }
+    }
+  },
+  "paired_M2M4_minus": {
+    "qv": {
+      "TG5_original_max": {
+        "VeryGood_mAP": {
+          "mean_pp": -1.0076154467123908,
+          "bootstrap_95ci_pp": [
+            -3.565083656705331,
+            1.1863277641408072
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 9,
+          "worse": 9,
+          "unchanged": 2
+        },
+        "VeryGood_Hit1": {
+          "mean_pp": -5.0,
+          "bootstrap_95ci_pp": [
+            -13.636363636363637,
+            0.0
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 1,
+          "worse": 2,
+          "unchanged": 17
+        }
+      },
+      "TG_single": {
+        "VeryGood_mAP": {
+          "mean_pp": -3.322664585584839,
+          "bootstrap_95ci_pp": [
+            -6.8787517706990124,
+            -0.29786194933310417
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 4,
+          "worse": 12,
+          "unchanged": 4
+        },
+        "VeryGood_Hit1": {
+          "mean_pp": -15.0,
+          "bootstrap_95ci_pp": [
+            -31.25,
+            0.0
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 1,
+          "worse": 4,
+          "unchanged": 15
+        }
+      },
+      "QA5": {
+        "VeryGood_mAP": {
+          "mean_pp": 3.8347625807756147,
+          "bootstrap_95ci_pp": [
+            0.9218710487051199,
+            8.19788253212166
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 11,
+          "worse": 7,
+          "unchanged": 2
+        },
+        "VeryGood_Hit1": {
+          "mean_pp": 5.0,
+          "bootstrap_95ci_pp": [
+            -10.0,
+            25.0
+          ],
+          "n_cases": 20,
+          "n_source_videos": 6,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 3,
+          "worse": 2,
+          "unchanged": 15
+        }
+      }
+    },
+    "mrhisum": {
+      "TG5_original_max": {
+        "mAP50": {
+          "mean_pp": -1.9254081253260882,
+          "bootstrap_95ci_pp": [
+            -7.282938854512115,
+            3.416410895224759
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 10,
+          "worse": 10,
+          "unchanged": 0
+        },
+        "mAP15": {
+          "mean_pp": -2.121209656875708,
+          "bootstrap_95ci_pp": [
+            -9.298315254404013,
+            5.725615958947372
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 6,
+          "worse": 14,
+          "unchanged": 0
+        },
+        "F1": {
+          "mean_pp": 8.981624623964386,
+          "bootstrap_95ci_pp": [
+            0.49643551577753275,
+            20.20925452312598
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 11,
+          "worse": 4,
+          "unchanged": 5
+        }
+      },
+      "TG_single": {
+        "mAP50": {
+          "mean_pp": -3.0134061057545187,
+          "bootstrap_95ci_pp": [
+            -8.072718795283771,
+            1.9521402820028495
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 8,
+          "worse": 12,
+          "unchanged": 0
+        },
+        "mAP15": {
+          "mean_pp": -1.4373778617785369,
+          "bootstrap_95ci_pp": [
+            -9.497750628668761,
+            6.987123872373969
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 6,
+          "worse": 14,
+          "unchanged": 0
+        },
+        "F1": {
+          "mean_pp": 13.671597941980195,
+          "bootstrap_95ci_pp": [
+            2.8322022706111984,
+            25.94683816186806
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 11,
+          "worse": 3,
+          "unchanged": 6
+        }
+      },
+      "QA5": {
+        "mAP50": {
+          "mean_pp": -5.636345195703775,
+          "bootstrap_95ci_pp": [
+            -12.045329790179682,
+            0.8804171216795867
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 8,
+          "worse": 12,
+          "unchanged": 0
+        },
+        "mAP15": {
+          "mean_pp": -3.8883074869719287,
+          "bootstrap_95ci_pp": [
+            -11.804110060491858,
+            4.451987360154292
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 7,
+          "worse": 13,
+          "unchanged": 0
+        },
+        "F1": {
+          "mean_pp": -5.424566007815011,
+          "bootstrap_95ci_pp": [
+            -13.87853156128922,
+            3.0270429403094683
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 5,
+          "worse": 10,
+          "unchanged": 5
+        }
+      }
+    }
+  },
+  "per_case": {
+    "qv_2579": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 16.543209876543212,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 16.12273679755564,
+        "VeryGood_Hit1": 0.0
+      },
+      "information": {
+        "VeryGood_mAP": 16.535493827160494,
+        "VeryGood_Hit1": 0.0
+      },
+      "affect": {
+        "VeryGood_mAP": 13.621212121212123,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 17.059483726150393,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 17.88092917478882,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 15.584415584415584,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 22.5577026301664,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 24.42852821709446,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_5071": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 18.51851851851852,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 18.51851851851852,
+        "VeryGood_Hit1": 0.0
+      },
+      "information": {
+        "VeryGood_mAP": 18.51851851851852,
+        "VeryGood_Hit1": 0.0
+      },
+      "affect": {
+        "VeryGood_mAP": 33.33333333333333,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 18.51851851851852,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 18.51851851851852,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 18.51851851851852,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 30.833333333333336,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 16.666666666666664,
+        "VeryGood_Hit1": 0.0
+      }
+    },
+    "qv_5342": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 65.800684469109,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 52.78163878163878,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 79.56392537179848,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 52.15465465465465,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 74.86178663831927,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 79.5305021091015,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 61.90196320277621,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 73.10047508809117,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 67.2099618415408,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_8636": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 66.66666666666666,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 65.38461538461539,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 66.66666666666666,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 63.24786324786326,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 64.95726495726495,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 66.23931623931624,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 64.52991452991454,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 66.66666666666666,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 61.706349206349195,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_8749": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 61.66666666666667,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 55.55555555555555,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 61.66666666666667,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 65.0,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 63.33333333333333,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 60.0,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 60.0,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 60.0,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 50.0,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_2638": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 4.872329816826747,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 11.775861113476529,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 8.487543398444867,
+        "VeryGood_Hit1": 0.0
+      },
+      "affect": {
+        "VeryGood_mAP": 9.975486172669273,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 9.78919505038908,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 4.254877542548776,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 12.261904761904763,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 4.829401319127347,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 5.480480480480479,
+        "VeryGood_Hit1": 0.0
+      }
+    },
+    "qv_5979": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 34.10761711980212,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 30.115471255641392,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 34.595793908571665,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 32.51018884538972,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 33.549304217046924,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 36.6498903084269,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 30.55346579736824,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 34.74389402279116,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 34.20375049416457,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_6223": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 58.31723027375202,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 61.07959022852639,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 61.11111111111111,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 55.2818035426731,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 48.333333333333336,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 61.04806934594168,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 49.93558776167471,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 65.73075526506898,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_8737": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 30.921052631578945,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 30.833333333333336,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 29.017857142857146,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 30.833333333333336,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 31.25,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 33.33333333333333,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 31.547619047619047,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 32.870370370370374,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 28.531746031746035,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_8783": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 86.19128961259949,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 86.13827505040113,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 86.23699088349488,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 85.171702595945,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 83.80943007926392,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 85.67864777777996,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 85.99116301136503,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 87.37555037555038,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 84.22076213943282,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_781": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 62.88515406162465,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 63.98809523809524,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 63.75661375661375,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 63.49206349206349,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 63.65914786967418,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 62.88515406162465,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 63.75661375661375,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 63.41991341991342,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 28.524136927498272,
+        "VeryGood_Hit1": 0.0
+      }
+    },
+    "qv_3359": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 6.25,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 36.36363636363636,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 8.585858585858585,
+        "VeryGood_Hit1": 0.0
+      },
+      "affect": {
+        "VeryGood_mAP": 8.095238095238095,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 9.444444444444445,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 2.4444444444444446,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 13.888888888888888,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 35.8974358974359,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 13.095238095238097,
+        "VeryGood_Hit1": 0.0
+      }
+    },
+    "qv_3503": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 55.3722802252214,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 57.18488714900198,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 58.89302112029385,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 59.32736455463727,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 54.183501683501675,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 50.61484409310496,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 59.50120866787534,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 56.64731123709452,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 50.18622156545508,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_4625": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 45.45454545454546,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 46.666666666666664,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_7803": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 48.14393939393939,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 65.77777777777779,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 42.96296296296296,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 31.258771929824565,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 53.333333333333336,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 62.268476621417804,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 65.29137529137529,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 59.88888888888888,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 29.53951845256193,
+        "VeryGood_Hit1": 0.0
+      }
+    },
+    "qv_8056": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 36.48148148148149,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 37.03703703703704,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 37.03703703703704,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 34.81481481481482,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 34.81481481481482,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 37.370370370370374,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 36.94444444444444,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 36.48148148148149,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 32.47474747474748,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_2321": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 35.177329979961556,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 18.157701561210335,
+        "VeryGood_Hit1": 0.0
+      },
+      "information": {
+        "VeryGood_mAP": 35.65220254461741,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 14.356708106708105,
+        "VeryGood_Hit1": 0.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 33.069457557443826,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 25.92994881258644,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 17.05422969279955,
+        "VeryGood_Hit1": 0.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 19.316768542774735,
+        "VeryGood_Hit1": 0.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 14.330637915543573,
+        "VeryGood_Hit1": 0.0
+      }
+    },
+    "qv_2343": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 84.22666973391611,
+        "VeryGood_Hit1": 0.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 84.38003220611914,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 99.57058507783145,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 99.87922705314011,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 80.95238095238096,
+        "VeryGood_Hit1": 0.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 99.76811594202898,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 100.0,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 99.6655518394649,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 99.29774331948244,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_5926": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 96.66666666666667,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 95.55555555555556,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 96.66666666666667,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 95.55555555555556,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 95.55555555555556,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 96.66666666666667,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 95.55555555555556,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 96.66666666666667,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 96.66666666666667,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "qv_9760": {
+      "TG5_M2M4_max": {
+        "VeryGood_mAP": 57.6046176046176,
+        "VeryGood_Hit1": 100.0
+      },
+      "outcome": {
+        "VeryGood_mAP": 57.154882154882145,
+        "VeryGood_Hit1": 100.0
+      },
+      "information": {
+        "VeryGood_mAP": 57.6046176046176,
+        "VeryGood_Hit1": 100.0
+      },
+      "affect": {
+        "VeryGood_mAP": 59.21717171717171,
+        "VeryGood_Hit1": 100.0
+      },
+      "kinetic": {
+        "VeryGood_mAP": 59.199615199615195,
+        "VeryGood_Hit1": 100.0
+      },
+      "sensory": {
+        "VeryGood_mAP": 64.5093795093795,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG5_original_max": {
+        "VeryGood_mAP": 52.63636363636364,
+        "VeryGood_Hit1": 100.0
+      },
+      "TG_single": {
+        "VeryGood_mAP": 61.969696969696976,
+        "VeryGood_Hit1": 100.0
+      },
+      "QA5": {
+        "VeryGood_mAP": 47.42424242424243,
+        "VeryGood_Hit1": 100.0
+      }
+    },
+    "mrhisum_video_23234": {
+      "TG5_M2M4_max": {
+        "mAP50": 64.46413344103561,
+        "mAP15": 56.666666666666664,
+        "F1": 45.833330277777875
+      },
+      "outcome": {
+        "mAP50": 91.66666666666666,
+        "mAP15": 45.11904761904762,
+        "F1": 58.33332944444457
+      },
+      "information": {
+        "mAP50": 73.9875633719447,
+        "mAP15": 73.33333333333333,
+        "F1": 37.49999750000007
+      },
+      "affect": {
+        "mAP50": 90.25770099783259,
+        "mAP15": 74.70238095238095,
+        "F1": 58.33332944444457
+      },
+      "kinetic": {
+        "mAP50": 72.45442925130425,
+        "mAP15": 36.736111111111114,
+        "F1": 29.166664722222286
+      },
+      "sensory": {
+        "mAP50": 52.55191313442455,
+        "mAP15": 20.914502164502164,
+        "F1": 58.33332944444455
+      },
+      "TG5_original_max": {
+        "mAP50": 84.38138430056533,
+        "mAP15": 81.25,
+        "F1": 66.66666222222236
+      },
+      "TG_single": {
+        "mAP50": 87.59923531033589,
+        "mAP15": 88.75,
+        "F1": 37.49999750000011
+      },
+      "QA5": {
+        "mAP50": 88.61188676097399,
+        "mAP15": 81.66666666666667,
+        "F1": 29.166664722222286
+      }
+    },
+    "mrhisum_video_26502": {
+      "TG5_M2M4_max": {
+        "mAP50": 97.70833333333333,
+        "mAP15": 52.5,
+        "F1": 73.91303836862004
+      },
+      "outcome": {
+        "mAP50": 57.90808486245258,
+        "mAP15": 9.04431216931217,
+        "F1": 47.82608365028361
+      },
+      "information": {
+        "mAP50": 61.77905655259374,
+        "mAP15": 10.801282051282051,
+        "F1": 47.82608365028361
+      },
+      "affect": {
+        "mAP50": 79.21641313375571,
+        "mAP15": 15.089573268921097,
+        "F1": 60.869561009451765
+      },
+      "kinetic": {
+        "mAP50": 42.67059846123922,
+        "mAP15": 9.091590880383984,
+        "F1": 47.82608365028361
+      },
+      "sensory": {
+        "mAP50": 97.70833333333333,
+        "mAP15": 52.5,
+        "F1": 73.91303836862004
+      },
+      "TG5_original_max": {
+        "mAP50": 94.4665750915751,
+        "mAP15": 18.647741147741147,
+        "F1": 73.91303836862004
+      },
+      "TG_single": {
+        "mAP50": 85.18847182014751,
+        "mAP15": 17.028186274509803,
+        "F1": 60.8695610094518
+      },
+      "QA5": {
+        "mAP50": 87.84317092221505,
+        "mAP15": 38.07539682539682,
+        "F1": 43.47825786389411
+      }
+    },
+    "mrhisum_video_9757": {
+      "TG5_M2M4_max": {
+        "mAP50": 87.40160166630753,
+        "mAP15": 64.58333333333333,
+        "F1": 66.66666209523815
+      },
+      "outcome": {
+        "mAP50": 73.25201409235022,
+        "mAP15": 31.726190476190474,
+        "F1": 28.571426612244952
+      },
+      "information": {
+        "mAP50": 94.27269002926897,
+        "mAP15": 95.0,
+        "F1": 42.85713991836739
+      },
+      "affect": {
+        "mAP50": 46.67162791996936,
+        "mAP15": 15.530645824763473,
+        "F1": 23.809522176870754
+      },
+      "kinetic": {
+        "mAP50": 92.49378597592882,
+        "mAP15": 64.58333333333333,
+        "F1": 33.333331047619104
+      },
+      "sensory": {
+        "mAP50": 37.74140727293877,
+        "mAP15": 9.26772030651341,
+        "F1": 47.61904435374159
+      },
+      "TG5_original_max": {
+        "mAP50": 67.60242733457018,
+        "mAP15": 43.03571428571429,
+        "F1": 33.33333104761911
+      },
+      "TG_single": {
+        "mAP50": 71.04499492104533,
+        "mAP15": 31.04166666666666,
+        "F1": 9.523808870748315
+      },
+      "QA5": {
+        "mAP50": 64.10195697098617,
+        "mAP15": 22.929292929292927,
+        "F1": 66.66666209523811
+      }
+    },
+    "mrhisum_video_6458": {
+      "TG5_M2M4_max": {
+        "mAP50": 74.67041263419097,
+        "mAP15": 40.78272164209664,
+        "F1": 42.49999709937499
+      },
+      "outcome": {
+        "mAP50": 87.83474801442554,
+        "mAP15": 29.534236188647956,
+        "F1": 29.99999795249998
+      },
+      "information": {
+        "mAP50": 73.78233014443516,
+        "mAP15": 17.80437177188265,
+        "F1": 37.499997440625016
+      },
+      "affect": {
+        "mAP50": 70.1541840638068,
+        "mAP15": 44.64163884895592,
+        "F1": 27.49999812312499
+      },
+      "kinetic": {
+        "mAP50": 79.03775176851626,
+        "mAP15": 43.79558675203072,
+        "F1": 27.49999812312499
+      },
+      "sensory": {
+        "mAP50": 55.806020912018916,
+        "mAP15": 39.139131701631705,
+        "F1": 19.999998634999994
+      },
+      "TG5_original_max": {
+        "mAP50": 73.86802454771448,
+        "mAP15": 25.2231179553161,
+        "F1": 14.99999897624999
+      },
+      "TG_single": {
+        "mAP50": 67.93774553188805,
+        "mAP15": 43.17832664980886,
+        "F1": 24.99999829374999
+      },
+      "QA5": {
+        "mAP50": 82.54214312140462,
+        "mAP15": 44.57782714361662,
+        "F1": 67.499995393125
+      }
+    },
+    "mrhisum_video_3286": {
+      "TG5_M2M4_max": {
+        "mAP50": 73.46771284271284,
+        "mAP15": 25.595238095238095,
+        "F1": 66.66666203703734
+      },
+      "outcome": {
+        "mAP50": 83.46636002886004,
+        "mAP15": 68.05555555555556,
+        "F1": 72.22221720679045
+      },
+      "information": {
+        "mAP50": 82.76899026899027,
+        "mAP15": 69.84126984126983,
+        "F1": 72.22221720679045
+      },
+      "affect": {
+        "mAP50": 91.6895141895142,
+        "mAP15": 47.61904761904761,
+        "F1": 66.66666203703733
+      },
+      "kinetic": {
+        "mAP50": 95.77020202020202,
+        "mAP15": 26.190476190476186,
+        "F1": 44.444441358024875
+      },
+      "sensory": {
+        "mAP50": 58.5881268489964,
+        "mAP15": 8.580368906455863,
+        "F1": 33.333331018518614
+      },
+      "TG5_original_max": {
+        "mAP50": 93.33765771265772,
+        "mAP15": 49.99999999999999,
+        "F1": 72.22221720679045
+      },
+      "TG_single": {
+        "mAP50": 74.08290984377942,
+        "mAP15": 8.580368906455863,
+        "F1": 33.333331018518614
+      },
+      "QA5": {
+        "mAP50": 95.66666666666667,
+        "mAP15": 19.0,
+        "F1": 72.22221720679045
+      }
+    },
+    "mrhisum_video_12709": {
+      "TG5_M2M4_max": {
+        "mAP50": 69.91121002407851,
+        "mAP15": 13.50718281210272,
+        "F1": 63.63635923966954
+      },
+      "outcome": {
+        "mAP50": 51.71887438127848,
+        "mAP15": 15.832298136645962,
+        "F1": 22.72727115702485
+      },
+      "information": {
+        "mAP50": 76.2200149065474,
+        "mAP15": 16.70138888888889,
+        "F1": 77.27272193388444
+      },
+      "affect": {
+        "mAP50": 52.595388271858866,
+        "mAP15": 14.10551948051948,
+        "F1": 33.333330920635014
+      },
+      "kinetic": {
+        "mAP50": 56.20803760509643,
+        "mAP15": 13.637605042016807,
+        "F1": 37.20929969497035
+      },
+      "sensory": {
+        "mAP50": 34.71354424335658,
+        "mAP15": 11.469211222500695,
+        "F1": 0.0
+      },
+      "TG5_original_max": {
+        "mAP50": 75.44043337696588,
+        "mAP15": 40.476190476190474,
+        "F1": 72.72726770247947
+      },
+      "TG_single": {
+        "mAP50": 65.37553187553188,
+        "mAP15": 17.144660894660895,
+        "F1": 63.63635923966954
+      },
+      "QA5": {
+        "mAP50": 60.33560883560883,
+        "mAP15": 17.888888888888886,
+        "F1": 60.4651120043268
+      }
+    },
+    "mrhisum_video_11969": {
+      "TG5_M2M4_max": {
+        "mAP50": 56.91876062176815,
+        "mAP15": 12.79924034309999,
+        "F1": 35.48386859833515
+      },
+      "outcome": {
+        "mAP50": 59.81382235739795,
+        "mAP15": 22.763223089310046,
+        "F1": 41.93548107075968
+      },
+      "information": {
+        "mAP50": 50.92180558978562,
+        "mAP15": 18.42902604896608,
+        "F1": 41.93548107075968
+      },
+      "affect": {
+        "mAP50": 69.19139885128386,
+        "mAP15": 45.955710955710956,
+        "F1": 61.29031848803344
+      },
+      "kinetic": {
+        "mAP50": 59.03538000253177,
+        "mAP15": 20.227732793522268,
+        "F1": 45.16128730697196
+      },
+      "sensory": {
+        "mAP50": 58.51222621887378,
+        "mAP15": 16.024436090225564,
+        "F1": 45.16128730697196
+      },
+      "TG5_original_max": {
+        "mAP50": 65.0384248025077,
+        "mAP15": 32.984625668449205,
+        "F1": 35.48386859833515
+      },
+      "TG_single": {
+        "mAP50": 59.359236040673515,
+        "mAP15": 33.53174603174603,
+        "F1": 58.06451225182116
+      },
+      "QA5": {
+        "mAP50": 73.35260401011979,
+        "mAP15": 45.43290043290043,
+        "F1": 48.38709354318425
+      }
+    },
+    "mrhisum_video_22751": {
+      "TG5_M2M4_max": {
+        "mAP50": 44.59721317786569,
+        "mAP15": 10.764130870042198,
+        "F1": 16.216215111760427
+      },
+      "outcome": {
+        "mAP50": 65.16418206956709,
+        "mAP15": 28.759965524671404,
+        "F1": 32.43243022352089
+      },
+      "information": {
+        "mAP50": 43.98621490078989,
+        "mAP15": 10.627408518477656,
+        "F1": 16.216215111760427
+      },
+      "affect": {
+        "mAP50": 59.099010466279545,
+        "mAP15": 17.854012572771044,
+        "F1": 16.21621511176045
+      },
+      "kinetic": {
+        "mAP50": 48.854002348883014,
+        "mAP15": 15.25377247673263,
+        "F1": 2.702702518626739
+      },
+      "sensory": {
+        "mAP50": 55.43639785401668,
+        "mAP15": 23.268257837223356,
+        "F1": 35.13513274214764
+      },
+      "TG5_original_max": {
+        "mAP50": 42.114215092360624,
+        "mAP15": 12.371249781964067,
+        "F1": 8.108107555880213
+      },
+      "TG_single": {
+        "mAP50": 44.11655865795059,
+        "mAP15": 11.11468213640562,
+        "F1": 16.21621511176043
+      },
+      "QA5": {
+        "mAP50": 60.24461951797833,
+        "mAP15": 16.699201419698316,
+        "F1": 35.13513274214761
+      }
+    },
+    "mrhisum_video_20977": {
+      "TG5_M2M4_max": {
+        "mAP50": 51.23147051320426,
+        "mAP15": 10.558211138706493,
+        "F1": 99.99999304545477
+      },
+      "outcome": {
+        "mAP50": 93.11846925004818,
+        "mAP15": 16.609311740890686,
+        "F1": 0.0
+      },
+      "information": {
+        "mAP50": 52.52179636618995,
+        "mAP15": 11.645805884936319,
+        "F1": 31.81817960537195
+      },
+      "affect": {
+        "mAP50": 74.67757002199725,
+        "mAP15": 14.098883572567782,
+        "F1": 36.363633834710825
+      },
+      "kinetic": {
+        "mAP50": 54.245358608328054,
+        "mAP15": 12.19999326961906,
+        "F1": 9.0909084586777
+      },
+      "sensory": {
+        "mAP50": 37.6549441644846,
+        "mAP15": 34.46018062397373,
+        "F1": 68.1818134400827
+      },
+      "TG5_original_max": {
+        "mAP50": 57.45035007418908,
+        "mAP15": 13.693181818181818,
+        "F1": 9.0909084586777
+      },
+      "TG_single": {
+        "mAP50": 49.486420442302794,
+        "mAP15": 10.882635882635883,
+        "F1": 13.636362688016549
+      },
+      "QA5": {
+        "mAP50": 67.04143273880115,
+        "mAP15": 14.744373560163032,
+        "F1": 72.72726766942156
+      }
+    },
+    "mrhisum_video_23227": {
+      "TG5_M2M4_max": {
+        "mAP50": 63.18956639481429,
+        "mAP15": 21.948633803472514,
+        "F1": 65.62499559082029
+      },
+      "outcome": {
+        "mAP50": 80.8170274212901,
+        "mAP15": 32.73795648795649,
+        "F1": 53.96825028470648
+      },
+      "information": {
+        "mAP50": 66.18906218492127,
+        "mAP15": 26.53282775041156,
+        "F1": 49.99999664062499
+      },
+      "affect": {
+        "mAP50": 76.8728035779066,
+        "mAP15": 31.115238927738925,
+        "F1": 49.99999664062499
+      },
+      "kinetic": {
+        "mAP50": 64.39056000741421,
+        "mAP15": 19.558080808080806,
+        "F1": 43.749997060546896
+      },
+      "sensory": {
+        "mAP50": 67.19269655728371,
+        "mAP15": 29.117647058823525,
+        "F1": 53.12499643066405
+      },
+      "TG5_original_max": {
+        "mAP50": 78.40712579218562,
+        "mAP15": 39.857690202517794,
+        "F1": 62.49999580078124
+      },
+      "TG_single": {
+        "mAP50": 73.88796733746628,
+        "mAP15": 23.899787791664217,
+        "F1": 43.74999706054689
+      },
+      "QA5": {
+        "mAP50": 85.03828518671415,
+        "mAP15": 55.650871459695,
+        "F1": 65.62499559082028
+      }
+    },
+    "mrhisum_video_13919": {
+      "TG5_M2M4_max": {
+        "mAP50": 69.67364018043119,
+        "mAP15": 20.812784031282867,
+        "F1": 69.44443977623467
+      },
+      "outcome": {
+        "mAP50": 81.2179624863628,
+        "mAP15": 58.56369820655535,
+        "F1": 55.5555518209878
+      },
+      "information": {
+        "mAP50": 52.835451487510966,
+        "mAP15": 21.28495145301868,
+        "F1": 52.77777422993841
+      },
+      "affect": {
+        "mAP50": 57.40211487353088,
+        "mAP15": 23.36852689793866,
+        "F1": 44.44444145679024
+      },
+      "kinetic": {
+        "mAP50": 75.82713825447468,
+        "mAP15": 44.67587034813925,
+        "F1": 49.999996638889016
+      },
+      "sensory": {
+        "mAP50": 75.07612023711407,
+        "mAP15": 25.947712418300657,
+        "F1": 27.77777591049386
+      },
+      "TG5_original_max": {
+        "mAP50": 63.03169620872994,
+        "mAP15": 29.08884766027623,
+        "F1": 58.33332941203713
+      },
+      "TG_single": {
+        "mAP50": 76.32209146498276,
+        "mAP15": 45.44173733566653,
+        "F1": 49.999996638889016
+      },
+      "QA5": {
+        "mAP50": 52.6180990388631,
+        "mAP15": 25.492394246151008,
+        "F1": 74.99999495833343
+      }
+    },
+    "mrhisum_video_28366": {
+      "TG5_M2M4_max": {
+        "mAP50": 59.145593092640816,
+        "mAP15": 14.078392821133296,
+        "F1": 15.99999893120003
+      },
+      "outcome": {
+        "mAP50": 57.60334827588831,
+        "mAP15": 12.787482083134257,
+        "F1": 15.99999893120003
+      },
+      "information": {
+        "mAP50": 57.31216495639898,
+        "mAP15": 14.77364811623379,
+        "F1": 15.99999893120003
+      },
+      "affect": {
+        "mAP50": 51.089856250103985,
+        "mAP15": 11.275432432273366,
+        "F1": 3.999999732800008
+      },
+      "kinetic": {
+        "mAP50": 60.865585521269594,
+        "mAP15": 15.21978021978022,
+        "F1": 15.99999893120003
+      },
+      "sensory": {
+        "mAP50": 64.29843398029924,
+        "mAP15": 12.71837418479887,
+        "F1": 15.99999893120003
+      },
+      "TG5_original_max": {
+        "mAP50": 52.43248409078345,
+        "mAP15": 14.177502579979361,
+        "F1": 15.99999893120003
+      },
+      "TG_single": {
+        "mAP50": 62.75223597862816,
+        "mAP15": 14.363062829487511,
+        "F1": 15.99999893120003
+      },
+      "QA5": {
+        "mAP50": 57.84905333169264,
+        "mAP15": 12.636561866125758,
+        "F1": 39.99999732800007
+      }
+    },
+    "mrhisum_video_24642": {
+      "TG5_M2M4_max": {
+        "mAP50": 37.17766734883588,
+        "mAP15": 8.64315609706988,
+        "F1": 36.923074491834335
+      },
+      "outcome": {
+        "mAP50": 46.28556057116842,
+        "mAP15": 9.157832196111304,
+        "F1": 36.92307449183435
+      },
+      "information": {
+        "mAP50": 41.592050132983196,
+        "mAP15": 8.921835750749533,
+        "F1": 24.615382994556224
+      },
+      "affect": {
+        "mAP50": 46.54199622324255,
+        "mAP15": 9.04801811778556,
+        "F1": 36.92307449183435
+      },
+      "kinetic": {
+        "mAP50": 58.39490205718689,
+        "mAP15": 9.258636295883413,
+        "F1": 46.15384311479297
+      },
+      "sensory": {
+        "mAP50": 46.38712394216376,
+        "mAP15": 11.19975945059371,
+        "F1": 46.15384311479297
+      },
+      "TG5_original_max": {
+        "mAP50": 45.201876873204704,
+        "mAP15": 9.321763778528124,
+        "F1": 36.92307449183435
+      },
+      "TG_single": {
+        "mAP50": 37.42570386575898,
+        "mAP15": 9.250715085188409,
+        "F1": 30.769228743195278
+      },
+      "QA5": {
+        "mAP50": 70.29707777258518,
+        "mAP15": 10.64968094236387,
+        "F1": 36.92307449183435
+      }
+    },
+    "mrhisum_video_26854": {
+      "TG5_M2M4_max": {
+        "mAP50": 62.03933726593572,
+        "mAP15": 15.581150875268523,
+        "F1": 49.99999663636372
+      },
+      "outcome": {
+        "mAP50": 50.970723669175676,
+        "mAP15": 16.363193336877547,
+        "F1": 31.818179677686004
+      },
+      "information": {
+        "mAP50": 59.44688794974836,
+        "mAP15": 13.373015873015873,
+        "F1": 18.181816958677715
+      },
+      "affect": {
+        "mAP50": 61.62389907229948,
+        "mAP15": 20.84656084656085,
+        "F1": 45.4545423966943
+      },
+      "kinetic": {
+        "mAP50": 65.51442621593861,
+        "mAP15": 16.946428571428573,
+        "F1": 36.36363391735541
+      },
+      "sensory": {
+        "mAP50": 69.49535491488199,
+        "mAP15": 17.264492753623188,
+        "F1": 9.090908479338852
+      },
+      "TG5_original_max": {
+        "mAP50": 57.558460675127336,
+        "mAP15": 13.73346560846561,
+        "F1": 40.90908815702486
+      },
+      "TG_single": {
+        "mAP50": 60.91535205574362,
+        "mAP15": 14.606060606060606,
+        "F1": 22.727271198347132
+      },
+      "QA5": {
+        "mAP50": 48.53169018803693,
+        "mAP15": 11.659125188536953,
+        "F1": 49.99999663636373
+      }
+    },
+    "mrhisum_video_1865": {
+      "TG5_M2M4_max": {
+        "mAP50": 53.759305552128154,
+        "mAP15": 10.239108522196757,
+        "F1": 52.380948888888874
+      },
+      "outcome": {
+        "mAP50": 58.850530481090814,
+        "mAP15": 11.54264075006379,
+        "F1": 14.285713333333344
+      },
+      "information": {
+        "mAP50": 46.65907320654733,
+        "mAP15": 9.760822097517883,
+        "F1": 45.23809222222223
+      },
+      "affect": {
+        "mAP50": 55.92160598419691,
+        "mAP15": 27.799069979512613,
+        "F1": 7.14285666666667
+      },
+      "kinetic": {
+        "mAP50": 52.743585964331594,
+        "mAP15": 11.579967274545632,
+        "F1": 11.904761111111116
+      },
+      "sensory": {
+        "mAP50": 59.082293672854206,
+        "mAP15": 16.252488557376324,
+        "F1": 14.285713333333337
+      },
+      "TG5_original_max": {
+        "mAP50": 40.46123733952399,
+        "mAP15": 12.003901107674693,
+        "F1": 23.809522222222228
+      },
+      "TG_single": {
+        "mAP50": 57.46317987283145,
+        "mAP15": 21.709491075589753,
+        "F1": 9.523808888888897
+      },
+      "QA5": {
+        "mAP50": 65.64183729527255,
+        "mAP15": 23.144956773246246,
+        "F1": 69.04761444444442
+      }
+    },
+    "mrhisum_video_2718": {
+      "TG5_M2M4_max": {
+        "mAP50": 68.58041116393277,
+        "mAP15": 42.02406704675307,
+        "F1": 39.999997306666685
+      },
+      "outcome": {
+        "mAP50": 65.3359047282208,
+        "mAP15": 12.224377925597437,
+        "F1": 26.666664871111127
+      },
+      "information": {
+        "mAP50": 47.857147901489114,
+        "mAP15": 9.694407895627407,
+        "F1": 53.33332974222227
+      },
+      "affect": {
+        "mAP50": 67.78003250012031,
+        "mAP15": 10.473993598993598,
+        "F1": 33.89830276357371
+      },
+      "kinetic": {
+        "mAP50": 67.44478696151023,
+        "mAP15": 11.895551879422847,
+        "F1": 26.666664871111127
+      },
+      "sensory": {
+        "mAP50": 72.67284291942,
+        "mAP15": 49.77132232203226,
+        "F1": 33.333331088888876
+      },
+      "TG5_original_max": {
+        "mAP50": 52.842650419690294,
+        "mAP15": 10.236850559872074,
+        "F1": 33.33333108888891
+      },
+      "TG_single": {
+        "mAP50": 56.99998269538641,
+        "mAP15": 10.366180294464968,
+        "F1": 39.9999973066667
+      },
+      "QA5": {
+        "mAP50": 75.65223479095431,
+        "mAP15": 16.5858497870693,
+        "F1": 66.66666217777782
+      }
+    },
+    "mrhisum_video_16773": {
+      "TG5_M2M4_max": {
+        "mAP50": 54.421679661492895,
+        "mAP15": 12.555919218382241,
+        "F1": 28.169012180123026
+      },
+      "outcome": {
+        "mAP50": 56.820720650557256,
+        "mAP15": 10.966322497378398,
+        "F1": 33.33333111111117
+      },
+      "information": {
+        "mAP50": 41.930593678469506,
+        "mAP15": 13.701936046190378,
+        "F1": 11.111110370370382
+      },
+      "affect": {
+        "mAP50": 65.04812659637291,
+        "mAP15": 35.48360023467229,
+        "F1": 22.22222074074074
+      },
+      "kinetic": {
+        "mAP50": 51.50494511931956,
+        "mAP15": 12.422418719815788,
+        "F1": 16.66666555555557
+      },
+      "sensory": {
+        "mAP50": 62.59304667033052,
+        "mAP15": 12.087724136596318,
+        "F1": 27.77777592592598
+      },
+      "TG5_original_max": {
+        "mAP50": 46.74108226581105,
+        "mAP15": 15.900938658291597,
+        "F1": 27.777775925925916
+      },
+      "TG_single": {
+        "mAP50": 70.22525443190169,
+        "mAP15": 15.551267733480199,
+        "F1": 33.33333111111118
+      },
+      "QA5": {
+        "mAP50": 58.86526398875927,
+        "mAP15": 13.581581117295405,
+        "F1": 80.55555018518517
+      }
+    },
+    "mrhisum_video_21096": {
+      "TG5_M2M4_max": {
+        "mAP50": 33.070491467071854,
+        "mAP15": 11.119140119140118,
+        "F1": 79.31033952199786
+      },
+      "outcome": {
+        "mAP50": 32.29414590516891,
+        "mAP15": 9.210706461979806,
+        "F1": 65.51723699643289
+      },
+      "information": {
+        "mAP50": 31.99761480034562,
+        "mAP15": 9.673735957045915,
+        "F1": 79.31033952199786
+      },
+      "affect": {
+        "mAP50": 32.39234595073738,
+        "mAP15": 8.760827944264477,
+        "F1": 79.31033952199786
+      },
+      "kinetic": {
+        "mAP50": 41.718123937232185,
+        "mAP15": 11.187641117052882,
+        "F1": 79.31033952199786
+      },
+      "sensory": {
+        "mAP50": 33.070491467071854,
+        "mAP15": 11.119140119140118,
+        "F1": 79.31033952199786
+      },
+      "TG5_original_max": {
+        "mAP50": 59.90693437149079,
+        "mAP15": 16.010038545332662,
+        "F1": 75.86206389060663
+      },
+      "TG_single": {
+        "mAP50": 33.1511756336286,
+        "mAP15": 10.496723648020984,
+        "F1": 79.31033952199786
+      },
+      "QA5": {
+        "mAP50": 32.51406589294594,
+        "mAP15": 8.686829686829686,
+        "F1": 62.06896136504169
+      }
+    },
+    "mrhisum_video_10906": {
+      "TG5_M2M4_max": {
+        "mAP50": 47.66282866101499,
+        "mAP15": 29.774436090225564,
+        "F1": 28.5714266428572
+      },
+      "outcome": {
+        "mAP50": 55.706485303206236,
+        "mAP15": 59.51260504201681,
+        "F1": 53.57142495535732
+      },
+      "information": {
+        "mAP50": 52.47784517690135,
+        "mAP15": 36.81314192343604,
+        "F1": 32.7272704780166
+      },
+      "affect": {
+        "mAP50": 51.25470317074521,
+        "mAP15": 39.2026862026862,
+        "F1": 32.14285497321434
+      },
+      "kinetic": {
+        "mAP50": 39.580457491109854,
+        "mAP15": 12.632505175983438,
+        "F1": 10.714284991071448
+      },
+      "sensory": {
+        "mAP50": 53.75304529189348,
+        "mAP15": 38.74458874458874,
+        "F1": 35.71428330357148
+      },
+      "TG5_original_max": {
+        "mAP50": 51.0297426929069,
+        "mAP15": 27.54631927212573,
+        "F1": 35.7142833035715
+      },
+      "TG_single": {
+        "mAP50": 66.34983876752392,
+        "mAP15": 64.52380952380952,
+        "F1": 60.71428161607161
+      },
+      "QA5": {
+        "mAP50": 58.04307416127295,
+        "mAP15": 65.5952380952381,
+        "F1": 28.571426642857183
+      }
+    },
+    "mrhisum_video_6643": {
+      "TG5_M2M4_max": {
+        "mAP50": 63.97519037597748,
+        "mAP15": 13.96380766772145,
+        "F1": 34.37499765820313
+      },
+      "outcome": {
+        "mAP50": 85.34209106401617,
+        "mAP15": 28.473389355742295,
+        "F1": 34.37499765820312
+      },
+      "information": {
+        "mAP50": 58.54592160035699,
+        "mAP15": 24.802285977316576,
+        "F1": 28.12499808398438
+      },
+      "affect": {
+        "mAP50": 89.93332382634811,
+        "mAP15": 23.46560846560847,
+        "F1": 34.37499765820312
+      },
+      "kinetic": {
+        "mAP50": 79.66858775866703,
+        "mAP15": 18.738897268309035,
+        "F1": 15.624998935546875
+      },
+      "sensory": {
+        "mAP50": 70.16146180201204,
+        "mAP15": 28.104395604395606,
+        "F1": 59.374995955078106
+      },
+      "TG5_original_max": {
+        "mAP50": 70.26193886273452,
+        "mAP15": 25.362375224825595,
+        "F1": 34.37499765820313
+      },
+      "TG_single": {
+        "mAP50": 93.65079498635647,
+        "mAP15": 25.783769063180827,
+        "F1": 34.37499765820312
+      },
+      "QA5": {
+        "mAP50": 61.00269214099683,
+        "mAP15": 21.56583390419597,
+        "F1": 49.99999659374999
+      }
+    }
+  },
+  "score_shapes": {
+    "qv_2579": {
+      "TG5_M2M4_max": {
+        "mean": 0.2823391428713997,
+        "std": 0.3252984434709622,
+        "unique": 75,
+        "min": 0.012726154527626932,
+        "max": 0.8668080866336823
+      },
+      "outcome": {
+        "mean": 0.18630633978871627,
+        "std": 0.2896223423304953,
+        "unique": 75,
+        "min": 0.0027041153516620398,
+        "max": 0.8166673853993416
+      },
+      "information": {
+        "mean": 0.22827078859632213,
+        "std": 0.3076371175976968,
+        "unique": 75,
+        "min": 0.012726154527626932,
+        "max": 0.8668080866336823
+      },
+      "affect": {
+        "mean": 0.09680929065061113,
+        "std": 0.08607205749031127,
+        "unique": 75,
+        "min": 0.0058675859472714365,
+        "max": 0.32065511867403984
+      },
+      "kinetic": {
+        "mean": 0.09979585634263155,
+        "std": 0.19643990535965827,
+        "unique": 75,
+        "min": 0.0003169957853970118,
+        "max": 0.6959206983447075
+      },
+      "sensory": {
+        "mean": 0.21084825660014758,
+        "std": 0.2897345724549022,
+        "unique": 75,
+        "min": 0.0014198026183294132,
+        "max": 0.7577461078763008
+      },
+      "TG5_original_max": {
+        "mean": 0.2583968369003075,
+        "std": 0.3044423178248209,
+        "unique": 75,
+        "min": 0.00873783859424293,
+        "max": 0.8361913412809372
+      },
+      "TG_single": {
+        "mean": 0.3620332612931573,
+        "std": 0.46377051291286664,
+        "unique": 75,
+        "min": 0.0032038979697972536,
+        "max": 0.9876277893781662
+      },
+      "QA5": {
+        "mean": 2.2848683633065217,
+        "std": 0.5850917396361613,
+        "unique": 75,
+        "min": 0.9237921345332476,
+        "max": 3.367414843186925
+      }
+    },
+    "qv_5071": {
+      "TG5_M2M4_max": {
+        "mean": 0.12086949959819321,
+        "std": 0.3118007937568857,
+        "unique": 75,
+        "min": 6.853474951640237e-05,
+        "max": 0.9803253263235092
+      },
+      "outcome": {
+        "mean": 0.11535000842814043,
+        "std": 0.3004195972521491,
+        "unique": 75,
+        "min": 5.848268574482063e-05,
+        "max": 0.9707041680812836
+      },
+      "information": {
+        "mean": 0.11133696375206152,
+        "std": 0.29128035733511215,
+        "unique": 75,
+        "min": 6.853474951640237e-05,
+        "max": 0.9720150455832481
+      },
+      "affect": {
+        "mean": 0.0538810102843369,
+        "std": 0.1915351974968189,
+        "unique": 75,
+        "min": 5.560388308367692e-05,
+        "max": 0.9182443991303444
+      },
+      "kinetic": {
+        "mean": 0.11575320200395557,
+        "std": 0.2995376624599322,
+        "unique": 75,
+        "min": 6.183514642543742e-05,
+        "max": 0.9408386573195457
+      },
+      "sensory": {
+        "mean": 0.1198750206978002,
+        "std": 0.31102284998496466,
+        "unique": 75,
+        "min": 5.789169608760858e-05,
+        "max": 0.9803253263235092
+      },
+      "TG5_original_max": {
+        "mean": 0.12268759712964918,
+        "std": 0.3097444910754844,
+        "unique": 75,
+        "min": 6.120031048340024e-05,
+        "max": 0.9874267727136612
+      },
+      "TG_single": {
+        "mean": 0.126771842634674,
+        "std": 0.3246794594361569,
+        "unique": 75,
+        "min": 5.4006429763830965e-05,
+        "max": 0.9982337653636932
+      },
+      "QA5": {
+        "mean": 0.9339755188644993,
+        "std": 1.3052158104134897,
+        "unique": 75,
+        "min": 0.031049718314492047,
+        "max": 4.067627321959218
+      }
+    },
+    "qv_5342": {
+      "TG5_M2M4_max": {
+        "mean": 0.31383417376627526,
+        "std": 0.3198386912792547,
+        "unique": 75,
+        "min": 0.005026023543905467,
+        "max": 0.8778238967061043
+      },
+      "outcome": {
+        "mean": 0.2616528777575392,
+        "std": 0.2697229112496331,
+        "unique": 75,
+        "min": 0.0003507100118440576,
+        "max": 0.6826207265257835
+      },
+      "information": {
+        "mean": 0.28960574403405187,
+        "std": 0.3040647197255831,
+        "unique": 75,
+        "min": 0.0004670470079872757,
+        "max": 0.7806255891919136
+      },
+      "affect": {
+        "mean": 0.10149546121921352,
+        "std": 0.19035339850885555,
+        "unique": 75,
+        "min": 0.0001254753424291266,
+        "max": 0.8778238967061043
+      },
+      "kinetic": {
+        "mean": 0.13069967401524385,
+        "std": 0.1553422936034033,
+        "unique": 75,
+        "min": 0.005026023543905467,
+        "max": 0.5914071947336197
+      },
+      "sensory": {
+        "mean": 0.26241654791752805,
+        "std": 0.2814345503678694,
+        "unique": 75,
+        "min": 0.0014405518304556608,
+        "max": 0.8463916257023811
+      },
+      "TG5_original_max": {
+        "mean": 0.2806553854167578,
+        "std": 0.27571524689674776,
+        "unique": 75,
+        "min": 0.00052978380699642,
+        "max": 0.8346133530139923
+      },
+      "TG_single": {
+        "mean": 0.47169624985760794,
+        "std": 0.4784700499443226,
+        "unique": 75,
+        "min": 8.717090349819046e-05,
+        "max": 0.9890476390719414
+      },
+      "QA5": {
+        "mean": 2.5938434149501215,
+        "std": 1.5153251001721626,
+        "unique": 75,
+        "min": 0.07169409999914457,
+        "max": 4.312061975990878
+      }
+    },
+    "qv_8636": {
+      "TG5_M2M4_max": {
+        "mean": 0.16549980567033346,
+        "std": 0.33148714103665566,
+        "unique": 75,
+        "min": 0.00013703246531804325,
+        "max": 0.9768222272396088
+      },
+      "outcome": {
+        "mean": 0.12251179944915445,
+        "std": 0.2766670166547117,
+        "unique": 75,
+        "min": 8.749122207518667e-05,
+        "max": 0.9684397056698799
+      },
+      "information": {
+        "mean": 0.16412224414120524,
+        "std": 0.32864334393055405,
+        "unique": 75,
+        "min": 0.00012482247620937414,
+        "max": 0.9607774466276169
+      },
+      "affect": {
+        "mean": 0.07458749984930667,
+        "std": 0.18954392971016426,
+        "unique": 75,
+        "min": 8.454683757008752e-05,
+        "max": 0.8975711241364479
+      },
+      "kinetic": {
+        "mean": 0.10957550392951816,
+        "std": 0.26257180573787803,
+        "unique": 75,
+        "min": 8.481557597406209e-05,
+        "max": 0.971720814704895
+      },
+      "sensory": {
+        "mean": 0.14797436643120213,
+        "std": 0.32192309329141017,
+        "unique": 75,
+        "min": 0.00010172616293857573,
+        "max": 0.9768222272396088
+      },
+      "TG5_original_max": {
+        "mean": 0.11916402938186366,
+        "std": 0.2758455714573445,
+        "unique": 75,
+        "min": 9.823508753470378e-05,
+        "max": 0.9774172157049179
+      },
+      "TG_single": {
+        "mean": 0.20682009887146705,
+        "std": 0.37372531123908137,
+        "unique": 75,
+        "min": 8.125139993353514e-05,
+        "max": 0.994749441742897
+      },
+      "QA5": {
+        "mean": 2.1268086661476944,
+        "std": 1.5808311249522784,
+        "unique": 75,
+        "min": 0.18810713826688172,
+        "max": 4.631065619854543
+      }
+    },
+    "qv_8749": {
+      "TG5_M2M4_max": {
+        "mean": 0.09454981318750166,
+        "std": 0.277748342285679,
+        "unique": 75,
+        "min": 6.460684562625829e-05,
+        "max": 0.9840100854635239
+      },
+      "outcome": {
+        "mean": 0.09012223366882002,
+        "std": 0.2700002921286412,
+        "unique": 75,
+        "min": 5.160082264410448e-05,
+        "max": 0.9744283780455589
+      },
+      "information": {
+        "mean": 0.09051584028327246,
+        "std": 0.27688175206688337,
+        "unique": 75,
+        "min": 5.419063109002309e-05,
+        "max": 0.9840100854635239
+      },
+      "affect": {
+        "mean": 0.0733205801659642,
+        "std": 0.2229469033943438,
+        "unique": 75,
+        "min": 6.460684562625829e-05,
+        "max": 0.8977482691407204
+      },
+      "kinetic": {
+        "mean": 0.08588823271151341,
+        "std": 0.26540710556751496,
+        "unique": 75,
+        "min": 5.116239071867312e-05,
+        "max": 0.9778059870004654
+      },
+      "sensory": {
+        "mean": 0.08956511837995397,
+        "std": 0.27346791687522254,
+        "unique": 75,
+        "min": 5.429910333987209e-05,
+        "max": 0.9800952821969986
+      },
+      "TG5_original_max": {
+        "mean": 0.08974315361951692,
+        "std": 0.2722344447087557,
+        "unique": 75,
+        "min": 5.473812188938609e-05,
+        "max": 0.9820659086108208
+      },
+      "TG_single": {
+        "mean": 0.09276669244495982,
+        "std": 0.28373093073297867,
+        "unique": 75,
+        "min": 4.9167788802151335e-05,
+        "max": 0.996826283633709
+      },
+      "QA5": {
+        "mean": 0.7531248964695673,
+        "std": 1.1030253496713567,
+        "unique": 75,
+        "min": 0.02605127963808406,
+        "max": 3.60812886419445
+      }
+    },
+    "qv_2638": {
+      "TG5_M2M4_max": {
+        "mean": 0.6096450945238272,
+        "std": 0.05483944784168693,
+        "unique": 75,
+        "min": 0.39779026433825493,
+        "max": 0.7559154406189919
+      },
+      "outcome": {
+        "mean": 0.3658814404408137,
+        "std": 0.05846021244058806,
+        "unique": 75,
+        "min": 0.2625327818095684,
+        "max": 0.568235594779253
+      },
+      "information": {
+        "mean": 0.5069327441354593,
+        "std": 0.06015739064391547,
+        "unique": 75,
+        "min": 0.3659341037273407,
+        "max": 0.6098262816667557
+      },
+      "affect": {
+        "mean": 0.10076301418244839,
+        "std": 0.09015644654797532,
+        "unique": 75,
+        "min": 0.051400172989815474,
+        "max": 0.6312549859285355
+      },
+      "kinetic": {
+        "mean": 0.14987511408825716,
+        "std": 0.09663778976161212,
+        "unique": 75,
+        "min": 0.07423418667167425,
+        "max": 0.6704283319413662
+      },
+      "sensory": {
+        "mean": 0.5887292757630348,
+        "std": 0.07491174675049123,
+        "unique": 75,
+        "min": 0.32281384244561195,
+        "max": 0.7258037179708481
+      },
+      "TG5_original_max": {
+        "mean": 0.21912567014495532,
+        "std": 0.10336118653974637,
+        "unique": 75,
+        "min": 0.134537598118186,
+        "max": 0.8180552460253239
+      },
+      "TG_single": {
+        "mean": 0.97677537103494,
+        "std": 0.014928752502189762,
+        "unique": 75,
+        "min": 0.8987821862101555,
+        "max": 0.9858643561601639
+      },
+      "QA5": {
+        "mean": 1.551629554731463,
+        "std": 0.10479703696465956,
+        "unique": 75,
+        "min": 1.433668414338553,
+        "max": 1.9219595138916719
+      }
+    },
+    "qv_5979": {
+      "TG5_M2M4_max": {
+        "mean": 0.31031965868081895,
+        "std": 0.26091748073601795,
+        "unique": 75,
+        "min": 0.03423181700054556,
+        "max": 0.8004598394036293
+      },
+      "outcome": {
+        "mean": 0.058243008501788915,
+        "std": 0.09794404875190102,
+        "unique": 75,
+        "min": 0.003033216838957742,
+        "max": 0.4844820313155651
+      },
+      "information": {
+        "mean": 0.29017134769354014,
+        "std": 0.24959730164533905,
+        "unique": 75,
+        "min": 0.02252605219837278,
+        "max": 0.7213812097907066
+      },
+      "affect": {
+        "mean": 0.07390952688176185,
+        "std": 0.046285964268801986,
+        "unique": 75,
+        "min": 0.02244562655687332,
+        "max": 0.291457112878561
+      },
+      "kinetic": {
+        "mean": 0.049071805648660906,
+        "std": 0.08238508327203294,
+        "unique": 75,
+        "min": 0.0006001263755024411,
+        "max": 0.4766516722738743
+      },
+      "sensory": {
+        "mean": 0.08618010702116105,
+        "std": 0.15499585876817962,
+        "unique": 75,
+        "min": 0.005921413830947131,
+        "max": 0.8004598394036293
+      },
+      "TG5_original_max": {
+        "mean": 0.1478688263677759,
+        "std": 0.2094651766646003,
+        "unique": 75,
+        "min": 0.0024415531224804,
+        "max": 0.8694489300251007
+      },
+      "TG_single": {
+        "mean": 0.5599893791073313,
+        "std": 0.3847224493236206,
+        "unique": 75,
+        "min": 0.030473510501906276,
+        "max": 0.9524816796183586
+      },
+      "QA5": {
+        "mean": 2.0774192536319176,
+        "std": 0.6832206363564384,
+        "unique": 75,
+        "min": 0.9845853701402159,
+        "max": 3.4552775578384773
+      }
+    },
+    "qv_6223": {
+      "TG5_M2M4_max": {
+        "mean": 0.359567088567419,
+        "std": 0.303573055081527,
+        "unique": 75,
+        "min": 0.0029214281821623445,
+        "max": 0.838860385119915
+      },
+      "outcome": {
+        "mean": 0.3111248408850709,
+        "std": 0.27735867711127915,
+        "unique": 75,
+        "min": 0.0014028057412360795,
+        "max": 0.838860385119915
+      },
+      "information": {
+        "mean": 0.354993061608014,
+        "std": 0.3036750932800388,
+        "unique": 75,
+        "min": 0.001914956170367077,
+        "max": 0.8358381912112236
+      },
+      "affect": {
+        "mean": 0.2141211913432926,
+        "std": 0.19389763351046385,
+        "unique": 75,
+        "min": 0.000953432492678985,
+        "max": 0.589945912361145
+      },
+      "kinetic": {
+        "mean": 0.2291907778623863,
+        "std": 0.23356357993960758,
+        "unique": 75,
+        "min": 0.0011114525113953277,
+        "max": 0.7727504596114159
+      },
+      "sensory": {
+        "mean": 0.319278014949911,
+        "std": 0.28700833126890984,
+        "unique": 75,
+        "min": 0.0029214281821623445,
+        "max": 0.8024083822965622
+      },
+      "TG5_original_max": {
+        "mean": 0.30716688781186047,
+        "std": 0.2727776867634293,
+        "unique": 75,
+        "min": 0.0006872508420201484,
+        "max": 0.9007869437336922
+      },
+      "TG_single": {
+        "mean": 0.5873991799546638,
+        "std": 0.4377227039862792,
+        "unique": 75,
+        "min": 0.0019571391021599993,
+        "max": 0.9778987988829613
+      },
+      "QA5": {
+        "mean": 2.5220237528508473,
+        "std": 1.3434042692428405,
+        "unique": 73,
+        "min": -1.0,
+        "max": 4.260427073673457
+      }
+    },
+    "qv_8737": {
+      "TG5_M2M4_max": {
+        "mean": 0.16957537742813794,
+        "std": 0.2900862595439126,
+        "unique": 63,
+        "min": 8.512408294336637e-05,
+        "max": 0.9706240445375443
+      },
+      "outcome": {
+        "mean": 0.09845663158077303,
+        "std": 0.2619506503230423,
+        "unique": 63,
+        "min": 6.562987709912704e-05,
+        "max": 0.9645757526159286
+      },
+      "information": {
+        "mean": 0.16257137265793084,
+        "std": 0.2811157664959184,
+        "unique": 63,
+        "min": 8.512408294336637e-05,
+        "max": 0.9463904872536659
+      },
+      "affect": {
+        "mean": 0.07536728390208564,
+        "std": 0.21936939663300592,
+        "unique": 63,
+        "min": 7.422082217090065e-05,
+        "max": 0.8502881899476051
+      },
+      "kinetic": {
+        "mean": 0.066639758781477,
+        "std": 0.20334365773684113,
+        "unique": 63,
+        "min": 5.840562926096027e-05,
+        "max": 0.8719467371702194
+      },
+      "sensory": {
+        "mean": 0.09792929413084976,
+        "std": 0.2624591883832239,
+        "unique": 63,
+        "min": 7.32837197574554e-05,
+        "max": 0.9706240445375443
+      },
+      "TG5_original_max": {
+        "mean": 0.10518981872198667,
+        "std": 0.2730331750423119,
+        "unique": 63,
+        "min": 7.82087827246869e-05,
+        "max": 0.9526601806282997
+      },
+      "TG_single": {
+        "mean": 0.10467908401383665,
+        "std": 0.2775224305274016,
+        "unique": 63,
+        "min": 5.414712450146908e-05,
+        "max": 0.9977313280105591
+      },
+      "QA5": {
+        "mean": 1.3665452577592982,
+        "std": 1.4768083683145143,
+        "unique": 63,
+        "min": 0.08128125017312542,
+        "max": 4.510015693623413
+      }
+    },
+    "qv_8783": {
+      "TG5_M2M4_max": {
+        "mean": 0.14151860281524326,
+        "std": 0.295030112016464,
+        "unique": 75,
+        "min": 0.0005733298967243172,
+        "max": 0.9628267660737038
+      },
+      "outcome": {
+        "mean": 0.11093398039166157,
+        "std": 0.2759009524579705,
+        "unique": 75,
+        "min": 0.0004916877187497448,
+        "max": 0.9431270286440849
+      },
+      "information": {
+        "mean": 0.1160249646481437,
+        "std": 0.2629314922695462,
+        "unique": 75,
+        "min": 0.0004104419640498236,
+        "max": 0.9218223989009857
+      },
+      "affect": {
+        "mean": 0.07159592204130603,
+        "std": 0.14202492436575023,
+        "unique": 75,
+        "min": 0.00038056872654124163,
+        "max": 0.5877614933997393
+      },
+      "kinetic": {
+        "mean": 0.10120143033610172,
+        "std": 0.2725419277678993,
+        "unique": 75,
+        "min": 0.0002820104764396092,
+        "max": 0.9557316675782204
+      },
+      "sensory": {
+        "mean": 0.11576230537621693,
+        "std": 0.28935785914586915,
+        "unique": 75,
+        "min": 0.0005733298967243172,
+        "max": 0.9628267660737038
+      },
+      "TG5_original_max": {
+        "mean": 0.11604301467518477,
+        "std": 0.26196221801922676,
+        "unique": 75,
+        "min": 0.0003430577889957931,
+        "max": 0.9559647142887115
+      },
+      "TG_single": {
+        "mean": 0.23856066628087622,
+        "std": 0.33063731018170583,
+        "unique": 75,
+        "min": 0.0008888321608537808,
+        "max": 0.9859929531812668
+      },
+      "QA5": {
+        "mean": 2.3967905096235524,
+        "std": 0.8628552556636644,
+        "unique": 75,
+        "min": 0.20911590825671003,
+        "max": 4.073688148562859
+      }
+    },
+    "qv_781": {
+      "TG5_M2M4_max": {
+        "mean": 0.0912634600904615,
+        "std": 0.23236886314552516,
+        "unique": 75,
+        "min": 0.0026799787883646786,
+        "max": 0.9472632855176926
+      },
+      "outcome": {
+        "mean": 0.06999441327459256,
+        "std": 0.23474064896287397,
+        "unique": 75,
+        "min": 0.00011085994901804952,
+        "max": 0.9439849853515625
+      },
+      "information": {
+        "mean": 0.06846194242447382,
+        "std": 0.22893028325876333,
+        "unique": 75,
+        "min": 0.00018130154967366252,
+        "max": 0.9292607754468918
+      },
+      "affect": {
+        "mean": 0.06555651235690069,
+        "std": 0.2147644351778326,
+        "unique": 75,
+        "min": 0.00015239697313518263,
+        "max": 0.8873994275927544
+      },
+      "kinetic": {
+        "mean": 0.06854359534360507,
+        "std": 0.2306518895955327,
+        "unique": 75,
+        "min": 0.00010170249242946738,
+        "max": 0.9427654445171356
+      },
+      "sensory": {
+        "mean": 0.07160456247200879,
+        "std": 0.16880560678063597,
+        "unique": 75,
+        "min": 0.0026799787883646786,
+        "max": 0.7413969412446022
+      },
+      "TG5_original_max": {
+        "mean": 0.07893048447517989,
+        "std": 0.24131521434539033,
+        "unique": 75,
+        "min": 0.0002140711458196165,
+        "max": 0.963351659476757
+      },
+      "TG_single": {
+        "mean": 0.08544296690093081,
+        "std": 0.25152858575086934,
+        "unique": 75,
+        "min": 0.00013007298548473045,
+        "max": 0.985923558473587
+      },
+      "QA5": {
+        "mean": 1.7310186187220926,
+        "std": 1.4082751268209242,
+        "unique": 74,
+        "min": -1.0,
+        "max": 3.905028119653964
+      }
+    },
+    "qv_3359": {
+      "TG5_M2M4_max": {
+        "mean": 0.31465976670694845,
+        "std": 0.2897836919895751,
+        "unique": 75,
+        "min": 0.007922753575257957,
+        "max": 0.9453530088067055
+      },
+      "outcome": {
+        "mean": 0.16786667362165947,
+        "std": 0.2293805230131056,
+        "unique": 75,
+        "min": 0.0027714554453268647,
+        "max": 0.7318587601184845
+      },
+      "information": {
+        "mean": 0.11812267343067409,
+        "std": 0.2703941341820675,
+        "unique": 75,
+        "min": 0.000515809741045814,
+        "max": 0.9453530088067055
+      },
+      "affect": {
+        "mean": 0.06840525403124048,
+        "std": 0.1647190518098366,
+        "unique": 75,
+        "min": 0.0004630953699233942,
+        "max": 0.9248856976628304
+      },
+      "kinetic": {
+        "mean": 0.10676894153109363,
+        "std": 0.18094116800034432,
+        "unique": 75,
+        "min": 0.0008081085979938507,
+        "max": 0.7732152715325356
+      },
+      "sensory": {
+        "mean": 0.16946025286180277,
+        "std": 0.14341705422796025,
+        "unique": 75,
+        "min": 0.007922753575257957,
+        "max": 0.4455352909862995
+      },
+      "TG5_original_max": {
+        "mean": 0.18256325338229848,
+        "std": 0.27734455253516127,
+        "unique": 75,
+        "min": 0.001498523008194752,
+        "max": 0.8869455233216286
+      },
+      "TG_single": {
+        "mean": 0.3597587164173213,
+        "std": 0.3812819329476395,
+        "unique": 75,
+        "min": 0.005207151989452541,
+        "max": 0.9580345824360847
+      },
+      "QA5": {
+        "mean": 1.480748707260104,
+        "std": 1.4146525472073457,
+        "unique": 75,
+        "min": 0.026523237296974173,
+        "max": 3.831321773575922
+      }
+    },
+    "qv_3503": {
+      "TG5_M2M4_max": {
+        "mean": 0.21823426512215519,
+        "std": 0.34133578091520145,
+        "unique": 75,
+        "min": 0.0004158511874265969,
+        "max": 0.9532653167843819
+      },
+      "outcome": {
+        "mean": 0.1253778956186337,
+        "std": 0.29016821703644724,
+        "unique": 75,
+        "min": 0.00023588144540553913,
+        "max": 0.9339608252048492
+      },
+      "information": {
+        "mean": 0.11323666523094289,
+        "std": 0.27500708853495465,
+        "unique": 75,
+        "min": 0.00028219353407621384,
+        "max": 0.9532653167843819
+      },
+      "affect": {
+        "mean": 0.11139654689206509,
+        "std": 0.26461940949544405,
+        "unique": 75,
+        "min": 0.00018672468468139414,
+        "max": 0.9256272837519646
+      },
+      "kinetic": {
+        "mean": 0.120510561847744,
+        "std": 0.2811237505302108,
+        "unique": 75,
+        "min": 0.00015405056183226407,
+        "max": 0.9339112639427185
+      },
+      "sensory": {
+        "mean": 0.17874601168509496,
+        "std": 0.29579521821359783,
+        "unique": 75,
+        "min": 0.0004158511874265969,
+        "max": 0.8625658005475998
+      },
+      "TG5_original_max": {
+        "mean": 0.15547948632985936,
+        "std": 0.3125080536348893,
+        "unique": 75,
+        "min": 0.000205925525733619,
+        "max": 0.9819753244519234
+      },
+      "TG_single": {
+        "mean": 0.14944121450069361,
+        "std": 0.3263566538379112,
+        "unique": 75,
+        "min": 0.00032393324363511056,
+        "max": 0.9770184904336929
+      },
+      "QA5": {
+        "mean": 2.0120262457059903,
+        "std": 1.5241522181104288,
+        "unique": 75,
+        "min": 0.07186419434009388,
+        "max": 4.543772444847119
+      }
+    },
+    "qv_4625": {
+      "TG5_M2M4_max": {
+        "mean": 0.16590703736437717,
+        "std": 0.35364629677528064,
+        "unique": 75,
+        "min": 0.00019790504120464902,
+        "max": 0.984514445066452
+      },
+      "outcome": {
+        "mean": 0.13789899877512654,
+        "std": 0.31627593876543697,
+        "unique": 75,
+        "min": 7.353019464062527e-05,
+        "max": 0.9837188124656677
+      },
+      "information": {
+        "mean": 0.16430309961768216,
+        "std": 0.3504129183665321,
+        "unique": 75,
+        "min": 0.0001653121962590376,
+        "max": 0.9651532247662544
+      },
+      "affect": {
+        "mean": 0.08287247140855471,
+        "std": 0.24016113249536428,
+        "unique": 75,
+        "min": 6.459086216636933e-05,
+        "max": 0.9793671071529388
+      },
+      "kinetic": {
+        "mean": 0.056466127081585,
+        "std": 0.19608304991597492,
+        "unique": 75,
+        "min": 6.618133193114772e-05,
+        "max": 0.9795999452471733
+      },
+      "sensory": {
+        "mean": 0.16198591940223803,
+        "std": 0.3481826144685956,
+        "unique": 75,
+        "min": 0.00010438740901008714,
+        "max": 0.9832870438694954
+      },
+      "TG5_original_max": {
+        "mean": 0.13499082909310042,
+        "std": 0.30767769145068674,
+        "unique": 75,
+        "min": 8.141090711433208e-05,
+        "max": 0.9899418503046036
+      },
+      "TG_single": {
+        "mean": 0.173899587037619,
+        "std": 0.3681042719842341,
+        "unique": 75,
+        "min": 0.0002022908829530934,
+        "max": 0.9972322955727577
+      },
+      "QA5": {
+        "mean": 1.6744163476906764,
+        "std": 1.4539757066297927,
+        "unique": 75,
+        "min": 0.25093215637245,
+        "max": 4.605771322235954
+      }
+    },
+    "qv_7803": {
+      "TG5_M2M4_max": {
+        "mean": 0.18722978281322866,
+        "std": 0.2499060479601246,
+        "unique": 75,
+        "min": 0.00928144110366702,
+        "max": 0.829075001180172
+      },
+      "outcome": {
+        "mean": 0.127506144468983,
+        "std": 0.24530748729507867,
+        "unique": 75,
+        "min": 0.0043336800299584866,
+        "max": 0.8163584470748901
+      },
+      "information": {
+        "mean": 0.12814097643209,
+        "std": 0.24488658585201126,
+        "unique": 75,
+        "min": 0.002793735999148339,
+        "max": 0.829075001180172
+      },
+      "affect": {
+        "mean": 0.060529502504505214,
+        "std": 0.04396405898589733,
+        "unique": 75,
+        "min": 0.00928144110366702,
+        "max": 0.2007339410483837
+      },
+      "kinetic": {
+        "mean": 0.11508944871913021,
+        "std": 0.2362353536268053,
+        "unique": 75,
+        "min": 0.0016725121531635523,
+        "max": 0.7889435216784477
+      },
+      "sensory": {
+        "mean": 0.134845555392482,
+        "std": 0.24348665327528965,
+        "unique": 75,
+        "min": 0.001901486946735531,
+        "max": 0.8012028113007545
+      },
+      "TG5_original_max": {
+        "mean": 0.17841582875077924,
+        "std": 0.28536528184212756,
+        "unique": 75,
+        "min": 0.007016811287030578,
+        "max": 0.9131724759936333
+      },
+      "TG_single": {
+        "mean": 0.14935228095030956,
+        "std": 0.3397418636015777,
+        "unique": 75,
+        "min": 0.0003334196808282286,
+        "max": 0.9789876416325569
+      },
+      "QA5": {
+        "mean": 2.0546652974260486,
+        "std": 0.6274683310346626,
+        "unique": 75,
+        "min": 0.5395116141918559,
+        "max": 3.3208759521946063
+      }
+    },
+    "qv_8056": {
+      "TG5_M2M4_max": {
+        "mean": 0.08644779297013884,
+        "std": 0.2647560477978728,
+        "unique": 75,
+        "min": 6.0168149047967745e-05,
+        "max": 0.9899923130869865
+      },
+      "outcome": {
+        "mean": 0.05746696751390118,
+        "std": 0.20582324936484547,
+        "unique": 75,
+        "min": 5.4378383538278285e-05,
+        "max": 0.9898534044623375
+      },
+      "information": {
+        "mean": 0.08580555083955309,
+        "std": 0.26295938878512015,
+        "unique": 75,
+        "min": 5.758687848356203e-05,
+        "max": 0.9851401299238205
+      },
+      "affect": {
+        "mean": 0.05266668899016319,
+        "std": 0.19320226945603908,
+        "unique": 75,
+        "min": 5.898760673517245e-05,
+        "max": 0.9796059280633926
+      },
+      "kinetic": {
+        "mean": 0.04828998592437225,
+        "std": 0.19039964702952858,
+        "unique": 75,
+        "min": 5.3058741741551785e-05,
+        "max": 0.9898594245314598
+      },
+      "sensory": {
+        "mean": 0.07414909339902806,
+        "std": 0.244826186026598,
+        "unique": 75,
+        "min": 5.701375630451366e-05,
+        "max": 0.9892885461449623
+      },
+      "TG5_original_max": {
+        "mean": 0.06332844469208794,
+        "std": 0.21527121140289482,
+        "unique": 75,
+        "min": 6.379019487212645e-05,
+        "max": 0.9916554391384125
+      },
+      "TG_single": {
+        "mean": 0.08550154142991233,
+        "std": 0.2682602689203675,
+        "unique": 75,
+        "min": 5.2718526148964884e-05,
+        "max": 0.9949498474597931
+      },
+      "QA5": {
+        "mean": 1.0893923572097468,
+        "std": 1.3515784063161973,
+        "unique": 75,
+        "min": 0.023879542443299966,
+        "max": 3.9734677934653293
+      }
+    },
+    "qv_2321": {
+      "TG5_M2M4_max": {
+        "mean": 0.317518016032797,
+        "std": 0.2770384846931932,
+        "unique": 75,
+        "min": 0.002724021120229736,
+        "max": 0.777237594127655
+      },
+      "outcome": {
+        "mean": 0.1143870085507903,
+        "std": 0.1430201542256206,
+        "unique": 75,
+        "min": 0.0006189222258399241,
+        "max": 0.5641973353922367
+      },
+      "information": {
+        "mean": 0.31161938903756287,
+        "std": 0.2744870676346899,
+        "unique": 75,
+        "min": 0.0009601292695151642,
+        "max": 0.777237594127655
+      },
+      "affect": {
+        "mean": 0.0534849590601516,
+        "std": 0.11751739240820316,
+        "unique": 75,
+        "min": 0.00043584286322584376,
+        "max": 0.6023216210305691
+      },
+      "kinetic": {
+        "mean": 0.09281617885901748,
+        "std": 0.11730425601901034,
+        "unique": 75,
+        "min": 0.0007990769081516191,
+        "max": 0.4570847703143954
+      },
+      "sensory": {
+        "mean": 0.05527615682027923,
+        "std": 0.08772208865519385,
+        "unique": 75,
+        "min": 0.002724021120229736,
+        "max": 0.6348637919872999
+      },
+      "TG5_original_max": {
+        "mean": 0.19074596288851656,
+        "std": 0.23791873152633936,
+        "unique": 75,
+        "min": 0.0006109655187174212,
+        "max": 0.781530924141407
+      },
+      "TG_single": {
+        "mean": 0.6857534670996634,
+        "std": 0.40609835723505444,
+        "unique": 75,
+        "min": 0.0014177845150697976,
+        "max": 0.9754285663366318
+      },
+      "QA5": {
+        "mean": 2.783992592191545,
+        "std": 0.9195358167932962,
+        "unique": 75,
+        "min": 0.9701973590029132,
+        "max": 4.101265010595065
+      }
+    },
+    "qv_2343": {
+      "TG5_M2M4_max": {
+        "mean": 0.3164297146729465,
+        "std": 0.42067104843301945,
+        "unique": 75,
+        "min": 9.977969511965057e-05,
+        "max": 0.9846780821681023
+      },
+      "outcome": {
+        "mean": 0.2302442441101448,
+        "std": 0.30924329848782645,
+        "unique": 75,
+        "min": 8.313067428389331e-05,
+        "max": 0.8484446704387665
+      },
+      "information": {
+        "mean": 0.24634904288124138,
+        "std": 0.3782685652083424,
+        "unique": 75,
+        "min": 9.94486254057847e-05,
+        "max": 0.9035542532801628
+      },
+      "affect": {
+        "mean": 0.0840137832138862,
+        "std": 0.14220457261865355,
+        "unique": 75,
+        "min": 7.29302664694842e-05,
+        "max": 0.7098713330924511
+      },
+      "kinetic": {
+        "mean": 0.06547585724372766,
+        "std": 0.23734424793921288,
+        "unique": 75,
+        "min": 5.166249866306316e-05,
+        "max": 0.9846780821681023
+      },
+      "sensory": {
+        "mean": 0.2707508478498494,
+        "std": 0.3694164288601164,
+        "unique": 75,
+        "min": 9.008180404634913e-05,
+        "max": 0.8926770761609077
+      },
+      "TG5_original_max": {
+        "mean": 0.26284641786362045,
+        "std": 0.37892918316821056,
+        "unique": 75,
+        "min": 6.631949418078875e-05,
+        "max": 0.9060062319040298
+      },
+      "TG_single": {
+        "mean": 0.29577200569543494,
+        "std": 0.44978324688235316,
+        "unique": 75,
+        "min": 6.186606015035068e-05,
+        "max": 0.9988904073834419
+      },
+      "QA5": {
+        "mean": 1.9966360468957673,
+        "std": 1.4230458832475552,
+        "unique": 75,
+        "min": 0.26829357140452414,
+        "max": 4.253847932682451
+      }
+    },
+    "qv_5926": {
+      "TG5_M2M4_max": {
+        "mean": 0.09984201305511912,
+        "std": 0.276833131350752,
+        "unique": 75,
+        "min": 0.00015556335347355343,
+        "max": 0.9864643588662148
+      },
+      "outcome": {
+        "mean": 0.08077250973762906,
+        "std": 0.2424702405575862,
+        "unique": 75,
+        "min": 8.880020868673455e-05,
+        "max": 0.9565045312047005
+      },
+      "information": {
+        "mean": 0.08231398906641213,
+        "std": 0.23453786132447962,
+        "unique": 75,
+        "min": 0.00015556335347355343,
+        "max": 0.9010104760527611
+      },
+      "affect": {
+        "mean": 0.07989666139857339,
+        "std": 0.22689826765223142,
+        "unique": 75,
+        "min": 0.00010019494857260725,
+        "max": 0.9120008572936058
+      },
+      "kinetic": {
+        "mean": 0.07374333257685066,
+        "std": 0.23508421634203489,
+        "unique": 75,
+        "min": 6.37523080513347e-05,
+        "max": 0.9674970358610153
+      },
+      "sensory": {
+        "mean": 0.09770379516931522,
+        "std": 0.27665091383026286,
+        "unique": 75,
+        "min": 7.187671508290805e-05,
+        "max": 0.9864643588662148
+      },
+      "TG5_original_max": {
+        "mean": 0.09423692955936228,
+        "std": 0.24485609039551962,
+        "unique": 75,
+        "min": 0.0002597641432657838,
+        "max": 0.9719938710331917
+      },
+      "TG_single": {
+        "mean": 0.11226079374225567,
+        "std": 0.3074855509363199,
+        "unique": 75,
+        "min": 6.516030771308579e-05,
+        "max": 0.9981403052806854
+      },
+      "QA5": {
+        "mean": 1.3519189906206104,
+        "std": 1.332852988165099,
+        "unique": 75,
+        "min": 0.16103044982730544,
+        "max": 4.589772713641382
+      }
+    },
+    "qv_9760": {
+      "TG5_M2M4_max": {
+        "mean": 0.14800274729830562,
+        "std": 0.33081406581581974,
+        "unique": 75,
+        "min": 0.0002664473267941503,
+        "max": 0.9840832427144051
+      },
+      "outcome": {
+        "mean": 0.12931236852782604,
+        "std": 0.30852492114979346,
+        "unique": 75,
+        "min": 6.977790781093063e-05,
+        "max": 0.9522706270217896
+      },
+      "information": {
+        "mean": 0.14159745633352336,
+        "std": 0.3326746193636404,
+        "unique": 75,
+        "min": 7.165073657233734e-05,
+        "max": 0.9840832427144051
+      },
+      "affect": {
+        "mean": 0.0967834847108558,
+        "std": 0.2307443142549518,
+        "unique": 75,
+        "min": 0.00025187998835463077,
+        "max": 0.7873306572437286
+      },
+      "kinetic": {
+        "mean": 0.04619533879706675,
+        "std": 0.10415206106294807,
+        "unique": 75,
+        "min": 0.00010063309673569165,
+        "max": 0.477264191955328
+      },
+      "sensory": {
+        "mean": 0.124101488248513,
+        "std": 0.29385882504378696,
+        "unique": 75,
+        "min": 8.292235452245222e-05,
+        "max": 0.9228762313723564
+      },
+      "TG5_original_max": {
+        "mean": 0.13429901821349632,
+        "std": 0.31634755328375763,
+        "unique": 75,
+        "min": 0.00016831496213853825,
+        "max": 0.9734626859426498
+      },
+      "TG_single": {
+        "mean": 0.1443740436604882,
+        "std": 0.3385195137786028,
+        "unique": 75,
+        "min": 5.475850684888428e-05,
+        "max": 0.9936887845396996
+      },
+      "QA5": {
+        "mean": 0.7220337556533845,
+        "std": 0.955580410285474,
+        "unique": 75,
+        "min": 0.023488996147337134,
+        "max": 3.119841435861627
+      }
+    },
+    "mrhisum_video_23234": {
+      "TG5_M2M4_max": {
+        "mean": 0.23863278962671758,
+        "std": 0.10104169607943699,
+        "unique": 160,
+        "min": 0.04830190911889077,
+        "max": 0.7166936099529266
+      },
+      "outcome": {
+        "mean": 0.12607203207007842,
+        "std": 0.08118926094208634,
+        "unique": 160,
+        "min": 0.011898293159902096,
+        "max": 0.3262930288910866
+      },
+      "information": {
+        "mean": 0.21261297315359115,
+        "std": 0.07354081315873241,
+        "unique": 160,
+        "min": 0.010525688529014587,
+        "max": 0.3478996455669403
+      },
+      "affect": {
+        "mean": 0.11251424131005479,
+        "std": 0.12149859806417616,
+        "unique": 160,
+        "min": 0.0028226261492818594,
+        "max": 0.5176470801234245
+      },
+      "kinetic": {
+        "mean": 0.05282405048783403,
+        "std": 0.02067923076029945,
+        "unique": 160,
+        "min": 0.010139195248484612,
+        "max": 0.14855195954442024
+      },
+      "sensory": {
+        "mean": 0.04968952274066396,
+        "std": 0.08704086761871198,
+        "unique": 160,
+        "min": 0.012513241963461041,
+        "max": 0.7166936099529266
+      },
+      "TG5_original_max": {
+        "mean": 0.19125235429164605,
+        "std": 0.20947893414919236,
+        "unique": 160,
+        "min": 0.007512147189117968,
+        "max": 0.8304453939199448
+      },
+      "TG_single": {
+        "mean": 0.2407042785656813,
+        "std": 0.126835620913389,
+        "unique": 160,
+        "min": 0.0045114303939044476,
+        "max": 0.4395109936594963
+      },
+      "QA5": {
+        "mean": 2.9656218200888036,
+        "std": 0.40690128768998585,
+        "unique": 54,
+        "min": 2.150279016235733,
+        "max": 3.7025570608739726
+      }
+    },
+    "mrhisum_video_26502": {
+      "TG5_M2M4_max": {
+        "mean": 0.8704922495398132,
+        "std": 0.03465082228474703,
+        "unique": 159,
+        "min": 0.7461585402488708,
+        "max": 0.9223430454730988
+      },
+      "outcome": {
+        "mean": 0.3300333624506522,
+        "std": 0.02941630610149,
+        "unique": 159,
+        "min": 0.2441045492887497,
+        "max": 0.40584012120962143
+      },
+      "information": {
+        "mean": 0.3033523761298297,
+        "std": 0.033074456999574994,
+        "unique": 159,
+        "min": 0.18273966014385223,
+        "max": 0.3691413179039955
+      },
+      "affect": {
+        "mean": 0.2467621271996378,
+        "std": 0.02496969753241863,
+        "unique": 159,
+        "min": 0.15561963617801666,
+        "max": 0.3468788415193558
+      },
+      "kinetic": {
+        "mean": 0.21018412244160595,
+        "std": 0.037216030039257504,
+        "unique": 159,
+        "min": 0.11385007947683333,
+        "max": 0.28701919317245483
+      },
+      "sensory": {
+        "mean": 0.8704922495398132,
+        "std": 0.03465082228474703,
+        "unique": 159,
+        "min": 0.7461585402488708,
+        "max": 0.9223430454730988
+      },
+      "TG5_original_max": {
+        "mean": 0.4305070604918138,
+        "std": 0.04837493984268805,
+        "unique": 159,
+        "min": 0.2644387483596802,
+        "max": 0.5754382759332657
+      },
+      "TG_single": {
+        "mean": 0.7498152569030065,
+        "std": 0.04814009491493362,
+        "unique": 159,
+        "min": 0.6279870271682739,
+        "max": 0.8321276903152466
+      },
+      "QA5": {
+        "mean": 0.29294564590943867,
+        "std": 0.1695214846857026,
+        "unique": 53,
+        "min": 0.19427649465081284,
+        "max": 1.3223446985178273
+      }
+    },
+    "mrhisum_video_9757": {
+      "TG5_M2M4_max": {
+        "mean": 0.4982734335288923,
+        "std": 0.2992690201395859,
+        "unique": 144,
+        "min": 0.008072476834058762,
+        "max": 0.979960635304451
+      },
+      "outcome": {
+        "mean": 0.0634500597656774,
+        "std": 0.21497821985426457,
+        "unique": 144,
+        "min": 0.0006587184616364539,
+        "max": 0.979960635304451
+      },
+      "information": {
+        "mean": 0.3593507593470551,
+        "std": 0.3497506090639333,
+        "unique": 144,
+        "min": 0.002536512998631224,
+        "max": 0.8751775771379471
+      },
+      "affect": {
+        "mean": 0.08135843372393639,
+        "std": 0.17667392044390104,
+        "unique": 144,
+        "min": 0.001674295519478619,
+        "max": 0.9075114130973816
+      },
+      "kinetic": {
+        "mean": 0.12980635324654738,
+        "std": 0.13834854003789915,
+        "unique": 144,
+        "min": 0.0009416303655598313,
+        "max": 0.6222317665815353
+      },
+      "sensory": {
+        "mean": 0.11581230030343351,
+        "std": 0.15688899013213542,
+        "unique": 144,
+        "min": 0.004020920838229358,
+        "max": 0.7178293764591217
+      },
+      "TG5_original_max": {
+        "mean": 0.21405385053165243,
+        "std": 0.25099650592696626,
+        "unique": 144,
+        "min": 0.002605987014248967,
+        "max": 0.9695338010787964
+      },
+      "TG_single": {
+        "mean": 0.07111367624530532,
+        "std": 0.21749005372777214,
+        "unique": 144,
+        "min": 0.00041654673987068236,
+        "max": 0.9812740683555603
+      },
+      "QA5": {
+        "mean": 2.487638152811562,
+        "std": 0.8608808915328882,
+        "unique": 48,
+        "min": 0.8867865961584018,
+        "max": 4.513300038209764
+      }
+    },
+    "mrhisum_video_6458": {
+      "TG5_M2M4_max": {
+        "mean": 0.15974082761749742,
+        "std": 0.1794367407438254,
+        "unique": 273,
+        "min": 0.0035073012113571167,
+        "max": 0.9207875819411129
+      },
+      "outcome": {
+        "mean": 0.05178942148006627,
+        "std": 0.13573232093628812,
+        "unique": 273,
+        "min": 0.0011682432377710938,
+        "max": 0.6149261915124953
+      },
+      "information": {
+        "mean": 0.12864313296131513,
+        "std": 0.11695196824401087,
+        "unique": 273,
+        "min": 0.003079591784626245,
+        "max": 0.6327273744973354
+      },
+      "affect": {
+        "mean": 0.03150032208225184,
+        "std": 0.08074965064819661,
+        "unique": 273,
+        "min": 0.0018416816601529717,
+        "max": 0.4823796537821181
+      },
+      "kinetic": {
+        "mean": 0.059260182680873186,
+        "std": 0.19058016069104486,
+        "unique": 273,
+        "min": 8.845127820222842e-05,
+        "max": 0.9207875819411129
+      },
+      "sensory": {
+        "mean": 0.031276557945830064,
+        "std": 0.10348380314782116,
+        "unique": 273,
+        "min": 0.0009063097255648245,
+        "max": 0.6695043696672656
+      },
+      "TG5_original_max": {
+        "mean": 0.08104915658145728,
+        "std": 0.15226266237802732,
+        "unique": 273,
+        "min": 0.0035976578947156668,
+        "max": 0.789568193256855
+      },
+      "TG_single": {
+        "mean": 0.025519182747530067,
+        "std": 0.0772059418800389,
+        "unique": 273,
+        "min": 0.00022503458660594333,
+        "max": 0.45025643103872426
+      },
+      "QA5": {
+        "mean": 2.4047044255950505,
+        "std": 0.49472221932876326,
+        "unique": 91,
+        "min": 1.2949528187458614,
+        "max": 4.122178585076982
+      }
+    },
+    "mrhisum_video_3286": {
+      "TG5_M2M4_max": {
+        "mean": 0.4952330069169402,
+        "std": 0.13737577784129487,
+        "unique": 125,
+        "min": 0.034930724650621414,
+        "max": 0.808557003736496
+      },
+      "outcome": {
+        "mean": 0.15573924992978572,
+        "std": 0.17525770060594167,
+        "unique": 125,
+        "min": 0.028675183653831482,
+        "max": 0.7973674088716507
+      },
+      "information": {
+        "mean": 0.1966857047304511,
+        "std": 0.13913879155534076,
+        "unique": 125,
+        "min": 0.034930724650621414,
+        "max": 0.7022520303726196
+      },
+      "affect": {
+        "mean": 0.1281206258945167,
+        "std": 0.13675916246650918,
+        "unique": 125,
+        "min": 0.023323239758610725,
+        "max": 0.7068788260221481
+      },
+      "kinetic": {
+        "mean": 0.17854043896123767,
+        "std": 0.18127233285315186,
+        "unique": 125,
+        "min": 0.017511656507849693,
+        "max": 0.808557003736496
+      },
+      "sensory": {
+        "mean": 0.44759705232456326,
+        "std": 0.14517714775794074,
+        "unique": 125,
+        "min": 0.027504296973347664,
+        "max": 0.6400512456893921
+      },
+      "TG5_original_max": {
+        "mean": 0.2101308901477605,
+        "std": 0.2530191070437931,
+        "unique": 125,
+        "min": 0.014775792369619012,
+        "max": 0.8776242733001709
+      },
+      "TG_single": {
+        "mean": 0.4146108311265707,
+        "std": 0.12822606066182987,
+        "unique": 125,
+        "min": 0.02664787322282791,
+        "max": 0.5470201075077057
+      },
+      "QA5": {
+        "mean": 3.148859789621073,
+        "std": 0.42676435345076175,
+        "unique": 42,
+        "min": 1.8273628079714583,
+        "max": 4.000323916824835
+      }
+    },
+    "mrhisum_video_12709": {
+      "TG5_M2M4_max": {
+        "mean": 0.4373464354843906,
+        "std": 0.32922248125044595,
+        "unique": 152,
+        "min": 0.006575954146683216,
+        "max": 0.9511133283376694
+      },
+      "outcome": {
+        "mean": 0.07704327751860929,
+        "std": 0.20610133886505072,
+        "unique": 152,
+        "min": 0.0016563727986067533,
+        "max": 0.9511133283376694
+      },
+      "information": {
+        "mean": 0.3460307069089092,
+        "std": 0.3279610277773382,
+        "unique": 152,
+        "min": 0.003968085628002882,
+        "max": 0.845902755856514
+      },
+      "affect": {
+        "mean": 0.0740467890397045,
+        "std": 0.12309524990483309,
+        "unique": 152,
+        "min": 0.005077883135527372,
+        "max": 0.763409823179245
+      },
+      "kinetic": {
+        "mean": 0.10049450245634561,
+        "std": 0.18144565563715087,
+        "unique": 152,
+        "min": 0.001513921597506851,
+        "max": 0.7833457738161087
+      },
+      "sensory": {
+        "mean": 0.08281433139468151,
+        "std": 0.2010426845255015,
+        "unique": 152,
+        "min": 0.002708513697143644,
+        "max": 0.8638812899589539
+      },
+      "TG5_original_max": {
+        "mean": 0.20251846370075854,
+        "std": 0.23032754731665808,
+        "unique": 152,
+        "min": 0.00408199755474925,
+        "max": 0.8964658230543137
+      },
+      "TG_single": {
+        "mean": 0.18220481049540563,
+        "std": 0.2118019232908692,
+        "unique": 152,
+        "min": 0.0012307727301958948,
+        "max": 0.6785097718238831
+      },
+      "QA5": {
+        "mean": 2.5492529378072475,
+        "std": 0.5058436888980591,
+        "unique": 51,
+        "min": 1.420952874978075,
+        "max": 3.7788502693369312
+      }
+    },
+    "mrhisum_video_11969": {
+      "TG5_M2M4_max": {
+        "mean": 0.36938256335249037,
+        "std": 0.2793345925824418,
+        "unique": 207,
+        "min": 0.0042532095685601234,
+        "max": 0.9505436569452286
+      },
+      "outcome": {
+        "mean": 0.15884688208771056,
+        "std": 0.1488468818471562,
+        "unique": 207,
+        "min": 0.0025299341359641403,
+        "max": 0.694634422659874
+      },
+      "information": {
+        "mean": 0.16190012753547445,
+        "std": 0.11494108856587283,
+        "unique": 207,
+        "min": 0.0042532095685601234,
+        "max": 0.3824381083250046
+      },
+      "affect": {
+        "mean": 0.03361169513309198,
+        "std": 0.13438199166994041,
+        "unique": 207,
+        "min": 0.0006419419005396776,
+        "max": 0.9505436569452286
+      },
+      "kinetic": {
+        "mean": 0.1796542264386218,
+        "std": 0.194745589526527,
+        "unique": 207,
+        "min": 0.0003329737519379705,
+        "max": 0.6199464648962021
+      },
+      "sensory": {
+        "mean": 0.29904384581048205,
+        "std": 0.30903757790950204,
+        "unique": 207,
+        "min": 0.0026072057080455124,
+        "max": 0.7280030250549316
+      },
+      "TG5_original_max": {
+        "mean": 0.09491978982769421,
+        "std": 0.17513798984761692,
+        "unique": 207,
+        "min": 0.001901575131341815,
+        "max": 0.9758670479059219
+      },
+      "TG_single": {
+        "mean": 0.048172815225665244,
+        "std": 0.054845689967644676,
+        "unique": 207,
+        "min": 0.00044384734064806253,
+        "max": 0.28562474250793457
+      },
+      "QA5": {
+        "mean": 3.007533861005045,
+        "std": 0.7327081913459214,
+        "unique": 69,
+        "min": 0.7492518743489348,
+        "max": 4.227738365382036
+      }
+    },
+    "mrhisum_video_22751": {
+      "TG5_M2M4_max": {
+        "mean": 0.37011818705234745,
+        "std": 0.26784994649501676,
+        "unique": 252,
+        "min": 0.0050449613481760025,
+        "max": 0.8981369882822037
+      },
+      "outcome": {
+        "mean": 0.027397720222137333,
+        "std": 0.10820406384644941,
+        "unique": 252,
+        "min": 0.0008084298606263474,
+        "max": 0.8981369882822037
+      },
+      "information": {
+        "mean": 0.28484833751673927,
+        "std": 0.259938878672953,
+        "unique": 252,
+        "min": 0.003524716245010495,
+        "max": 0.8210800588130951
+      },
+      "affect": {
+        "mean": 0.04642448475005083,
+        "std": 0.060135125944301544,
+        "unique": 252,
+        "min": 0.004597531980834901,
+        "max": 0.25096064433455467
+      },
+      "kinetic": {
+        "mean": 0.11690948074040837,
+        "std": 0.2220940181726887,
+        "unique": 252,
+        "min": 0.0007025481245364062,
+        "max": 0.8923350125551224
+      },
+      "sensory": {
+        "mean": 0.11522924780613736,
+        "std": 0.19275771542248335,
+        "unique": 252,
+        "min": 0.0022040419280529022,
+        "max": 0.7088586390018463
+      },
+      "TG5_original_max": {
+        "mean": 0.22075817397853825,
+        "std": 0.2791519133287578,
+        "unique": 252,
+        "min": 0.0034483089111745358,
+        "max": 0.8773348033428192
+      },
+      "TG_single": {
+        "mean": 0.057385776289771054,
+        "std": 0.0692541898632431,
+        "unique": 252,
+        "min": 0.0031449967937078327,
+        "max": 0.34004073590040207
+      },
+      "QA5": {
+        "mean": 2.841565859949818,
+        "std": 0.45146480708475284,
+        "unique": 84,
+        "min": 1.8377776626918059,
+        "max": 3.9238678015295587
+      }
+    },
+    "mrhisum_video_20977": {
+      "TG5_M2M4_max": {
+        "mean": 0.5049931311346834,
+        "std": 0.2822032177710973,
+        "unique": 153,
+        "min": 0.040542297065258026,
+        "max": 0.9341243952512741
+      },
+      "outcome": {
+        "mean": 0.2122378087508111,
+        "std": 0.254617292692744,
+        "unique": 153,
+        "min": 0.0007510798386647366,
+        "max": 0.857219934463501
+      },
+      "information": {
+        "mean": 0.4220091934402221,
+        "std": 0.34954946619166644,
+        "unique": 153,
+        "min": 0.0016313353553414345,
+        "max": 0.9341243952512741
+      },
+      "affect": {
+        "mean": 0.16838129690324802,
+        "std": 0.12623185454436645,
+        "unique": 153,
+        "min": 0.007698392495512963,
+        "max": 0.4943373501300812
+      },
+      "kinetic": {
+        "mean": 0.24137308092839602,
+        "std": 0.28472402389211265,
+        "unique": 153,
+        "min": 0.0027436332311481237,
+        "max": 0.9213920831680298
+      },
+      "sensory": {
+        "mean": 0.11988229549861228,
+        "std": 0.11438208208912569,
+        "unique": 153,
+        "min": 0.012436042772606015,
+        "max": 0.4714634194970131
+      },
+      "TG5_original_max": {
+        "mean": 0.24884722804273265,
+        "std": 0.28302664059466814,
+        "unique": 153,
+        "min": 0.003990208264440298,
+        "max": 0.9030318856239319
+      },
+      "TG_single": {
+        "mean": 0.3358651961588371,
+        "std": 0.3401048589078988,
+        "unique": 153,
+        "min": 0.0009831444622250274,
+        "max": 0.9450240880250931
+      },
+      "QA5": {
+        "mean": 2.717562711891775,
+        "std": 0.7124817174600887,
+        "unique": 51,
+        "min": 1.1092519825419118,
+        "max": 4.064845162868232
+      }
+    },
+    "mrhisum_video_23227": {
+      "TG5_M2M4_max": {
+        "mean": 0.394295483425552,
+        "std": 0.26526161443400365,
+        "unique": 215,
+        "min": 0.0005975435778964311,
+        "max": 0.9101379811763763
+      },
+      "outcome": {
+        "mean": 0.07329154815095028,
+        "std": 0.10729331358144081,
+        "unique": 215,
+        "min": 0.0002485695295035839,
+        "max": 0.5886873304843903
+      },
+      "information": {
+        "mean": 0.3257831480900952,
+        "std": 0.2643458844296586,
+        "unique": 215,
+        "min": 0.000491366590722464,
+        "max": 0.7465466409921646
+      },
+      "affect": {
+        "mean": 0.13975187304597564,
+        "std": 0.10107647262110007,
+        "unique": 215,
+        "min": 0.0005975435778964311,
+        "max": 0.3557661473751068
+      },
+      "kinetic": {
+        "mean": 0.241516479411955,
+        "std": 0.23601073360735927,
+        "unique": 215,
+        "min": 0.00015767195873195305,
+        "max": 0.6211094260215759
+      },
+      "sensory": {
+        "mean": 0.06749093767771969,
+        "std": 0.1679575370929204,
+        "unique": 215,
+        "min": 0.0001286870137846563,
+        "max": 0.9101379811763763
+      },
+      "TG5_original_max": {
+        "mean": 0.1879199250915621,
+        "std": 0.14112873799946027,
+        "unique": 215,
+        "min": 0.00043128560355398804,
+        "max": 0.6696770787239075
+      },
+      "TG_single": {
+        "mean": 0.29257084102370523,
+        "std": 0.2632224595412167,
+        "unique": 215,
+        "min": 0.00014568071492249146,
+        "max": 0.7255816757678986
+      },
+      "QA5": {
+        "mean": 2.3014108148258403,
+        "std": 0.9063569593882641,
+        "unique": 72,
+        "min": 0.007840902610924407,
+        "max": 3.632915561033324
+      }
+    },
+    "mrhisum_video_13919": {
+      "TG5_M2M4_max": {
+        "mean": 0.33028255788601446,
+        "std": 0.3132636149864181,
+        "unique": 242,
+        "min": 0.0011404105898691341,
+        "max": 0.9425183087587357
+      },
+      "outcome": {
+        "mean": 0.07109168042460781,
+        "std": 0.15004385043190882,
+        "unique": 242,
+        "min": 0.0008080276165856048,
+        "max": 0.7676468789577484
+      },
+      "information": {
+        "mean": 0.24136559704018223,
+        "std": 0.28261280329256044,
+        "unique": 242,
+        "min": 0.0011404105898691341,
+        "max": 0.8215348422527313
+      },
+      "affect": {
+        "mean": 0.016872019150769645,
+        "std": 0.05211660356494696,
+        "unique": 242,
+        "min": 0.0005602277524303645,
+        "max": 0.6043927371501923
+      },
+      "kinetic": {
+        "mean": 0.07714867121831048,
+        "std": 0.21684066413268058,
+        "unique": 242,
+        "min": 0.00010696936078602448,
+        "max": 0.9425183087587357
+      },
+      "sensory": {
+        "mean": 0.07527639271295412,
+        "std": 0.18517447278927157,
+        "unique": 242,
+        "min": 0.0004663410072680563,
+        "max": 0.859629362821579
+      },
+      "TG5_original_max": {
+        "mean": 0.18558078765985075,
+        "std": 0.2539291827399947,
+        "unique": 242,
+        "min": 0.0006279482622630894,
+        "max": 0.9187601059675217
+      },
+      "TG_single": {
+        "mean": 0.05172251908218393,
+        "std": 0.1165458887152221,
+        "unique": 242,
+        "min": 0.0006299855085671879,
+        "max": 0.6257824897766113
+      },
+      "QA5": {
+        "mean": 2.501901365646931,
+        "std": 0.6684049563203556,
+        "unique": 81,
+        "min": 0.7033117362881471,
+        "max": 3.9056965361288505
+      }
+    },
+    "mrhisum_video_28366": {
+      "TG5_M2M4_max": {
+        "mean": 0.4059605206067334,
+        "std": 0.3658485163904858,
+        "unique": 167,
+        "min": 0.006395830074325204,
+        "max": 0.9845169633626938
+      },
+      "outcome": {
+        "mean": 0.1891811039301561,
+        "std": 0.30609479114810056,
+        "unique": 167,
+        "min": 0.005105315009132028,
+        "max": 0.8531270772218704
+      },
+      "information": {
+        "mean": 0.2974685106278693,
+        "std": 0.23661766920480204,
+        "unique": 167,
+        "min": 0.006175149232149124,
+        "max": 0.6625008285045624
+      },
+      "affect": {
+        "mean": 0.020100419911178467,
+        "std": 0.11903134928463947,
+        "unique": 167,
+        "min": 0.00029416001052595675,
+        "max": 0.9845169633626938
+      },
+      "kinetic": {
+        "mean": 0.19954306534094135,
+        "std": 0.34546328319901354,
+        "unique": 167,
+        "min": 0.00028569803544087335,
+        "max": 0.921917662024498
+      },
+      "sensory": {
+        "mean": 0.23832993982687403,
+        "std": 0.4059869737131769,
+        "unique": 167,
+        "min": 0.000422908975451719,
+        "max": 0.9695792943239212
+      },
+      "TG5_original_max": {
+        "mean": 0.1911371865025359,
+        "std": 0.21464502307566682,
+        "unique": 167,
+        "min": 0.006247955723665655,
+        "max": 0.9209491163492203
+      },
+      "TG_single": {
+        "mean": 0.1874724511879888,
+        "std": 0.31140115383761285,
+        "unique": 167,
+        "min": 0.0010063288937089965,
+        "max": 0.8519209176301956
+      },
+      "QA5": {
+        "mean": 2.997222749058924,
+        "std": 0.49437972567616184,
+        "unique": 56,
+        "min": 2.0281350911206513,
+        "max": 3.9684490873878433
+      }
+    },
+    "mrhisum_video_24642": {
+      "TG5_M2M4_max": {
+        "mean": 0.20960976822719535,
+        "std": 0.08899426023215004,
+        "unique": 214,
+        "min": 0.027504112571477887,
+        "max": 0.42588601261377335
+      },
+      "outcome": {
+        "mean": 0.102227835524305,
+        "std": 0.027172887077072484,
+        "unique": 214,
+        "min": 0.02313714101910591,
+        "max": 0.16593662276864052
+      },
+      "information": {
+        "mean": 0.18527091834607107,
+        "std": 0.08981435414947783,
+        "unique": 214,
+        "min": 0.027504112571477887,
+        "max": 0.42588601261377335
+      },
+      "affect": {
+        "mean": 0.08508011760085682,
+        "std": 0.021202675963027325,
+        "unique": 214,
+        "min": 0.01878075860440731,
+        "max": 0.13981080427765846
+      },
+      "kinetic": {
+        "mean": 0.09764109064050228,
+        "std": 0.042435828378175416,
+        "unique": 214,
+        "min": 0.016261786222457886,
+        "max": 0.2128925323486328
+      },
+      "sensory": {
+        "mean": 0.12940631572714198,
+        "std": 0.06934811279678492,
+        "unique": 214,
+        "min": 0.026425886899232864,
+        "max": 0.36186540871858597
+      },
+      "TG5_original_max": {
+        "mean": 0.1084701895232913,
+        "std": 0.055513784195073516,
+        "unique": 214,
+        "min": 0.01769859087653458,
+        "max": 0.25684406608343124
+      },
+      "TG_single": {
+        "mean": 0.14238433274614545,
+        "std": 0.04183881656519011,
+        "unique": 214,
+        "min": 0.027093136683106422,
+        "max": 0.22221267595887184
+      },
+      "QA5": {
+        "mean": 2.322491820164791,
+        "std": 0.277483938279736,
+        "unique": 72,
+        "min": 1.5336352220433194,
+        "max": 3.019945376630433
+      }
+    },
+    "mrhisum_video_26854": {
+      "TG5_M2M4_max": {
+        "mean": 0.12921578055751082,
+        "std": 0.10110203301937312,
+        "unique": 148,
+        "min": 0.008343996480107307,
+        "max": 0.5068767219781876
+      },
+      "outcome": {
+        "mean": 0.07456473189734891,
+        "std": 0.07203078392980893,
+        "unique": 148,
+        "min": 0.004146696534007788,
+        "max": 0.38310644775629044
+      },
+      "information": {
+        "mean": 0.09776374413254293,
+        "std": 0.07475094615478431,
+        "unique": 148,
+        "min": 0.008343996480107307,
+        "max": 0.36549917608499527
+      },
+      "affect": {
+        "mean": 0.07002048512859384,
+        "std": 0.044895827598031256,
+        "unique": 148,
+        "min": 0.004676503594964743,
+        "max": 0.21116520836949348
+      },
+      "kinetic": {
+        "mean": 0.07151469403037776,
+        "std": 0.09484491230286704,
+        "unique": 148,
+        "min": 0.002059029648080468,
+        "max": 0.5068767219781876
+      },
+      "sensory": {
+        "mean": 0.0529016014668348,
+        "std": 0.07233411767079895,
+        "unique": 148,
+        "min": 0.0031143496744334698,
+        "max": 0.33161351829767227
+      },
+      "TG5_original_max": {
+        "mean": 0.11142606455305705,
+        "std": 0.10395680654772774,
+        "unique": 148,
+        "min": 0.004952168557792902,
+        "max": 0.4719434604048729
+      },
+      "TG_single": {
+        "mean": 0.08182621028194066,
+        "std": 0.07170666093014973,
+        "unique": 148,
+        "min": 0.003770823124796152,
+        "max": 0.3798654079437256
+      },
+      "QA5": {
+        "mean": 3.2338905953372823,
+        "std": 0.5004148866749057,
+        "unique": 50,
+        "min": 0.37758163808961515,
+        "max": 3.777279816587541
+      }
+    },
+    "mrhisum_video_1865": {
+      "TG5_M2M4_max": {
+        "mean": 0.242703519004408,
+        "std": 0.20168861566893703,
+        "unique": 280,
+        "min": 0.004142572695855051,
+        "max": 0.7363803498446941
+      },
+      "outcome": {
+        "mean": 0.06003040861412501,
+        "std": 0.13628993549452245,
+        "unique": 280,
+        "min": 0.0013422736947177327,
+        "max": 0.6673666145652533
+      },
+      "information": {
+        "mean": 0.1802879326164657,
+        "std": 0.1901252304160125,
+        "unique": 280,
+        "min": 0.0014846351514279377,
+        "max": 0.7363803498446941
+      },
+      "affect": {
+        "mean": 0.04241186723527335,
+        "std": 0.07951442499895119,
+        "unique": 280,
+        "min": 0.0006405020690181118,
+        "max": 0.42087023449130356
+      },
+      "kinetic": {
+        "mean": 0.03552974320760427,
+        "std": 0.07079964347830953,
+        "unique": 280,
+        "min": 0.000301934862136477,
+        "max": 0.35631614946760237
+      },
+      "sensory": {
+        "mean": 0.039850753410973994,
+        "std": 0.08774656587901278,
+        "unique": 280,
+        "min": 0.0022866956423968077,
+        "max": 0.7028717491775751
+      },
+      "TG5_original_max": {
+        "mean": 0.12332770296006856,
+        "std": 0.15909265472137657,
+        "unique": 280,
+        "min": 0.0021813725306856213,
+        "max": 0.7097650277428329
+      },
+      "TG_single": {
+        "mean": 0.03847400113971844,
+        "std": 0.045184462877225794,
+        "unique": 280,
+        "min": 0.0010185463802372396,
+        "max": 0.19036850496195257
+      },
+      "QA5": {
+        "mean": 2.729805661275678,
+        "std": 0.4861077683880881,
+        "unique": 94,
+        "min": 0.8584039599031708,
+        "max": 3.7199725831327783
+      }
+    },
+    "mrhisum_video_2718": {
+      "TG5_M2M4_max": {
+        "mean": 0.2008816796288097,
+        "std": 0.22886178444845676,
+        "unique": 202,
+        "min": 0.01036491896957159,
+        "max": 0.9534956216812134
+      },
+      "outcome": {
+        "mean": 0.050301354425431384,
+        "std": 0.09967990702750489,
+        "unique": 202,
+        "min": 0.0032789329416118562,
+        "max": 0.7101218998432159
+      },
+      "information": {
+        "mean": 0.12064407819318401,
+        "std": 0.07580693649888884,
+        "unique": 202,
+        "min": 0.00562234892277047,
+        "max": 0.2783118933439255
+      },
+      "affect": {
+        "mean": 0.050059076503500124,
+        "std": 0.08169840728755197,
+        "unique": 202,
+        "min": 0.003168082796037197,
+        "max": 0.792718306183815
+      },
+      "kinetic": {
+        "mean": 0.0420406233927922,
+        "std": 0.12567194677877958,
+        "unique": 202,
+        "min": 0.002156514616217464,
+        "max": 0.8798552006483078
+      },
+      "sensory": {
+        "mean": 0.07069613887020157,
+        "std": 0.21662791627688094,
+        "unique": 202,
+        "min": 0.004568214528262615,
+        "max": 0.9534956216812134
+      },
+      "TG5_original_max": {
+        "mean": 0.15291939832997453,
+        "std": 0.17249578687321182,
+        "unique": 202,
+        "min": 0.001664962648646906,
+        "max": 0.8800570368766785
+      },
+      "TG_single": {
+        "mean": 0.06596447436106137,
+        "std": 0.07067362665659463,
+        "unique": 202,
+        "min": 0.0010378698643762618,
+        "max": 0.38457562029361725
+      },
+      "QA5": {
+        "mean": 2.3273292572709803,
+        "std": 0.563876308344876,
+        "unique": 68,
+        "min": 0.8645764227250577,
+        "max": 3.7040738352161044
+      }
+    },
+    "mrhisum_video_16773": {
+      "TG5_M2M4_max": {
+        "mean": 0.23601986607148623,
+        "std": 0.24718528093075123,
+        "unique": 240,
+        "min": 0.015807579504325986,
+        "max": 0.8675633072853088
+      },
+      "outcome": {
+        "mean": 0.06277476358421458,
+        "std": 0.12146623630698901,
+        "unique": 240,
+        "min": 0.005185225163586438,
+        "max": 0.6218701899051666
+      },
+      "information": {
+        "mean": 0.1342678698017456,
+        "std": 0.19368025507937578,
+        "unique": 240,
+        "min": 0.002982739359140396,
+        "max": 0.8675633072853088
+      },
+      "affect": {
+        "mean": 0.03864193131691233,
+        "std": 0.1348688891219872,
+        "unique": 240,
+        "min": 0.0005271881818771362,
+        "max": 0.8650495857000351
+      },
+      "kinetic": {
+        "mean": 0.04635120850386253,
+        "std": 0.06383349469664594,
+        "unique": 240,
+        "min": 0.0027278458583168685,
+        "max": 0.38517145812511444
+      },
+      "sensory": {
+        "mean": 0.07916999545268481,
+        "std": 0.1679640514236629,
+        "unique": 240,
+        "min": 0.0020149909832980484,
+        "max": 0.8607203960418701
+      },
+      "TG5_original_max": {
+        "mean": 0.15914790045935662,
+        "std": 0.21279439514898452,
+        "unique": 240,
+        "min": 0.008047820534557104,
+        "max": 0.9070212990045547
+      },
+      "TG_single": {
+        "mean": 0.047770140483044086,
+        "std": 0.06810927850039838,
+        "unique": 240,
+        "min": 0.007020839373581111,
+        "max": 0.3581128492951393
+      },
+      "QA5": {
+        "mean": 2.856223153448174,
+        "std": 0.5086835009330483,
+        "unique": 80,
+        "min": 1.8866431699892305,
+        "max": 4.085875898994924
+      }
+    },
+    "mrhisum_video_21096": {
+      "TG5_M2M4_max": {
+        "mean": 0.8488293409481952,
+        "std": 0.10641396115750375,
+        "unique": 194,
+        "min": 0.03477860614657402,
+        "max": 0.9110508561134338
+      },
+      "outcome": {
+        "mean": 0.34077432731492924,
+        "std": 0.10281521017414802,
+        "unique": 194,
+        "min": 0.03477860614657402,
+        "max": 0.7269073873758316
+      },
+      "information": {
+        "mean": 0.379164784400215,
+        "std": 0.07374780416233193,
+        "unique": 194,
+        "min": 0.02016591839492321,
+        "max": 0.506076455116272
+      },
+      "affect": {
+        "mean": 0.28756669295481263,
+        "std": 0.04916714796973901,
+        "unique": 194,
+        "min": 0.020714379847049713,
+        "max": 0.4466121569275856
+      },
+      "kinetic": {
+        "mean": 0.2284844297814884,
+        "std": 0.03869561568410796,
+        "unique": 194,
+        "min": 0.02290268428623676,
+        "max": 0.37117885798215866
+      },
+      "sensory": {
+        "mean": 0.8481712486791742,
+        "std": 0.11086906144126762,
+        "unique": 194,
+        "min": 0.009051661938428879,
+        "max": 0.9110508561134338
+      },
+      "TG5_original_max": {
+        "mean": 0.35433083070326865,
+        "std": 0.07762366467954028,
+        "unique": 194,
+        "min": 0.049114588648080826,
+        "max": 0.7639956697821617
+      },
+      "TG_single": {
+        "mean": 0.7709653436376703,
+        "std": 0.10031163084460186,
+        "unique": 194,
+        "min": 0.014102649874985218,
+        "max": 0.8445858508348465
+      },
+      "QA5": {
+        "mean": 0.8655316408704463,
+        "std": 0.3576684903222107,
+        "unique": 65,
+        "min": 0.551220403119084,
+        "max": 2.307814635471358
+      }
+    },
+    "mrhisum_video_10906": {
+      "TG5_M2M4_max": {
+        "mean": 0.2013743072039837,
+        "std": 0.2557468259762053,
+        "unique": 189,
+        "min": 0.0076983384788036355,
+        "max": 0.9426817148923874
+      },
+      "outcome": {
+        "mean": 0.04957993283337191,
+        "std": 0.14227660681730028,
+        "unique": 189,
+        "min": 0.0021426691382657737,
+        "max": 0.8958559483289719
+      },
+      "information": {
+        "mean": 0.12150250421836972,
+        "std": 0.1557775751845534,
+        "unique": 189,
+        "min": 0.003165488364174962,
+        "max": 0.8843065053224564
+      },
+      "affect": {
+        "mean": 0.04731887242560911,
+        "std": 0.043016285492952666,
+        "unique": 189,
+        "min": 0.0076983384788036355,
+        "max": 0.24372846260666847
+      },
+      "kinetic": {
+        "mean": 0.06601012087071828,
+        "std": 0.21273482976716346,
+        "unique": 189,
+        "min": 0.00035249155916972086,
+        "max": 0.9426817148923874
+      },
+      "sensory": {
+        "mean": 0.07365924652072074,
+        "std": 0.10266246432740876,
+        "unique": 189,
+        "min": 0.00417038518935442,
+        "max": 0.6660992503166199
+      },
+      "TG5_original_max": {
+        "mean": 0.13483308848636053,
+        "std": 0.2327138399799403,
+        "unique": 189,
+        "min": 0.0019268721807748081,
+        "max": 0.952828049659729
+      },
+      "TG_single": {
+        "mean": 0.05200700181266588,
+        "std": 0.056417871663502185,
+        "unique": 189,
+        "min": 0.0022600784432142973,
+        "max": 0.3631849139928818
+      },
+      "QA5": {
+        "mean": 2.550114053930301,
+        "std": 0.48815299509654864,
+        "unique": 63,
+        "min": 1.3999646139100563,
+        "max": 3.8389170893302826
+      }
+    },
+    "mrhisum_video_6643": {
+      "TG5_M2M4_max": {
+        "mean": 0.16058757972162335,
+        "std": 0.18982458560472976,
+        "unique": 218,
+        "min": 0.0027785510756075382,
+        "max": 0.9237804710865021
+      },
+      "outcome": {
+        "mean": 0.05999959574573366,
+        "std": 0.14120521247793474,
+        "unique": 218,
+        "min": 0.0013260872801765802,
+        "max": 0.7243479937314987
+      },
+      "information": {
+        "mean": 0.10518836466154434,
+        "std": 0.09247362806563295,
+        "unique": 218,
+        "min": 0.0018878233386203647,
+        "max": 0.41937948018312454
+      },
+      "affect": {
+        "mean": 0.027823241162135207,
+        "std": 0.05642003105878708,
+        "unique": 218,
+        "min": 0.0008072997443377973,
+        "max": 0.48689207062125206
+      },
+      "kinetic": {
+        "mean": 0.041657531380716394,
+        "std": 0.1303519324981839,
+        "unique": 218,
+        "min": 0.00018062492745229974,
+        "max": 0.8692084103822708
+      },
+      "sensory": {
+        "mean": 0.0205209502084405,
+        "std": 0.10644818251063928,
+        "unique": 218,
+        "min": 0.00030234077712520957,
+        "max": 0.9237804710865021
+      },
+      "TG5_original_max": {
+        "mean": 0.09743701617157091,
+        "std": 0.19238481345559305,
+        "unique": 218,
+        "min": 0.001323727541603148,
+        "max": 0.8912759721279144
+      },
+      "TG_single": {
+        "mean": 0.021036507636965508,
+        "std": 0.04007934565251303,
+        "unique": 218,
+        "min": 0.0007298791315406561,
+        "max": 0.20981715992093086
+      },
+      "QA5": {
+        "mean": 2.736850329386203,
+        "std": 0.6235935517143907,
+        "unique": 73,
+        "min": 0.9250446879749248,
+        "max": 3.8967996325405623
+      }
+    }
+  },
+  "failures_or_unattempted": [],
+  "new_costs": [
+    {
+      "shard": 0,
+      "counts": {
+        "started": 300,
+        "complete": 300
+      },
+      "logical_input_tokens": 5416035,
+      "ledger_sha256": "d1308ea3c3993eb3aa81a585c6d627e18c4226b43af7efea61579fdfc6987224"
+    },
+    {
+      "shard": 1,
+      "counts": {
+        "started": 300,
+        "complete": 300
+      },
+      "logical_input_tokens": 5746710,
+      "ledger_sha256": "bc4ceb3234e1916c38c643836f25edf6364cdb9fe55f01bfef35ca5206358252"
+    }
+  ],
+  "phases": {
+    "cache_reference_fresh": {
+      "count": 200,
+      "seconds": 298.57972974167205
+    },
+    "pipeline": {
+      "count": 200,
+      "seconds": 102.87076848885044
+    },
+    "cache_repeat_after_other_dimensions": {
+      "count": 200,
+      "seconds": 52.80601347400807
+    }
+  },
+  "worker_lifecycle": {
+    "exits": {
+      "0": {
+        "worker_pid": 61646,
+        "gpu_uuid": "GPU-52bc8c91-36c3-e8a6-29d7-855731f40568",
+        "exit_code": 0,
+        "gpu_seconds": 291.84242117381655,
+        "status": "complete",
+        "retries": 0
+      },
+      "1": {
+        "worker_pid": 61659,
+        "gpu_uuid": "GPU-e79c6a8a-f8b3-022f-cb1d-ae1d0ec8c6c0",
+        "exit_code": 0,
+        "gpu_seconds": 320.36977508314885,
+        "status": "complete",
+        "retries": 0
+      }
+    },
+    "worker_starts": 2,
+    "gpu_seconds": 612.2121962569654,
+    "stop_reason": null,
+    "unstarted_shards": [],
+    "retries": 0
+  },
+  "old_predictions_rerun": 0,
+  "fusion": "native_cell_max_then_original_grid_projection",
+  "prompt_sha256": "c4957190a4f18fc12dcd4832f20d6b1ec39df511cd269e968f79a7821b8d92c0",
+  "limits": [
+    "Exploratory same40 comparison; not unseen/full-set conclusions",
+    "M2/M4 rules and text length change jointly; no per-clause causal claim",
+    "Native TG probabilities have no ordinal scale or explicit unknown",
+    "Unchanged max, grid, labels and summary selector; no new mean/tuned fusion"
+  ]
+}

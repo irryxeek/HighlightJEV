@@ -1,0 +1,921 @@
+{
+  "units": "percent",
+  "scope": "fixed QV20 train development + Mr.HiSum10 previously viewed test subset",
+  "summary": {
+    "qv": {
+      "L1_4B": {
+        "VeryGood_mAP": 38.49235334100058,
+        "VeryGood_Hit1": 60.0
+      },
+      "REZE_8B": {
+        "VeryGood_mAP": 40.06209340518861,
+        "VeryGood_Hit1": 50.0
+      }
+    },
+    "mrhisum": {
+      "L1_4B": {
+        "mAP50": 75.02956711877422,
+        "mAP15": 33.554876736772144,
+        "F1": 58.02180945202069
+      },
+      "REZE_8B": {
+        "mAP50": 63.86582385686752,
+        "mAP15": 20.068723457639045,
+        "F1": 36.99845299406558
+      },
+      "Constant": {
+        "mAP50": 48.99977818537245,
+        "mAP15": 13.310970246051937,
+        "F1": 50.37371568323565
+      }
+    }
+  },
+  "per_case": {
+    "qv": {
+      "qv_9429": {
+        "L1_4B": {
+          "VeryGood_mAP": 67.25416946192917,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 88.20160979371505,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "qv_5172": {
+        "L1_4B": {
+          "VeryGood_mAP": 0.0,
+          "VeryGood_Hit1": 0.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 0.0,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "qv_5370": {
+        "L1_4B": {
+          "VeryGood_mAP": 54.41919191919191,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 28.283283283283282,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "qv_10272": {
+        "L1_4B": {
+          "VeryGood_mAP": 18.069869270636538,
+          "VeryGood_Hit1": 0.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 16.933673864251993,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "qv_8963": {
+        "L1_4B": {
+          "VeryGood_mAP": 61.84644061198171,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 64.55782814619081,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "qv_1058": {
+        "L1_4B": {
+          "VeryGood_mAP": 33.33333333333333,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 27.149979649979656,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "qv_881": {
+        "L1_4B": {
+          "VeryGood_mAP": 5.238095238095237,
+          "VeryGood_Hit1": 0.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 15.587286276941448,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "qv_8025": {
+        "L1_4B": {
+          "VeryGood_mAP": 39.74759037259037,
+          "VeryGood_Hit1": 0.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 28.37581846353776,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "qv_9196": {
+        "L1_4B": {
+          "VeryGood_mAP": 54.040157373490715,
+          "VeryGood_Hit1": 0.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 63.19526627218934,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "qv_5073": {
+        "L1_4B": {
+          "VeryGood_mAP": 46.75925925925925,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 62.00854700854701,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "qv_764": {
+        "L1_4B": {
+          "VeryGood_mAP": 28.174603174603174,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 62.5,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "qv_7795": {
+        "L1_4B": {
+          "VeryGood_mAP": 59.44444444444444,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 50.0,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "qv_5967": {
+        "L1_4B": {
+          "VeryGood_mAP": 0.0,
+          "VeryGood_Hit1": 0.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 0.0,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "qv_6468": {
+        "L1_4B": {
+          "VeryGood_mAP": 50.98773280591461,
+          "VeryGood_Hit1": 0.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 56.441336441336446,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "qv_1910": {
+        "L1_4B": {
+          "VeryGood_mAP": 36.15036117229099,
+          "VeryGood_Hit1": 0.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 32.54556929393531,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "qv_7050": {
+        "L1_4B": {
+          "VeryGood_mAP": 33.539486551717474,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 37.533292177440686,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "qv_10249": {
+        "L1_4B": {
+          "VeryGood_mAP": 33.23456790123456,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 33.33333333333333,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "qv_9841": {
+        "L1_4B": {
+          "VeryGood_mAP": 56.114798781465446,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 50.36039886039886,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "qv_7971": {
+        "L1_4B": {
+          "VeryGood_mAP": 42.86655613011934,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 39.81920998246327,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "qv_3202": {
+        "L1_4B": {
+          "VeryGood_mAP": 48.62640901771337,
+          "VeryGood_Hit1": 100.0
+        },
+        "REZE_8B": {
+          "VeryGood_mAP": 44.415435256228086,
+          "VeryGood_Hit1": 100.0
+        }
+      }
+    },
+    "mrhisum": {
+      "mrhisum_video_23234": {
+        "L1_4B": {
+          "mAP50": 85.92842080164596,
+          "mAP15": 81.25,
+          "F1": 37.49999750000008
+        },
+        "REZE_8B": {
+          "mAP50": 75.77403034264447,
+          "mAP15": 42.259913999044436,
+          "F1": 54.16666305555563
+        },
+        "Constant": {
+          "mAP50": 50.0,
+          "mAP15": 12.5,
+          "F1": 16.66666555555559
+        }
+      },
+      "mrhisum_video_26502": {
+        "L1_4B": {
+          "mAP50": 71.93208007270506,
+          "mAP15": 34.30555555555556,
+          "F1": 43.47825786389411
+        },
+        "REZE_8B": {
+          "mAP50": 54.856987764081154,
+          "mAP15": 11.951345755693582,
+          "F1": 47.8260836502836
+        },
+        "Constant": {
+          "mAP50": 50.0,
+          "mAP15": 12.5,
+          "F1": 47.82608365028353
+        }
+      },
+      "mrhisum_video_9757": {
+        "L1_4B": {
+          "mAP50": 69.53546453546451,
+          "mAP15": 29.64285714285714,
+          "F1": 66.66666209523811
+        },
+        "REZE_8B": {
+          "mAP50": 60.50993124522536,
+          "mAP15": 14.790552584670232,
+          "F1": 19.047617741496634
+        },
+        "Constant": {
+          "mAP50": 48.275862068965516,
+          "mAP15": 13.793103448275861,
+          "F1": 52.38094878911568
+        }
+      },
+      "mrhisum_video_6458": {
+        "L1_4B": {
+          "mAP50": 70.14828549369851,
+          "mAP15": 40.82094988344988,
+          "F1": 54.99999624624997
+        },
+        "REZE_8B": {
+          "mAP50": 79.6194482335241,
+          "mAP15": 28.866792929292934,
+          "F1": 29.999997952499992
+        },
+        "Constant": {
+          "mAP50": 49.09090909090909,
+          "mAP15": 14.545454545454545,
+          "F1": 59.999995904999984
+        }
+      },
+      "mrhisum_video_3286": {
+        "L1_4B": {
+          "mAP50": 96.66666666666667,
+          "mAP15": 17.22222222222222,
+          "F1": 72.22221720679045
+        },
+        "REZE_8B": {
+          "mAP50": 76.10671936758892,
+          "mAP15": 8.580368906455863,
+          "F1": 0.0
+        },
+        "Constant": {
+          "mAP50": 48.0,
+          "mAP15": 12.0,
+          "F1": 55.555551697531136
+        }
+      },
+      "mrhisum_video_12709": {
+        "L1_4B": {
+          "mAP50": 65.86347860173409,
+          "mAP15": 14.406305619120264,
+          "F1": 60.4651120043268
+        },
+        "REZE_8B": {
+          "mAP50": 74.08082393120755,
+          "mAP15": 13.459841628959277,
+          "F1": 54.5454507768596
+        },
+        "Constant": {
+          "mAP50": 48.38709677419355,
+          "mAP15": 12.903225806451612,
+          "F1": 86.36363039669436
+        }
+      },
+      "mrhisum_video_11969": {
+        "L1_4B": {
+          "mAP50": 70.16042658707107,
+          "mAP15": 35.31335522714833,
+          "F1": 48.38709354318425
+        },
+        "REZE_8B": {
+          "mAP50": 62.23520204370529,
+          "mAP15": 16.43145024723972,
+          "F1": 32.25806236212283
+        },
+        "Constant": {
+          "mAP50": 50.0,
+          "mAP15": 14.285714285714285,
+          "F1": 48.38709354318419
+        }
+      },
+      "mrhisum_video_22751": {
+        "L1_4B": {
+          "mAP50": 56.98930319537856,
+          "mAP15": 19.24154443756726,
+          "F1": 35.13513274214761
+        },
+        "REZE_8B": {
+          "mAP50": 40.579505315869,
+          "mAP15": 9.603341781407648,
+          "F1": 27.02702518626738
+        },
+        "Constant": {
+          "mAP50": 49.01960784313725,
+          "mAP15": 13.725490196078432,
+          "F1": 43.2432402980278
+        }
+      },
+      "mrhisum_video_20977": {
+        "L1_4B": {
+          "mAP50": 77.90483785220627,
+          "mAP15": 15.400132275132275,
+          "F1": 86.36363035743811
+        },
+        "REZE_8B": {
+          "mAP50": 47.002118205550694,
+          "mAP15": 10.166907166907166,
+          "F1": 36.36363383471078
+        },
+        "Constant": {
+          "mAP50": 48.38709677419355,
+          "mAP15": 12.903225806451612,
+          "F1": 55.81394951649546
+        }
+      },
+      "mrhisum_video_23227": {
+        "L1_4B": {
+          "mAP50": 85.16670738117145,
+          "mAP15": 47.94584500466853,
+          "F1": 74.99999496093747
+        },
+        "REZE_8B": {
+          "mAP50": 67.89347211927857,
+          "mAP15": 44.57671957671958,
+          "F1": 68.74999538085937
+        },
+        "Constant": {
+          "mAP50": 48.837209302325576,
+          "mAP15": 13.953488372093023,
+          "F1": 37.49999748046873
+        }
+      }
+    }
+  },
+  "paired_L1_minus_REZE": {
+    "qv": {
+      "VeryGood_mAP": {
+        "mean_pp": -1.5697400641880346,
+        "bootstrap_95ci_pp": [
+          -7.164881546561313,
+          3.6836424018120346
+        ],
+        "n": 20,
+        "seed": 42,
+        "draws": 10000,
+        "exploratory": true,
+        "improved": 9,
+        "worse": 9
+      },
+      "VeryGood_Hit1": {
+        "mean_pp": 10.0,
+        "bootstrap_95ci_pp": [
+          -15.0,
+          35.0
+        ],
+        "n": 20,
+        "seed": 42,
+        "draws": 10000,
+        "exploratory": true,
+        "improved": 4,
+        "worse": 2
+      }
+    },
+    "mrhisum": {
+      "mAP50": {
+        "mean_pp": 11.163743261906705,
+        "bootstrap_95ci_pp": [
+          3.6355810425116397,
+          18.14431639115672
+        ],
+        "n": 10,
+        "seed": 42,
+        "draws": 10000,
+        "exploratory": true,
+        "improved": 8,
+        "worse": 2
+      },
+      "mAP15": {
+        "mean_pp": 13.4861532791331,
+        "bootstrap_95ci_pp": [
+          7.668056205499923,
+          20.767873850659658
+        ],
+        "n": 10,
+        "seed": 42,
+        "draws": 10000,
+        "exploratory": true,
+        "improved": 10,
+        "worse": 0
+      },
+      "F1": {
+        "mean_pp": 21.023356457955117,
+        "bootstrap_95ci_pp": [
+          5.457767720019635,
+          37.99398833555943
+        ],
+        "n": 10,
+        "seed": 42,
+        "draws": 10000,
+        "exploratory": true,
+        "improved": 8,
+        "worse": 2
+      }
+    }
+  },
+  "diagnostics": {
+    "qv_9429": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 4,
+      "unknown_dimensions": {
+        "outcome": 4,
+        "information": 12,
+        "affect": 5,
+        "kinetic": 5,
+        "sensory": 11
+      },
+      "unique_dense_scores": 71
+    },
+    "qv_5172": {
+      "status": "complete",
+      "windows": 43,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 3,
+        "affect": 0,
+        "kinetic": 3,
+        "sensory": 19
+      },
+      "unique_dense_scores": 64
+    },
+    "qv_5370": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 12,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 0
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_10272": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 5,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 0
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_8963": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 1,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 0
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_1058": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 4,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 4
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_881": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 18,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 0
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_8025": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 0,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 2
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_9196": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 2,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 4
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_5073": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 24,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 25
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_764": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 1,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 0
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_7795": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 32,
+        "affect": 0,
+        "kinetic": 11,
+        "sensory": 37
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_5967": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 19,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 20
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_6468": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 0,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 4
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_1910": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 9,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 3
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_7050": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 38,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 0
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_10249": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 15,
+      "unknown_dimensions": {
+        "outcome": 18,
+        "information": 45,
+        "affect": 22,
+        "kinetic": 29,
+        "sensory": 33
+      },
+      "unique_dense_scores": 54
+    },
+    "qv_9841": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 0,
+        "affect": 0,
+        "kinetic": 9,
+        "sensory": 29
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_7971": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 1,
+        "affect": 0,
+        "kinetic": 0,
+        "sensory": 0
+      },
+      "unique_dense_scores": 75
+    },
+    "qv_3202": {
+      "status": "complete",
+      "windows": 50,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 33,
+        "affect": 0,
+        "kinetic": 11,
+        "sensory": 29
+      },
+      "unique_dense_scores": 75
+    },
+    "mrhisum_video_23234": {
+      "status": "complete",
+      "windows": 54,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 31,
+        "information": 52,
+        "affect": 4,
+        "kinetic": 8,
+        "sensory": 26
+      },
+      "unique_dense_scores": 54
+    },
+    "mrhisum_video_26502": {
+      "status": "complete",
+      "windows": 53,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 0,
+        "information": 0,
+        "affect": 19,
+        "kinetic": 42,
+        "sensory": 0
+      },
+      "unique_dense_scores": 53
+    },
+    "mrhisum_video_9757": {
+      "status": "complete",
+      "windows": 48,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 6,
+        "information": 8,
+        "affect": 14,
+        "kinetic": 13,
+        "sensory": 26
+      },
+      "unique_dense_scores": 48
+    },
+    "mrhisum_video_6458": {
+      "status": "complete",
+      "windows": 91,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 66,
+        "information": 76,
+        "affect": 10,
+        "kinetic": 9,
+        "sensory": 50
+      },
+      "unique_dense_scores": 91
+    },
+    "mrhisum_video_3286": {
+      "status": "complete",
+      "windows": 42,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 4,
+        "information": 36,
+        "affect": 7,
+        "kinetic": 2,
+        "sensory": 0
+      },
+      "unique_dense_scores": 42
+    },
+    "mrhisum_video_12709": {
+      "status": "complete",
+      "windows": 51,
+      "all_unknown_windows": 3,
+      "unknown_dimensions": {
+        "outcome": 19,
+        "information": 9,
+        "affect": 47,
+        "kinetic": 8,
+        "sensory": 7
+      },
+      "unique_dense_scores": 49
+    },
+    "mrhisum_video_11969": {
+      "status": "complete",
+      "windows": 69,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 24,
+        "information": 49,
+        "affect": 9,
+        "kinetic": 28,
+        "sensory": 34
+      },
+      "unique_dense_scores": 69
+    },
+    "mrhisum_video_22751": {
+      "status": "complete",
+      "windows": 84,
+      "all_unknown_windows": 1,
+      "unknown_dimensions": {
+        "outcome": 3,
+        "information": 11,
+        "affect": 36,
+        "kinetic": 9,
+        "sensory": 16
+      },
+      "unique_dense_scores": 84
+    },
+    "mrhisum_video_20977": {
+      "status": "complete",
+      "windows": 51,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 6,
+        "information": 0,
+        "affect": 14,
+        "kinetic": 1,
+        "sensory": 1
+      },
+      "unique_dense_scores": 51
+    },
+    "mrhisum_video_23227": {
+      "status": "complete",
+      "windows": 72,
+      "all_unknown_windows": 0,
+      "unknown_dimensions": {
+        "outcome": 10,
+        "information": 11,
+        "affect": 71,
+        "kinetic": 17,
+        "sensory": 15
+      },
+      "unique_dense_scores": 72
+    }
+  },
+  "costs": [
+    {
+      "shard": 0,
+      "attempts": 2268,
+      "successes": 2268,
+      "failures": 0,
+      "unfinished": 0,
+      "logical_input_tokens": 37782360,
+      "gpu_seconds": 525.2054014741443,
+      "ledger_sha256": "5e217b5598f3b25ea89596e0c111bda04abff0498f10cf15d614c208cd8f41dd"
+    },
+    {
+      "shard": 1,
+      "attempts": 2254,
+      "successes": 2254,
+      "failures": 0,
+      "unfinished": 0,
+      "logical_input_tokens": 37809580,
+      "gpu_seconds": 522.985222233925,
+      "ledger_sha256": "7f8f5689615e1b5c82eccd1a04d6168a5b86b070cc5e9134b0879e230dc840f9"
+    },
+    {
+      "shard": 2,
+      "attempts": 1069,
+      "successes": 1069,
+      "failures": 0,
+      "unfinished": 0,
+      "logical_input_tokens": 18419718,
+      "gpu_seconds": 272.51325507904403,
+      "ledger_sha256": "c629a82b239d67d244d8b1033cf5c5190a90b48cd2e8f806b9510dcbbb423806"
+    },
+    {
+      "shard": 3,
+      "attempts": 1503,
+      "successes": 1503,
+      "failures": 0,
+      "unfinished": 0,
+      "logical_input_tokens": 26898127,
+      "gpu_seconds": 436.45266210194677,
+      "ledger_sha256": "3bf656f7190a2c4cfe206652f914ae02b7fb82210216865a53238b1cf79c1026"
+    }
+  ],
+  "completed": 30,
+  "denominator": 30,
+  "labels_read_after_prediction_freeze": true,
+  "comparison_limit": "historical matched IDs; different models, sampling and scoring. Not a single-variable memory ablation.",
+  "summary_score_units": "L1 0..5 (unknown -1) versus REZE 0..1; native summary knapsack uses each arm's raw scale",
+  "grounding_measured": false,
+  "L2_L3_run": false
+}

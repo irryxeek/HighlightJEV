@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-13",
+  "tests": "pytest tests/test_highlightjev_tg.py tests/test_highlightjev_tg_full.py -q",
+  "tests_passed": 23,
+  "ruff": "passed",
+  "review": {
+    "pilot20_replay_excluded": true,
+    "new_attempt_ceiling": 4590,
+    "sampling_and_decoder_match_pilot": true,
+    "cpu_prefetch_exact_original_rgb_pixels_pts_required": true,
+    "fresh_reference_separate_from_cached_gate": true,
+    "failure_denominator": 1550,
+    "gpu_process_ownership_and_hard_lifecycle_tested": true,
+    "no_retries": true,
+    "old_predictions_protected": true
+  },
+  "files": {
+    "src/highlightjev/tg_full.py": "1d9b1fd51119b4178e462a72059ed12d32067d7e4d66420f89109d7ddb821ba9",
+    "tests/test_highlightjev_tg_full.py": "f51bb6bfa6c1e109d6038bcf7c32295c3470d909037a23825bac2313d7e0cf79",
+    "docs/highlightjev_tg_full_qv_protocol_2026-11-13.md": "ab2eacd550785ccd8de0081e94a11207d8fcfb20a9fa8c5899bd4e7055783b24"
+  },
+  "new_model_calls": 0,
+  "gpu_allocations": 0
+}

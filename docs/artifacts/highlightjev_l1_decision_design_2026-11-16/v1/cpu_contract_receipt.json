@@ -1,0 +1,34 @@
+{
+  "version": "L1_DECISION_TYPES_20261116_V1",
+  "checked_at_utc": "2026-11-16T08:42:52.667650+00:00",
+  "status": "pass",
+  "check_count": 7342,
+  "method": "Pure Python standard-library document, arithmetic, metadata and SHA256 checks.",
+  "summary": {
+    "cases": 40,
+    "windows": 3459,
+    "question_counts_per_window": {
+      "qv": 19,
+      "mrhisum": 17
+    },
+    "read_only_sources_unchanged": 291,
+    "input_pixel_hashes": "reference assertions only, no pixel re-decoding",
+    "no_GT_access_for_selection": true
+  },
+  "design_preparation_activity": {
+    "new_experiment_model_calls": 0,
+    "new_experiment_tokens": 0,
+    "new_gpu_allocations": 0,
+    "new_gpu_seconds": 0,
+    "new_experiment_workers": 0,
+    "scope": "This design task only; not an audit of unrelated server processes."
+  },
+  "not_validated": [
+    "Model judgments",
+    "tokenized context fit",
+    "GPU memory fit",
+    "Cached batching numerical equivalence",
+    "performance gain"
+  ],
+  "execution_authorized": false
+}
