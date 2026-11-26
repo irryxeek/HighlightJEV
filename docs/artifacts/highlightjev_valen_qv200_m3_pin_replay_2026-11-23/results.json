@@ -1,0 +1,173 @@
+{
+  "gpu_seconds": 0,
+  "model_calls": 0,
+  "per_video_sha256": {
+    "test": "e0e07c79ee70efcbf4cf1176be30f7f78d85b382e1101632ee5b6206bb220685",
+    "val": "18d1fbe70f0a6a004e28e21f28eaf3a421941597110a03dd25562ddaae60a7e1"
+  },
+  "replay_seal_sha256": "c6d1f304e764526aed7299715e3ef81514036e417f0aab865c03f98c87b8b360",
+  "source": {
+    "inference_closed_sha256": "e4df3cb36012bc6797c6707d4550a03ce6522f5627517718a15e60b761edca3d",
+    "manifest_sha256": "c6b8384def9bd72c0128e592363e940989211fb08aa254959f3a7d43a23f9162",
+    "original_results_sha256": "27814e0715a376d44ec6067cd558414f93f680f78c428895a31bff4791e509f6",
+    "source_sha256": "fcc6277a2d1ba0c7b65268c7c9f89edec29fe4b4c846bfd24b659f149b5cf0d8"
+  },
+  "splits": {
+    "test": {
+      "effects": {
+        "interaction": {
+          "bootstrap_95ci_pp": [
+            -0.35028580726302616,
+            1.4946876381418872
+          ],
+          "improved": 43,
+          "mean_pp": 0.5555671503040283,
+          "n_cases": 100,
+          "n_source_videos": 100,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 20,
+          "worse": 37
+        },
+        "m3_only": {
+          "bootstrap_95ci_pp": [
+            -2.3558168521571945,
+            0.34773046448275896
+          ],
+          "improved": 37,
+          "mean_pp": -0.9579492951803462,
+          "n_cases": 100,
+          "n_source_videos": 100,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 19,
+          "worse": 44
+        },
+        "primary": {
+          "bootstrap_95ci_pp": [
+            -1.0714710291386107,
+            0.2533521587805201
+          ],
+          "improved": 35,
+          "mean_pp": -0.40238214487631807,
+          "n_cases": 100,
+          "n_source_videos": 100,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 27,
+          "worse": 38
+        }
+      },
+      "metrics": {
+        "direct": {
+          "AP": 44.562768499221384,
+          "Hit1": 75.0
+        },
+        "m3": {
+          "AP": 43.604819204041036,
+          "Hit1": 67.0
+        },
+        "m3_pinned": {
+          "AP": 45.15507421690324,
+          "Hit1": 75.0
+        },
+        "pinned": {
+          "AP": 45.55745636177956,
+          "Hit1": 75.0
+        }
+      },
+      "sources": 100,
+      "totals": {
+        "changed_windows": 1196,
+        "eligible_events": 392,
+        "fixed_pool_high": 410,
+        "high_ranks_2_5_gained": 25,
+        "high_ranks_2_5_lost": 38,
+        "high_total": 677,
+        "slots": 1653,
+        "windows": 7479
+      }
+    },
+    "val": {
+      "effects": {
+        "interaction": {
+          "bootstrap_95ci_pp": [
+            -0.4059777198403616,
+            1.3147350384613854
+          ],
+          "improved": 47,
+          "mean_pp": 0.4044680714510591,
+          "n_cases": 100,
+          "n_source_videos": 100,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 18,
+          "worse": 35
+        },
+        "m3_only": {
+          "bootstrap_95ci_pp": [
+            -1.4040248445778645,
+            0.6910244156951889
+          ],
+          "improved": 40,
+          "mean_pp": -0.29275946747559195,
+          "n_cases": 100,
+          "n_source_videos": 100,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 21,
+          "worse": 39
+        },
+        "primary": {
+          "bootstrap_95ci_pp": [
+            -0.3391774958174726,
+            0.5484261420419951
+          ],
+          "improved": 39,
+          "mean_pp": 0.11170860397546711,
+          "n_cases": 100,
+          "n_source_videos": 100,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 27,
+          "worse": 34
+        }
+      },
+      "metrics": {
+        "direct": {
+          "AP": 47.327714051105296,
+          "Hit1": 73.0
+        },
+        "m3": {
+          "AP": 47.034954583629705,
+          "Hit1": 75.0
+        },
+        "m3_pinned": {
+          "AP": 48.422575851872786,
+          "Hit1": 73.0
+        },
+        "pinned": {
+          "AP": 48.310867247897335,
+          "Hit1": 73.0
+        }
+      },
+      "sources": 100,
+      "totals": {
+        "changed_windows": 1172,
+        "eligible_events": 369,
+        "fixed_pool_high": 408,
+        "high_ranks_2_5_gained": 35,
+        "high_ranks_2_5_lost": 28,
+        "high_total": 760,
+        "slots": 1663,
+        "windows": 7479
+      }
+    }
+  }
+}

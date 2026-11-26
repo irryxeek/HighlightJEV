@@ -1,0 +1,85 @@
+{
+  "files": {
+    "test_per_video.csv": "733c97db148364cb9085fab47149539e4297367d36311572fe9696af6fd74a15",
+    "val_per_video.csv": "08eced8513199854c494244184cbf4c16861d48752b368afc056c80275c76b01"
+  },
+  "gpu_seconds": 0,
+  "model_calls": 0,
+  "prediction_seal_sha256": "c103bbcaadd7f99cb2de43c72d27acc0a8cf7e4982dcd819fc0fd6c3c2d45ad2",
+  "source": {
+    "QV100_test_prediction_seal_sha256": "1a48b138969b3eeb61fe9782bfed9dd6a83756f475e4290bd8824be946988785",
+    "QV100_test_results_sha256": "3248e43b349acce4366187272c4c319401ef9591c9f09f307f8dfe1ef8890ef3",
+    "QV200_val": {
+      "inference_closed_sha256": "e4df3cb36012bc6797c6707d4550a03ce6522f5627517718a15e60b761edca3d",
+      "manifest_sha256": "c6b8384def9bd72c0128e592363e940989211fb08aa254959f3a7d43a23f9162",
+      "original_results_sha256": "27814e0715a376d44ec6067cd558414f93f680f78c428895a31bff4791e509f6",
+      "source_sha256": "fcc6277a2d1ba0c7b65268c7c9f89edec29fe4b4c846bfd24b659f149b5cf0d8"
+    }
+  },
+  "splits": {
+    "test": {
+      "events": 739,
+      "fixed_hits": 409,
+      "fixed_swaps": 145,
+      "flexible_hits": 412,
+      "flexible_swaps": 144,
+      "gained": 5,
+      "high_total": 699,
+      "improved": 2,
+      "lost": 2,
+      "lost_main_seeds": 0,
+      "lost_original_events": 0,
+      "lost_original_time_bins": 0,
+      "paired_recall": {
+        "bootstrap_95ci_pp": [
+          0.0,
+          1.1538683602771358
+        ],
+        "delta_pp": 0.4291845493562232,
+        "resamples": 10000,
+        "seed": 42,
+        "source_videos": 100,
+        "valid_resamples": 10000
+      },
+      "pool_changed": 23,
+      "released_fixed_windows": 25,
+      "slots": 1672,
+      "sources": 100,
+      "time_bins": 803,
+      "unchanged": 98,
+      "worse": 0
+    },
+    "val": {
+      "events": 739,
+      "fixed_hits": 420,
+      "fixed_swaps": 145,
+      "flexible_hits": 419,
+      "flexible_swaps": 146,
+      "gained": 5,
+      "high_total": 760,
+      "improved": 0,
+      "lost": 6,
+      "lost_main_seeds": 0,
+      "lost_original_events": 0,
+      "lost_original_time_bins": 0,
+      "paired_recall": {
+        "bootstrap_95ci_pp": [
+          -0.4054122580998849,
+          0.0
+        ],
+        "delta_pp": -0.13157894736842105,
+        "resamples": 10000,
+        "seed": 42,
+        "source_videos": 100,
+        "valid_resamples": 10000
+      },
+      "pool_changed": 21,
+      "released_fixed_windows": 26,
+      "slots": 1663,
+      "sources": 100,
+      "time_bins": 795,
+      "unchanged": 99,
+      "worse": 1
+    }
+  }
+}

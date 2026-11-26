@@ -1,8 +1,10 @@
 # 文档索引
 
-**最新组会汇报（2026-11-17）：[HighlightJEV PPT，16页](presentations/HighlightJEV_组会汇报_2026-11-17.pptx) · [逐页讲稿](presentations/HighlightJEV_组会汇报_2026-11-17_讲稿.md) · [制作工程与预览](../projects/highlightjev_results_20261117/README.md)。** 包含全量对照、事件流程、原帧案例与下一步讨论；3张原生图表、5张原生表格，16页均有讲稿。
+**组会汇报（2026-11-17 至 11-26）** · [11 页可编辑 PPT](presentations/HighlightJEV_组会汇报_2026-11-17至11-26.pptx) · [周报与详细实验依据](highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md)。覆盖 QV 查询重排、Mr.HiSum 全量复评、SVHighlights 扩样及事件复评消融。扩评至 201 场的页面为制作时进度。
 
-**当前阶段结果：[完整汇总](highlightjev_current_experiment_results_2026-11-17.md)。** QV val1550、Mr.HiSum可用test1888及SVHighlights35已完成；QV单query TG mAP45.90，Mr加权QA mAP50为60.96。最新全片事件首次评分仅在QV20/Mr20完成，尚未确认精度收益，见[结果与边界](highlightjev_full_event_first_qv20_mr20_results_2026-11-17.md)。下方历史启动条目保留当时状态，当前结论以汇总和各轮最终报告为准。
+**上次组会汇报（2026-11-17）：[HighlightJEV PPT，16页](presentations/HighlightJEV_组会汇报_2026-11-17.pptx) · [逐页讲稿](presentations/HighlightJEV_组会汇报_2026-11-17_讲稿.md) · [制作工程与预览](../projects/highlightjev_results_20261117/README.md)。** 包含全量对照、事件流程、原帧案例与下一步讨论；3张原生图表、5张原生表格，16页均有讲稿。
+
+**11 月 17 日阶段结果：[完整汇总](highlightjev_current_experiment_results_2026-11-17.md)。** QV val1550、Mr.HiSum可用test1888及SVHighlights35已完成；QV单query TG mAP45.90，Mr加权QA mAP50为60.96。最新全片事件首次评分仅在QV20/Mr20完成，尚未确认精度收益，见[结果与边界](highlightjev_full_event_first_qv20_mr20_results_2026-11-17.md)。下方历史启动条目保留当时状态，当前结论以汇总和各轮最终报告为准。
 
 **Valen 五维 score 小规模测试（2026-11-17）：[完整结果](highlightjev_valen_score_qv20_mr20_results_2026-11-17.md) · [协议](highlightjev_valen_score_qv20_mr20_protocol_2026-11-17.md) · [执行与核验](highlightjev_valen_score_qv20_mr20_execution_2026-11-17.md)。** QV20/Mr20全部完成，780次forward零失败。Valen max的QV mAP34.91低于旧QA44.82；Mr mAP50 64.99低于67.29，F1 60.41高于56.01但配对区间跨零。
 

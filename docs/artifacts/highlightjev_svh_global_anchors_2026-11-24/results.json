@@ -1,0 +1,701 @@
+{
+  "REZE_matched_subset": {
+    "metrics": {
+      "REZE_original_8B": {
+        "HL-Hit1": 22.22,
+        "HL-Hitk": 16.39,
+        "HL-IoU": 9.23,
+        "HL-mAP": 15.02
+      },
+      "TG5_context_weighted": {
+        "HL-Hit1": 22.22,
+        "HL-Hitk": 11.88,
+        "HL-IoU": 6.41,
+        "HL-mAP": 12.36
+      },
+      "TG5_sport_max": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 9.45,
+        "HL-IoU": 5.17,
+        "HL-mAP": 11.49
+      },
+      "TG5_sport_mean": {
+        "HL-Hit1": 22.22,
+        "HL-Hitk": 10.0,
+        "HL-IoU": 5.59,
+        "HL-mAP": 11.72
+      },
+      "TG_single": {
+        "HL-Hit1": 11.11,
+        "HL-Hitk": 13.42,
+        "HL-IoU": 7.63,
+        "HL-mAP": 13.55
+      },
+      "Valen_Direct": {
+        "HL-Hit1": 22.22,
+        "HL-Hitk": 16.74,
+        "HL-IoU": 9.26,
+        "HL-mAP": 14.0
+      },
+      "Valen_relative": {
+        "HL-Hit1": 22.22,
+        "HL-Hitk": 13.62,
+        "HL-IoU": 7.61,
+        "HL-mAP": 12.4
+      },
+      "Valen_relative_raw": {
+        "HL-Hit1": 22.22,
+        "HL-Hitk": 13.6,
+        "HL-IoU": 7.6,
+        "HL-mAP": 12.38
+      }
+    },
+    "n": 9
+  },
+  "analysis_sha256": "2ab52635f94b26b7f002a228d136c440a430d130a817d8497b25a99caade84fa",
+  "cohort": 20,
+  "groups": {
+    "all20": {
+      "TG5_context_weighted": {
+        "HL-Hit1": 25.0,
+        "HL-Hitk": 13.07,
+        "HL-IoU": 7.08,
+        "HL-mAP": 12.8
+      },
+      "TG5_sport_max": {
+        "HL-Hit1": 30.0,
+        "HL-Hitk": 10.97,
+        "HL-IoU": 5.96,
+        "HL-mAP": 11.76
+      },
+      "TG5_sport_mean": {
+        "HL-Hit1": 20.0,
+        "HL-Hitk": 11.65,
+        "HL-IoU": 6.48,
+        "HL-mAP": 12.17
+      },
+      "TG_single": {
+        "HL-Hit1": 5.0,
+        "HL-Hitk": 14.18,
+        "HL-IoU": 7.95,
+        "HL-mAP": 13.42
+      },
+      "Valen_Direct": {
+        "HL-Hit1": 40.0,
+        "HL-Hitk": 17.56,
+        "HL-IoU": 9.71,
+        "HL-mAP": 14.34
+      },
+      "Valen_relative": {
+        "HL-Hit1": 30.0,
+        "HL-Hitk": 14.35,
+        "HL-IoU": 8.04,
+        "HL-mAP": 12.78
+      },
+      "Valen_relative_raw": {
+        "HL-Hit1": 30.0,
+        "HL-Hitk": 14.29,
+        "HL-IoU": 8.05,
+        "HL-mAP": 12.78
+      }
+    },
+    "american_football": {
+      "TG5_context_weighted": {
+        "HL-Hit1": 66.67,
+        "HL-Hitk": 12.23,
+        "HL-IoU": 6.66,
+        "HL-mAP": 13.09
+      },
+      "TG5_sport_max": {
+        "HL-Hit1": 66.67,
+        "HL-Hitk": 12.26,
+        "HL-IoU": 6.5,
+        "HL-mAP": 12.82
+      },
+      "TG5_sport_mean": {
+        "HL-Hit1": 66.67,
+        "HL-Hitk": 12.18,
+        "HL-IoU": 6.61,
+        "HL-mAP": 12.93
+      },
+      "TG_single": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 11.76,
+        "HL-IoU": 6.52,
+        "HL-mAP": 13.03
+      },
+      "Valen_Direct": {
+        "HL-Hit1": 66.67,
+        "HL-Hitk": 15.22,
+        "HL-IoU": 8.28,
+        "HL-mAP": 15.4
+      },
+      "Valen_relative": {
+        "HL-Hit1": 66.67,
+        "HL-Hitk": 15.54,
+        "HL-IoU": 8.4,
+        "HL-mAP": 15.42
+      },
+      "Valen_relative_raw": {
+        "HL-Hit1": 66.67,
+        "HL-Hitk": 15.54,
+        "HL-IoU": 8.38,
+        "HL-mAP": 15.41
+      }
+    },
+    "baseball": {
+      "TG5_context_weighted": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.28,
+        "HL-IoU": 4.76,
+        "HL-mAP": 7.18
+      },
+      "TG5_sport_max": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 9.28,
+        "HL-IoU": 4.76,
+        "HL-mAP": 6.97
+      },
+      "TG5_sport_mean": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.28,
+        "HL-IoU": 4.76,
+        "HL-mAP": 7.03
+      },
+      "TG_single": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.01,
+        "HL-IoU": 6.25,
+        "HL-mAP": 7.83
+      },
+      "Valen_Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.66,
+        "HL-IoU": 6.71,
+        "HL-mAP": 6.95
+      },
+      "Valen_relative": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 4.76,
+        "HL-IoU": 2.54,
+        "HL-mAP": 4.93
+      },
+      "Valen_relative_raw": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 4.76,
+        "HL-IoU": 2.55,
+        "HL-mAP": 4.93
+      }
+    },
+    "ice_hockey": {
+      "TG5_context_weighted": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 24.29,
+        "HL-IoU": 13.78,
+        "HL-mAP": 22.0
+      },
+      "TG5_sport_max": {
+        "HL-Hit1": 66.67,
+        "HL-Hitk": 23.37,
+        "HL-IoU": 13.19,
+        "HL-mAP": 19.19
+      },
+      "TG5_sport_mean": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 23.15,
+        "HL-IoU": 13.6,
+        "HL-mAP": 20.28
+      },
+      "TG_single": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.92,
+        "HL-IoU": 14.98,
+        "HL-mAP": 23.59
+      },
+      "Valen_Direct": {
+        "HL-Hit1": 66.67,
+        "HL-Hitk": 22.29,
+        "HL-IoU": 12.45,
+        "HL-mAP": 17.74
+      },
+      "Valen_relative": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 20.07,
+        "HL-IoU": 11.47,
+        "HL-mAP": 16.47
+      },
+      "Valen_relative_raw": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 19.93,
+        "HL-IoU": 11.5,
+        "HL-mAP": 16.51
+      }
+    },
+    "race": {
+      "TG5_context_weighted": {
+        "HL-Hit1": 50.0,
+        "HL-Hitk": 6.12,
+        "HL-IoU": 3.14,
+        "HL-mAP": 11.62
+      },
+      "TG5_sport_max": {
+        "HL-Hit1": 50.0,
+        "HL-Hitk": 7.33,
+        "HL-IoU": 3.78,
+        "HL-mAP": 10.98
+      },
+      "TG5_sport_mean": {
+        "HL-Hit1": 50.0,
+        "HL-Hitk": 6.12,
+        "HL-IoU": 3.14,
+        "HL-mAP": 11.1
+      },
+      "TG_single": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 8.42,
+        "HL-IoU": 4.42,
+        "HL-mAP": 12.38
+      },
+      "Valen_Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 27.55,
+        "HL-IoU": 16.13,
+        "HL-mAP": 20.4
+      },
+      "Valen_relative": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.75,
+        "HL-IoU": 6.23,
+        "HL-mAP": 13.64
+      },
+      "Valen_relative_raw": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.75,
+        "HL-IoU": 6.21,
+        "HL-mAP": 13.59
+      }
+    },
+    "rugby": {
+      "TG5_context_weighted": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.91,
+        "HL-IoU": 6.27,
+        "HL-mAP": 11.82
+      },
+      "TG5_sport_max": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 7.31,
+        "HL-IoU": 4.33,
+        "HL-mAP": 11.01
+      },
+      "TG5_sport_mean": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.79,
+        "HL-IoU": 5.85,
+        "HL-mAP": 11.09
+      },
+      "TG_single": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.38,
+        "HL-IoU": 6.89,
+        "HL-mAP": 12.31
+      },
+      "Valen_Direct": {
+        "HL-Hit1": 66.67,
+        "HL-Hitk": 10.45,
+        "HL-IoU": 5.56,
+        "HL-mAP": 11.71
+      },
+      "Valen_relative": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 13.79,
+        "HL-IoU": 8.5,
+        "HL-mAP": 11.44
+      },
+      "Valen_relative_raw": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 13.59,
+        "HL-IoU": 8.51,
+        "HL-mAP": 11.43
+      }
+    },
+    "soccer": {
+      "TG5_context_weighted": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.35,
+        "HL-IoU": 10.04,
+        "HL-mAP": 15.7
+      },
+      "TG5_sport_max": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.57,
+        "HL-IoU": 6.7,
+        "HL-mAP": 13.9
+      },
+      "TG5_sport_mean": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.75,
+        "HL-IoU": 8.55,
+        "HL-mAP": 14.98
+      },
+      "TG_single": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 22.03,
+        "HL-IoU": 12.43,
+        "HL-mAP": 16.45
+      },
+      "Valen_Direct": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 23.52,
+        "HL-IoU": 13.22,
+        "HL-mAP": 18.79
+      },
+      "Valen_relative": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 22.15,
+        "HL-IoU": 12.37,
+        "HL-mAP": 16.54
+      },
+      "Valen_relative_raw": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 22.07,
+        "HL-IoU": 12.37,
+        "HL-mAP": 16.52
+      }
+    },
+    "volleyball": {
+      "TG5_context_weighted": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 7.0,
+        "HL-IoU": 3.62,
+        "HL-mAP": 7.8
+      },
+      "TG5_sport_max": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 3.46,
+        "HL-IoU": 1.74,
+        "HL-mAP": 7.15
+      },
+      "TG5_sport_mean": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 3.46,
+        "HL-IoU": 1.74,
+        "HL-mAP": 7.41
+      },
+      "TG_single": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 5.81,
+        "HL-IoU": 2.96,
+        "HL-mAP": 8.01
+      },
+      "Valen_Direct": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 14.54,
+        "HL-IoU": 7.75,
+        "HL-mAP": 11.36
+      },
+      "Valen_relative": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 11.52,
+        "HL-IoU": 6.17,
+        "HL-mAP": 11.31
+      },
+      "Valen_relative_raw": {
+        "HL-Hit1": 33.33,
+        "HL-Hitk": 11.52,
+        "HL-IoU": 6.24,
+        "HL-mAP": 11.33
+      }
+    }
+  },
+  "n_2s_evaluation_cells": 73899,
+  "native_cells": 5120,
+  "official_evaluator_sha256": "fbf9191cae964fdc1461c0f6a47b6b854df7aff7bc89ed3210814be617f9ef0d",
+  "official_labels_sha256": "dea5697c5a736a9c7c2a926528ade204d6c75a56f1b9f8862808a76d763992f3",
+  "paired_by_game_95ci": {
+    "Valen_Direct-TG_single": {
+      "HL-Hit1": {
+        "bootstrap_95ci_pp": [
+          15.0,
+          55.0
+        ],
+        "improved": 7,
+        "mean_pp": 35.0,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": 31.57894736842105,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 13,
+        "worse": 0
+      },
+      "HL-Hitk": {
+        "bootstrap_95ci_pp": [
+          -0.16205000000000006,
+          7.244
+        ],
+        "improved": 12,
+        "mean_pp": 3.3775000000000004,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": 2.1715789473684213,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 8
+      },
+      "HL-IoU": {
+        "bootstrap_95ci_pp": [
+          -0.40202499999999997,
+          4.16
+        ],
+        "improved": 12,
+        "mean_pp": 1.7630000000000003,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": 1.0047368421052634,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 8
+      },
+      "HL-mAP": {
+        "bootstrap_95ci_pp": [
+          -1.1045375000000002,
+          2.795012500000001
+        ],
+        "improved": 12,
+        "mean_pp": 0.9150000000000003,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": 0.4600000000000003,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 8
+      }
+    },
+    "Valen_relative-TG_single": {
+      "HL-Hit1": {
+        "bootstrap_95ci_pp": [
+          5.0,
+          45.0
+        ],
+        "improved": 5,
+        "mean_pp": 25.0,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": 21.05263157894737,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 15,
+        "worse": 0
+      },
+      "HL-Hitk": {
+        "bootstrap_95ci_pp": [
+          -2.9225250000000007,
+          3.3098499999999955
+        ],
+        "improved": 10,
+        "mean_pp": 0.17049999999999993,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": -0.5826315789473684,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 10
+      },
+      "HL-IoU": {
+        "bootstrap_95ci_pp": [
+          -1.7975375,
+          1.989
+        ],
+        "improved": 10,
+        "mean_pp": 0.09599999999999995,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": -0.3542105263157895,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 10
+      },
+      "HL-mAP": {
+        "bootstrap_95ci_pp": [
+          -2.3625374999999997,
+          1.0175249999999998
+        ],
+        "improved": 9,
+        "mean_pp": -0.6415,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": -1.0310526315789472,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 11
+      }
+    },
+    "Valen_relative-Valen_Direct": {
+      "HL-Hit1": {
+        "bootstrap_95ci_pp": [
+          -25.0,
+          0.0
+        ],
+        "improved": 0,
+        "mean_pp": -10.0,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": -10.526315789473685,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 18,
+        "worse": 2
+      },
+      "HL-Hitk": {
+        "bootstrap_95ci_pp": [
+          -6.578012500000001,
+          0.11350000000000042
+        ],
+        "improved": 8,
+        "mean_pp": -3.207,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": -3.987894736842105,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 12
+      },
+      "HL-IoU": {
+        "bootstrap_95ci_pp": [
+          -3.8090874999999986,
+          0.43604999999999905
+        ],
+        "improved": 8,
+        "mean_pp": -1.6670000000000003,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": -2.215263157894737,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 12
+      },
+      "HL-mAP": {
+        "bootstrap_95ci_pp": [
+          -2.6665,
+          -0.620475
+        ],
+        "improved": 6,
+        "mean_pp": -1.5565000000000002,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": -1.7163157894736842,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 14
+      }
+    },
+    "Valen_relative_raw-Valen_Direct": {
+      "HL-Hit1": {
+        "bootstrap_95ci_pp": [
+          -25.0,
+          0.0
+        ],
+        "improved": 0,
+        "mean_pp": -10.0,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": -10.526315789473685,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 18,
+        "worse": 2
+      },
+      "HL-Hitk": {
+        "bootstrap_95ci_pp": [
+          -6.642125,
+          0.05169999999999654
+        ],
+        "improved": 8,
+        "mean_pp": -3.2700000000000005,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": -4.0542105263157895,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 12
+      },
+      "HL-IoU": {
+        "bootstrap_95ci_pp": [
+          -3.8160125000000003,
+          0.45762499999999834
+        ],
+        "improved": 8,
+        "mean_pp": -1.657,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": -2.2210526315789476,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 12
+      },
+      "HL-mAP": {
+        "bootstrap_95ci_pp": [
+          -2.6670375,
+          -0.6204750000000004
+        ],
+        "improved": 6,
+        "mean_pp": -1.5579999999999998,
+        "n_cases": 20,
+        "n_source_videos": 20,
+        "omit_largest_gain_pp": -1.7184210526315788,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 14
+      }
+    }
+  },
+  "per_game_sha256": "6fa1caa861c670423a684b550ac0fca4a519029755e274a1ac723d3881545885",
+  "prediction_seal_sha256": "3d7121ab4096a5ca4ffb64d7f65110b517a416384a9bf502805ef93f970970da",
+  "raw_status_counts": {
+    "both_pick_first": 2264,
+    "both_pick_second": 861,
+    "consistent": 7054,
+    "position_conflict": 3125,
+    "tie": 1
+  },
+  "source_hours": 41.05328055555555,
+  "sports": {
+    "american_football": 3,
+    "baseball": 3,
+    "ice_hockey": 3,
+    "race": 2,
+    "rugby": 3,
+    "soccer": 3,
+    "volleyball": 3
+  },
+  "stage": "complete"
+}

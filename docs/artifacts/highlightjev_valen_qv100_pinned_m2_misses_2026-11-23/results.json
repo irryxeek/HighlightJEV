@@ -1,0 +1,270 @@
+{
+  "diagnostic_limits": [
+    "Each variant starts from original early M2 and preserves its per-video window count.",
+    "The production rule admits at most two strict improvements over unprotected donors.",
+    "Pool-only contrasts can change time coverage and leave original events without members.",
+    "Labels measure recall and attribution only. No M3 or full pipeline reruns after swaps.",
+    "The first observed cutoff is descriptive and is not a unique causal attribution."
+  ],
+  "examples": {
+    "direct_unchanged_rules_kept_window": {
+      "D": 0.6267140896857286,
+      "DP": 0.5444780080696114,
+      "D_rank": 9,
+      "D_to_locked_rank_change": 6,
+      "P": 0.8687821401025861,
+      "candidate_slots": 18,
+      "end": 70,
+      "in_direct_unprotected_unlimited": true,
+      "in_locked_protected_unlimited": false,
+      "in_locked_unprotected_cap2": true,
+      "in_locked_unprotected_unlimited": true,
+      "in_original_m2": true,
+      "in_sealed_direct_pool": true,
+      "key": "qv_3885",
+      "locked_outside_rank": null,
+      "locked_rank": 15,
+      "operational_first_cutoff": "dropped_from_original",
+      "paired_donor": null,
+      "paired_donor_locked_score": null,
+      "paired_donor_votes": null,
+      "protected": false,
+      "query": "A man is walking several dogs through a desert path.",
+      "rank_group": "both_top_k",
+      "ratings": "1/4/4",
+      "source": "l5cTU4dhUGY",
+      "start": 68,
+      "votes": 2,
+      "window": 34
+    },
+    "strong_rank_but_not_selected_under_protection_rule": {
+      "D": 0.5213777677692086,
+      "DP": 0.3727993144754152,
+      "D_rank": 12,
+      "D_to_locked_rank_change": 0,
+      "P": 0.7150272557084507,
+      "candidate_slots": 14,
+      "end": 146,
+      "in_direct_unprotected_unlimited": true,
+      "in_locked_protected_unlimited": false,
+      "in_locked_unprotected_cap2": true,
+      "in_locked_unprotected_unlimited": true,
+      "in_original_m2": false,
+      "in_sealed_direct_pool": false,
+      "key": "qv_5054",
+      "locked_outside_rank": 1,
+      "locked_rank": 12,
+      "operational_first_cutoff": "outside_top2_score_too_low",
+      "paired_donor": 71,
+      "paired_donor_locked_score": 0.5317884684942006,
+      "paired_donor_votes": 2,
+      "protected": false,
+      "query": "A lady in pajamas is tidying her room",
+      "rank_group": "both_top_k",
+      "ratings": "4/4/2",
+      "source": "2zUqHvqw0_8",
+      "start": 144,
+      "votes": 2,
+      "window": 72
+    }
+  },
+  "high_total": 699,
+  "high_vote_definition": "2s QV VeryGood (at least two ratings >=4)",
+  "locked_misses_selected_by_direct": 8,
+  "locked_selects_high_windows_missed_by_direct": 14,
+  "membership_only_variants": {
+    "direct_unprotected_unlimited": {
+      "dropped_event_reps": 340,
+      "dropped_primary_or_event_reps": 341,
+      "dropped_primary_seeds": 5,
+      "dropped_protected_windows": 371,
+      "hits": 447,
+      "lost_all_original_members_events": 329,
+      "lost_vs_locked": 28,
+      "paired_recall_vs_locked": {
+        "bootstrap_95ci_pp": [
+          2.6026559423568347,
+          8.407140314830693
+        ],
+        "delta_pp": 5.436337625178827,
+        "resamples": 10000,
+        "seed": 42,
+        "source_videos": 100,
+        "valid_resamples": 10000
+      },
+      "recall_pct": 63.94849785407725,
+      "recovered_vs_locked": 66,
+      "sources_equal": 75,
+      "sources_improved": 23,
+      "sources_with_dropped_protected": 100,
+      "sources_worse": 2
+    },
+    "locked_protected_cap2": {
+      "dropped_event_reps": 0,
+      "dropped_primary_or_event_reps": 0,
+      "dropped_primary_seeds": 0,
+      "dropped_protected_windows": 0,
+      "hits": 409,
+      "lost_all_original_members_events": 0,
+      "lost_vs_locked": 0,
+      "paired_recall_vs_locked": {
+        "bootstrap_95ci_pp": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": 0.0,
+        "resamples": 10000,
+        "seed": 42,
+        "source_videos": 100,
+        "valid_resamples": 10000
+      },
+      "recall_pct": 58.51216022889842,
+      "recovered_vs_locked": 0,
+      "sources_equal": 100,
+      "sources_improved": 0,
+      "sources_with_dropped_protected": 0,
+      "sources_worse": 0
+    },
+    "locked_protected_unlimited": {
+      "dropped_event_reps": 0,
+      "dropped_primary_or_event_reps": 0,
+      "dropped_primary_seeds": 0,
+      "dropped_protected_windows": 0,
+      "hits": 412,
+      "lost_all_original_members_events": 0,
+      "lost_vs_locked": 25,
+      "paired_recall_vs_locked": {
+        "bootstrap_95ci_pp": [
+          -0.7542335115864527,
+          1.7452260938995174
+        ],
+        "delta_pp": 0.4291845493562232,
+        "resamples": 10000,
+        "seed": 42,
+        "source_videos": 100,
+        "valid_resamples": 10000
+      },
+      "recall_pct": 58.94134477825465,
+      "recovered_vs_locked": 28,
+      "sources_equal": 87,
+      "sources_improved": 7,
+      "sources_with_dropped_protected": 0,
+      "sources_worse": 6
+    },
+    "locked_unprotected_cap2": {
+      "dropped_event_reps": 183,
+      "dropped_primary_or_event_reps": 183,
+      "dropped_primary_seeds": 0,
+      "dropped_protected_windows": 185,
+      "hits": 421,
+      "lost_all_original_members_events": 178,
+      "lost_vs_locked": 1,
+      "paired_recall_vs_locked": {
+        "bootstrap_95ci_pp": [
+          0.7954409958086428,
+          2.741708560256947
+        ],
+        "delta_pp": 1.7167381974248928,
+        "resamples": 10000,
+        "seed": 42,
+        "source_videos": 100,
+        "valid_resamples": 10000
+      },
+      "recall_pct": 60.22889842632332,
+      "recovered_vs_locked": 13,
+      "sources_equal": 90,
+      "sources_improved": 10,
+      "sources_with_dropped_protected": 100,
+      "sources_worse": 0
+    },
+    "locked_unprotected_unlimited": {
+      "dropped_event_reps": 342,
+      "dropped_primary_or_event_reps": 344,
+      "dropped_primary_seeds": 9,
+      "dropped_protected_windows": 374,
+      "hits": 466,
+      "lost_all_original_members_events": 324,
+      "lost_vs_locked": 26,
+      "paired_recall_vs_locked": {
+        "bootstrap_95ci_pp": [
+          5.513772549243832,
+          11.165088996763753
+        ],
+        "delta_pp": 8.15450643776824,
+        "resamples": 10000,
+        "seed": 42,
+        "source_videos": 100,
+        "valid_resamples": 10000
+      },
+      "recall_pct": 66.66666666666667,
+      "recovered_vs_locked": 83,
+      "sources_equal": 72,
+      "sources_improved": 28,
+      "sources_with_dropped_protected": 100,
+      "sources_worse": 0
+    },
+    "sealed_direct": {
+      "dropped_event_reps": 0,
+      "dropped_primary_or_event_reps": 0,
+      "dropped_primary_seeds": 0,
+      "dropped_protected_windows": 0,
+      "hits": 403,
+      "lost_all_original_members_events": 0,
+      "lost_vs_locked": 14,
+      "paired_recall_vs_locked": {
+        "bootstrap_95ci_pp": [
+          -2.2157266297306424,
+          0.28132375026818235
+        ],
+        "delta_pp": -0.8583690987124464,
+        "resamples": 10000,
+        "seed": 42,
+        "source_videos": 100,
+        "valid_resamples": 10000
+      },
+      "recall_pct": 57.65379113018598,
+      "recovered_vs_locked": 8,
+      "sources_equal": 88,
+      "sources_improved": 4,
+      "sources_with_dropped_protected": 0,
+      "sources_worse": 8
+    }
+  },
+  "missed_high_median_P": 0.9494520797717456,
+  "missed_high_total": 290,
+  "missed_operational_first_cutoff": {
+    "dropped_from_original": 11,
+    "outside_seats_beyond_cap": 277,
+    "outside_top2_no_donor": 0,
+    "outside_top2_score_too_low": 2
+  },
+  "missed_rank_by_top_k": {
+    "both_top_k": 61,
+    "neither_top_k": 202,
+    "only_direct_top_k": 5,
+    "only_locked_top_k": 22
+  },
+  "missed_rank_direction": {
+    "improved": 145,
+    "unchanged": 62,
+    "worse": 83
+  },
+  "new_gpu_seconds": 0,
+  "new_model_calls": 0,
+  "output_sha256": {
+    "missed_windows.csv": "a34365c775124e043db499ead7c3a759d3d68e1586a2c913e3ee8883472b08d2",
+    "per_video.csv": "0f47b21734aa1e41509d5f96807da64624883a15e5ecc3ce6028e9006015ddf9"
+  },
+  "slots_per_variant": 1672,
+  "source": {
+    "labels_sha256": "bd50ec6bb5dd3f72571126ba5fdc7418efdd9219a9487984e483a02e2ce5d493",
+    "official_evaluator_sha256": "679e43d8f83ca08a682dbe2e4e3f4629ddc2e6911981bcd0c0e54cf1c0cfabca",
+    "per_video_sha256": "b269d4b106d5b9aa53102e107c2392f2453af8b5f24fe001ed952f4bacd062e7",
+    "prediction_seal_sha256": "1a48b138969b3eeb61fe9782bfed9dd6a83756f475e4290bd8824be946988785",
+    "results_sha256": "3248e43b349acce4366187272c4c319401ef9591c9f09f307f8dfe1ef8890ef3",
+    "scope_sha256": "654e824e989266805f2c0a6222c0f30444d1f70f8448e972513eea2709c607a1"
+  },
+  "sources": 100,
+  "sources_with_missed_high": 32,
+  "windows": 7459
+}

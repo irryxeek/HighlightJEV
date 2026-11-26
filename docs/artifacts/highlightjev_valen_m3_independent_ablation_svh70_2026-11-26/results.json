@@ -1,0 +1,4720 @@
+{
+  "arm_status": {
+    "DirectRubric": {
+      "complete": 420
+    },
+    "NoMerge": {
+      "complete": 1260
+    },
+    "SparseFrames": {
+      "complete": 420
+    }
+  },
+  "evaluation_gpu_used": false,
+  "evaluation_new_model_calls": 0,
+  "evaluation_sha256": "0da2744f48a7b55cc55aea3002ead3c512cdf5b7c81c57aedf9c85c90ac5ecfb",
+  "groups": {
+    "expansion35": {
+      "games": 35,
+      "means": {
+        "Direct": {
+          "HL-Hit1": 37.14,
+          "HL-Hitk": 19.44,
+          "HL-IoU": 10.98,
+          "HL-mAP": 16.82
+        },
+        "DirectRubric": {
+          "HL-Hit1": 40.0,
+          "HL-Hitk": 21.1,
+          "HL-IoU": 12.23,
+          "HL-mAP": 18.22
+        },
+        "Independent": {
+          "HL-Hit1": 42.86,
+          "HL-Hitk": 20.92,
+          "HL-IoU": 12.17,
+          "HL-mAP": 18.34
+        },
+        "NoMerge": {
+          "HL-Hit1": 28.57,
+          "HL-Hitk": 18.9,
+          "HL-IoU": 10.66,
+          "HL-mAP": 16.67
+        },
+        "SeedOnlyWriteback": {
+          "HL-Hit1": 42.86,
+          "HL-Hitk": 19.49,
+          "HL-IoU": 11.01,
+          "HL-mAP": 17.3
+        },
+        "SparseFrames": {
+          "HL-Hit1": 42.86,
+          "HL-Hitk": 19.9,
+          "HL-IoU": 11.26,
+          "HL-mAP": 17.74
+        }
+      },
+      "paired": {
+        "DirectRubric-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -11.428571428571429,
+              17.142857142857142
+            ],
+            "improved": 4,
+            "mean_pp": 2.857142857142857,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 28,
+            "worse": 3
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.32599285714285686,
+              3.0565714285714285
+            ],
+            "improved": 20,
+            "mean_pp": 1.6548571428571428,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 5,
+            "worse": 10
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.36967857142857147,
+              2.1594500000000005
+            ],
+            "improved": 22,
+            "mean_pp": 1.2488571428571429,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 13
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.753985714285714,
+              2.111235714285713
+            ],
+            "improved": 26,
+            "mean_pp": 1.4045714285714286,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 9
+          }
+        },
+        "Independent-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -11.428571428571429,
+              22.857142857142858
+            ],
+            "improved": 6,
+            "mean_pp": 5.714285714285714,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 25,
+            "worse": 4
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.28569285714285675,
+              2.7917285714285702
+            ],
+            "improved": 19,
+            "mean_pp": 1.472,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 10,
+            "worse": 6
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.4391285714285716,
+              2.026007142857143
+            ],
+            "improved": 19,
+            "mean_pp": 1.1888571428571435,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 5,
+            "worse": 11
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.8422714285714284,
+              2.3288571428571427
+            ],
+            "improved": 29,
+            "mean_pp": 1.5260000000000002,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 4
+          }
+        },
+        "Independent-DirectRubric": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -8.571428571428571,
+              14.285714285714286
+            ],
+            "improved": 3,
+            "mean_pp": 2.857142857142857,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 30,
+            "worse": 2
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -1.1425714285714281,
+              0.6334357142857144
+            ],
+            "improved": 17,
+            "mean_pp": -0.18285714285714272,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 7,
+            "worse": 11
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.5277142857142857,
+              0.3540000000000001
+            ],
+            "improved": 15,
+            "mean_pp": -0.059999999999999915,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 3,
+            "worse": 17
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.29543571428571413,
+              0.5134357142857144
+            ],
+            "improved": 22,
+            "mean_pp": 0.1214285714285717,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 13
+          }
+        },
+        "Independent-NoMerge": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -5.714285714285714,
+              34.285714285714285
+            ],
+            "improved": 9,
+            "mean_pp": 14.285714285714286,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 22,
+            "worse": 4
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.7425642857142858,
+              3.4234857142857136
+            ],
+            "improved": 22,
+            "mean_pp": 2.0179999999999993,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 5,
+            "worse": 8
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.6985571428571429,
+              2.3851500000000003
+            ],
+            "improved": 22,
+            "mean_pp": 1.5031428571428573,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 11
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.8928357142857141,
+              2.512578571428572
+            ],
+            "improved": 30,
+            "mean_pp": 1.676,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 1,
+            "worse": 4
+          }
+        },
+        "Independent-SeedOnlyWriteback": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "mean_pp": 0.0,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 35,
+            "worse": 0
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.25398571428571415,
+              2.7346000000000004
+            ],
+            "improved": 19,
+            "mean_pp": 1.4237142857142862,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 10,
+            "worse": 6
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.4193857142857143,
+              1.9894571428571424
+            ],
+            "improved": 20,
+            "mean_pp": 1.161714285714286,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 6,
+            "worse": 9
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.5591214285714282,
+              1.5811428571428567
+            ],
+            "improved": 22,
+            "mean_pp": 1.0379999999999998,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 11
+          }
+        },
+        "Independent-SparseFrames": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -17.142857142857142,
+              17.142857142857142
+            ],
+            "improved": 5,
+            "mean_pp": 0.0,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 25,
+            "worse": 5
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.16087142857142858,
+              2.278907142857142
+            ],
+            "improved": 18,
+            "mean_pp": 1.0194285714285714,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 10,
+            "worse": 7
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.2182785714285714,
+              1.6717214285714286
+            ],
+            "improved": 20,
+            "mean_pp": 0.9074285714285715,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 8,
+            "worse": 7
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.0031642857142861803,
+              1.2243
+            ],
+            "improved": 23,
+            "mean_pp": 0.6025714285714284,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 1,
+            "worse": 11
+          }
+        },
+        "NoMerge-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -25.714285714285715,
+              8.571428571428571
+            ],
+            "improved": 3,
+            "mean_pp": -8.571428571428571,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 26,
+            "worse": 6
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -1.342285714285714,
+              0.162335714285714
+            ],
+            "improved": 5,
+            "mean_pp": -0.5459999999999998,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 16,
+            "worse": 14
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.7231642857142859,
+              0.048857142857142905
+            ],
+            "improved": 9,
+            "mean_pp": -0.3142857142857143,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 8,
+            "worse": 18
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.5394357142857141,
+              0.2660214285714287
+            ],
+            "improved": 15,
+            "mean_pp": -0.1499999999999998,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 1,
+            "worse": 19
+          }
+        },
+        "SeedOnlyWriteback-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -11.428571428571429,
+              22.857142857142858
+            ],
+            "improved": 6,
+            "mean_pp": 5.714285714285714,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 25,
+            "worse": 4
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.10885714285714282
+            ],
+            "improved": 3,
+            "mean_pp": 0.04828571428571427,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 32,
+            "worse": 0
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.011999999999999922,
+              0.08600000000000005
+            ],
+            "improved": 3,
+            "mean_pp": 0.02714285714285725,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 23,
+            "worse": 9
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.1642857142857146,
+              0.8520071428571429
+            ],
+            "improved": 23,
+            "mean_pp": 0.48800000000000027,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 4,
+            "worse": 8
+          }
+        },
+        "SparseFrames-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -11.428571428571429,
+              22.857142857142858
+            ],
+            "improved": 6,
+            "mean_pp": 5.714285714285714,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 25,
+            "worse": 4
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.07972857142857113,
+              1.0702857142857143
+            ],
+            "improved": 12,
+            "mean_pp": 0.4525714285714286,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 18,
+            "worse": 5
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.06199999999999978,
+              0.6708642857142859
+            ],
+            "improved": 13,
+            "mean_pp": 0.28142857142857153,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 11,
+            "worse": 11
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.4610928571428574,
+              1.4488571428571428
+            ],
+            "improved": 21,
+            "mean_pp": 0.9234285714285716,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 6,
+            "worse": 8
+          }
+        }
+      },
+      "pairwise_ablation_exploratory_HL-mAP": {
+        "DirectRubric-NoMerge": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.8348499999999993,
+              2.3245928571428567
+            ],
+            "improved": 27,
+            "mean_pp": 1.554571428571428,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 8
+          }
+        },
+        "SparseFrames-DirectRubric": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -1.031428571428571,
+              0.047428571428571785
+            ],
+            "improved": 16,
+            "mean_pp": -0.4811428571428568,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 19
+          }
+        },
+        "SparseFrames-NoMerge": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.5908500000000001,
+              1.6154499999999994
+            ],
+            "improved": 25,
+            "mean_pp": 1.0734285714285716,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 8
+          }
+        }
+      },
+      "sports": {
+        "american_football": 5,
+        "baseball": 5,
+        "ice_hockey": 5,
+        "race": 5,
+        "rugby": 5,
+        "soccer": 5,
+        "volleyball": 5
+      }
+    },
+    "original35": {
+      "games": 35,
+      "means": {
+        "Direct": {
+          "HL-Hit1": 31.43,
+          "HL-Hitk": 18.12,
+          "HL-IoU": 10.23,
+          "HL-mAP": 14.83
+        },
+        "DirectRubric": {
+          "HL-Hit1": 34.29,
+          "HL-Hitk": 18.78,
+          "HL-IoU": 10.73,
+          "HL-mAP": 15.72
+        },
+        "Independent": {
+          "HL-Hit1": 34.29,
+          "HL-Hitk": 18.93,
+          "HL-IoU": 10.83,
+          "HL-mAP": 15.76
+        },
+        "NoMerge": {
+          "HL-Hit1": 34.29,
+          "HL-Hitk": 17.54,
+          "HL-IoU": 9.95,
+          "HL-mAP": 14.52
+        },
+        "SeedOnlyWriteback": {
+          "HL-Hit1": 37.14,
+          "HL-Hitk": 18.03,
+          "HL-IoU": 10.18,
+          "HL-mAP": 15.07
+        },
+        "SparseFrames": {
+          "HL-Hit1": 31.43,
+          "HL-Hitk": 17.91,
+          "HL-IoU": 10.15,
+          "HL-mAP": 15.1
+        }
+      },
+      "paired": {
+        "DirectRubric-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -5.714285714285714,
+              11.428571428571429
+            ],
+            "improved": 2,
+            "mean_pp": 2.857142857142857,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 32,
+            "worse": 1
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.540314285714286,
+              1.929435714285715
+            ],
+            "improved": 15,
+            "mean_pp": 0.6585714285714289,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 4,
+            "worse": 16
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.30172142857142864,
+              1.3565857142857143
+            ],
+            "improved": 17,
+            "mean_pp": 0.4979999999999999,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 1,
+            "worse": 17
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.37800000000000006,
+              1.482292857142857
+            ],
+            "improved": 24,
+            "mean_pp": 0.8879999999999999,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 11
+          }
+        },
+        "Independent-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -5.714285714285714,
+              14.285714285714286
+            ],
+            "improved": 2,
+            "mean_pp": 2.857142857142857,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 32,
+            "worse": 1
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.20460000000000003,
+              1.8514357142857143
+            ],
+            "improved": 14,
+            "mean_pp": 0.8074285714285716,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 8,
+            "worse": 13
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.1071500000000004,
+              1.3822928571428568
+            ],
+            "improved": 15,
+            "mean_pp": 0.5974285714285711,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 5,
+            "worse": 15
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.39599285714285704,
+              1.5514285714285714
+            ],
+            "improved": 20,
+            "mean_pp": 0.9308571428571428,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 15
+          }
+        },
+        "Independent-DirectRubric": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -8.571428571428571,
+              8.571428571428571
+            ],
+            "improved": 1,
+            "mean_pp": 0.0,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 33,
+            "worse": 1
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.5785785714285717,
+              0.8340000000000002
+            ],
+            "improved": 16,
+            "mean_pp": 0.1488571428571427,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 12,
+            "worse": 7
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.428864285714286,
+              0.623728571428571
+            ],
+            "improved": 21,
+            "mean_pp": 0.09942857142857121,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 5,
+            "worse": 9
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.23542857142857132,
+              0.33715
+            ],
+            "improved": 19,
+            "mean_pp": 0.04285714285714273,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 16
+          }
+        },
+        "Independent-NoMerge": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -17.142857142857142,
+              17.142857142857142
+            ],
+            "improved": 4,
+            "mean_pp": 0.0,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 27,
+            "worse": 4
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.2139214285714285,
+              2.5828857142857142
+            ],
+            "improved": 23,
+            "mean_pp": 1.3931428571428572,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 1,
+            "worse": 11
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.04822142857142858,
+              1.7568999999999992
+            ],
+            "improved": 23,
+            "mean_pp": 0.8831428571428569,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 12
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.6417142857142858,
+              1.9925785714285718
+            ],
+            "improved": 26,
+            "mean_pp": 1.2482857142857147,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 9
+          }
+        },
+        "Independent-SeedOnlyWriteback": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -8.571428571428571,
+              0.0
+            ],
+            "improved": 0,
+            "mean_pp": -2.857142857142857,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 34,
+            "worse": 1
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.1183285714285711,
+              1.9680214285714281
+            ],
+            "improved": 15,
+            "mean_pp": 0.9051428571428572,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 8,
+            "worse": 12
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.08117857142857163,
+              1.4440357142857136
+            ],
+            "improved": 15,
+            "mean_pp": 0.6454285714285712,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 5,
+            "worse": 15
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.23570714285714248,
+              1.2460214285714288
+            ],
+            "improved": 19,
+            "mean_pp": 0.6934285714285715,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 16
+          }
+        },
+        "Independent-SparseFrames": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -8.571428571428571,
+              14.285714285714286
+            ],
+            "improved": 3,
+            "mean_pp": 2.857142857142857,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 30,
+            "worse": 2
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.15652857142857193,
+              1.89145
+            ],
+            "improved": 19,
+            "mean_pp": 1.0180000000000002,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 10,
+            "worse": 6
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.1039928571428569,
+              1.2548571428571427
+            ],
+            "improved": 20,
+            "mean_pp": 0.6819999999999997,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 3,
+            "worse": 12
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.2540000000000002,
+              1.1366071428571423
+            ],
+            "improved": 21,
+            "mean_pp": 0.6614285714285711,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 1,
+            "worse": 13
+          }
+        },
+        "NoMerge-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -8.571428571428571,
+              14.285714285714286
+            ],
+            "improved": 3,
+            "mean_pp": 2.857142857142857,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 30,
+            "worse": 2
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -1.228864285714286,
+              0.0874428571428566
+            ],
+            "improved": 9,
+            "mean_pp": -0.5857142857142857,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 8,
+            "worse": 18
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.6808928571428573,
+              0.11200714285714285
+            ],
+            "improved": 11,
+            "mean_pp": -0.28571428571428575,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 6,
+            "worse": 18
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.6034285714285715,
+              -0.05713571428571466
+            ],
+            "improved": 12,
+            "mean_pp": -0.3174285714285716,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 23
+          }
+        },
+        "SeedOnlyWriteback-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -5.714285714285714,
+              17.142857142857142
+            ],
+            "improved": 3,
+            "mean_pp": 5.714285714285714,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 31,
+            "worse": 1
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.41658571428571434,
+              0.2214428571428567
+            ],
+            "improved": 3,
+            "mean_pp": -0.09771428571428577,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 28,
+            "worse": 4
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.21028571428571427,
+              0.11885714285714281
+            ],
+            "improved": 5,
+            "mean_pp": -0.048000000000000015,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 18,
+            "worse": 12
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.0245714285714284,
+              0.5122999999999996
+            ],
+            "improved": 19,
+            "mean_pp": 0.2374285714285713,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 14
+          }
+        },
+        "SparseFrames-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -11.428571428571429,
+              11.428571428571429
+            ],
+            "improved": 2,
+            "mean_pp": 0.0,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 31,
+            "worse": 2
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -1.2246357142857145,
+              0.7351499999999999
+            ],
+            "improved": 10,
+            "mean_pp": -0.2105714285714286,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 14,
+            "worse": 11
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.7334357142857145,
+              0.5368714285714283
+            ],
+            "improved": 14,
+            "mean_pp": -0.08457142857142864,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 6,
+            "worse": 15
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.023428571428571313,
+              0.6206
+            ],
+            "improved": 21,
+            "mean_pp": 0.26942857142857146,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 1,
+            "worse": 13
+          }
+        }
+      },
+      "pairwise_ablation_exploratory_HL-mAP": {
+        "DirectRubric-NoMerge": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.5654285714285717,
+              1.988864285714286
+            ],
+            "improved": 25,
+            "mean_pp": 1.2054285714285717,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 8
+          }
+        },
+        "SparseFrames-DirectRubric": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.9743071428571426,
+              -0.29142142857142866
+            ],
+            "improved": 13,
+            "mean_pp": -0.6185714285714288,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 22
+          }
+        },
+        "SparseFrames-NoMerge": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.13168571428571424,
+              1.1414642857142856
+            ],
+            "improved": 24,
+            "mean_pp": 0.5868571428571431,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 11
+          }
+        }
+      },
+      "sports": {
+        "american_football": 5,
+        "baseball": 5,
+        "ice_hockey": 5,
+        "race": 5,
+        "rugby": 5,
+        "soccer": 5,
+        "volleyball": 5
+      }
+    },
+    "pooled70": {
+      "games": 70,
+      "means": {
+        "Direct": {
+          "HL-Hit1": 34.29,
+          "HL-Hitk": 18.78,
+          "HL-IoU": 10.61,
+          "HL-mAP": 15.82
+        },
+        "DirectRubric": {
+          "HL-Hit1": 37.14,
+          "HL-Hitk": 19.94,
+          "HL-IoU": 11.48,
+          "HL-mAP": 16.97
+        },
+        "Independent": {
+          "HL-Hit1": 38.57,
+          "HL-Hitk": 19.92,
+          "HL-IoU": 11.5,
+          "HL-mAP": 17.05
+        },
+        "NoMerge": {
+          "HL-Hit1": 31.43,
+          "HL-Hitk": 18.22,
+          "HL-IoU": 10.31,
+          "HL-mAP": 15.59
+        },
+        "SeedOnlyWriteback": {
+          "HL-Hit1": 40.0,
+          "HL-Hitk": 18.76,
+          "HL-IoU": 10.6,
+          "HL-mAP": 16.19
+        },
+        "SparseFrames": {
+          "HL-Hit1": 37.14,
+          "HL-Hitk": 18.91,
+          "HL-IoU": 10.7,
+          "HL-mAP": 16.42
+        }
+      },
+      "paired": {
+        "DirectRubric-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -5.714285714285714,
+              11.428571428571429
+            ],
+            "improved": 6,
+            "mean_pp": 2.857142857142857,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 60,
+            "worse": 4
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.25285357142857157,
+              2.1051464285714294
+            ],
+            "improved": 35,
+            "mean_pp": 1.1567142857142858,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 9,
+            "worse": 26
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.2668571428571429,
+              1.4980071428571429
+            ],
+            "improved": 39,
+            "mean_pp": 0.8734285714285716,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 1,
+            "worse": 30
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.7208464285714286,
+              1.5990107142857144
+            ],
+            "improved": 50,
+            "mean_pp": 1.1462857142857141,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 20
+          }
+        },
+        "Independent-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -5.714285714285714,
+              14.285714285714286
+            ],
+            "improved": 8,
+            "mean_pp": 4.285714285714286,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 57,
+            "worse": 5
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.36084999999999995,
+              1.954928571428571
+            ],
+            "improved": 33,
+            "mean_pp": 1.1397142857142852,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 18,
+            "worse": 19
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.37069999999999986,
+              1.4567428571428565
+            ],
+            "improved": 34,
+            "mean_pp": 0.8931428571428572,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 10,
+            "worse": 26
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.7784071428571432,
+              1.7293107142857143
+            ],
+            "improved": 49,
+            "mean_pp": 1.2284285714285716,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 19
+          }
+        },
+        "Independent-DirectRubric": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -5.714285714285714,
+              8.571428571428571
+            ],
+            "improved": 4,
+            "mean_pp": 1.4285714285714286,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 63,
+            "worse": 3
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.6199999999999998,
+              0.5254464285714283
+            ],
+            "improved": 33,
+            "mean_pp": -0.016999999999999994,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 19,
+            "worse": 18
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.3342892857142858,
+              0.35599999999999987
+            ],
+            "improved": 36,
+            "mean_pp": 0.01971428571428565,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 8,
+            "worse": 26
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.16799999999999984,
+              0.3261500000000001
+            ],
+            "improved": 41,
+            "mean_pp": 0.08214285714285723,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 29
+          }
+        },
+        "Independent-NoMerge": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -5.714285714285714,
+              20.0
+            ],
+            "improved": 13,
+            "mean_pp": 7.142857142857143,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 49,
+            "worse": 8
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.8286892857142857,
+              2.6074285714285717
+            ],
+            "improved": 45,
+            "mean_pp": 1.7055714285714285,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 6,
+            "worse": 19
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.5999928571428568,
+              1.8200142857142854
+            ],
+            "improved": 45,
+            "mean_pp": 1.1931428571428568,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 23
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.9537071428571428,
+              2.0122928571428567
+            ],
+            "improved": 56,
+            "mean_pp": 1.4621428571428572,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 1,
+            "worse": 13
+          }
+        },
+        "Independent-SeedOnlyWriteback": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -4.285714285714286,
+              0.0
+            ],
+            "improved": 0,
+            "mean_pp": -1.4285714285714286,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 69,
+            "worse": 1
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.3864285714285716,
+              1.9897142857142858
+            ],
+            "improved": 34,
+            "mean_pp": 1.1644285714285714,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 18,
+            "worse": 18
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.38169642857142844,
+              1.4665714285714284
+            ],
+            "improved": 35,
+            "mean_pp": 0.9035714285714285,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 11,
+            "worse": 24
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.5228464285714283,
+              1.2437249999999997
+            ],
+            "improved": 41,
+            "mean_pp": 0.8657142857142858,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 27
+          }
+        },
+        "Independent-SparseFrames": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -10.0,
+              12.857142857142858
+            ],
+            "improved": 8,
+            "mean_pp": 1.4285714285714286,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 55,
+            "worse": 7
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.29085714285714304,
+              1.7701428571428568
+            ],
+            "improved": 37,
+            "mean_pp": 1.0187142857142857,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 20,
+            "worse": 13
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.3449964285714284,
+              1.2715928571428565
+            ],
+            "improved": 40,
+            "mean_pp": 0.7947142857142856,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 11,
+            "worse": 19
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.2606964285714284,
+              1.0112892857142861
+            ],
+            "improved": 44,
+            "mean_pp": 0.6319999999999999,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 24
+          }
+        },
+        "NoMerge-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -12.857142857142858,
+              7.142857142857143
+            ],
+            "improved": 6,
+            "mean_pp": -2.857142857142857,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 56,
+            "worse": 8
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -1.0762892857142852,
+              -0.07842499999999987
+            ],
+            "improved": 14,
+            "mean_pp": -0.5658571428571427,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 24,
+            "worse": 32
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.5782892857142856,
+              -0.027142857142857156
+            ],
+            "improved": 20,
+            "mean_pp": -0.3,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 14,
+            "worse": 36
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.4717178571428571,
+              0.01201071428571429
+            ],
+            "improved": 27,
+            "mean_pp": -0.2337142857142857,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 1,
+            "worse": 42
+          }
+        },
+        "SeedOnlyWriteback-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -4.285714285714286,
+              15.714285714285714
+            ],
+            "improved": 9,
+            "mean_pp": 5.714285714285714,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 56,
+            "worse": 5
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.1878607142857143,
+              0.1398571428571428
+            ],
+            "improved": 6,
+            "mean_pp": -0.024714285714285744,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 60,
+            "worse": 4
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.09442857142857138,
+              0.07985714285714288
+            ],
+            "improved": 8,
+            "mean_pp": -0.010428571428571384,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 41,
+            "worse": 21
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.1601357142857142,
+              0.5888607142857146
+            ],
+            "improved": 42,
+            "mean_pp": 0.36271428571428577,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 6,
+            "worse": 22
+          }
+        },
+        "SparseFrames-Direct": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -7.142857142857143,
+              12.857142857142858
+            ],
+            "improved": 8,
+            "mean_pp": 2.857142857142857,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 56,
+            "worse": 6
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.45844285714285715,
+              0.6670107142857139
+            ],
+            "improved": 22,
+            "mean_pp": 0.12099999999999998,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 32,
+            "worse": 16
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.2644357142857144,
+              0.4542892857142858
+            ],
+            "improved": 27,
+            "mean_pp": 0.09842857142857146,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 17,
+            "worse": 26
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.30728214285714295,
+              0.9158678571428573
+            ],
+            "improved": 42,
+            "mean_pp": 0.5964285714285714,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 7,
+            "worse": 21
+          }
+        }
+      },
+      "pairwise_ablation_exploratory_HL-mAP": {
+        "DirectRubric-NoMerge": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.8818571428571429,
+              1.9116142857142853
+            ],
+            "improved": 52,
+            "mean_pp": 1.3800000000000001,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 16
+          }
+        },
+        "SparseFrames-DirectRubric": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.8771571428571425,
+              -0.23356785714285705
+            ],
+            "improved": 29,
+            "mean_pp": -0.5498571428571427,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 41
+          }
+        },
+        "SparseFrames-NoMerge": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.4877071428571429,
+              1.2110321428571424
+            ],
+            "improved": 49,
+            "mean_pp": 0.8301428571428572,
+            "n_cases": 70,
+            "n_source_videos": 70,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 19
+          }
+        }
+      },
+      "sports": {
+        "american_football": 10,
+        "baseball": 10,
+        "ice_hockey": 10,
+        "race": 10,
+        "rugby": 10,
+        "soccer": 10,
+        "volleyball": 10
+      }
+    }
+  },
+  "inference_seal_sha256": "62379d482fe7fca0d352f5f1825ac535f525015e6be41ddaa1e100911c2c856d",
+  "official_metric_binding": {
+    "evaluator_sha256": "fbf9191cae964fdc1461c0f6a47b6b854df7aff7bc89ed3210814be617f9ef0d",
+    "labels_sha256": "dea5697c5a736a9c7c2a926528ade204d6c75a56f1b9f8862808a76d763992f3"
+  },
+  "parent_receipts": {
+    "m3_evidence_svh20_20261124_v1": "8ad4d05de5f44151de3e56dd3f58d03fe381f0cc446ec389ed757044a1eebf10",
+    "m3_evidence_svh_expand35_20261124_v1": "55511b5e2a3b743056d42323fca3575b43831ca0206d01e7757d4322fb9f8cd4",
+    "m3_evidence_svh_holdout15_20261124_v1": "43a3a27cd39d1ea6f2ebdb03aeba31fa5e7b9b6ae24b6d9bd4752f2986a53dc2"
+  },
+  "parent_result_sha256": "c3e6e18e4e493b3baa4a8e0edafbcc672232c3fca3cdc88070a69a4a4ff0373d",
+  "per_game": {
+    "svh_american_football_1": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.49,
+        "HL-IoU": 7.08,
+        "HL-mAP": 11.64
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.14,
+        "HL-IoU": 5.89,
+        "HL-mAP": 11.52
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.44,
+        "HL-IoU": 6.06,
+        "HL-mAP": 11.43
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.49,
+        "HL-IoU": 7.08,
+        "HL-mAP": 11.54
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.49,
+        "HL-IoU": 7.08,
+        "HL-mAP": 11.56
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 13.78,
+        "HL-IoU": 7.4,
+        "HL-mAP": 11.73
+      }
+    },
+    "svh_american_football_13": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 26.83,
+        "HL-IoU": 15.17,
+        "HL-mAP": 16.29
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.33,
+        "HL-IoU": 11.36,
+        "HL-mAP": 17.33
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 22.76,
+        "HL-IoU": 13.83,
+        "HL-mAP": 16.47
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 25.61,
+        "HL-IoU": 14.48,
+        "HL-mAP": 14.95
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 26.83,
+        "HL-IoU": 15.17,
+        "HL-mAP": 15.29
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 24.39,
+        "HL-IoU": 13.64,
+        "HL-mAP": 15.77
+      }
+    },
+    "svh_american_football_17": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 21.71,
+        "HL-IoU": 12.14,
+        "HL-mAP": 17.51
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.74,
+        "HL-IoU": 11.75,
+        "HL-mAP": 17.01
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.74,
+        "HL-IoU": 11.76,
+        "HL-mAP": 17.63
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 22.09,
+        "HL-IoU": 12.73,
+        "HL-mAP": 17.24
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 21.71,
+        "HL-IoU": 12.14,
+        "HL-mAP": 17.13
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.74,
+        "HL-IoU": 11.76,
+        "HL-mAP": 17.59
+      }
+    },
+    "svh_american_football_20": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.45,
+        "HL-IoU": 7.12,
+        "HL-mAP": 13.1
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.64,
+        "HL-IoU": 7.9,
+        "HL-mAP": 12.64
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.45,
+        "HL-IoU": 7.1,
+        "HL-mAP": 12.56
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.27,
+        "HL-IoU": 5.89,
+        "HL-mAP": 12.64
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.45,
+        "HL-IoU": 7.1,
+        "HL-mAP": 13.07
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.45,
+        "HL-IoU": 7.1,
+        "HL-mAP": 13.32
+      }
+    },
+    "svh_american_football_21": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 21.54,
+        "HL-IoU": 11.82,
+        "HL-mAP": 13.62
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.43,
+        "HL-IoU": 8.35,
+        "HL-mAP": 14.6
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.43,
+        "HL-IoU": 8.33,
+        "HL-mAP": 14.64
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 21.54,
+        "HL-IoU": 11.82,
+        "HL-mAP": 13.86
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 21.54,
+        "HL-IoU": 11.78,
+        "HL-mAP": 14.79
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 19.94,
+        "HL-IoU": 11.43,
+        "HL-mAP": 13.89
+      }
+    },
+    "svh_american_football_24": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 15.45,
+        "HL-IoU": 8.37,
+        "HL-mAP": 12.82
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 14.81,
+        "HL-IoU": 8.11,
+        "HL-mAP": 12.39
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 15.24,
+        "HL-IoU": 8.1,
+        "HL-mAP": 12.47
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.45,
+        "HL-IoU": 8.37,
+        "HL-mAP": 12.36
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 15.45,
+        "HL-IoU": 8.36,
+        "HL-mAP": 12.87
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 15.45,
+        "HL-IoU": 8.37,
+        "HL-mAP": 12.82
+      }
+    },
+    "svh_american_football_25": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.92,
+        "HL-IoU": 10.89,
+        "HL-mAP": 17.75
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.49,
+        "HL-IoU": 11.41,
+        "HL-mAP": 17.34
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.49,
+        "HL-IoU": 11.25,
+        "HL-mAP": 17.47
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.92,
+        "HL-IoU": 10.92,
+        "HL-mAP": 17.34
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.92,
+        "HL-IoU": 10.89,
+        "HL-mAP": 17.85
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.92,
+        "HL-IoU": 10.89,
+        "HL-mAP": 17.87
+      }
+    },
+    "svh_american_football_29": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.25,
+        "HL-IoU": 10.61,
+        "HL-mAP": 17.53
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.25,
+        "HL-IoU": 10.59,
+        "HL-mAP": 17.34
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.25,
+        "HL-IoU": 10.59,
+        "HL-mAP": 17.61
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.25,
+        "HL-IoU": 10.61,
+        "HL-mAP": 17.28
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.25,
+        "HL-IoU": 10.61,
+        "HL-mAP": 17.69
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 19.25,
+        "HL-IoU": 10.58,
+        "HL-mAP": 17.14
+      }
+    },
+    "svh_american_football_31": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.99,
+        "HL-IoU": 10.38,
+        "HL-mAP": 16.9
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.54,
+        "HL-IoU": 10.31,
+        "HL-mAP": 16.8
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.99,
+        "HL-IoU": 10.36,
+        "HL-mAP": 16.92
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.85,
+        "HL-IoU": 9.7,
+        "HL-mAP": 16.78
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.99,
+        "HL-IoU": 10.38,
+        "HL-mAP": 16.9
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.99,
+        "HL-IoU": 10.36,
+        "HL-mAP": 16.76
+      }
+    },
+    "svh_american_football_36": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 12.29,
+        "HL-IoU": 6.83,
+        "HL-mAP": 15.34
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 10.8,
+        "HL-IoU": 5.71,
+        "HL-mAP": 15.51
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 11.63,
+        "HL-IoU": 6.17,
+        "HL-mAP": 15.56
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 12.79,
+        "HL-IoU": 6.83,
+        "HL-mAP": 15.29
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 12.29,
+        "HL-IoU": 6.55,
+        "HL-mAP": 15.57
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 11.63,
+        "HL-IoU": 6.55,
+        "HL-mAP": 15.56
+      }
+    },
+    "svh_baseball_1": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 10.61,
+        "HL-IoU": 6.3,
+        "HL-mAP": 9.82
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 10.61,
+        "HL-IoU": 5.43,
+        "HL-mAP": 10.04
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.11,
+        "HL-IoU": 6.54,
+        "HL-mAP": 10.01
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.11,
+        "HL-IoU": 7.11,
+        "HL-mAP": 9.6
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 10.61,
+        "HL-IoU": 6.28,
+        "HL-mAP": 9.82
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 10.61,
+        "HL-IoU": 5.45,
+        "HL-mAP": 9.67
+      }
+    },
+    "svh_baseball_12": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.18,
+        "HL-IoU": 7.96,
+        "HL-mAP": 9.33
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.91,
+        "HL-IoU": 7.93,
+        "HL-mAP": 9.48
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.27,
+        "HL-IoU": 8.38,
+        "HL-mAP": 9.4
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.18,
+        "HL-IoU": 7.59,
+        "HL-mAP": 8.61
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.18,
+        "HL-IoU": 7.95,
+        "HL-mAP": 9.49
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.18,
+        "HL-IoU": 7.96,
+        "HL-mAP": 9.29
+      }
+    },
+    "svh_baseball_13": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.87,
+        "HL-IoU": 5.01,
+        "HL-mAP": 6.52
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 10.73,
+        "HL-IoU": 6.36,
+        "HL-mAP": 7.21
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.59,
+        "HL-IoU": 6.36,
+        "HL-mAP": 7.15
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.01,
+        "HL-IoU": 4.61,
+        "HL-mAP": 6.21
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.87,
+        "HL-IoU": 5.0,
+        "HL-mAP": 6.72
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.87,
+        "HL-IoU": 4.99,
+        "HL-mAP": 6.64
+      }
+    },
+    "svh_baseball_14": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.9,
+        "HL-IoU": 6.23,
+        "HL-mAP": 5.49
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 7.29,
+        "HL-IoU": 3.68,
+        "HL-mAP": 5.72
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.38,
+        "HL-IoU": 6.22,
+        "HL-mAP": 5.94
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 8.33,
+        "HL-IoU": 4.28,
+        "HL-mAP": 5.38
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.9,
+        "HL-IoU": 6.23,
+        "HL-mAP": 5.48
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 7.29,
+        "HL-IoU": 3.7,
+        "HL-mAP": 5.9
+      }
+    },
+    "svh_baseball_25": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.16,
+        "HL-IoU": 10.25,
+        "HL-mAP": 10.8
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.63,
+        "HL-IoU": 10.88,
+        "HL-mAP": 11.31
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.16,
+        "HL-IoU": 10.25,
+        "HL-mAP": 10.89
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.21,
+        "HL-IoU": 7.3,
+        "HL-mAP": 8.82
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 19.16,
+        "HL-IoU": 10.25,
+        "HL-mAP": 10.86
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 19.16,
+        "HL-IoU": 10.25,
+        "HL-mAP": 10.24
+      }
+    },
+    "svh_baseball_28": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 2.44,
+        "HL-IoU": 1.21,
+        "HL-mAP": 7.32
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 5.28,
+        "HL-IoU": 3.11,
+        "HL-mAP": 7.27
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 2.44,
+        "HL-IoU": 1.21,
+        "HL-mAP": 7.3
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 0.0,
+        "HL-IoU": 0.0,
+        "HL-mAP": 7.2
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 2.44,
+        "HL-IoU": 1.21,
+        "HL-mAP": 7.32
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 2.44,
+        "HL-IoU": 1.22,
+        "HL-mAP": 7.31
+      }
+    },
+    "svh_baseball_33": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.16,
+        "HL-IoU": 7.64,
+        "HL-mAP": 6.44
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.7,
+        "HL-IoU": 7.55,
+        "HL-mAP": 6.36
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.16,
+        "HL-IoU": 7.62,
+        "HL-mAP": 6.41
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.81,
+        "HL-IoU": 10.84,
+        "HL-mAP": 6.66
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.16,
+        "HL-IoU": 7.64,
+        "HL-mAP": 6.43
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.16,
+        "HL-IoU": 7.64,
+        "HL-mAP": 6.45
+      }
+    },
+    "svh_baseball_36": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 1.61,
+        "HL-IoU": 0.8,
+        "HL-mAP": 5.96
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 1.2,
+        "HL-IoU": 0.79,
+        "HL-mAP": 6.12
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 1.61,
+        "HL-IoU": 0.8,
+        "HL-mAP": 6.26
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 0.4,
+        "HL-IoU": 0.2,
+        "HL-mAP": 5.97
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 1.61,
+        "HL-IoU": 0.8,
+        "HL-mAP": 6.08
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 1.61,
+        "HL-IoU": 0.8,
+        "HL-mAP": 5.96
+      }
+    },
+    "svh_baseball_38": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.94,
+        "HL-IoU": 7.49,
+        "HL-mAP": 7.91
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.94,
+        "HL-IoU": 7.49,
+        "HL-mAP": 8.38
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.94,
+        "HL-IoU": 7.49,
+        "HL-mAP": 8.23
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.06,
+        "HL-IoU": 5.64,
+        "HL-mAP": 7.61
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 13.94,
+        "HL-IoU": 7.49,
+        "HL-mAP": 8.36
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.94,
+        "HL-IoU": 7.49,
+        "HL-mAP": 7.84
+      }
+    },
+    "svh_baseball_6": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.19,
+        "HL-IoU": 9.22,
+        "HL-mAP": 10.37
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.45,
+        "HL-IoU": 7.61,
+        "HL-mAP": 10.42
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.19,
+        "HL-IoU": 9.22,
+        "HL-mAP": 10.37
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.19,
+        "HL-IoU": 9.24,
+        "HL-mAP": 10.22
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.19,
+        "HL-IoU": 9.22,
+        "HL-mAP": 10.37
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.97,
+        "HL-IoU": 9.7,
+        "HL-mAP": 10.94
+      }
+    },
+    "svh_ice_hockey_10": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 22.92,
+        "HL-IoU": 12.89,
+        "HL-mAP": 18.54
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 24.51,
+        "HL-IoU": 13.9,
+        "HL-mAP": 20.97
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 24.51,
+        "HL-IoU": 13.93,
+        "HL-mAP": 21.19
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 22.92,
+        "HL-IoU": 12.89,
+        "HL-mAP": 17.74
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 22.92,
+        "HL-IoU": 12.89,
+        "HL-mAP": 19.34
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 21.74,
+        "HL-IoU": 12.17,
+        "HL-mAP": 18.6
+      }
+    },
+    "svh_ice_hockey_16": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 27.38,
+        "HL-IoU": 15.82,
+        "HL-mAP": 26.11
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 33.46,
+        "HL-IoU": 20.0,
+        "HL-mAP": 30.67
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 33.84,
+        "HL-IoU": 20.27,
+        "HL-mAP": 32.17
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 27.38,
+        "HL-IoU": 15.82,
+        "HL-mAP": 25.66
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 27.38,
+        "HL-IoU": 15.82,
+        "HL-mAP": 27.21
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 29.66,
+        "HL-IoU": 17.37,
+        "HL-mAP": 27.52
+      }
+    },
+    "svh_ice_hockey_2": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 31.47,
+        "HL-IoU": 18.34,
+        "HL-mAP": 29.88
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 34.48,
+        "HL-IoU": 20.78,
+        "HL-mAP": 33.51
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 34.48,
+        "HL-IoU": 20.78,
+        "HL-mAP": 33.5
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 31.47,
+        "HL-IoU": 18.39,
+        "HL-mAP": 29.71
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 31.9,
+        "HL-IoU": 18.55,
+        "HL-mAP": 30.3
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 34.48,
+        "HL-IoU": 20.78,
+        "HL-mAP": 31.81
+      }
+    },
+    "svh_ice_hockey_22": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 37.07,
+        "HL-IoU": 22.59,
+        "HL-mAP": 26.38
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 42.47,
+        "HL-IoU": 28.12,
+        "HL-mAP": 28.79
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 43.24,
+        "HL-IoU": 27.18,
+        "HL-mAP": 29.28
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 37.07,
+        "HL-IoU": 22.59,
+        "HL-mAP": 25.64
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 37.07,
+        "HL-IoU": 22.59,
+        "HL-mAP": 26.86
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 37.45,
+        "HL-IoU": 22.82,
+        "HL-mAP": 27.38
+      }
+    },
+    "svh_ice_hockey_25": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 29.06,
+        "HL-IoU": 16.96,
+        "HL-mAP": 21.02
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 31.32,
+        "HL-IoU": 18.53,
+        "HL-mAP": 25.96
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 30.57,
+        "HL-IoU": 17.96,
+        "HL-mAP": 26.03
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 28.68,
+        "HL-IoU": 16.74,
+        "HL-mAP": 21.69
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 29.06,
+        "HL-IoU": 16.96,
+        "HL-mAP": 24.48
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 29.06,
+        "HL-IoU": 16.96,
+        "HL-mAP": 22.96
+      }
+    },
+    "svh_ice_hockey_36": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 16.6,
+        "HL-IoU": 9.05,
+        "HL-mAP": 17.43
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 30.57,
+        "HL-IoU": 17.88,
+        "HL-mAP": 25.07
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 30.57,
+        "HL-IoU": 17.92,
+        "HL-mAP": 25.48
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 16.23,
+        "HL-IoU": 8.63,
+        "HL-mAP": 18.01
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 16.6,
+        "HL-IoU": 9.05,
+        "HL-mAP": 19.64
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 16.6,
+        "HL-IoU": 9.05,
+        "HL-mAP": 19.72
+      }
+    },
+    "svh_ice_hockey_38": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 23.86,
+        "HL-IoU": 13.52,
+        "HL-mAP": 16.91
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 29.92,
+        "HL-IoU": 17.76,
+        "HL-mAP": 18.8
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 30.3,
+        "HL-IoU": 18.08,
+        "HL-mAP": 19.33
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 23.48,
+        "HL-IoU": 13.25,
+        "HL-mAP": 17.62
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 23.86,
+        "HL-IoU": 13.49,
+        "HL-mAP": 17.34
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 23.86,
+        "HL-IoU": 13.38,
+        "HL-mAP": 17.26
+      }
+    },
+    "svh_ice_hockey_5": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 32.33,
+        "HL-IoU": 20.26,
+        "HL-mAP": 30.9
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 35.34,
+        "HL-IoU": 21.13,
+        "HL-mAP": 32.07
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 31.9,
+        "HL-IoU": 20.2,
+        "HL-mAP": 30.74
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 33.62,
+        "HL-IoU": 19.95,
+        "HL-mAP": 29.51
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 32.33,
+        "HL-IoU": 20.26,
+        "HL-mAP": 30.9
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 32.33,
+        "HL-IoU": 20.26,
+        "HL-mAP": 31.51
+      }
+    },
+    "svh_ice_hockey_7": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.08,
+        "HL-IoU": 10.93,
+        "HL-mAP": 17.78
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 17.57,
+        "HL-IoU": 9.42,
+        "HL-mAP": 18.9
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 17.57,
+        "HL-IoU": 9.44,
+        "HL-mAP": 19.19
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.08,
+        "HL-IoU": 10.98,
+        "HL-mAP": 17.12
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.08,
+        "HL-IoU": 10.91,
+        "HL-mAP": 17.56
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.5,
+        "HL-IoU": 11.16,
+        "HL-mAP": 18.06
+      }
+    },
+    "svh_ice_hockey_8": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 39.32,
+        "HL-IoU": 24.08,
+        "HL-mAP": 29.84
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 35.9,
+        "HL-IoU": 21.59,
+        "HL-mAP": 30.51
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 40.17,
+        "HL-IoU": 25.4,
+        "HL-mAP": 32.49
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 39.74,
+        "HL-IoU": 24.35,
+        "HL-mAP": 30.59
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 39.32,
+        "HL-IoU": 24.08,
+        "HL-mAP": 30.05
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 39.32,
+        "HL-IoU": 24.08,
+        "HL-mAP": 29.84
+      }
+    },
+    "svh_race_11": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.0,
+        "HL-IoU": 14.18,
+        "HL-mAP": 19.61
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 24.46,
+        "HL-IoU": 13.78,
+        "HL-mAP": 22.51
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 26.09,
+        "HL-IoU": 14.98,
+        "HL-mAP": 25.18
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 26.9,
+        "HL-IoU": 15.42,
+        "HL-mAP": 20.99
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 25.0,
+        "HL-IoU": 14.24,
+        "HL-mAP": 23.13
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.0,
+        "HL-IoU": 14.22,
+        "HL-mAP": 19.41
+      }
+    },
+    "svh_race_15": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 30.1,
+        "HL-IoU": 18.09,
+        "HL-mAP": 21.2
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 27.34,
+        "HL-IoU": 15.71,
+        "HL-mAP": 20.2
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 30.1,
+        "HL-IoU": 18.09,
+        "HL-mAP": 21.13
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 29.41,
+        "HL-IoU": 17.14,
+        "HL-mAP": 22.13
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 30.1,
+        "HL-IoU": 18.09,
+        "HL-mAP": 21.14
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 29.41,
+        "HL-IoU": 18.02,
+        "HL-mAP": 21.14
+      }
+    },
+    "svh_race_18": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 22.1,
+        "HL-IoU": 12.26,
+        "HL-mAP": 18.16
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.07,
+        "HL-IoU": 15.56,
+        "HL-mAP": 17.87
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 24.8,
+        "HL-IoU": 15.54,
+        "HL-mAP": 18.96
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 21.56,
+        "HL-IoU": 11.98,
+        "HL-mAP": 15.91
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 22.1,
+        "HL-IoU": 12.26,
+        "HL-mAP": 17.6
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 22.1,
+        "HL-IoU": 12.26,
+        "HL-mAP": 20.19
+      }
+    },
+    "svh_race_23": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 24.3,
+        "HL-IoU": 13.75,
+        "HL-mAP": 21.18
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.58,
+        "HL-IoU": 14.49,
+        "HL-mAP": 21.24
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 24.81,
+        "HL-IoU": 14.02,
+        "HL-mAP": 20.31
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 24.3,
+        "HL-IoU": 13.79,
+        "HL-mAP": 25.03
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 24.3,
+        "HL-IoU": 13.75,
+        "HL-mAP": 20.59
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 24.55,
+        "HL-IoU": 14.29,
+        "HL-mAP": 25.03
+      }
+    },
+    "svh_race_27": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.93,
+        "HL-IoU": 9.7,
+        "HL-mAP": 11.21
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.58,
+        "HL-IoU": 6.15,
+        "HL-mAP": 11.48
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.58,
+        "HL-IoU": 6.15,
+        "HL-mAP": 11.09
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 16.84,
+        "HL-IoU": 9.2,
+        "HL-mAP": 11.39
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.93,
+        "HL-IoU": 9.7,
+        "HL-mAP": 11.47
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 10.53,
+        "HL-IoU": 5.56,
+        "HL-mAP": 10.54
+      }
+    },
+    "svh_race_30": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 24.83,
+        "HL-IoU": 13.81,
+        "HL-mAP": 19.17
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.91,
+        "HL-IoU": 10.43,
+        "HL-mAP": 19.62
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.91,
+        "HL-IoU": 10.44,
+        "HL-mAP": 18.9
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 24.6,
+        "HL-IoU": 14.03,
+        "HL-mAP": 19.65
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 24.83,
+        "HL-IoU": 13.81,
+        "HL-mAP": 20.54
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.06,
+        "HL-IoU": 14.32,
+        "HL-mAP": 19.76
+      }
+    },
+    "svh_race_32": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 4.72,
+        "HL-IoU": 2.37,
+        "HL-mAP": 10.21
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 7.73,
+        "HL-IoU": 3.96,
+        "HL-mAP": 9.36
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 4.72,
+        "HL-IoU": 2.37,
+        "HL-mAP": 10.21
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 4.72,
+        "HL-IoU": 2.37,
+        "HL-mAP": 10.21
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 4.72,
+        "HL-IoU": 2.37,
+        "HL-mAP": 10.21
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 4.72,
+        "HL-IoU": 2.37,
+        "HL-mAP": 10.21
+      }
+    },
+    "svh_race_36": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.88,
+        "HL-IoU": 7.43,
+        "HL-mAP": 10.83
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 9.96,
+        "HL-IoU": 5.21,
+        "HL-mAP": 11.2
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 10.68,
+        "HL-IoU": 5.6,
+        "HL-mAP": 11.01
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.88,
+        "HL-IoU": 7.26,
+        "HL-mAP": 9.94
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 13.88,
+        "HL-IoU": 7.43,
+        "HL-mAP": 11.5
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 14.59,
+        "HL-IoU": 7.85,
+        "HL-mAP": 11.32
+      }
+    },
+    "svh_race_37": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.57,
+        "HL-IoU": 7.86,
+        "HL-mAP": 15.03
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.57,
+        "HL-IoU": 7.83,
+        "HL-mAP": 14.81
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.57,
+        "HL-IoU": 7.86,
+        "HL-mAP": 14.91
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.58,
+        "HL-IoU": 7.28,
+        "HL-mAP": 14.12
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.57,
+        "HL-IoU": 7.86,
+        "HL-mAP": 15.27
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.57,
+        "HL-IoU": 7.84,
+        "HL-mAP": 14.94
+      }
+    },
+    "svh_race_9": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 37.82,
+        "HL-IoU": 23.32,
+        "HL-mAP": 38.21
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 38.91,
+        "HL-IoU": 24.15,
+        "HL-mAP": 41.68
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 39.64,
+        "HL-IoU": 25.17,
+        "HL-mAP": 39.28
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 37.45,
+        "HL-IoU": 22.79,
+        "HL-mAP": 35.92
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 37.82,
+        "HL-IoU": 23.27,
+        "HL-mAP": 37.88
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 37.82,
+        "HL-IoU": 23.32,
+        "HL-mAP": 38.21
+      }
+    },
+    "svh_rugby_12": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 28.51,
+        "HL-IoU": 17.39,
+        "HL-mAP": 21.47
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 35.09,
+        "HL-IoU": 21.0,
+        "HL-mAP": 24.28
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 34.65,
+        "HL-IoU": 20.73,
+        "HL-mAP": 23.71
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 28.51,
+        "HL-IoU": 17.35,
+        "HL-mAP": 21.65
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 28.51,
+        "HL-IoU": 17.35,
+        "HL-mAP": 21.63
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 28.51,
+        "HL-IoU": 17.35,
+        "HL-mAP": 21.71
+      }
+    },
+    "svh_rugby_16": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 18.4,
+        "HL-IoU": 10.07,
+        "HL-mAP": 11.97
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 16.56,
+        "HL-IoU": 9.0,
+        "HL-mAP": 14.04
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 18.4,
+        "HL-IoU": 10.44,
+        "HL-mAP": 12.15
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.79,
+        "HL-IoU": 9.73,
+        "HL-mAP": 11.33
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 18.4,
+        "HL-IoU": 10.07,
+        "HL-mAP": 12.02
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 18.4,
+        "HL-IoU": 10.1,
+        "HL-mAP": 12.69
+      }
+    },
+    "svh_rugby_17": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 4.65,
+        "HL-IoU": 2.33,
+        "HL-mAP": 11.22
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 9.3,
+        "HL-IoU": 4.86,
+        "HL-mAP": 11.9
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 9.3,
+        "HL-IoU": 4.88,
+        "HL-mAP": 12.57
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 5.81,
+        "HL-IoU": 3.83,
+        "HL-mAP": 11.31
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 5.23,
+        "HL-IoU": 2.62,
+        "HL-mAP": 11.23
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 6.4,
+        "HL-IoU": 3.3,
+        "HL-mAP": 10.51
+      }
+    },
+    "svh_rugby_20": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 28.76,
+        "HL-IoU": 16.8,
+        "HL-mAP": 24.03
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 28.32,
+        "HL-IoU": 16.49,
+        "HL-mAP": 22.72
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 28.76,
+        "HL-IoU": 16.8,
+        "HL-mAP": 25.84
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 28.76,
+        "HL-IoU": 16.8,
+        "HL-mAP": 22.13
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 28.76,
+        "HL-IoU": 16.8,
+        "HL-mAP": 25.98
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 28.76,
+        "HL-IoU": 16.8,
+        "HL-mAP": 24.03
+      }
+    },
+    "svh_rugby_21": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 8.28,
+        "HL-IoU": 4.28,
+        "HL-mAP": 11.95
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.38,
+        "HL-IoU": 7.02,
+        "HL-mAP": 12.09
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.38,
+        "HL-IoU": 7.12,
+        "HL-mAP": 12.44
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 8.28,
+        "HL-IoU": 4.28,
+        "HL-mAP": 11.97
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 8.28,
+        "HL-IoU": 4.28,
+        "HL-mAP": 11.84
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 6.37,
+        "HL-IoU": 4.26,
+        "HL-mAP": 11.45
+      }
+    },
+    "svh_rugby_23": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.51,
+        "HL-IoU": 8.36,
+        "HL-mAP": 12.96
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 16.04,
+        "HL-IoU": 8.65,
+        "HL-mAP": 13.25
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.72,
+        "HL-IoU": 10.23,
+        "HL-mAP": 13.36
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.51,
+        "HL-IoU": 8.33,
+        "HL-mAP": 13.33
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 16.04,
+        "HL-IoU": 8.65,
+        "HL-mAP": 13.41
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 16.04,
+        "HL-IoU": 8.67,
+        "HL-mAP": 13.35
+      }
+    },
+    "svh_rugby_25": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.04,
+        "HL-IoU": 8.0,
+        "HL-mAP": 12.24
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.79,
+        "HL-IoU": 8.33,
+        "HL-mAP": 13.0
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 15.04,
+        "HL-IoU": 7.97,
+        "HL-mAP": 13.93
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.02,
+        "HL-IoU": 4.6,
+        "HL-mAP": 10.03
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 15.04,
+        "HL-IoU": 7.97,
+        "HL-mAP": 13.26
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.78,
+        "HL-IoU": 6.75,
+        "HL-mAP": 12.13
+      }
+    },
+    "svh_rugby_27": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 19.65,
+        "HL-IoU": 10.69,
+        "HL-mAP": 16.33
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 29.48,
+        "HL-IoU": 17.29,
+        "HL-mAP": 20.94
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 28.32,
+        "HL-IoU": 19.19,
+        "HL-mAP": 20.56
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 19.65,
+        "HL-IoU": 10.69,
+        "HL-mAP": 16.34
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 19.65,
+        "HL-IoU": 10.66,
+        "HL-mAP": 16.31
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 27.75,
+        "HL-IoU": 15.79,
+        "HL-mAP": 19.78
+      }
+    },
+    "svh_rugby_32": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.11,
+        "HL-IoU": 9.14,
+        "HL-mAP": 15.51
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.13,
+        "HL-IoU": 14.16,
+        "HL-mAP": 17.35
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 20.86,
+        "HL-IoU": 11.61,
+        "HL-mAP": 16.94
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 15.51,
+        "HL-IoU": 8.29,
+        "HL-mAP": 15.03
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.11,
+        "HL-IoU": 9.12,
+        "HL-mAP": 14.77
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.18,
+        "HL-IoU": 9.71,
+        "HL-mAP": 16.03
+      }
+    },
+    "svh_rugby_33": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 13.16,
+        "HL-IoU": 6.91,
+        "HL-mAP": 10.94
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 13.16,
+        "HL-IoU": 7.04,
+        "HL-mAP": 10.87
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 13.16,
+        "HL-IoU": 6.89,
+        "HL-mAP": 11.08
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 12.63,
+        "HL-IoU": 6.63,
+        "HL-mAP": 10.89
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 13.16,
+        "HL-IoU": 6.91,
+        "HL-mAP": 11.1
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 13.16,
+        "HL-IoU": 6.89,
+        "HL-mAP": 11.46
+      }
+    },
+    "svh_soccer_16": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 23.21,
+        "HL-IoU": 12.15,
+        "HL-mAP": 14.5
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 21.43,
+        "HL-IoU": 16.35,
+        "HL-mAP": 15.69
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 23.21,
+        "HL-IoU": 12.15,
+        "HL-mAP": 14.85
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 21.43,
+        "HL-IoU": 13.21,
+        "HL-mAP": 13.33
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 26.79,
+        "HL-IoU": 14.15,
+        "HL-mAP": 14.68
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.0,
+        "HL-IoU": 13.21,
+        "HL-mAP": 15.03
+      }
+    },
+    "svh_soccer_2": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.0,
+        "HL-IoU": 14.96,
+        "HL-mAP": 14.18
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.0,
+        "HL-IoU": 14.17,
+        "HL-mAP": 19.59
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 29.41,
+        "HL-IoU": 16.95,
+        "HL-mAP": 20.39
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 20.59,
+        "HL-IoU": 11.48,
+        "HL-mAP": 11.59
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 23.53,
+        "HL-IoU": 13.22,
+        "HL-mAP": 14.08
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.0,
+        "HL-IoU": 14.17,
+        "HL-mAP": 17.43
+      }
+    },
+    "svh_soccer_23": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 30.1,
+        "HL-IoU": 17.61,
+        "HL-mAP": 20.76
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 35.71,
+        "HL-IoU": 21.47,
+        "HL-mAP": 26.56
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 35.71,
+        "HL-IoU": 21.47,
+        "HL-mAP": 25.0
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 30.1,
+        "HL-IoU": 17.51,
+        "HL-mAP": 18.19
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 30.1,
+        "HL-IoU": 17.56,
+        "HL-mAP": 22.69
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 35.71,
+        "HL-IoU": 21.54,
+        "HL-mAP": 23.19
+      }
+    },
+    "svh_soccer_25": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 23.35,
+        "HL-IoU": 13.12,
+        "HL-mAP": 17.86
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 24.23,
+        "HL-IoU": 14.71,
+        "HL-mAP": 19.13
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 26.43,
+        "HL-IoU": 14.96,
+        "HL-mAP": 19.82
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 21.59,
+        "HL-IoU": 12.07,
+        "HL-mAP": 19.72
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 23.35,
+        "HL-IoU": 13.09,
+        "HL-mAP": 18.16
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 23.35,
+        "HL-IoU": 13.3,
+        "HL-mAP": 19.18
+      }
+    },
+    "svh_soccer_26": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.59,
+        "HL-IoU": 11.11,
+        "HL-mAP": 16.15
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 20.59,
+        "HL-IoU": 14.23,
+        "HL-mAP": 18.1
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 25.0,
+        "HL-IoU": 13.88,
+        "HL-mAP": 19.01
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.59,
+        "HL-IoU": 11.16,
+        "HL-mAP": 17.07
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 21.32,
+        "HL-IoU": 11.93,
+        "HL-mAP": 16.56
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 19.85,
+        "HL-IoU": 11.02,
+        "HL-mAP": 17.25
+      }
+    },
+    "svh_soccer_29": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.3,
+        "HL-IoU": 11.11,
+        "HL-mAP": 12.71
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 28.57,
+        "HL-IoU": 16.17,
+        "HL-mAP": 15.85
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 24.06,
+        "HL-IoU": 16.17,
+        "HL-mAP": 16.24
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.3,
+        "HL-IoU": 11.11,
+        "HL-mAP": 13.71
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 20.3,
+        "HL-IoU": 11.11,
+        "HL-mAP": 14.21
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 23.31,
+        "HL-IoU": 12.92,
+        "HL-mAP": 16.31
+      }
+    },
+    "svh_soccer_33": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 18.08,
+        "HL-IoU": 9.76,
+        "HL-mAP": 23.24
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 28.41,
+        "HL-IoU": 16.28,
+        "HL-mAP": 29.06
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 28.41,
+        "HL-IoU": 16.24,
+        "HL-mAP": 31.91
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.71,
+        "HL-IoU": 9.6,
+        "HL-mAP": 23.56
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 18.08,
+        "HL-IoU": 9.76,
+        "HL-mAP": 27.22
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 24.35,
+        "HL-IoU": 13.64,
+        "HL-mAP": 29.08
+      }
+    },
+    "svh_soccer_39": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 21.04,
+        "HL-IoU": 11.67,
+        "HL-mAP": 22.5
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 25.57,
+        "HL-IoU": 14.56,
+        "HL-mAP": 22.89
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 26.02,
+        "HL-IoU": 14.8,
+        "HL-mAP": 23.17
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 21.04,
+        "HL-IoU": 11.67,
+        "HL-mAP": 22.45
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 21.04,
+        "HL-IoU": 11.67,
+        "HL-mAP": 22.63
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 23.76,
+        "HL-IoU": 13.34,
+        "HL-mAP": 22.15
+      }
+    },
+    "svh_soccer_4": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 22.92,
+        "HL-IoU": 12.69,
+        "HL-mAP": 20.07
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 29.86,
+        "HL-IoU": 17.55,
+        "HL-mAP": 24.54
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 18.75,
+        "HL-IoU": 12.6,
+        "HL-mAP": 20.38
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.97,
+        "HL-IoU": 8.49,
+        "HL-mAP": 18.97
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 22.92,
+        "HL-IoU": 12.55,
+        "HL-mAP": 19.28
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 28.47,
+        "HL-IoU": 16.14,
+        "HL-mAP": 24.55
+      }
+    },
+    "svh_soccer_40": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 19.42,
+        "HL-IoU": 10.38,
+        "HL-mAP": 13.12
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.23,
+        "HL-IoU": 6.51,
+        "HL-mAP": 11.66
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.11,
+        "HL-IoU": 8.33,
+        "HL-mAP": 12.69
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 15.11,
+        "HL-IoU": 11.67,
+        "HL-mAP": 12.96
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 19.42,
+        "HL-IoU": 10.38,
+        "HL-mAP": 13.13
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 7.91,
+        "HL-IoU": 4.03,
+        "HL-mAP": 12.27
+      }
+    },
+    "svh_volleyball_10": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.2,
+        "HL-IoU": 6.95,
+        "HL-mAP": 11.3
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.6,
+        "HL-IoU": 9.42,
+        "HL-mAP": 12.03
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.0,
+        "HL-IoU": 6.29,
+        "HL-mAP": 11.21
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.4,
+        "HL-IoU": 7.66,
+        "HL-mAP": 11.17
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.6,
+        "HL-IoU": 6.51,
+        "HL-mAP": 10.66
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.0,
+        "HL-IoU": 8.82,
+        "HL-mAP": 11.95
+      }
+    },
+    "svh_volleyball_17": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.81,
+        "HL-IoU": 6.71,
+        "HL-mAP": 8.97
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 10.74,
+        "HL-IoU": 5.56,
+        "HL-mAP": 8.62
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.16,
+        "HL-IoU": 5.78,
+        "HL-mAP": 8.61
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.5,
+        "HL-IoU": 4.97,
+        "HL-mAP": 9.02
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.16,
+        "HL-IoU": 5.79,
+        "HL-mAP": 8.8
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.16,
+        "HL-IoU": 5.82,
+        "HL-mAP": 9.07
+      }
+    },
+    "svh_volleyball_22": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 18.52,
+        "HL-IoU": 10.05,
+        "HL-mAP": 14.23
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.86,
+        "HL-IoU": 10.14,
+        "HL-mAP": 12.93
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.18,
+        "HL-IoU": 9.87,
+        "HL-mAP": 13.28
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 14.81,
+        "HL-IoU": 7.87,
+        "HL-mAP": 12.67
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.52,
+        "HL-IoU": 10.07,
+        "HL-mAP": 14.09
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 16.5,
+        "HL-IoU": 10.18,
+        "HL-mAP": 12.86
+      }
+    },
+    "svh_volleyball_25": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 23.57,
+        "HL-IoU": 13.22,
+        "HL-mAP": 17.67
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 22.05,
+        "HL-IoU": 12.37,
+        "HL-mAP": 17.62
+      },
+      "Independent": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 23.95,
+        "HL-IoU": 13.43,
+        "HL-mAP": 18.5
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 22.43,
+        "HL-IoU": 12.5,
+        "HL-mAP": 17.39
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 23.57,
+        "HL-IoU": 13.22,
+        "HL-mAP": 18.17
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 23.95,
+        "HL-IoU": 13.43,
+        "HL-mAP": 18.52
+      }
+    },
+    "svh_volleyball_28": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 7.84,
+        "HL-IoU": 4.89,
+        "HL-mAP": 16.51
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.8,
+        "HL-IoU": 5.13,
+        "HL-mAP": 16.49
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.41,
+        "HL-IoU": 4.88,
+        "HL-mAP": 16.72
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 10.59,
+        "HL-IoU": 5.54,
+        "HL-mAP": 17.27
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 7.84,
+        "HL-IoU": 4.89,
+        "HL-mAP": 16.42
+      },
+      "SparseFrames": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 9.02,
+        "HL-IoU": 4.67,
+        "HL-mAP": 16.8
+      }
+    },
+    "svh_volleyball_3": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.3,
+        "HL-IoU": 6.5,
+        "HL-mAP": 10.89
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 12.3,
+        "HL-IoU": 6.46,
+        "HL-mAP": 11.38
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 8.33,
+        "HL-IoU": 4.31,
+        "HL-mAP": 10.71
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 10.71,
+        "HL-IoU": 5.61,
+        "HL-mAP": 10.93
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.11,
+        "HL-IoU": 5.83,
+        "HL-mAP": 11.09
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 6.75,
+        "HL-IoU": 3.47,
+        "HL-mAP": 10.48
+      }
+    },
+    "svh_volleyball_30": {
+      "Direct": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 12.6,
+        "HL-IoU": 6.62,
+        "HL-mAP": 14.4
+      },
+      "DirectRubric": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 12.6,
+        "HL-IoU": 6.72,
+        "HL-mAP": 14.51
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.6,
+        "HL-IoU": 6.65,
+        "HL-mAP": 13.95
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.63,
+        "HL-IoU": 7.76,
+        "HL-mAP": 14.96
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.6,
+        "HL-IoU": 6.62,
+        "HL-mAP": 13.97
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.6,
+        "HL-IoU": 6.64,
+        "HL-mAP": 13.76
+      }
+    },
+    "svh_volleyball_32": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 8.1,
+        "HL-IoU": 4.22,
+        "HL-mAP": 12.95
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.96,
+        "HL-IoU": 6.85,
+        "HL-mAP": 14.17
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 5.67,
+        "HL-IoU": 2.92,
+        "HL-mAP": 12.87
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 9.31,
+        "HL-IoU": 5.04,
+        "HL-mAP": 13.3
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 8.1,
+        "HL-IoU": 4.22,
+        "HL-mAP": 12.94
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 8.1,
+        "HL-IoU": 4.22,
+        "HL-mAP": 12.95
+      }
+    },
+    "svh_volleyball_37": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.53,
+        "HL-IoU": 7.68,
+        "HL-mAP": 12.51
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.24,
+        "HL-IoU": 10.04,
+        "HL-mAP": 13.73
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 18.24,
+        "HL-IoU": 10.04,
+        "HL-mAP": 13.33
+      },
+      "NoMerge": {
+        "HL-Hit1": 100.0,
+        "HL-Hitk": 12.16,
+        "HL-IoU": 6.35,
+        "HL-mAP": 11.78
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.86,
+        "HL-IoU": 7.86,
+        "HL-mAP": 13.21
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.53,
+        "HL-IoU": 7.68,
+        "HL-mAP": 12.42
+      }
+    },
+    "svh_volleyball_4": {
+      "Direct": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.04,
+        "HL-IoU": 7.31,
+        "HL-mAP": 12.5
+      },
+      "DirectRubric": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 12.32,
+        "HL-IoU": 6.43,
+        "HL-mAP": 12.94
+      },
+      "Independent": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 14.13,
+        "HL-IoU": 8.33,
+        "HL-mAP": 13.37
+      },
+      "NoMerge": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 17.39,
+        "HL-IoU": 9.52,
+        "HL-mAP": 13.15
+      },
+      "SeedOnlyWriteback": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 13.04,
+        "HL-IoU": 7.31,
+        "HL-mAP": 12.89
+      },
+      "SparseFrames": {
+        "HL-Hit1": 0.0,
+        "HL-Hitk": 11.59,
+        "HL-IoU": 6.08,
+        "HL-mAP": 12.96
+      }
+    }
+  },
+  "requests": {
+    "attempted": 2100,
+    "completed": 2100,
+    "failed": 0,
+    "reused": {},
+    "tokens": 19813808
+  },
+  "scope_sha256": "ee0109794eabd06e629542e71abc6e579aa3f82a90824a4deede4dd7f0febf32",
+  "worker_exits": [
+    {
+      "attempts": 420,
+      "card": 0,
+      "seconds": 682.0258542519296,
+      "tokens": 3961307
+    },
+    {
+      "attempts": 420,
+      "card": 1,
+      "seconds": 704.4534656779142,
+      "tokens": 3965614
+    },
+    {
+      "attempts": 420,
+      "card": 2,
+      "seconds": 696.8273983980762,
+      "tokens": 3962847
+    },
+    {
+      "attempts": 420,
+      "card": 3,
+      "seconds": 686.4146400369937,
+      "tokens": 3962958
+    },
+    {
+      "attempts": 420,
+      "card": 4,
+      "seconds": 704.6373935019365,
+      "tokens": 3961082
+    }
+  ]
+}

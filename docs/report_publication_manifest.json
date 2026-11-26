@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-17",
+  "updated_at": "2026-11-26",
   "scope": "All active MERIT docs/*.md except the curated index, plus related QVHighlights-ZeroShot docs/*.md. Historical frozen plan publications retained. Raw experiment artifacts are not implicitly published.",
   "standing_user_instruction": "Whenever pushing project updates, include newly created or updated reports, analyses, research plans, and document indexes.",
   "path_aliases": {
@@ -16,7 +16,9 @@
     "$PPT_MASTER_ROOT": "installed presentation skill location; configure separately",
     "$PPT_DOCUMENT_RUNTIME": "temporary documentation runtime; not the experiment environment",
     "$HIGHLIGHTJEV_ROOT": "VideoJev research runs, weights and environment; not bundled",
-    "$CODEX_SKILLS_ROOT": "installed local skills; not bundled"
+    "$CODEX_SKILLS_ROOT": "installed local skills; not bundled",
+    "$HIGHLIGHTJEV_LEGACY_ROOT": "historical HighlightJEV runs on a separate local volume",
+    "$TEMP_ROOT": "historical temporary runtime path"
   },
   "files": [
     {
@@ -23519,22 +23521,1041 @@
       "source_sha256": "3aa4c3138d4a22d522bf1ad1dcbfa9de0462736018300bd3b6be4a55d68b3d86",
       "publication_sha256": "3aa4c3138d4a22d522bf1ad1dcbfa9de0462736018300bd3b6be4a55d68b3d86",
       "basis": "publication_cpu_verification_receipt"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_global_anchors_2026-11-24/report.md",
+      "destination": "docs/artifacts/highlightjev_global_anchors_2026-11-24/report.md",
+      "source_sha256": "8f8e8b5eb5aa0ad4a97eb8264caf748aeb45121458e01a595d9d1e130e6d877a",
+      "publication_sha256": "47c8b7c5ed3fe24e594dfe56c1ba148ccf97931169e1b95ebbac011c93731894",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_global_anchors_2026-11-24/oracle100.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_global_anchors_2026-11-24/per_source.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_global_anchors_2026-11-24/per_window.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_global_anchors_2026-11-24/top5_transitions.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_global_anchors_2026-11-24/results.json",
+      "destination": "docs/artifacts/highlightjev_global_anchors_2026-11-24/results.json",
+      "source_sha256": "17f010088eacfacfabcafda151860b8be9072436b894a03bbde8b73f326ff993",
+      "publication_sha256": "17f010088eacfacfabcafda151860b8be9072436b894a03bbde8b73f326ff993",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_mr_global_anchors_2026-11-24/report.md",
+      "destination": "docs/artifacts/highlightjev_mr_global_anchors_2026-11-24/report.md",
+      "source_sha256": "22321dfdc098abbf1854f81f6f481f0193d0a23def59cb8d798aea140f37f569",
+      "publication_sha256": "563e78684548d02f0286e0e9f3cb396f15ddb07200966f926a1e9a40b749fd6a",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_ROOT/mr_global_anchors_20261124_v1",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_mr_global_anchors_2026-11-24/curves_before_metrics.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_mr_global_anchors_2026-11-24/results.json",
+      "destination": "docs/artifacts/highlightjev_mr_global_anchors_2026-11-24/results.json",
+      "source_sha256": "a4eb02cd3ce636f3725d0b9fcbe7fbe760614d1778eaffe6ba67ec376f138105",
+      "publication_sha256": "a4eb02cd3ce636f3725d0b9fcbe7fbe760614d1778eaffe6ba67ec376f138105",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "HIGHLIGHTJEV_RUNS:qv_pin_replication_20261122_v1/report.md",
+      "destination": "docs/artifacts/highlightjev_qv_pin_replication_2026-11-22/report.md",
+      "source_sha256": "a4586fdf50b7af197fababfb64c5a545ff095b37e6c7a422791b0790a13deb5d",
+      "publication_sha256": "a4586fdf50b7af197fababfb64c5a545ff095b37e6c7a422791b0790a13deb5d",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "HIGHLIGHTJEV_RUNS:qv_pin_replication_20261122_v1/results.json",
+      "destination": "docs/artifacts/highlightjev_qv_pin_replication_2026-11-22/results.json",
+      "source_sha256": "3248e43b349acce4366187272c4c319401ef9591c9f09f307f8dfe1ef8890ef3",
+      "publication_sha256": "3248e43b349acce4366187272c4c319401ef9591c9f09f307f8dfe1ef8890ef3",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_global_anchors_2026-11-24/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_global_anchors_2026-11-24/per_game.csv",
+      "source_sha256": "6fa1caa861c670423a684b550ac0fca4a519029755e274a1ac723d3881545885",
+      "publication_sha256": "bbb547590e61abcb69df5ca7964e78472419ba16a7a627887bceb27fe26bb5b4",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_global_anchors_2026-11-24/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_global_anchors_2026-11-24/report.md",
+      "source_sha256": "a17f1f80582f43249bc973bb87bfe9bfd06480512ad6ef0480fd4d35e7fcb6a5",
+      "publication_sha256": "3f9aaa182415e65a5d6eb0c91feff316696912a37f373d8c2d1a7f806d4ccda7",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_svh_global_anchors_2026-11-24/predictions_seal.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_global_anchors_2026-11-24/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_global_anchors_2026-11-24/results.json",
+      "source_sha256": "3dbdd16a4313ed57f77d471ee5e0d166212a2d8561bb415d91627bc33bdd99ce",
+      "publication_sha256": "3dbdd16a4313ed57f77d471ee5e0d166212a2d8561bb415d91627bc33bdd99ce",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_choice_review_qv20_mr20_2026-11-18/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_choice_review_qv20_mr20_2026-11-18/results.json",
+      "source_sha256": "c68f5ac4df69e05094bbfd8fdbde497ccba22c9d340206584b4f4ec7653520d0",
+      "publication_sha256": "c68f5ac4df69e05094bbfd8fdbde497ccba22c9d340206584b4f4ec7653520d0",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/metrics.json",
+      "destination": "docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/metrics.json",
+      "source_sha256": "1b20c4f949562f3fd55ab669c7a1bc67b5b6d98ed0e7b613b794d1218df81cf3",
+      "publication_sha256": "1b20c4f949562f3fd55ab669c7a1bc67b5b6d98ed0e7b613b794d1218df81cf3",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/paired_cases.csv",
+      "destination": "docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/paired_cases.csv",
+      "source_sha256": "58f8d68b5001266d10d957e242c27b34e4a6b716a05e1ecde6da43827e4de7ca",
+      "publication_sha256": "c8a87dd131ad0dbd03c41d34e5b90dad67d795e004fd7a8c6378c7902045b724",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/selection_diagnostics.json",
+      "destination": "docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/selection_diagnostics.json",
+      "source_sha256": "7e62cabe8ea3a5556705145e50641ff5fe096946012d11e4c75bd2e97615f40e",
+      "publication_sha256": "7e62cabe8ea3a5556705145e50641ff5fe096946012d11e4c75bd2e97615f40e",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/stage_effects.json",
+      "destination": "docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/stage_effects.json",
+      "source_sha256": "ebe262357ef85b3b374bae6d05d4c816e906a135bae58f5f9fd5f440394bfe91",
+      "publication_sha256": "ebe262357ef85b3b374bae6d05d4c816e906a135bae58f5f9fd5f440394bfe91",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_flow_2026-11-18/pilot_verified/metrics.json",
+      "destination": "docs/artifacts/highlightjev_valen_flow_2026-11-18/pilot_verified/metrics.json",
+      "source_sha256": "1c825ea7fd8fbeee55b910f341704bcba9d2dde52c5625f587075e19bcc5ccc5",
+      "publication_sha256": "1c825ea7fd8fbeee55b910f341704bcba9d2dde52c5625f587075e19bcc5ccc5",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_heldout_qv100_mr100_2026-11-18/per_case.csv",
+      "destination": "docs/artifacts/highlightjev_valen_heldout_qv100_mr100_2026-11-18/per_case.csv",
+      "source_sha256": "172423ed4da142f98ddde47265b3193fbafd2bee94d4877f1078d5d8a0bfa534",
+      "publication_sha256": "6d33120021f95c717e941eda57f6ae5c08ed5c2682bb9b9822efef872918f986",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_heldout_qv100_mr100_2026-11-18/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_heldout_qv100_mr100_2026-11-18/results.json",
+      "source_sha256": "6201c495f9a7329885d46aecbc2ff71911cc245dd7b5d867b72c1369be841735",
+      "publication_sha256": "6201c495f9a7329885d46aecbc2ff71911cc245dd7b5d867b72c1369be841735",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_evidence_mr_holdout80_2026-11-24/report.md",
+      "destination": "docs/artifacts/highlightjev_valen_m3_evidence_mr_holdout80_2026-11-24/report.md",
+      "source_sha256": "e14c64c514a0e3623c2717f4f991280c6d8008a461f2110ee6da40ab17f6f796",
+      "publication_sha256": "fc9cc195bec7c9d454e8eb594fcc53215cfd6f65e6d567f207daada62ed19ba0",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_m3_evidence_mr_holdout80_2026-11-24/predictions_before_labels.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_evidence_mr_holdout80_2026-11-24/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_m3_evidence_mr_holdout80_2026-11-24/results.json",
+      "source_sha256": "fcd0196d90c5178c19ffa66b88e78faf6f8b7c9fc91d28a02aafdc78db28dd7f",
+      "publication_sha256": "fcd0196d90c5178c19ffa66b88e78faf6f8b7c9fc91d28a02aafdc78db28dd7f",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_evidence_svh_expand35_2026-11-24/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_valen_m3_evidence_svh_expand35_2026-11-24/per_game.csv",
+      "source_sha256": "e7a426164b733e4fe453d3783efbd74fa73d97ebd4b6dedff67dea59f767b69c",
+      "publication_sha256": "26605341ecddea40f907b83c5f933ff5cb2972212243581c6ea11ac0ea4e8816",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_evidence_svh_expand35_2026-11-24/report.md",
+      "destination": "docs/artifacts/highlightjev_valen_m3_evidence_svh_expand35_2026-11-24/report.md",
+      "source_sha256": "ae576590be2bf64281bfc562a58f6af42a010ffb46cb9f42037240c5177e5f18",
+      "publication_sha256": "66d6dbaa311ac8b87c7c6cc6c32678a4b7c64570d759ee41b0dff838653bd608",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_m3_evidence_svh_expand35_2026-11-24/predictions_before_new_labels.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_evidence_svh_expand35_2026-11-24/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_m3_evidence_svh_expand35_2026-11-24/results.json",
+      "source_sha256": "c3e6e18e4e493b3baa4a8e0edafbcc672232c3fca3cdc88070a69a4a4ff0373d",
+      "publication_sha256": "c3e6e18e4e493b3baa4a8e0edafbcc672232c3fca3cdc88070a69a4a4ff0373d",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "HIGHLIGHTJEV_RUNS:valen_m3_exact2_direct_mr1888_20261125_v1/direct_nomination_preflight.json",
+      "destination": "docs/artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/direct_nomination_preflight.json",
+      "source_sha256": "d80cb232ba7e1d08120beb5c564c54585f25caf8339e33517b46602e11a39d65",
+      "publication_sha256": "d80cb232ba7e1d08120beb5c564c54585f25caf8339e33517b46602e11a39d65",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/per_case.csv",
+      "destination": "docs/artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/per_case.csv",
+      "source_sha256": "0a511bf923da6e496998d1e7fa14cdf86acc0c710a9de49530a3ae0eadc8f1ca",
+      "publication_sha256": "f751824c9d0321a783e40d3b0fdbebbef7466d05e9cebdbd4a69e0753038152f",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/report.md",
+      "destination": "docs/artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/report.md",
+      "source_sha256": "87a5493d7cdd89dadd2f4227e5fbfdb67852c7e74aa8d92b4963470b6ebca40b",
+      "publication_sha256": "c4388e1d72197aa5391f8890237586347447601c7fe155b6b8091d5cd76706c7",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/event_decisions.csv"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/results.json",
+      "source_sha256": "106e1df3309d857ef33fbad148f43cae43483459412387b01495a7eb31c834e4",
+      "publication_sha256": "106e1df3309d857ef33fbad148f43cae43483459412387b01495a7eb31c834e4",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/per_case.csv",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/per_case.csv",
+      "source_sha256": "dba508d1e2482babec92f77afa8709831781a9d063443253894858579e96b855",
+      "publication_sha256": "6e1a238834e0d44988f0a155006670e66918f3f39e85e505f2ca835fe2340600",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/report.md",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/report.md",
+      "source_sha256": "f917536d65a499197ea2663233533e672c72f90ea26a8c180f34038a76c0f7e9",
+      "publication_sha256": "f917536d65a499197ea2663233533e672c72f90ea26a8c180f34038a76c0f7e9",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/results.json",
+      "source_sha256": "41fc7a5b5782c4914e59984df60b8316003c932fb5d46b4e6c01fce540d3183b",
+      "publication_sha256": "41fc7a5b5782c4914e59984df60b8316003c932fb5d46b4e6c01fce540d3183b",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_svh70_2026-11-26/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_svh70_2026-11-26/per_game.csv",
+      "source_sha256": "346b5261890d28cc22a4acff5d3ec6dba82e249f58845bd0477d949fb52a72ae",
+      "publication_sha256": "3e7b79523f90127bbe11218dd3ae8bd9c9997feb593548820dbd3b7cab1a22cf",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_svh70_2026-11-26/report.md",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_svh70_2026-11-26/report.md",
+      "source_sha256": "00dab748f1e62cb7013ae37042d5a50f874cd88233c2adf5bc49826fc158ad0b",
+      "publication_sha256": "00dab748f1e62cb7013ae37042d5a50f874cd88233c2adf5bc49826fc158ad0b",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_svh70_2026-11-26/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_svh70_2026-11-26/results.json",
+      "source_sha256": "4c668a832296f26a68418c136774add5b82558525515bfa1ab03a65b7489cd99",
+      "publication_sha256": "4c668a832296f26a68418c136774add5b82558525515bfa1ab03a65b7489cd99",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/per_game.csv",
+      "source_sha256": "f60a0b330e18a68679e3b7fd50e241b21d3032b3fe881d421a6da0c7b84deabc",
+      "publication_sha256": "80b8423a1a95884f32d50119b34f8f65ac4d9598befffbb99e310913f5dd7b1b",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/report.md",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/report.md",
+      "source_sha256": "5518f64900bbf4715bf743bc80f1a157fa1ce8dfea5f8217e9f7f78a29141abe",
+      "publication_sha256": "5518f64900bbf4715bf743bc80f1a157fa1ce8dfea5f8217e9f7f78a29141abe",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/results.json",
+      "source_sha256": "aa612d06184efa55a9acb11c6f6ec1437add27da555033e0d6c63fcc3bd7d7cd",
+      "publication_sha256": "aa612d06184efa55a9acb11c6f6ec1437add27da555033e0d6c63fcc3bd7d7cd",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_native3_full_2026-11-24/mrhisum_per_case.csv",
+      "destination": "docs/artifacts/highlightjev_valen_m3_native3_full_2026-11-24/mrhisum_per_case.csv",
+      "source_sha256": "e386fc02eb3432d56ff0cc115fac4ad3372f14add36dbf6b71248b52e108c720",
+      "publication_sha256": "5c6a604e7a8bbf538cc1cf2d608dde78e8f680f9a8153736506767c157b693de",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_native3_full_2026-11-24/qv_per_case.csv",
+      "destination": "docs/artifacts/highlightjev_valen_m3_native3_full_2026-11-24/qv_per_case.csv",
+      "source_sha256": "f33904d7ca051c41bf2eea8c26fe6ebde6cde866f27acc45ab181019f1c83eac",
+      "publication_sha256": "649bc6e6195a7cb216e3ddbb8f6b6ef8ad7bf358f68aaad479ea1092159fd3f6",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_native3_full_2026-11-24/report.md",
+      "destination": "docs/artifacts/highlightjev_valen_m3_native3_full_2026-11-24/report.md",
+      "source_sha256": "48fa952ed9404d5ca73c13e7a7f4c92bbe43e34b2f997f34c3abaddfd15e16d1",
+      "publication_sha256": "06de6dfd9592e6a65327fdec6ae308e1a54fb7f96369374d31109cd0c7d32ceb",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_m3_native3_full_2026-11-24/per_event.csv"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_native3_full_2026-11-24/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_m3_native3_full_2026-11-24/results.json",
+      "source_sha256": "c46d04450bcaa11ccbd5e0d16a86f68a3b4500df2932b0174cf4f40c3fce8a3f",
+      "publication_sha256": "c46d04450bcaa11ccbd5e0d16a86f68a3b4500df2932b0174cf4f40c3fce8a3f",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_qv100_mr100_2026-11-19/per_case.csv",
+      "destination": "docs/artifacts/highlightjev_valen_m3_qv100_mr100_2026-11-19/per_case.csv",
+      "source_sha256": "c0d27e44dd7e01316148dc11694bb4c4b00b13df48561a4f9535ae609fdec9f0",
+      "publication_sha256": "a6098db3f171b82ada12ff72b2f1d1d8272c8c7e289dfba5858a7978dcbd9c82",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_mr100_tie_sentence_2026-11-24/report.md",
+      "destination": "docs/artifacts/highlightjev_valen_mr100_tie_sentence_2026-11-24/report.md",
+      "source_sha256": "3a5cbee23fdecaa30b8da38e39329ca5d920b9fe47dbe6134ad9b384ead7726e",
+      "publication_sha256": "345dacf9f548ed07193f58592158f2bf4426063651ce1d117ecf18528bc410db",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_mr100_tie_sentence_2026-11-24/historical_replay.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_mr100_tie_sentence_2026-11-24/route_seal.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_mr100_tie_sentence_2026-11-24/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_mr100_tie_sentence_2026-11-24/results.json",
+      "source_sha256": "e8da9c36e54dd3f79c9df4ff7caefdd79314a65831a7febe571b7ac3e6c253ac",
+      "publication_sha256": "e8da9c36e54dd3f79c9df4ff7caefdd79314a65831a7febe571b7ac3e6c253ac",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_oracles_qv100_mr100_2026-11-19/per_case.csv",
+      "destination": "docs/artifacts/highlightjev_valen_oracles_qv100_mr100_2026-11-19/per_case.csv",
+      "source_sha256": "1faeddfab5d7b3e34e0111cc35de0cecd440abd00c3805a19e28a8faf3c5e0a2",
+      "publication_sha256": "4cb9572982f41bea4fde48a6d26f299629818f1a31b4ae3a696009205ebc1b93",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_oracles_qv100_mr100_2026-11-19/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_oracles_qv100_mr100_2026-11-19/results.json",
+      "source_sha256": "8bac13e531c742361924a84de7089ae369e6f38231e90aa487e230690470e3cf",
+      "publication_sha256": "8bac13e531c742361924a84de7089ae369e6f38231e90aa487e230690470e3cf",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_paired_value_review_qv100_mr100_2026-11-20/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_paired_value_review_qv100_mr100_2026-11-20/results.json",
+      "source_sha256": "2bc0729e1df347354e7777144d0c70ddebfccff63d91d08f5bd6d7b46396a988",
+      "publication_sha256": "70c741cc0fecfc659dfe66fb8da312fc64fe883a775285a4b50dca297854c06b",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv100_low_rank_evidence_2026-11-23/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_qv100_low_rank_evidence_2026-11-23/results.json",
+      "source_sha256": "40576cff03fe36ee78fa6b7f13fb52c4bffdf26e50d1482ff587969739ff359d",
+      "publication_sha256": "40576cff03fe36ee78fa6b7f13fb52c4bffdf26e50d1482ff587969739ff359d",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv100_pinned_m2_misses_2026-11-23/per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv100_pinned_m2_misses_2026-11-23/per_video.csv",
+      "source_sha256": "0f47b21734aa1e41509d5f96807da64624883a15e5ecc3ce6028e9006015ddf9",
+      "publication_sha256": "7d1778517724e371a03498c279c35849b63f0326c833e211530bfaec22f28d87",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv100_pinned_m2_misses_2026-11-23/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_qv100_pinned_m2_misses_2026-11-23/results.json",
+      "source_sha256": "f40a42e862111f676da0ddd38397de532a0c6e10848ffb5d741ca97fb8e376e9",
+      "publication_sha256": "f40a42e862111f676da0ddd38397de532a0c6e10848ffb5d741ca97fb8e376e9",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv100_top1_vote_oracle_2026-11-24/per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv100_top1_vote_oracle_2026-11-24/per_video.csv",
+      "source_sha256": "c4258f3a3ac6b872a7f5843edd471c206cdd9cda5abc629524234ad0524ec181",
+      "publication_sha256": "0df26bd95ef8c1985abf77c3cdfb459e74bc97e6e9a1f3d0d999f6ef83db936c",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv100_top1_vote_oracle_2026-11-24/protocol.md",
+      "destination": "docs/artifacts/highlightjev_valen_qv100_top1_vote_oracle_2026-11-24/protocol.md",
+      "source_sha256": "a962c4667c3998418bc7ef9f46cb3797d253f380b4fcb3f52bdc497d0752a120",
+      "publication_sha256": "a962c4667c3998418bc7ef9f46cb3797d253f380b4fcb3f52bdc497d0752a120",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv100_top1_vote_oracle_2026-11-24/report.md",
+      "destination": "docs/artifacts/highlightjev_valen_qv100_top1_vote_oracle_2026-11-24/report.md",
+      "source_sha256": "59642c03bd59a0ec6e31ed360c66d2957e693c1fcc1b10bd75cdee2c6f9890c1",
+      "publication_sha256": "4f7b1a971ff0dcf5daf8cc363aab4e055c6004799bcfe626a51e3c67f8c253d1",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv100_top1_vote_oracle_2026-11-24/ranking_freeze.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv100_top1_vote_oracle_2026-11-24/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_qv100_top1_vote_oracle_2026-11-24/results.json",
+      "source_sha256": "53f94d7bb11a261a34c7478fa650744750d2a17b499879449b42311dd5eab949",
+      "publication_sha256": "53f94d7bb11a261a34c7478fa650744750d2a17b499879449b42311dd5eab949",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv200_m3_pin_replay_2026-11-23/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_qv200_m3_pin_replay_2026-11-23/results.json",
+      "source_sha256": "9edff7a85b1a4a5d0880eee3c1f1baf3e97de2ba05646c1f750b5fcd89ebcaec",
+      "publication_sha256": "9edff7a85b1a4a5d0880eee3c1f1baf3e97de2ba05646c1f750b5fcd89ebcaec",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv200_m3_pin_replay_2026-11-23/test_per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv200_m3_pin_replay_2026-11-23/test_per_video.csv",
+      "source_sha256": "e0e07c79ee70efcbf4cf1176be30f7f78d85b382e1101632ee5b6206bb220685",
+      "publication_sha256": "e887dc7de1fbbc45a386c6825e5e9c79c8f8c5eadb37cc4cbbc5c2baaa569583",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv200_m3_pin_replay_2026-11-23/val_per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv200_m3_pin_replay_2026-11-23/val_per_video.csv",
+      "source_sha256": "18d1fbe70f0a6a004e28e21f28eaf3a421941597110a03dd25562ddaae60a7e1",
+      "publication_sha256": "6a408e87d09f1f6bf66d6532f6aef35f008afc09cf3dc754842e1e003d72a7dc",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_choice_top1_review_2026-11-24/per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv_choice_top1_review_2026-11-24/per_video.csv",
+      "source_sha256": "336c097a8361fb2873bf8bdddcd43965fb44951128606e08f81ea0ab31dea011",
+      "publication_sha256": "d6163d3ecee1ce88a8636cb138f59bd32a74a5caf2558acd940c15b4578e47aa",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_choice_top1_review_2026-11-24/report.md",
+      "destination": "docs/artifacts/highlightjev_valen_qv_choice_top1_review_2026-11-24/report.md",
+      "source_sha256": "527bfb55ad6bbd50ff702e75d40df803c0a6b06786a19a184e3bfac14f2b742b",
+      "publication_sha256": "381884f8d05f94c183867aa76d7b2695cc15e60c0649e066d0ffae31a0f3634f",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_choice_top1_review_2026-11-24/route_freeze.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_choice_top1_review_2026-11-24/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_qv_choice_top1_review_2026-11-24/results.json",
+      "source_sha256": "8c6ac50abed4c1575b2bf29d0c987bf75ab80b0e0849f9c6464c5ab27b2742c1",
+      "publication_sha256": "8c6ac50abed4c1575b2bf29d0c987bf75ab80b0e0849f9c6464c5ab27b2742c1",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_m2_adaptive_slots_2026-11-21/per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv_m2_adaptive_slots_2026-11-21/per_video.csv",
+      "source_sha256": "f21a2340944439aeb1f70bb8523adfc002de7a9c599d49ab2f915f5396934d3c",
+      "publication_sha256": "526a9b75363cdc491ac9a3314bb9ba98dfb80651f10d1bdb8f104408b916c669",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_m2_event_preserving_swaps_2026-11-23/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_qv_m2_event_preserving_swaps_2026-11-23/results.json",
+      "source_sha256": "ded00f3a0bd0e02708744919804285f217525acb3228b16e6216ee382eb4ca7a",
+      "publication_sha256": "ded00f3a0bd0e02708744919804285f217525acb3228b16e6216ee382eb4ca7a",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_m2_event_preserving_swaps_2026-11-23/test_per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv_m2_event_preserving_swaps_2026-11-23/test_per_video.csv",
+      "source_sha256": "733c97db148364cb9085fab47149539e4297367d36311572fe9696af6fd74a15",
+      "publication_sha256": "fee64e776b49cfb416a1ee2ba03dee9701ba691e5e2516bade88772deeba295f",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_m2_event_preserving_swaps_2026-11-23/val_per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv_m2_event_preserving_swaps_2026-11-23/val_per_video.csv",
+      "source_sha256": "08eced8513199854c494244184cbf4c16861d48752b368afc056c80275c76b01",
+      "publication_sha256": "c39c39b887fe43e92a96ae8b429e621e88de06caf42b1e5fd58a70c5e59fbf22",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_query_match_diagnosis_2026-11-21/per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv_query_match_diagnosis_2026-11-21/per_video.csv",
+      "source_sha256": "1791f84a69e96d52c6635edded1016527cf4dbb4107c61062827b1e92ad3db5a",
+      "publication_sha256": "fd446d763067be0c6e2e1d9c0e410ef49fb7cdbaa883e258cef035158ce2fae7",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_query_match_gate_2026-11-22/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_qv_query_match_gate_2026-11-22/results.json",
+      "source_sha256": "4794ffd75af64dc8e48e627df2ddb02210163600a3665abc4c54f0e6d1d65dd5",
+      "publication_sha256": "4794ffd75af64dc8e48e627df2ddb02210163600a3665abc4c54f0e6d1d65dd5",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_query_match_gate_2026-11-22/test_per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv_query_match_gate_2026-11-22/test_per_video.csv",
+      "source_sha256": "e277ac438408da0a8a7b0edbdf34ef8dacbd9b55bf065959c41b20e44f4575a5",
+      "publication_sha256": "1061ce3e74115ab45a9be246a3efd130006445d65fc2ee89cc43290534b034f3",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_query_match_pin_top1_2026-11-22/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_qv_query_match_pin_top1_2026-11-22/results.json",
+      "source_sha256": "b4d0f25310adc262e17325839453f79e21991f3c16d4207aa730d95f9c452867",
+      "publication_sha256": "b4d0f25310adc262e17325839453f79e21991f3c16d4207aa730d95f9c452867",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_query_match_pin_top1_2026-11-22/test_per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv_query_match_pin_top1_2026-11-22/test_per_video.csv",
+      "source_sha256": "712f7d3f670b6681636fb618d5fb9244bdd247d4a9ad8f58d4902e1684fd22d2",
+      "publication_sha256": "fe5425f56bb4fb5a1b4e029214676bd9817379477da2e4028ae75d7e76614748",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_qv_query_match_pin_top1_2026-11-22/val_per_video.csv",
+      "destination": "docs/artifacts/highlightjev_valen_qv_query_match_pin_top1_2026-11-22/val_per_video.csv",
+      "source_sha256": "4e1042f2c4a8b2c1837f4fb2f78293ddce5236857623bd1fd78cc5255610a310",
+      "publication_sha256": "2d807d256f3247dbfb8ab2e2a35cd7fe289e959fff30d383b4e0a23d13c4f0a4",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_single_dimension_review_qv100_mr100_2026-11-20/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_single_dimension_review_qv100_mr100_2026-11-20/results.json",
+      "source_sha256": "b1ac32e32af6b0393c2661201bb8bcd335f1c5885b9b209f2e46fffaa89eb9fe",
+      "publication_sha256": "b1ac32e32af6b0393c2661201bb8bcd335f1c5885b9b209f2e46fffaa89eb9fe",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_window_writeback_qv100_mr100_2026-11-19/per_case.csv",
+      "destination": "docs/artifacts/highlightjev_valen_window_writeback_qv100_mr100_2026-11-19/per_case.csv",
+      "source_sha256": "b80cf926908ae2aa156cee7b722353b341c13b6d3754f30b13eb32824a7be5ec",
+      "publication_sha256": "b81558da2124d7982669fd1c1c82d67b93a7d0ff53e531cc9fd89d8833085627",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "normalize line endings to LF; CSV fields preserved"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_window_writeback_qv100_mr100_2026-11-19/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_window_writeback_qv100_mr100_2026-11-19/results.json",
+      "source_sha256": "83a57441fa5f356be646753449a1e50bd3a2368ecd4b9c8d1db2301082177502",
+      "publication_sha256": "83a57441fa5f356be646753449a1e50bd3a2368ecd4b9c8d1db2301082177502",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_mrhisum_independent_ablation_protocol_2026-11-26.md",
+      "destination": "docs/highlightjev_mrhisum_independent_ablation_protocol_2026-11-26.md",
+      "source_sha256": "96ab7d63e302de6251bd370b16b9d2952a0089efea1716f7967664b8041fbb47",
+      "publication_sha256": "96ab7d63e302de6251bd370b16b9d2952a0089efea1716f7967664b8041fbb47",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_research_direction_2026-11-24.md",
+      "destination": "docs/highlightjev_research_direction_2026-11-24.md",
+      "source_sha256": "1d12a04037dab6ec7330f7870931b29e19242e9bf6a01126059adaeeca29812e",
+      "publication_sha256": "38d8823031f4d640dd6caf1f1ba6adac94d74d4518d713339c106effdf91b8d3",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_mr100_tie_sentence_2026-11-24/selected_seconds_comparison.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_svhighlights_independent_ablation_extend14_protocol_2026-11-26.md",
+      "destination": "docs/highlightjev_svhighlights_independent_ablation_extend14_protocol_2026-11-26.md",
+      "source_sha256": "63dac2e2f1997a0ab35785a8f915a80cc0fa474eaea069c13cc42c600771ef9d",
+      "publication_sha256": "63dac2e2f1997a0ab35785a8f915a80cc0fa474eaea069c13cc42c600771ef9d",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_svhighlights_independent_ablation_full201_protocol_2026-11-26.md",
+      "destination": "docs/highlightjev_svhighlights_independent_ablation_full201_protocol_2026-11-26.md",
+      "source_sha256": "7237ab12c4ad7c8d8561d43fa245c9dab5e26d9b2c77ff54e6ffcc5c64cac25e",
+      "publication_sha256": "7237ab12c4ad7c8d8561d43fa245c9dab5e26d9b2c77ff54e6ffcc5c64cac25e",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_svhighlights_independent_ablation_protocol_2026-11-26.md",
+      "destination": "docs/highlightjev_svhighlights_independent_ablation_protocol_2026-11-26.md",
+      "source_sha256": "075604730663734c8113f7bb02daf2679cd25818a8911a8e36c040c5ddee661a",
+      "publication_sha256": "075604730663734c8113f7bb02daf2679cd25818a8911a8e36c040c5ddee661a",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_baseline_rollback_2026-11-24.md",
+      "destination": "docs/highlightjev_valen_baseline_rollback_2026-11-24.md",
+      "source_sha256": "aa2c29ed4ee1bbd5131436878dba2c4caa6c82401cd732e105898c14c6a675e1",
+      "publication_sha256": "13bbb19214feeaced9987925f4ca78e28c012f81a262641c072835bedd12da51",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_ROOT/active_valen_baseline_20261124_v1/predictions.json",
+        "$MERIT_ROOT/diagnostics/replay_highlightjev_baseline.py",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_global_anchors_2026-11-24/per_window.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_mr_global_anchors_2026-11-24/curves_before_metrics.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_svh_global_anchors_2026-11-24/native/svh_ice_hockey_7.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_mr100_tie_sentence_2026-11-24/historical_replay.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_choice_review_qv20_mr20_protocol_2026-11-18.md",
+      "destination": "docs/highlightjev_valen_choice_review_qv20_mr20_protocol_2026-11-18.md",
+      "source_sha256": "8b79eca4bef1b569fbf5a5e0426300f0ddfcc72baee7de84d029e247495345b5",
+      "publication_sha256": "01ee4cf637be339e6432618f15fe17446183b73cede0e779bf7668ce8df67acf",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_choice_review_qv20_mr20_20261118_v1"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_choice_review_qv20_mr20_results_2026-11-18.md",
+      "destination": "docs/highlightjev_valen_choice_review_qv20_mr20_results_2026-11-18.md",
+      "source_sha256": "c0ca8cb335cceadde41e3211adc80ff78b5742f5e83063e73b2da6ec8190be6c",
+      "publication_sha256": "cdc2e0430b9962b6d663b16d6e228f54f4c650bf8bf75991b7b52557357f5642",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_choice_review_qv20_mr20_20261118_v1",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_choice_review_qv20_mr20_2026-11-18/pairs.csv"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_emotion_replication_protocol_2026-11-20.md",
+      "destination": "docs/highlightjev_valen_emotion_replication_protocol_2026-11-20.md",
+      "source_sha256": "77b1099fa3836f21bbe21d5216555ffa97055ec23a21a64f861e9bd3a66dc40f",
+      "publication_sha256": "77b1099fa3836f21bbe21d5216555ffa97055ec23a21a64f861e9bd3a66dc40f",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_emotion_replication_results_2026-11-20.md",
+      "destination": "docs/highlightjev_valen_emotion_replication_results_2026-11-20.md",
+      "source_sha256": "e86177dcac073feb6f852fa09f39cf36700afa854846c5d1e1e940e56415ed71",
+      "publication_sha256": "aedc9f5d3f71e79197cdf687d2b46cfe21a77970af984c884ee6f16e9cb357c6",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_emotion_independent_2026-11-20/cohorts.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_emotion_independent_2026-11-20/completion.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_emotion_independent_2026-11-20/historical_sources.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_emotion_independent_2026-11-20/mrhisum_availability.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_emotion_independent_2026-11-20/mrhisum_required_media.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_emotion_independent_2026-11-20/qv_per_video.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_emotion_independent_2026-11-20/qv_prediction_seal.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_emotion_independent_2026-11-20/qv_results.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_emotion_independent_2026-11-20/qv_swaps.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_emotion_independent_2026-11-20/videoarm_actual_exposure.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_flow_results_2026-11-18.md",
+      "destination": "docs/highlightjev_valen_flow_results_2026-11-18.md",
+      "source_sha256": "a93952c8ba0d9ea995e9207881bea83ea2762b2bb7bfddf4060f13ae47028284",
+      "publication_sha256": "f6ec629a389ff2b8ffe552c870d8877c7635e0808bdbb3095e2d8f68d643744c",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_flow_qv20_mr20_20261118_v2/pilot_audit.json",
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_flow_qv20_mr20_20261118_v2/pytest_valen_regressions.txt",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/curves.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/curves/mrhisum_video_6643.png",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/curves/qv_2321.png",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/curves/qv_4625.png",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/curves/qv_5342.png",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/curves/qv_6223.png",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/index.html",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/media/mrhisum_video_6643.mp4",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/media/qv_5342_greedy.mp4",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/media/qv_6223.mp4",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/expanded/run_receipt.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/pilot/index.html",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/pilot_verified/index.html",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/pilot_verified/media/mrhisum_video_23234_greedy.mp4",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/pilot_verified/media/mrhisum_video_26502.mp4",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/pilot_verified/media/qv_2579.mp4",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_flow_2026-11-18/pilot_verified/media/qv_2638.mp4",
+        "$MERIT_ROOT/src/highlightjev/valen_flow.py",
+        "$MERIT_ROOT/src/highlightjev/valen_flow_stage_analysis.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_full_pipeline_experiment_plan_2026-11-18.md",
+      "destination": "docs/highlightjev_valen_full_pipeline_experiment_plan_2026-11-18.md",
+      "source_sha256": "8a39be1ad0d29818e04742630c19bbf9e2c37f0b8c3481b8c514f53aa349806c",
+      "publication_sha256": "5aeb007786381864fb2e758a0bb484d5c5177e8fc94e87b4d73d312fd17554ae",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_LEGACY_ROOT/models/Valen-Decision-1.5-4B/compiler.py",
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_choice_review_qv20_mr20_20261118_v1/scope.json",
+        "$MERIT_ROOT/src/highlightjev/valen_choice_analysis.py",
+        "$MERIT_ROOT/src/highlightjev/valen_choice_review.py",
+        "$MERIT_ROOT/src/highlightjev/valen_highlight_score.py",
+        "$WORKSPACE_PARENT/.codex/attachments/0302fd5e-ae25-4b7c-b5e0-4f12535fd332/HighlightJEV_Gemini_Flow.html"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_global_anchors_three_datasets_2026-11-24.md",
+      "destination": "docs/highlightjev_valen_global_anchors_three_datasets_2026-11-24.md",
+      "source_sha256": "a06b897e823ea7d0028ffe878880923271a54c50c9868a7f93a3f4e8af7296f8",
+      "publication_sha256": "a06b897e823ea7d0028ffe878880923271a54c50c9868a7f93a3f4e8af7296f8",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_heldout_qv100_mr100_2026-11-18.md",
+      "destination": "docs/highlightjev_valen_heldout_qv100_mr100_2026-11-18.md",
+      "source_sha256": "16c3b231675f32fa5e9e8baab2d2039c524c370f93f110a09d53585c5b2573fb",
+      "publication_sha256": "9f111663f0e7a240345f656991628f46a8526c16ed0ca72864e8a171281e839e",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_flow_heldout_qv100_mr100_20261118_v1/evaluation_revision2/exit.json",
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_flow_heldout_qv100_mr100_20261118_v1/launch_receipt.json",
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_flow_heldout_qv100_mr100_20261118_v1/prediction_seal.json",
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_flow_heldout_qv100_mr100_20261118_v1/runner_protocol.json",
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_flow_heldout_qv100_mr100_20261118_v1/scope.json",
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_flow_heldout_qv100_mr100_20261118_v1/tail_acceleration_v1/combined_resources.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_heldout_qv100_mr100_2026-11-18/run_receipt.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_highlight_full_results_2026-11-17.md",
+      "destination": "docs/highlightjev_valen_highlight_full_results_2026-11-17.md",
+      "source_sha256": "bb1847e837ecfacb907bde14bfc1eaca81b458aead11c2b3d01a21798e498f41",
+      "publication_sha256": "4d6a6bfb0867a96c66d71d2c1e2c0e19dbb3da99289a99b35ea3fb3d8472c9b8",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_highlight_qv20_mr20_protocol_2026-11-17.md",
+      "destination": "docs/highlightjev_valen_highlight_qv20_mr20_protocol_2026-11-17.md",
+      "source_sha256": "e5ea5be99e69e089f148d5f7d91b903e240b01e9d26d040e08027f3ef2792d11",
+      "publication_sha256": "bb7c0c007d5a68c741a5fcbbd3c86f34449cbd442ae4db7e69eaf8b3345e36fa",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_m3_evidence_protocol_2026-11-24.md",
+      "destination": "docs/highlightjev_valen_m3_evidence_protocol_2026-11-24.md",
+      "source_sha256": "ccb0ba719c83e4a65f6789bea437f75ce5c9371e419b0cb9e4cf34e35bfb0a1b",
+      "publication_sha256": "ccb0ba719c83e4a65f6789bea437f75ce5c9371e419b0cb9e4cf34e35bfb0a1b",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_m3_exact2_direct_mr1888_protocol_2026-11-25.md",
+      "destination": "docs/highlightjev_valen_m3_exact2_direct_mr1888_protocol_2026-11-25.md",
+      "source_sha256": "86cc3ffafbcc6f5bb28bd45aa53b41b68fdbc2d98bfaa059c7c576fb14ee35d4",
+      "publication_sha256": "cdc9d3b11d5edd7a6550626fe845d58d98e9db96ba7cbd7b135fbc3c8e36047a",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_m3_qv100_mr100_2026-11-19.md",
+      "destination": "docs/highlightjev_valen_m3_qv100_mr100_2026-11-19.md",
+      "source_sha256": "f2132ac3070a225226eb1c7eca8652245d2f5089d6c14fd564b7dea88cd2726f",
+      "publication_sha256": "e386ffaf94b839844bf1a2cfa9127ef48c25f30be7275320e595f753a0e11a62",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_m3_qv100_mr100_2026-11-19/analysis.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_m3_qv100_mr100_2026-11-19/example_windows.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_m3_qv100_mr100_2026-11-19/pairs.csv",
+        "$MERIT_ROOT/src/highlightjev/valen_m3_analysis.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_oracles_qv100_mr100_2026-11-19.md",
+      "destination": "docs/highlightjev_valen_oracles_qv100_mr100_2026-11-19.md",
+      "source_sha256": "150ef289291d089dc635b304f92043aa142f4c0f1fab5600866c10691d3f399e",
+      "publication_sha256": "d83b16f5d2995c1396922aab6ab03506816604ae2d16061f095e3a10852ca4c3",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_oracles_qv100_mr100_2026-11-19/window_assignments.csv",
+        "$MERIT_ROOT/src/highlightjev/valen_oracle.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_paired_value_review_qv100_mr100_2026-11-20.md",
+      "destination": "docs/highlightjev_valen_paired_value_review_qv100_mr100_2026-11-20.md",
+      "source_sha256": "0a00177d53134d9401d109fe49c40a487263f598ab87c626c57f57c83343fba0",
+      "publication_sha256": "c68b85b12a215801e811c4b6ee8fedb7be2f9bada003732cc12c572b64a44ebf",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_paired_value_review_qv100_mr100_2026-11-20/action_audit.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_paired_value_review_qv100_mr100_2026-11-20/per_case_metrics.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_paired_value_review_qv100_mr100_2026-11-20/prediction_seal.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_qv_m2_adaptive_slots_results_2026-11-21.md",
+      "destination": "docs/highlightjev_valen_qv_m2_adaptive_slots_results_2026-11-21.md",
+      "source_sha256": "4b7a5cdb67a0c60bf152cb1a65765e747e3c73e51f27dd3db80a44aa69fcf2bc",
+      "publication_sha256": "734aa3c3e0c2360887fb797826f7ecd5a289686ec5c9317c8e984e892b53f926",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_m2_adaptive_slots_2026-11-21/manifest.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_m2_adaptive_slots_2026-11-21/summary.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_m2_adaptive_slots_2026-11-21/target350.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_m2_adaptive_slots_2026-11-21/verification.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_qv_m2_event_preservation_and_evidence_2026-11-23.md",
+      "destination": "docs/highlightjev_valen_qv_m2_event_preservation_and_evidence_2026-11-23.md",
+      "source_sha256": "fe2c05c6b4a2bada96a6d30321b765d7064857e6bffd6f4c1c21f94ed167a85f",
+      "publication_sha256": "c557a20f68f64ae27403a7847d5ab2be034a8ba2cc78214368e451efdf20e2c6",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_ROOT/qv_pin_replication_20261122_v1/cases/qv_10139/media/frames/000141007533-ac7e7c9aa404.png",
+        "$HIGHLIGHTJEV_ROOT/qv_pin_replication_20261122_v1/cases/qv_3544/media/frames/000038997292-0908b1fc598e.png",
+        "$MERIT_ROOT/diagnostics/qv100_low_rank_evidence_audit.py",
+        "$MERIT_ROOT/diagnostics/qv_m2_event_preserving_swaps.py",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv100_low_rank_evidence_2026-11-23/per_window.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_m2_event_preserving_swaps_2026-11-23/prediction_seal.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_qv_m2_gap_slots_protocol_2026-11-21.md",
+      "destination": "docs/highlightjev_valen_qv_m2_gap_slots_protocol_2026-11-21.md",
+      "source_sha256": "936fd560ffe30c4fd23c73c43257f8ee3d2da1ba3e1d4be06d9a6c4e7ddc9243",
+      "publication_sha256": "a681fa4063c594b9ecda696f74094394e1e7e6d929043e16767143f6c4944373",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_m2_temporal_2026-11-21/manifest.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_qv_m3_and_candidate_diagnosis_2026-11-23.md",
+      "destination": "docs/highlightjev_valen_qv_m3_and_candidate_diagnosis_2026-11-23.md",
+      "source_sha256": "c03d246fd15958b0bfddaccbddbaa5927f200dff111f46fff0638cd9cedc880e",
+      "publication_sha256": "f9350b845f31f264bb788ddf11d1d2c68bee8cd5aa28b8c95d2eff182f4c172f",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/diagnostics/qv100_pinned_m2_misses.py",
+        "$MERIT_ROOT/diagnostics/qv200_m3_pin_replay.py",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv100_pinned_m2_misses_2026-11-23/missed_windows.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv200_m3_pin_replay_2026-11-23/replay_seal.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_qv_pin_replication_protocol_2026-11-22.md",
+      "destination": "docs/highlightjev_valen_qv_pin_replication_protocol_2026-11-22.md",
+      "source_sha256": "6cb947b908fef0a9ddf5d8c6415712b6b9ae5affef33f75e734c869bd504cd74",
+      "publication_sha256": "6cb947b908fef0a9ddf5d8c6415712b6b9ae5affef33f75e734c869bd504cd74",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_qv_query_match_diagnosis_2026-11-21.md",
+      "destination": "docs/highlightjev_valen_qv_query_match_diagnosis_2026-11-21.md",
+      "source_sha256": "c7a71e7ec03f023c8e8c33e03374a29f845e16066f4911a8828d151a555e97bb",
+      "publication_sha256": "fc4869b0f03e60c513a01cb6c7ab1736be4ac8174ffb17a63bee1fbb39d446d8",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_ROOT/qv_query_match_20261121_v1/report.md",
+        "$HIGHLIGHTJEV_ROOT/qv_query_match_20261121_v1_diagnosis/windows.csv",
+        "$MERIT_ROOT/diagnostics/qv200_query_match_trace.py",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_query_match_diagnosis_2026-11-21/summary.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_qv_query_match_gate_results_2026-11-22.md",
+      "destination": "docs/highlightjev_valen_qv_query_match_gate_results_2026-11-22.md",
+      "source_sha256": "dc7985d64d267bcfe84f73294d20bd717b53e2830e8e61b1c854043c4af146f3",
+      "publication_sha256": "48a10d1672cf1286c1e3bf39aa2b1cd5650ea0e68502f8f4a6ad7087a829938e",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/diagnostics/qv200_query_match_gate.py",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_query_match_gate_2026-11-22/threshold.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_query_match_gate_2026-11-22/val_sweep.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_query_match_gate_2026-11-22/verification.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_qv_query_match_pin_top1_results_2026-11-22.md",
+      "destination": "docs/highlightjev_valen_qv_query_match_pin_top1_results_2026-11-22.md",
+      "source_sha256": "f2e76dd35332ef717864b2da1f2b4629ad1f5a8f45098a4f0107462f5cdd2704",
+      "publication_sha256": "80db0dbd31aa6a0a810f77952e2314628dfab285eb27c77b4c5461ab986660bf",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/diagnostics/qv200_query_match_pin_top1.py",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_qv_query_match_pin_top1_2026-11-22/verification.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_qv_query_match_protocol_2026-11-21.md",
+      "destination": "docs/highlightjev_valen_qv_query_match_protocol_2026-11-21.md",
+      "source_sha256": "d53e2d70953a39eebb35893adbe2d4cc663a9fbce63254a4fe3ff5e29d0e7030",
+      "publication_sha256": "d53e2d70953a39eebb35893adbe2d4cc663a9fbce63254a4fe3ff5e29d0e7030",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_seed_fallback_and_playback_order_2026-11-18.md",
+      "destination": "docs/highlightjev_valen_seed_fallback_and_playback_order_2026-11-18.md",
+      "source_sha256": "243d94623baac194c78476961de84db5caf8a230a394d8c67709224c6de78f7d",
+      "publication_sha256": "9483f8c12774aa08569851706d0331a3cb96d076b2d5e55472b0b59982e7decc",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_paired_checks_2026-11-18/A_cases.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_paired_checks_2026-11-18/A_results.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_paired_checks_2026-11-18/B_cases.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_paired_checks_2026-11-18/B_results.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_paired_checks_2026-11-18/protocol.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_paired_checks_2026-11-18/run_receipt.json",
+        "$MERIT_ROOT/src/highlightjev/valen_flow_events.py",
+        "$MERIT_ROOT/src/highlightjev/valen_flow_order_validation.py",
+        "$MERIT_ROOT/src/highlightjev/valen_flow_paired_eval.py",
+        "$MERIT_ROOT/src/highlightjev/valen_flow_selection.py",
+        "$MERIT_ROOT/src/highlightjev/valen_seed_fallback.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_single_dimension_review_qv100_mr100_2026-11-20.md",
+      "destination": "docs/highlightjev_valen_single_dimension_review_qv100_mr100_2026-11-20.md",
+      "source_sha256": "120d82e8b9f652fd00707270d016c454100a52f907f99d85e80af72c73ab2653",
+      "publication_sha256": "a1ed363694f4ae203773752d4c13250b77483bb39dfaa95336b22ebd2853d56d",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_single_dimension_review_qv100_mr100_2026-11-20/action_audit.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_single_dimension_review_qv100_mr100_2026-11-20/dimension_summary.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_single_dimension_review_qv100_mr100_2026-11-20/per_case_metrics.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_single_dimension_review_qv100_mr100_2026-11-20/prediction_seal.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_stage_overview_qv100_mr100_2026-11-19.md",
+      "destination": "docs/highlightjev_valen_stage_overview_qv100_mr100_2026-11-19.md",
+      "source_sha256": "269453c5c294032a68c4a348f9b39273720399f4a3132e4c3a1addb9cb330fe8",
+      "publication_sha256": "e14a6f0adf72953f1f388d65b415f821f0941e017a0bfefc28402c290d9d3da9",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_LEGACY_ROOT/runs/valen_flow_heldout_qv100_mr100_20261118_v1/tail_acceleration_v1/combined_resources.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_stage_overview_qv100_mr100_2026-11-19/per_case_metrics.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_stage_overview_qv100_mr100_2026-11-19/stage_data.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_stage_overview_qv100_mr100_2026-11-19/summarize.py",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_window_writeback_qv100_mr100_2026-11-19/evaluation_grid.csv",
+        "$MERIT_ROOT/src/highlightjev/valen_flow_selection.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_value_review_next_protocol_2026-11-19.md",
+      "destination": "docs/highlightjev_valen_value_review_next_protocol_2026-11-19.md",
+      "source_sha256": "beec22934d6a36fb763d4bd1d23a25d9a8f0859d1e5407c798bdab2afe6447ee",
+      "publication_sha256": "d47096e9f7a5e87b40445eb2bd298002ef1660ba3c986a60b18d70e757d086c9",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_value_review_next_qv100_mr100_2026-11-19/candidate_manifest.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_value_review_next_qv100_mr100_2026-11-19/feasibility.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_valen_window_writeback_qv100_mr100_2026-11-19.md",
+      "destination": "docs/highlightjev_valen_window_writeback_qv100_mr100_2026-11-19.md",
+      "source_sha256": "bdd06f069d7a752b70c54c51b9a8da0a835812bbb754f8be52ff673ba27ef682",
+      "publication_sha256": "8c05b87120bceb6ee53b09716ca1493dcb82bf8d1f45c2d81a22fcbbe0a9e622",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_window_writeback_qv100_mr100_2026-11-19/curve_seal.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_window_writeback_qv100_mr100_2026-11-19/evaluation_grid.csv",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_window_writeback_qv100_mr100_2026-11-19/protocol.json",
+        "$MERIT_ROOT/docs/artifacts/highlightjev_valen_window_writeback_qv100_mr100_2026-11-19/window_writeback.csv",
+        "$MERIT_ROOT/src/highlightjev/valen_window_writeback.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md",
+      "destination": "docs/highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md",
+      "source_sha256": "d87dc89966aa2e6a76fb458dd7464ccda51055c619f2130a81b5a34f379f3286",
+      "publication_sha256": "b38acb171372eff33206805f1932dc880055760c4b2bd52f5421550333cad0c3",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
+      "publication_changes": "portable repository links and machine-path aliases",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_ROOT/valen_m3_independent_ablation_svh_remaining117_20261126_v1/status.json"
+      ]
+    },
+    {
+      "source": "MERIT:docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26.pptx",
+      "destination": "docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26.pptx",
+      "source_sha256": "2a6ba85652ba8c7ad2c4365be2242df988b8d6a6e354f3085a0b37012e74380e",
+      "publication_sha256": "2a6ba85652ba8c7ad2c4365be2242df988b8d6a6e354f3085a0b37012e74380e",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
     }
   ],
   "indexes": [
     {
       "source": "MERIT:README.md",
       "destination": "README.md",
-      "source_sha256": "72e8dd0ae31e40309b1a47c63b7f499c4718309f5e30074005182b33d7b5b929",
-      "publication_sha256": "8bca267188054da3bac5766c30e9229b0017506d2201473728f4e0f375460437",
-      "basis": "curated_publication_index_with_current_results_and_presentation"
+      "source_sha256": "40a6fd4a9bb88865be45fa1dfff2c8b32b97b1677ab38fda7f8ecb9ccda45bf1",
+      "publication_sha256": "e42a0ad2ca862477ad5e927d448ee7d73ca5235402cd681f5ac4707bfa837039",
+      "basis": "curated_publication_index_with_2026_11_26_weekly_progress"
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
-      "source_sha256": "972c899d5eddf1beecbeac8ba5cc2f5da1384e550530ba0538b7a419ad6829d9",
-      "publication_sha256": "a3c24fd5fc89685c7049d69f6a209cc1713e37a5f2b6bc073f9a0addf42ba40c",
-      "basis": "curated_publication_index_with_current_results_and_presentation"
+      "source_sha256": "692a0641de7e2e1871cfdbcd509ff09443032311f0c7a663d90218494be59164",
+      "publication_sha256": "ec1f631fa695a29345da4e0b13fccc2130e87f72239b4713f23a9c7ba1d82d7e",
+      "basis": "curated_publication_index_with_2026_11_26_weekly_progress"
     }
   ],
   "previous_validation": {
@@ -25264,5 +26285,18 @@
     "result": "QV HD degraded; Mr HD not improved over QA; summary F1 gain interval crosses zero",
     "receipt": "docs/artifacts/highlightjev_valen_score_qv20_mr20_2026-11-17/verification_complete.json",
     "pushed": false
+  },
+  "weekly_progress_publication_2026_11_26": {
+    "meeting": "2026-11-26",
+    "reporting_period": [
+      "2026-11-17",
+      "2026-11-26"
+    ],
+    "report": "docs/highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md",
+    "presentation": "docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26.pptx",
+    "presentation_pages": 11,
+    "presentation_notes_pages": 11,
+    "evidence": "Cited result reports, relevant validation protocols, and selected metric tables.",
+    "local_only": "Raw video, model, caches, live status and unselected run outputs stay in the research environment."
   }
 }

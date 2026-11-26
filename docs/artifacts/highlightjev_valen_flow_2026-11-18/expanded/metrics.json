@@ -1,0 +1,7426 @@
+{
+  "phase": "expanded",
+  "denominator": 40,
+  "status": "complete",
+  "units": "native HD and F1 metrics in percent; curve scores in [0,1]",
+  "sealed_evaluation_inputs_sha256": "d2e7716f1413e73e6f0bcf3307f07f51049c3b6ff29d08c0da873232964ead82",
+  "summary": {
+    "qv": {
+      "n": 20,
+      "sources": 6,
+      "complete": 20,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 43.77165242745283,
+          "VeryGood_Hit1": 60.0
+        },
+        "M3": {
+          "VeryGood_mAP": 43.21890827902305,
+          "VeryGood_Hit1": 60.0
+        },
+        "M4": {
+          "VeryGood_mAP": 43.21890827902305,
+          "VeryGood_Hit1": 60.0
+        },
+        "M5": {
+          "VeryGood_mAP": 43.21890827902305,
+          "VeryGood_Hit1": 60.0
+        }
+      },
+      "paired": {
+        "M3-Direct": {
+          "VeryGood_mAP": {
+            "mean_pp": -0.5527441484297869,
+            "bootstrap_95ci_pp": [
+              -2.1251268139757573,
+              1.0025155708961195
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 6,
+            "worse": 11,
+            "unchanged": 3
+          },
+          "VeryGood_Hit1": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          }
+        },
+        "M4-M3": {
+          "VeryGood_mAP": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          },
+          "VeryGood_Hit1": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          }
+        },
+        "M5-M4": {
+          "VeryGood_mAP": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          },
+          "VeryGood_Hit1": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          }
+        },
+        "M5-Direct": {
+          "VeryGood_mAP": {
+            "mean_pp": -0.5527441484297869,
+            "bootstrap_95ci_pp": [
+              -2.1251268139757573,
+              1.0025155708961195
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 6,
+            "worse": 11,
+            "unchanged": 3
+          },
+          "VeryGood_Hit1": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          }
+        }
+      },
+      "budgets": {
+        "30": {
+          "n": 20,
+          "coverage_evaluable": 20,
+          "unavailable": 0,
+          "empty": 5,
+          "stop_reasons_all": {
+            "stop": 8,
+            "no_eligible_version_fits": 8,
+            "three_event_cap": 4,
+            "failed_final_completeness": 5
+          },
+          "empty_final_reason": {
+            "stop": 3,
+            "failed_final_completeness": 2
+          },
+          "mean_video_seconds": 8.8,
+          "mean_coverage_pct": {
+            "selected": 31.0420738802831,
+            "greedy": 38.24715810252418
+          },
+          "paired_coverage_pp": {
+            "mean_pp": -7.205084222241085,
+            "bootstrap_95ci_pp": [
+              -8.680787655971479,
+              -5.969700309978087
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 1,
+            "worse": 11,
+            "unchanged": 8
+          }
+        },
+        "5": {
+          "n": 20,
+          "coverage_evaluable": 20,
+          "unavailable": 0,
+          "empty": 6,
+          "stop_reasons_all": {
+            "no_eligible_version_fits": 20
+          },
+          "empty_final_reason": {
+            "no_eligible_version_fits": 6
+          },
+          "mean_video_seconds": 2.7,
+          "mean_coverage_pct": {
+            "selected": 3.6187698573232567,
+            "greedy": 3.3062698573232567
+          },
+          "paired_coverage_pp": {
+            "mean_pp": 0.31249999999999994,
+            "bootstrap_95ci_pp": [
+              0.0,
+              1.339285714285714
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 1,
+            "worse": 0,
+            "unchanged": 19
+          }
+        },
+        "10": {
+          "n": 20,
+          "coverage_evaluable": 20,
+          "unavailable": 0,
+          "empty": 3,
+          "stop_reasons_all": {
+            "no_eligible_version_fits": 19,
+            "stop": 1,
+            "failed_final_completeness": 4
+          },
+          "empty_final_reason": {
+            "stop": 1,
+            "failed_final_completeness": 1,
+            "no_eligible_version_fits": 1
+          },
+          "mean_video_seconds": 6.2,
+          "mean_coverage_pct": {
+            "selected": 20.21437099805894,
+            "greedy": 18.34485004152818
+          },
+          "paired_coverage_pp": {
+            "mean_pp": 1.86952095653076,
+            "bootstrap_95ci_pp": [
+              -1.764705882352941,
+              5.8837938467568085
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 4,
+            "worse": 5,
+            "unchanged": 11
+          }
+        },
+        "60": {
+          "n": 20,
+          "coverage_evaluable": 20,
+          "unavailable": 0,
+          "empty": 6,
+          "stop_reasons_all": {
+            "stop": 9,
+            "no_eligible_version_fits": 8,
+            "three_event_cap": 3,
+            "failed_final_completeness": 5
+          },
+          "empty_final_reason": {
+            "stop": 4,
+            "failed_final_completeness": 2
+          },
+          "mean_video_seconds": 8.0,
+          "mean_coverage_pct": {
+            "selected": 29.472924944112883,
+            "greedy": 38.24715810252418
+          },
+          "paired_coverage_pp": {
+            "mean_pp": -8.774233158411297,
+            "bootstrap_95ci_pp": [
+              -12.733154687797063,
+              -6.251202665209757
+            ],
+            "n_cases": 20,
+            "n_source_videos": 6,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 1,
+            "worse": 12,
+            "unchanged": 7
+          }
+        }
+      }
+    },
+    "mrhisum": {
+      "n": 20,
+      "sources": 20,
+      "complete": 20,
+      "metrics": {
+        "Direct": {
+          "mAP50": 64.10164380682147,
+          "mAP15": 21.90655413137574,
+          "F1": 54.923753742110094
+        },
+        "M3": {
+          "mAP50": 63.37316650995423,
+          "mAP15": 21.381162336059823,
+          "F1": 55.961308162673525
+        },
+        "M4": {
+          "mAP50": 63.37316650995423,
+          "mAP15": 21.381162336059823,
+          "F1": 55.961308162673525
+        },
+        "M5": {
+          "mAP50": 63.37316650995423,
+          "mAP15": 21.381162336059823,
+          "F1": 55.961308162673525
+        }
+      },
+      "paired": {
+        "M3-Direct": {
+          "mAP50": {
+            "mean_pp": -0.728477296867235,
+            "bootstrap_95ci_pp": [
+              -1.9619283591471157,
+              0.397930904817713
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 10,
+            "worse": 8,
+            "unchanged": 2
+          },
+          "mAP15": {
+            "mean_pp": -0.5253917953159156,
+            "bootstrap_95ci_pp": [
+              -2.3558950087968547,
+              1.3374801407552332
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 9,
+            "worse": 6,
+            "unchanged": 5
+          },
+          "F1": {
+            "mean_pp": 1.0375544205634424,
+            "bootstrap_95ci_pp": [
+              -0.5100261213111235,
+              3.0227471824547454
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 3,
+            "worse": 1,
+            "unchanged": 16
+          }
+        },
+        "M4-M3": {
+          "mAP50": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          },
+          "mAP15": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          },
+          "F1": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          }
+        },
+        "M5-M4": {
+          "mAP50": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          },
+          "mAP15": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          },
+          "F1": {
+            "mean_pp": 0.0,
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 0,
+            "worse": 0,
+            "unchanged": 20
+          }
+        },
+        "M5-Direct": {
+          "mAP50": {
+            "mean_pp": -0.728477296867235,
+            "bootstrap_95ci_pp": [
+              -1.9619283591471157,
+              0.397930904817713
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 10,
+            "worse": 8,
+            "unchanged": 2
+          },
+          "mAP15": {
+            "mean_pp": -0.5253917953159156,
+            "bootstrap_95ci_pp": [
+              -2.3558950087968547,
+              1.3374801407552332
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 9,
+            "worse": 6,
+            "unchanged": 5
+          },
+          "F1": {
+            "mean_pp": 1.0375544205634424,
+            "bootstrap_95ci_pp": [
+              -0.5100261213111235,
+              3.0227471824547454
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 3,
+            "worse": 1,
+            "unchanged": 16
+          }
+        }
+      },
+      "budgets": {
+        "30": {
+          "n": 20,
+          "coverage_evaluable": 20,
+          "unavailable": 0,
+          "empty": 6,
+          "stop_reasons_all": {
+            "stop": 14,
+            "three_event_cap": 5,
+            "failed_final_completeness": 3,
+            "no_eligible_version_fits": 1
+          },
+          "empty_final_reason": {
+            "stop": 6
+          },
+          "mean_video_seconds": 7.0,
+          "mean_coverage_pct": {
+            "selected": 5.231399749597619,
+            "greedy": 8.373114278642772
+          },
+          "paired_coverage_pp": {
+            "mean_pp": -3.141714529045154,
+            "bootstrap_95ci_pp": [
+              -4.772862519026971,
+              -1.66751430452583
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 3,
+            "worse": 14,
+            "unchanged": 3
+          }
+        },
+        "5": {
+          "n": 20,
+          "coverage_evaluable": 20,
+          "unavailable": 0,
+          "empty": 8,
+          "stop_reasons_all": {
+            "stop": 7,
+            "no_eligible_version_fits": 13
+          },
+          "empty_final_reason": {
+            "stop": 7,
+            "no_eligible_version_fits": 1
+          },
+          "mean_video_seconds": 2.4,
+          "mean_coverage_pct": {
+            "selected": 2.7768990109449616,
+            "greedy": 2.9409535782842524
+          },
+          "paired_coverage_pp": {
+            "mean_pp": -0.16405456733928983,
+            "bootstrap_95ci_pp": [
+              -1.1058421947727008,
+              1.1549063775057689
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 2,
+            "worse": 8,
+            "unchanged": 10
+          }
+        },
+        "10": {
+          "n": 20,
+          "coverage_evaluable": 20,
+          "unavailable": 0,
+          "empty": 6,
+          "stop_reasons_all": {
+            "stop": 10,
+            "no_eligible_version_fits": 10,
+            "failed_final_completeness": 1
+          },
+          "empty_final_reason": {
+            "stop": 6
+          },
+          "mean_video_seconds": 5.0,
+          "mean_coverage_pct": {
+            "selected": 4.472592295869542,
+            "greedy": 5.6931921506941805
+          },
+          "paired_coverage_pp": {
+            "mean_pp": -1.2205998548246388,
+            "bootstrap_95ci_pp": [
+              -2.474226803385881,
+              0.029179420732608454
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 6,
+            "worse": 13,
+            "unchanged": 1
+          }
+        },
+        "60": {
+          "n": 20,
+          "coverage_evaluable": 20,
+          "unavailable": 0,
+          "empty": 6,
+          "stop_reasons_all": {
+            "no_eligible_version_fits": 2,
+            "stop": 14,
+            "three_event_cap": 4,
+            "failed_final_completeness": 2
+          },
+          "empty_final_reason": {
+            "stop": 5,
+            "failed_final_completeness": 1
+          },
+          "mean_video_seconds": 7.2,
+          "mean_coverage_pct": {
+            "selected": 5.299124204616254,
+            "greedy": 8.373114278642772
+          },
+          "paired_coverage_pp": {
+            "mean_pp": -3.073990074026519,
+            "bootstrap_95ci_pp": [
+              -5.740009809181361,
+              -1.1690912871175183
+            ],
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "seed": 42,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "improved": 3,
+            "worse": 13,
+            "unchanged": 4
+          }
+        }
+      }
+    }
+  },
+  "per_case": {
+    "qv_2579": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "NUsG9BgSes0",
+      "query": "A girl and her mother cooked while talking with each other on facetime.",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 28.10446254525202,
+          "VeryGood_Hit1": 0.0
+        },
+        "M3": {
+          "VeryGood_mAP": 23.747294372294373,
+          "VeryGood_Hit1": 0.0
+        },
+        "M4": {
+          "VeryGood_mAP": 23.747294372294373,
+          "VeryGood_Hit1": 0.0
+        },
+        "M5": {
+          "VeryGood_mAP": 23.747294372294373,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                144.0,
+                150.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 16.666666666666664
+          },
+          "greedy": {
+            "spans": [
+              [
+                116.0,
+                122.0
+              ],
+              [
+                144.0,
+                148.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 16.666666666666664
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                144.0,
+                148.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 8.333333333333332
+          },
+          "greedy": {
+            "spans": [
+              [
+                144.0,
+                148.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 8.333333333333332
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                144.0,
+                150.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 16.666666666666664
+          },
+          "greedy": {
+            "spans": [
+              [
+                116.0,
+                122.0
+              ],
+              [
+                144.0,
+                148.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 16.666666666666664
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                144.0,
+                150.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 16.666666666666664
+          },
+          "greedy": {
+            "spans": [
+              [
+                116.0,
+                122.0
+              ],
+              [
+                144.0,
+                148.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 16.666666666666664
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 41.666666666666664
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 58.33333333333333
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "no_agreed_winner": 1
+      }
+    },
+    "qv_5071": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "NUsG9BgSes0",
+      "query": "A woman sitting in front of a desk wearing headphones and using her laptop",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 19.142857142857142,
+          "VeryGood_Hit1": 0.0
+        },
+        "M3": {
+          "VeryGood_mAP": 19.142857142857142,
+          "VeryGood_Hit1": 0.0
+        },
+        "M4": {
+          "VeryGood_mAP": 19.142857142857142,
+          "VeryGood_Hit1": 0.0
+        },
+        "M5": {
+          "VeryGood_mAP": 19.142857142857142,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                116.0,
+                124.0
+              ],
+              [
+                130.0,
+                136.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 40.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                116.0,
+                124.0
+              ],
+              [
+                130.0,
+                136.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 40.0
+          },
+          "render_seconds": 14.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                130.0,
+                136.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 40.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                130.0,
+                136.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 40.0
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                116.0,
+                124.0
+              ],
+              [
+                130.0,
+                136.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 40.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                116.0,
+                124.0
+              ],
+              [
+                130.0,
+                136.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 40.0
+          },
+          "render_seconds": 14.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 60.00000000000001
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 80.0
+        }
+      },
+      "agreed_pair_diagnostics": {}
+    },
+    "qv_5342": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "NUsG9BgSes0",
+      "query": "An Asian woman wearing a Boston t-shirt is in her home talking.",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 52.978084196250585,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 60.737263136643946,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 60.737263136643946,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 60.737263136643946,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                96.0,
+                104.0
+              ],
+              [
+                106.0,
+                112.0
+              ],
+              [
+                126.0,
+                130.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 18.0,
+            "human_coverage_pct": 16.363636363636356
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                126.0,
+                130.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 3.6363636363636345
+          },
+          "greedy": {
+            "spans": [
+              [
+                126.0,
+                130.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 3.6363636363636345
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                106.0,
+                112.0
+              ],
+              [
+                126.0,
+                130.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 9.090909090909088
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                96.0,
+                104.0
+              ],
+              [
+                106.0,
+                112.0
+              ],
+              [
+                126.0,
+                130.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 18.0,
+            "human_coverage_pct": 16.363636363636356
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 18.181818181818176
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 23.636363636363626
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "equal_reference": 1
+      }
+    },
+    "qv_8636": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "NUsG9BgSes0",
+      "query": "Woman holds up a green bottle.",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 56.746031746031754,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 55.952380952380956,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 55.952380952380956,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 55.952380952380956,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                34.0,
+                42.0
+              ],
+              [
+                52.0,
+                58.0
+              ],
+              [
+                66.0,
+                70.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 18.0,
+            "human_coverage_pct": 50.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                34.0,
+                42.0
+              ],
+              [
+                52.0,
+                58.0
+              ],
+              [
+                66.0,
+                70.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 18.0,
+            "human_coverage_pct": 50.0
+          },
+          "render_seconds": 18.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                66.0,
+                70.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                66.0,
+                70.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                34.0,
+                42.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 8.0,
+            "human_coverage_pct": 25.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                52.0,
+                58.0
+              ],
+              [
+                66.0,
+                70.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 25.0
+          },
+          "render_seconds": 8.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                34.0,
+                42.0
+              ],
+              [
+                52.0,
+                58.0
+              ],
+              [
+                66.0,
+                70.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 18.0,
+            "human_coverage_pct": 50.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                34.0,
+                42.0
+              ],
+              [
+                52.0,
+                58.0
+              ],
+              [
+                66.0,
+                70.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 18.0,
+            "human_coverage_pct": 50.0
+          },
+          "render_seconds": 18.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 50.0
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 50.0
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "no_agreed_winner": 1
+      }
+    },
+    "qv_8749": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "NUsG9BgSes0",
+      "query": "Woman opens a cup of noodles and puts in water.",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 53.095238095238095,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 53.095238095238095,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 53.095238095238095,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 53.095238095238095,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                76.0,
+                82.0
+              ],
+              [
+                82.0,
+                90.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 90.9090909090909
+          },
+          "greedy": {
+            "spans": [
+              [
+                76.0,
+                82.0
+              ],
+              [
+                82.0,
+                90.0
+              ],
+              [
+                90.0,
+                94.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 18.0,
+            "human_coverage_pct": 100.0
+          },
+          "render_seconds": 14.0,
+          "stop_reason": [
+            "three_event_cap",
+            "failed_final_completeness"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                90.0,
+                94.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 9.09090909090909
+          },
+          "greedy": {
+            "spans": [
+              [
+                90.0,
+                94.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 9.09090909090909
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                82.0,
+                90.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 8.0,
+            "human_coverage_pct": 54.54545454545455
+          },
+          "greedy": {
+            "spans": [
+              [
+                76.0,
+                82.0
+              ],
+              [
+                90.0,
+                94.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 45.45454545454545
+          },
+          "render_seconds": 8.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                76.0,
+                82.0
+              ],
+              [
+                82.0,
+                90.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 90.9090909090909
+          },
+          "greedy": {
+            "spans": [
+              [
+                76.0,
+                82.0
+              ],
+              [
+                82.0,
+                90.0
+              ],
+              [
+                90.0,
+                94.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 18.0,
+            "human_coverage_pct": 100.0
+          },
+          "render_seconds": 14.0,
+          "stop_reason": [
+            "three_event_cap",
+            "failed_final_completeness"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 72.72727272727272
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 100.0
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "no_agreed_winner": 1,
+        "correct_agreed": 1
+      }
+    },
+    "qv_2638": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "bP5KfdFJzC4",
+      "query": "Woman in plaid shirt sits still by a red couch.",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 4.154210758377426,
+          "VeryGood_Hit1": 0.0
+        },
+        "M3": {
+          "VeryGood_mAP": 4.432936157074088,
+          "VeryGood_Hit1": 0.0
+        },
+        "M4": {
+          "VeryGood_mAP": 4.432936157074088,
+          "VeryGood_Hit1": 0.0
+        },
+        "M5": {
+          "VeryGood_mAP": 4.432936157074088,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 28.57142857142857
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 0.0
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "wrong_agreed": 1
+      }
+    },
+    "qv_5979": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "bP5KfdFJzC4",
+      "query": "A video showing how to prepare a dish with beans",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 34.143182392823704,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 33.856898343419516,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 33.856898343419516,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 33.856898343419516,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                60.0,
+                64.0
+              ],
+              [
+                82.0,
+                86.0
+              ],
+              [
+                114.0,
+                118.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 14.285714285714286
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                60.0,
+                64.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 4.761904761904761
+          },
+          "greedy": {
+            "spans": [
+              [
+                82.0,
+                86.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 4.761904761904761
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                60.0,
+                64.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 4.761904761904761
+          },
+          "greedy": {
+            "spans": [
+              [
+                82.0,
+                86.0
+              ],
+              [
+                114.0,
+                118.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 9.523809523809522
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits",
+            "failed_final_completeness"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                60.0,
+                64.0
+              ],
+              [
+                82.0,
+                86.0
+              ],
+              [
+                114.0,
+                118.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 14.285714285714286
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 19.047619047619047
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 21.428571428571427
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "equal_reference": 1
+      }
+    },
+    "qv_6223": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "bP5KfdFJzC4",
+      "query": "A woman in plaid black and white is showing images to her kid on her laptop",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 44.13585768236932,
+          "VeryGood_Hit1": 0.0
+        },
+        "M3": {
+          "VeryGood_mAP": 35.93268819976893,
+          "VeryGood_Hit1": 0.0
+        },
+        "M4": {
+          "VeryGood_mAP": 35.93268819976893,
+          "VeryGood_Hit1": 0.0
+        },
+        "M5": {
+          "VeryGood_mAP": 35.93268819976893,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                14.0,
+                24.0
+              ],
+              [
+                30.0,
+                34.0
+              ],
+              [
+                106.0,
+                112.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 20.0,
+            "human_coverage_pct": 12.765957446808509
+          },
+          "greedy": {
+            "spans": [
+              [
+                14.0,
+                24.0
+              ],
+              [
+                30.0,
+                34.0
+              ],
+              [
+                106.0,
+                112.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 20.0,
+            "human_coverage_pct": 12.765957446808509
+          },
+          "render_seconds": 20.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                30.0,
+                34.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 4.25531914893617
+          },
+          "greedy": {
+            "spans": [
+              [
+                30.0,
+                34.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 4.25531914893617
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                14.0,
+                24.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 10.0,
+            "human_coverage_pct": 6.382978723404255
+          },
+          "greedy": {
+            "spans": [
+              [
+                30.0,
+                34.0
+              ],
+              [
+                106.0,
+                112.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 6.382978723404255
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                14.0,
+                24.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 10.0,
+            "human_coverage_pct": 6.382978723404255
+          },
+          "greedy": {
+            "spans": [
+              [
+                14.0,
+                24.0
+              ],
+              [
+                30.0,
+                34.0
+              ],
+              [
+                106.0,
+                112.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 20.0,
+            "human_coverage_pct": 12.765957446808509
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 19.148936170212767
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 21.276595744680854
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "equal_reference": 1,
+        "wrong_agreed": 1
+      }
+    },
+    "qv_8737": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "bP5KfdFJzC4",
+      "query": "A family is playing basketball together on a green court outside.",
+      "duration": 126,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 30.465367965367967,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 30.689102564102562,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 30.689102564102562,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 30.689102564102562,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                12.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 12.0,
+            "human_coverage_pct": 75.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                2.0,
+                12.0
+              ],
+              [
+                12.0,
+                20.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 18.0,
+            "human_coverage_pct": 87.5
+          },
+          "render_seconds": 12.0,
+          "stop_reason": [
+            "no_eligible_version_fits",
+            "failed_final_completeness"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                2.0,
+                12.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 10.0,
+            "human_coverage_pct": 62.5
+          },
+          "greedy": {
+            "spans": [
+              [
+                12.0,
+                20.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 8.0,
+            "human_coverage_pct": 24.999999999999996
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                12.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 12.0,
+            "human_coverage_pct": 75.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                2.0,
+                12.0
+              ],
+              [
+                12.0,
+                20.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 18.0,
+            "human_coverage_pct": 87.5
+          },
+          "render_seconds": 12.0,
+          "stop_reason": [
+            "no_eligible_version_fits",
+            "failed_final_completeness"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 62.5
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 75.0
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "equal_reference": 1,
+        "correct_agreed": 1
+      }
+    },
+    "qv_8783": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "bP5KfdFJzC4",
+      "query": "A kid in blue hoodie is sitting with a paper in front of him and then he starts to writing on the paper",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 85.02132932538896,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 84.76373250080648,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 84.76373250080648,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 84.76373250080648,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                10.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 10.0,
+            "human_coverage_pct": 6.172839506172842
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                10.0
+              ],
+              [
+                18.0,
+                22.0
+              ],
+              [
+                28.0,
+                34.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 20.0,
+            "human_coverage_pct": 12.962962962962967
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "stop",
+            "failed_final_completeness"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                18.0,
+                22.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 2.4691358024691366
+          },
+          "greedy": {
+            "spans": [
+              [
+                18.0,
+                22.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 2.4691358024691366
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                10.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 10.0,
+            "human_coverage_pct": 6.172839506172842
+          },
+          "greedy": {
+            "spans": [
+              [
+                18.0,
+                22.0
+              ],
+              [
+                28.0,
+                34.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 6.790123456790126
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                10.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 10.0,
+            "human_coverage_pct": 6.172839506172842
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                10.0
+              ],
+              [
+                18.0,
+                22.0
+              ],
+              [
+                28.0,
+                34.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 20.0,
+            "human_coverage_pct": 12.962962962962967
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "stop",
+            "failed_final_completeness"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 12.345679012345688
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 12.962962962962973
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "wrong_agreed": 1
+      }
+    },
+    "qv_781": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "nY42UppPhhg",
+      "query": "Man talks to the camera while fiddling with his mask.",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 31.68498168498169,
+          "VeryGood_Hit1": 0.0
+        },
+        "M3": {
+          "VeryGood_mAP": 30.952380952380953,
+          "VeryGood_Hit1": 0.0
+        },
+        "M4": {
+          "VeryGood_mAP": 30.952380952380953,
+          "VeryGood_Hit1": 0.0
+        },
+        "M5": {
+          "VeryGood_mAP": 30.952380952380953,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                16.0,
+                22.0
+              ],
+              [
+                42.0,
+                46.0
+              ],
+              [
+                70.0,
+                76.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 23.076923076923073
+          },
+          "greedy": {
+            "spans": [
+              [
+                16.0,
+                22.0
+              ],
+              [
+                42.0,
+                46.0
+              ],
+              [
+                70.0,
+                76.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 23.076923076923073
+          },
+          "render_seconds": 16.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                42.0,
+                46.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                42.0,
+                46.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                42.0,
+                46.0
+              ],
+              [
+                70.0,
+                76.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                42.0,
+                46.0
+              ],
+              [
+                70.0,
+                76.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                16.0,
+                22.0
+              ],
+              [
+                42.0,
+                46.0
+              ],
+              [
+                70.0,
+                76.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 23.076923076923073
+          },
+          "greedy": {
+            "spans": [
+              [
+                16.0,
+                22.0
+              ],
+              [
+                42.0,
+                46.0
+              ],
+              [
+                70.0,
+                76.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 23.076923076923073
+          },
+          "render_seconds": 16.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 38.46153846153845
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 46.153846153846146
+        }
+      },
+      "agreed_pair_diagnostics": {}
+    },
+    "qv_3359": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "nY42UppPhhg",
+      "query": "Man wears a bandana around his face while out and about.",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 25.0,
+          "VeryGood_Hit1": 0.0
+        },
+        "M3": {
+          "VeryGood_mAP": 17.77777777777778,
+          "VeryGood_Hit1": 0.0
+        },
+        "M4": {
+          "VeryGood_mAP": 17.77777777777778,
+          "VeryGood_Hit1": 0.0
+        },
+        "M5": {
+          "VeryGood_mAP": 17.77777777777778,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ],
+              [
+                60.0,
+                64.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ],
+              [
+                60.0,
+                64.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits",
+            "failed_final_completeness"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                4.0
+              ],
+              [
+                60.0,
+                64.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 99.99999999999999
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 99.99999999999999
+        }
+      },
+      "agreed_pair_diagnostics": {}
+    },
+    "qv_3503": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "nY42UppPhhg",
+      "query": "A man talking from a beach",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 31.339869281045758,
+          "VeryGood_Hit1": 0.0
+        },
+        "M3": {
+          "VeryGood_mAP": 29.784798534798533,
+          "VeryGood_Hit1": 0.0
+        },
+        "M4": {
+          "VeryGood_mAP": 29.784798534798533,
+          "VeryGood_Hit1": 0.0
+        },
+        "M5": {
+          "VeryGood_mAP": 29.784798534798533,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                52.0,
+                58.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 24.999999999999996
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                52.0,
+                58.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 24.999999999999996
+          },
+          "greedy": {
+            "spans": [
+              [
+                52.0,
+                58.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 24.999999999999996
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                52.0,
+                58.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 24.999999999999996
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 24.999999999999996
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 37.5
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "no_agreed_winner": 1,
+        "equal_reference": 1
+      }
+    },
+    "qv_4625": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "RoripwjYFp8",
+      "query": "A woman wearing glasses eating something at a street market",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 39.9002849002849,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 44.60470085470086,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 44.60470085470086,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 44.60470085470086,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                34.0,
+                40.0
+              ],
+              [
+                54.0,
+                60.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 12.0,
+            "human_coverage_pct": 43.75
+          },
+          "greedy": {
+            "spans": [
+              [
+                34.0,
+                38.0
+              ],
+              [
+                38.0,
+                46.0
+              ],
+              [
+                54.0,
+                60.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 18.0,
+            "human_coverage_pct": 62.5
+          },
+          "render_seconds": 12.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                34.0,
+                38.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 6.249999999999999
+          },
+          "greedy": {
+            "spans": [
+              [
+                34.0,
+                38.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 6.249999999999999
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                38.0,
+                46.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 8.0,
+            "human_coverage_pct": 24.999999999999996
+          },
+          "greedy": {
+            "spans": [
+              [
+                34.0,
+                38.0
+              ],
+              [
+                54.0,
+                60.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 37.5
+          },
+          "render_seconds": 8.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                34.0,
+                40.0
+              ],
+              [
+                54.0,
+                60.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 12.0,
+            "human_coverage_pct": 43.75
+          },
+          "greedy": {
+            "spans": [
+              [
+                34.0,
+                38.0
+              ],
+              [
+                38.0,
+                46.0
+              ],
+              [
+                54.0,
+                60.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 18.0,
+            "human_coverage_pct": 62.5
+          },
+          "render_seconds": 12.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 43.75
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 62.5
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "wrong_agreed": 1
+      }
+    },
+    "qv_7803": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "RoripwjYFp8",
+      "query": "Man in gray top walks from outside to inside.",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 38.88888888888889,
+          "VeryGood_Hit1": 0.0
+        },
+        "M3": {
+          "VeryGood_mAP": 42.5071225071225,
+          "VeryGood_Hit1": 0.0
+        },
+        "M4": {
+          "VeryGood_mAP": 42.5071225071225,
+          "VeryGood_Hit1": 0.0
+        },
+        "M5": {
+          "VeryGood_mAP": 42.5071225071225,
+          "VeryGood_Hit1": 0.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                28.0,
+                34.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 25.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                22.0,
+                28.0
+              ],
+              [
+                28.0,
+                34.0
+              ],
+              [
+                42.0,
+                46.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 50.0
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                42.0,
+                46.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 16.666666666666664
+          },
+          "greedy": {
+            "spans": [
+              [
+                42.0,
+                46.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 16.666666666666664
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                28.0,
+                34.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 25.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                22.0,
+                28.0
+              ],
+              [
+                42.0,
+                46.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 25.0
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "no_eligible_version_fits",
+            "failed_final_completeness"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                22.0,
+                28.0
+              ],
+              [
+                28.0,
+                34.0
+              ],
+              [
+                42.0,
+                46.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 50.0
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 41.666666666666664
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 75.0
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "no_agreed_winner": 1
+      }
+    },
+    "qv_8056": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "RoripwjYFp8",
+      "query": "Chef makes pizza and cuts it up.",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 36.94444444444444,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 37.857142857142854,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 37.857142857142854,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 37.857142857142854,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                108.0,
+                114.0
+              ],
+              [
+                114.0,
+                122.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 100.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                108.0,
+                114.0
+              ],
+              [
+                116.0,
+                122.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 12.0,
+            "human_coverage_pct": 83.33333333333333
+          },
+          "render_seconds": 14.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                114.0,
+                122.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 8.0,
+            "human_coverage_pct": 66.66666666666666
+          },
+          "greedy": {
+            "spans": [
+              [
+                116.0,
+                122.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 50.0
+          },
+          "render_seconds": 8.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                108.0,
+                114.0
+              ],
+              [
+                114.0,
+                122.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 100.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                108.0,
+                114.0
+              ],
+              [
+                116.0,
+                122.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 12.0,
+            "human_coverage_pct": 83.33333333333333
+          },
+          "render_seconds": 14.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 66.66666666666666
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 100.0
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "correct_agreed": 1
+      }
+    },
+    "qv_2321": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "r7A-cfBq2Xw",
+      "query": "A girl opening post office mails in a car",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 24.36061764753945,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 24.19580165575589,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 24.19580165575589,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 24.19580165575589,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                40.0,
+                46.0
+              ],
+              [
+                94.0,
+                102.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 9.09090909090909
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits",
+            "failed_final_completeness"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                40.0,
+                46.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 9.09090909090909
+          },
+          "greedy": {
+            "spans": [
+              [
+                40.0,
+                46.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 9.09090909090909
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                40.0,
+                46.0
+              ],
+              [
+                94.0,
+                102.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 9.09090909090909
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits",
+            "failed_final_completeness"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 27.272727272727273
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 22.727272727272727
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "correct_agreed": 2
+      }
+    },
+    "qv_2343": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "r7A-cfBq2Xw",
+      "query": "Blonde girl talks in her car parked in a lot.",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 97.93845096302563,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 95.78022790837436,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 95.78022790837436,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 95.78022790837436,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                6.0
+              ],
+              [
+                42.0,
+                44.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 17.647058823529413
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits",
+            "failed_final_completeness"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                42.0,
+                44.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 2.0,
+            "human_coverage_pct": 4.411764705882353
+          },
+          "greedy": {
+            "spans": [
+              [
+                42.0,
+                44.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 2.0,
+            "human_coverage_pct": 4.411764705882353
+          },
+          "render_seconds": 2.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                6.0
+              ],
+              [
+                42.0,
+                44.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 17.647058823529413
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits",
+            "failed_final_completeness"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                6.0
+              ],
+              [
+                42.0,
+                44.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 17.647058823529413
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits",
+            "failed_final_completeness"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 29.411764705882355
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 39.70588235294118
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "correct_agreed": 2
+      }
+    },
+    "qv_5926": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "r7A-cfBq2Xw",
+      "query": "Woman in parked car holds up a blue water bottle",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 80.27777777777777,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 80.27777777777777,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 80.27777777777777,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 80.27777777777777,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                16.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 16.0,
+            "human_coverage_pct": 100.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                16.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 16.0,
+            "human_coverage_pct": 100.0
+          },
+          "render_seconds": 16.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                16.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 16.0,
+            "human_coverage_pct": 100.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                16.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 16.0,
+            "human_coverage_pct": 100.0
+          },
+          "render_seconds": 16.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 82.3529411764706
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 100.0
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "correct_agreed": 1
+      }
+    },
+    "qv_9760": {
+      "complete": true,
+      "dataset": "qv",
+      "source_video": "pA6Z-qYhSNg",
+      "query": "Different types of meat products are being cut, shaped and prepared.",
+      "duration": 150,
+      "metrics": {
+        "Direct": {
+          "VeryGood_mAP": 61.111111111111114,
+          "VeryGood_Hit1": 100.0
+        },
+        "M3": {
+          "VeryGood_mAP": 58.29004329004329,
+          "VeryGood_Hit1": 100.0
+        },
+        "M4": {
+          "VeryGood_mAP": 58.29004329004329,
+          "VeryGood_Hit1": 100.0
+        },
+        "M5": {
+          "VeryGood_mAP": 58.29004329004329,
+          "VeryGood_Hit1": 100.0
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                30.0,
+                36.0
+              ],
+              [
+                50.0,
+                54.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 37.5
+          },
+          "greedy": {
+            "spans": [
+              [
+                30.0,
+                36.0
+              ],
+              [
+                44.0,
+                46.0
+              ],
+              [
+                50.0,
+                54.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 43.75
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                50.0,
+                54.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 12.499999999999998
+          },
+          "greedy": {
+            "spans": [
+              [
+                44.0,
+                46.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 2.0,
+            "human_coverage_pct": 6.249999999999999
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                30.0,
+                36.0
+              ],
+              [
+                50.0,
+                54.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 37.5
+          },
+          "greedy": {
+            "spans": [
+              [
+                44.0,
+                46.0
+              ],
+              [
+                50.0,
+                54.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 6.0,
+            "human_coverage_pct": 18.75
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                30.0,
+                36.0
+              ],
+              [
+                50.0,
+                54.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 37.5
+          },
+          "greedy": {
+            "spans": [
+              [
+                30.0,
+                36.0
+              ],
+              [
+                44.0,
+                46.0
+              ],
+              [
+                50.0,
+                54.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 43.75
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 56.25
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 87.5
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "equal_reference": 1
+      }
+    },
+    "mrhisum_video_23234": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_23234",
+      "query": "Highlight of this video.",
+      "duration": 160,
+      "metrics": {
+        "Direct": {
+          "mAP50": 69.77737714790811,
+          "mAP15": 26.98135198135198,
+          "F1": 16.66666555555559
+        },
+        "M3": {
+          "mAP50": 63.28928190981288,
+          "mAP15": 22.814685314685317,
+          "F1": 29.16666472222228
+        },
+        "M4": {
+          "mAP50": 63.28928190981288,
+          "mAP15": 22.814685314685317,
+          "F1": 29.16666472222228
+        },
+        "M5": {
+          "mAP50": 63.28928190981288,
+          "mAP15": 22.814685314685317,
+          "F1": 29.16666472222228
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                6.0
+              ],
+              [
+                54.0,
+                58.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 7.292200197355487
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                54.0,
+                58.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.841741154241713
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                6.0
+              ],
+              [
+                54.0,
+                58.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 7.292200197355487
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                6.0
+              ],
+              [
+                54.0,
+                58.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 7.292200197355487
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                6.0
+              ],
+              [
+                54.0,
+                58.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 7.292200197355487
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 15.345066795969702
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 15.95791097785299
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "wrong_agreed": 1
+      }
+    },
+    "mrhisum_video_26502": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_26502",
+      "query": "Highlight of this video.",
+      "duration": 159,
+      "metrics": {
+        "Direct": {
+          "mAP50": 83.74918571374185,
+          "mAP15": 29.545454545454547,
+          "F1": 47.826083650283536
+        },
+        "M3": {
+          "mAP50": 83.74918571374185,
+          "mAP15": 29.545454545454547,
+          "F1": 47.826083650283536
+        },
+        "M4": {
+          "mAP50": 83.74918571374185,
+          "mAP15": 29.545454545454547,
+          "F1": 47.826083650283536
+        },
+        "M5": {
+          "mAP50": 83.74918571374185,
+          "mAP15": 29.545454545454547,
+          "F1": 47.826083650283536
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                10.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 10.0,
+            "human_coverage_pct": 7.177291508115453
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                10.0
+              ],
+              [
+                72.0,
+                76.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 9.688150683211994
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                72.0,
+                76.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 2.5108591750965408
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                10.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 10.0,
+            "human_coverage_pct": 7.177291508115453
+          },
+          "greedy": {
+            "spans": [
+              [
+                72.0,
+                76.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 2.5108591750965408
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                0.0,
+                10.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 10.0,
+            "human_coverage_pct": 7.177291508115453
+          },
+          "greedy": {
+            "spans": [
+              [
+                0.0,
+                10.0
+              ],
+              [
+                72.0,
+                76.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 9.688150683211994
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 23.0,
+          "human_coverage_pct": 14.58960610936163
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 23.0,
+          "human_coverage_pct": 16.12495438487835
+        }
+      },
+      "agreed_pair_diagnostics": {}
+    },
+    "mrhisum_video_9757": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_9757",
+      "query": "Highlight of this video.",
+      "duration": 144,
+      "metrics": {
+        "Direct": {
+          "mAP50": 81.50204487389361,
+          "mAP15": 29.102564102564106,
+          "F1": 66.66666209523811
+        },
+        "M3": {
+          "mAP50": 81.74640577614925,
+          "mAP15": 29.102564102564106,
+          "F1": 66.66666209523811
+        },
+        "M4": {
+          "mAP50": 81.74640577614925,
+          "mAP15": 29.102564102564106,
+          "F1": 66.66666209523811
+        },
+        "M5": {
+          "mAP50": 81.74640577614925,
+          "mAP15": 29.102564102564106,
+          "F1": 66.66666209523811
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                72.0,
+                76.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 3.8851424987825207
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                72.0,
+                76.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 3.8851424987825207
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                72.0,
+                76.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 3.8851424987825207
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                72.0,
+                76.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 3.8851424987825207
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 14.798306566847465
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 18.8486757153121
+        }
+      },
+      "agreed_pair_diagnostics": {}
+    },
+    "mrhisum_video_6458": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_6458",
+      "query": "Highlight of this video.",
+      "duration": 273,
+      "metrics": {
+        "Direct": {
+          "mAP50": 72.1240536094913,
+          "mAP15": 22.192340067340066,
+          "F1": 67.499995393125
+        },
+        "M3": {
+          "mAP50": 72.16711993162738,
+          "mAP15": 32.60900673400673,
+          "F1": 67.499995393125
+        },
+        "M4": {
+          "mAP50": 72.16711993162738,
+          "mAP15": 32.60900673400673,
+          "F1": 67.499995393125
+        },
+        "M5": {
+          "mAP50": 72.16711993162738,
+          "mAP15": 32.60900673400673,
+          "F1": 67.499995393125
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                36.0,
+                40.0
+              ],
+              [
+                144.0,
+                150.0
+              ],
+              [
+                170.0,
+                176.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 9.065665406544689
+          },
+          "greedy": {
+            "spans": [
+              [
+                36.0,
+                40.0
+              ],
+              [
+                144.0,
+                150.0
+              ],
+              [
+                172.0,
+                176.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 14.0,
+            "human_coverage_pct": 8.191376104109487
+          },
+          "render_seconds": 16.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                36.0,
+                40.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.2392478609529356
+          },
+          "greedy": {
+            "spans": [
+              [
+                36.0,
+                40.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.2392478609529356
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                144.0,
+                150.0
+              ],
+              [
+                172.0,
+                176.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 6.952128243156553
+          },
+          "greedy": {
+            "spans": [
+              [
+                36.0,
+                40.0
+              ],
+              [
+                172.0,
+                176.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 2.8929517967305736
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                36.0,
+                40.0
+              ],
+              [
+                144.0,
+                150.0
+              ],
+              [
+                170.0,
+                176.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 9.065665406544689
+          },
+          "greedy": {
+            "spans": [
+              [
+                36.0,
+                40.0
+              ],
+              [
+                144.0,
+                150.0
+              ],
+              [
+                172.0,
+                176.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 14.0,
+            "human_coverage_pct": 8.191376104109487
+          },
+          "render_seconds": 16.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 11.13313152565158
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 13.251661472342837
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "correct_agreed": 2
+      }
+    },
+    "mrhisum_video_3286": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_3286",
+      "query": "Highlight of this video.",
+      "duration": 125,
+      "metrics": {
+        "Direct": {
+          "mAP50": 93.16239316239316,
+          "mAP15": 17.22222222222222,
+          "F1": 55.555551697531136
+        },
+        "M3": {
+          "mAP50": 90.61447811447813,
+          "mAP15": 17.727272727272727,
+          "F1": 55.555551697531136
+        },
+        "M4": {
+          "mAP50": 90.61447811447813,
+          "mAP15": 17.727272727272727,
+          "F1": 55.555551697531136
+        },
+        "M5": {
+          "mAP50": 90.61447811447813,
+          "mAP15": 17.727272727272727,
+          "F1": 55.555551697531136
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                4.0,
+                10.0
+              ],
+              [
+                112.0,
+                116.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 17.515452027918354
+          },
+          "greedy": {
+            "spans": [
+              [
+                4.0,
+                10.0
+              ],
+              [
+                108.0,
+                112.0
+              ],
+              [
+                112.0,
+                116.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 14.0,
+            "human_coverage_pct": 24.031233324876645
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "three_event_cap",
+            "failed_final_completeness"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                112.0,
+                116.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 8.873460266392057
+          },
+          "greedy": {
+            "spans": [
+              [
+                112.0,
+                116.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 8.873460266392057
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                110.0,
+                116.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 12.80655274591505
+          },
+          "greedy": {
+            "spans": [
+              [
+                108.0,
+                112.0
+              ],
+              [
+                112.0,
+                116.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 15.389241563350348
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                4.0,
+                10.0
+              ],
+              [
+                108.0,
+                112.0
+              ],
+              [
+                112.0,
+                116.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 14.0,
+            "human_coverage_pct": 24.031233324876645
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop",
+            "failed_final_completeness"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 35.57460278429838
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 32.293872823895086
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "correct_agreed": 1
+      }
+    },
+    "mrhisum_video_12709": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_12709",
+      "query": "Highlight of this video.",
+      "duration": 152,
+      "metrics": {
+        "Direct": {
+          "mAP50": 80.50279833635602,
+          "mAP15": 20.992822966507173,
+          "F1": 77.27272193388444
+        },
+        "M3": {
+          "mAP50": 76.69937953293721,
+          "mAP15": 15.910405384089593,
+          "F1": 77.27272193388444
+        },
+        "M4": {
+          "mAP50": 76.69937953293721,
+          "mAP15": 15.910405384089593,
+          "F1": 77.27272193388444
+        },
+        "M5": {
+          "mAP50": 76.69937953293721,
+          "mAP15": 15.910405384089593,
+          "F1": 77.27272193388444
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                36.0,
+                42.0
+              ],
+              [
+                80.0,
+                88.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 12.694371990914565
+          },
+          "greedy": {
+            "spans": [
+              [
+                4.0,
+                8.0
+              ],
+              [
+                36.0,
+                42.0
+              ],
+              [
+                84.0,
+                88.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 14.0,
+            "human_coverage_pct": 12.708818853560853
+          },
+          "render_seconds": 14.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                84.0,
+                88.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 2.954986641947425
+          },
+          "greedy": {
+            "spans": [
+              [
+                84.0,
+                88.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 2.954986641947425
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                80.0,
+                88.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 8.0,
+            "human_coverage_pct": 5.965924742710787
+          },
+          "greedy": {
+            "spans": [
+              [
+                4.0,
+                8.0
+              ],
+              [
+                84.0,
+                88.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 5.980371605357079
+          },
+          "render_seconds": 8.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                36.0,
+                42.0
+              ],
+              [
+                80.0,
+                88.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 12.694371990914565
+          },
+          "greedy": {
+            "spans": [
+              [
+                4.0,
+                8.0
+              ],
+              [
+                36.0,
+                42.0
+              ],
+              [
+                84.0,
+                88.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 14.0,
+            "human_coverage_pct": 12.708818853560853
+          },
+          "render_seconds": 14.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 15.199090168214516
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 17.29528941262788
+        }
+      },
+      "agreed_pair_diagnostics": {}
+    },
+    "mrhisum_video_11969": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_11969",
+      "query": "Highlight of this video.",
+      "duration": 207,
+      "metrics": {
+        "Direct": {
+          "mAP50": 65.11883303841988,
+          "mAP15": 15.582621082621085,
+          "F1": 48.38709354318425
+        },
+        "M3": {
+          "mAP50": 62.9806933593691,
+          "mAP15": 16.524886877828056,
+          "F1": 41.93548107075965
+        },
+        "M4": {
+          "mAP50": 62.9806933593691,
+          "mAP15": 16.524886877828056,
+          "F1": 41.93548107075965
+        },
+        "M5": {
+          "mAP50": 62.9806933593691,
+          "mAP15": 16.524886877828056,
+          "F1": 41.93548107075965
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                186.0,
+                192.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 1.8534551805678154
+          },
+          "greedy": {
+            "spans": [
+              [
+                104.0,
+                110.0
+              ],
+              [
+                136.0,
+                140.0
+              ],
+              [
+                186.0,
+                192.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 5.194577657137553
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                136.0,
+                140.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.031715586102647
+          },
+          "greedy": {
+            "spans": [
+              [
+                136.0,
+                140.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.031715586102647
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                136.0,
+                140.0
+              ],
+              [
+                186.0,
+                192.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 2.8851707666704627
+          },
+          "greedy": {
+            "spans": [
+              [
+                104.0,
+                110.0
+              ],
+              [
+                136.0,
+                140.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 3.341122476569737
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                186.0,
+                192.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 1.8534551805678154
+          },
+          "greedy": {
+            "spans": [
+              [
+                104.0,
+                110.0
+              ],
+              [
+                136.0,
+                140.0
+              ],
+              [
+                186.0,
+                192.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 5.194577657137553
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 23.0,
+          "human_coverage_pct": 15.542617398928794
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 23.0,
+          "human_coverage_pct": 12.013505957920957
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "no_agreed_winner": 1
+      }
+    },
+    "mrhisum_video_22751": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_22751",
+      "query": "Highlight of this video.",
+      "duration": 252,
+      "metrics": {
+        "Direct": {
+          "mAP50": 52.49488211314183,
+          "mAP15": 15.423285905808704,
+          "F1": 43.243240298027814
+        },
+        "M3": {
+          "mAP50": 55.81734088522203,
+          "mAP15": 14.37280841770444,
+          "F1": 45.945942816654544
+        },
+        "M4": {
+          "mAP50": 55.81734088522203,
+          "mAP15": 14.37280841770444,
+          "F1": 45.945942816654544
+        },
+        "M5": {
+          "mAP50": 55.81734088522203,
+          "mAP15": 14.37280841770444,
+          "F1": 45.945942816654544
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                238.0,
+                244.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 2.2380966613246818
+          },
+          "greedy": {
+            "spans": [
+              [
+                90.0,
+                94.0
+              ],
+              [
+                196.0,
+                200.0
+              ],
+              [
+                238.0,
+                244.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 14.0,
+            "human_coverage_pct": 4.371822495984796
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "stop",
+            "failed_final_completeness"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                196.0,
+                200.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.612340191185695
+          },
+          "greedy": {
+            "spans": [
+              [
+                196.0,
+                200.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.612340191185695
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                238.0,
+                244.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 2.2380966613246818
+          },
+          "greedy": {
+            "spans": [
+              [
+                90.0,
+                94.0
+              ],
+              [
+                196.0,
+                200.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 2.1337258346601145
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "no_eligible_version_fits",
+            "failed_final_completeness"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                238.0,
+                244.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 2.2380966613246818
+          },
+          "greedy": {
+            "spans": [
+              [
+                90.0,
+                94.0
+              ],
+              [
+                196.0,
+                200.0
+              ],
+              [
+                238.0,
+                244.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 14.0,
+            "human_coverage_pct": 4.371822495984796
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "stop",
+            "failed_final_completeness"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 7.254303578979142
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 6.756854004519531
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "wrong_agreed": 1
+      }
+    },
+    "mrhisum_video_20977": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_20977",
+      "query": "Highlight of this video.",
+      "duration": 153,
+      "metrics": {
+        "Direct": {
+          "mAP50": 55.416728871702624,
+          "mAP15": 10.9344653193085,
+          "F1": 55.81394951649546
+        },
+        "M3": {
+          "mAP50": 51.7960474089159,
+          "mAP15": 11.026377084014383,
+          "F1": 55.81394951649546
+        },
+        "M4": {
+          "mAP50": 51.7960474089159,
+          "mAP15": 11.026377084014383,
+          "F1": 55.81394951649546
+        },
+        "M5": {
+          "mAP50": 51.7960474089159,
+          "mAP15": 11.026377084014383,
+          "F1": 55.81394951649546
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                50.0,
+                56.0
+              ],
+              [
+                62.0,
+                66.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 6.329151541905039
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                62.0,
+                66.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 2.80136618871394
+          },
+          "greedy": {
+            "spans": [
+              [
+                62.0,
+                66.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 2.80136618871394
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                50.0,
+                56.0
+              ],
+              [
+                62.0,
+                66.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 6.329151541905039
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                50.0,
+                56.0
+              ],
+              [
+                62.0,
+                66.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 6.329151541905039
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 23.0,
+          "human_coverage_pct": 14.696274398747144
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 23.0,
+          "human_coverage_pct": 13.58775133775845
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "wrong_agreed": 1
+      }
+    },
+    "mrhisum_video_23227": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_23227",
+      "query": "Highlight of this video.",
+      "duration": 215,
+      "metrics": {
+        "Direct": {
+          "mAP50": 75.7241155980652,
+          "mAP15": 37.25238813474107,
+          "F1": 56.24999622070311
+        },
+        "M3": {
+          "mAP50": 73.63038921862453,
+          "mAP15": 31.735209235209233,
+          "F1": 56.24999622070311
+        },
+        "M4": {
+          "mAP50": 73.63038921862453,
+          "mAP15": 31.735209235209233,
+          "F1": 56.24999622070311
+        },
+        "M5": {
+          "mAP50": 73.63038921862453,
+          "mAP15": 31.735209235209233,
+          "F1": 56.24999622070311
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                12.0,
+                16.0
+              ],
+              [
+                28.0,
+                34.0
+              ],
+              [
+                162.0,
+                168.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 8.7914878790951
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                12.0,
+                16.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.9257186225367358
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                12.0,
+                16.0
+              ],
+              [
+                28.0,
+                34.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 4.2092029999828355
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                12.0,
+                16.0
+              ],
+              [
+                28.0,
+                34.0
+              ],
+              [
+                162.0,
+                168.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 8.7914878790951
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 11.454402824924674
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 12.330078963027638
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "correct_agreed": 1
+      }
+    },
+    "mrhisum_video_13919": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_13919",
+      "query": "Highlight of this video.",
+      "duration": 242,
+      "metrics": {
+        "Direct": {
+          "mAP50": 54.569041362914426,
+          "mAP15": 41.11332938972691,
+          "F1": 86.11110532253092
+        },
+        "M3": {
+          "mAP50": 55.94619433213901,
+          "mAP15": 32.95581473696198,
+          "F1": 86.11110532253092
+        },
+        "M4": {
+          "mAP50": 55.94619433213901,
+          "mAP15": 32.95581473696198,
+          "F1": 86.11110532253092
+        },
+        "M5": {
+          "mAP50": 55.94619433213901,
+          "mAP15": 32.95581473696198,
+          "F1": 86.11110532253092
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                62.0,
+                68.0
+              ],
+              [
+                188.0,
+                196.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 6.396175031171355
+          },
+          "greedy": {
+            "spans": [
+              [
+                4.0,
+                8.0
+              ],
+              [
+                62.0,
+                68.0
+              ],
+              [
+                190.0,
+                196.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 6.024382510787302
+          },
+          "render_seconds": 14.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                4.0,
+                8.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.73720716170224
+          },
+          "greedy": {
+            "spans": [
+              [
+                4.0,
+                8.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 0.73720716170224
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                188.0,
+                196.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 8.0,
+            "human_coverage_pct": 4.728694963512269
+          },
+          "greedy": {
+            "spans": [
+              [
+                4.0,
+                8.0
+              ],
+              [
+                190.0,
+                196.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 4.356902443128217
+          },
+          "render_seconds": 8.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                62.0,
+                68.0
+              ],
+              [
+                188.0,
+                196.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 14.0,
+            "human_coverage_pct": 6.396175031171355
+          },
+          "greedy": {
+            "spans": [
+              [
+                4.0,
+                8.0
+              ],
+              [
+                62.0,
+                68.0
+              ],
+              [
+                190.0,
+                196.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 6.024382510787302
+          },
+          "render_seconds": 14.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 9.883116177284226
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 9.630776809486214
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "wrong_agreed": 1
+      }
+    },
+    "mrhisum_video_28366": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_28366",
+      "query": "Highlight of this video.",
+      "duration": 167,
+      "metrics": {
+        "Direct": {
+          "mAP50": 56.486680460107394,
+          "mAP15": 13.317827396774765,
+          "F1": 27.999998129600048
+        },
+        "M3": {
+          "mAP50": 56.941862532936526,
+          "mAP15": 13.317827396774765,
+          "F1": 39.99999732800007
+        },
+        "M4": {
+          "mAP50": 56.941862532936526,
+          "mAP15": 13.317827396774765,
+          "F1": 39.99999732800007
+        },
+        "M5": {
+          "mAP50": 56.941862532936526,
+          "mAP15": 13.317827396774765,
+          "F1": 39.99999732800007
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                134.0,
+                140.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 3.6313866947869107
+          },
+          "greedy": {
+            "spans": [
+              [
+                134.0,
+                140.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 3.6313866947869107
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                134.0,
+                140.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 3.6313866947869107
+          },
+          "greedy": {
+            "spans": [
+              [
+                134.0,
+                140.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 3.6313866947869107
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                134.0,
+                140.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 3.6313866947869107
+          },
+          "greedy": {
+            "spans": [
+              [
+                134.0,
+                140.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 3.6313866947869107
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 7.333930134221831
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 9.620964290857987
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "no_agreed_winner": 2
+      }
+    },
+    "mrhisum_video_24642": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_24642",
+      "query": "Highlight of this video.",
+      "duration": 214,
+      "metrics": {
+        "Direct": {
+          "mAP50": 46.07846622908616,
+          "mAP15": 13.901946599715364,
+          "F1": 46.15384311479294
+        },
+        "M3": {
+          "mAP50": 46.07846622908616,
+          "mAP15": 13.901946599715364,
+          "F1": 46.15384311479294
+        },
+        "M4": {
+          "mAP50": 46.07846622908616,
+          "mAP15": 13.901946599715364,
+          "F1": 46.15384311479294
+        },
+        "M5": {
+          "mAP50": 46.07846622908616,
+          "mAP15": 13.901946599715364,
+          "F1": 46.15384311479294
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                108.0,
+                112.0
+              ],
+              [
+                114.0,
+                118.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 2.5998604283457123
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                114.0,
+                118.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.5753325045279394
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                108.0,
+                112.0
+              ],
+              [
+                114.0,
+                118.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 2.5998604283457123
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                108.0,
+                112.0
+              ],
+              [
+                114.0,
+                118.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 2.5998604283457123
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 13.999353006208175
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 10.921827464407434
+        }
+      },
+      "agreed_pair_diagnostics": {}
+    },
+    "mrhisum_video_26854": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_26854",
+      "query": "Highlight of this video.",
+      "duration": 148,
+      "metrics": {
+        "Direct": {
+          "mAP50": 51.74228163000092,
+          "mAP15": 23.51282051282051,
+          "F1": 37.20929976419694
+        },
+        "M3": {
+          "mAP50": 49.315153202872494,
+          "mAP15": 14.584249084249084,
+          "F1": 37.20929976419694
+        },
+        "M4": {
+          "mAP50": 49.315153202872494,
+          "mAP15": 14.584249084249084,
+          "F1": 37.20929976419694
+        },
+        "M5": {
+          "mAP50": 49.315153202872494,
+          "mAP15": 14.584249084249084,
+          "F1": 37.20929976419694
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                18.0,
+                22.0
+              ],
+              [
+                66.0,
+                70.0
+              ],
+              [
+                78.0,
+                82.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 22.768611581417613
+          },
+          "greedy": {
+            "spans": [
+              [
+                18.0,
+                22.0
+              ],
+              [
+                66.0,
+                70.0
+              ],
+              [
+                78.0,
+                82.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 22.768611581417613
+          },
+          "render_seconds": 12.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                78.0,
+                82.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 19.344697167970686
+          },
+          "greedy": {
+            "spans": [
+              [
+                78.0,
+                82.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 19.344697167970686
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                66.0,
+                70.0
+              ],
+              [
+                78.0,
+                82.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 21.376058348501026
+          },
+          "greedy": {
+            "spans": [
+              [
+                18.0,
+                22.0
+              ],
+              [
+                78.0,
+                82.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 20.737250400887273
+          },
+          "render_seconds": 8.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                18.0,
+                22.0
+              ],
+              [
+                66.0,
+                70.0
+              ],
+              [
+                78.0,
+                82.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 22.768611581417613
+          },
+          "greedy": {
+            "spans": [
+              [
+                18.0,
+                22.0
+              ],
+              [
+                66.0,
+                70.0
+              ],
+              [
+                78.0,
+                82.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 22.768611581417613
+          },
+          "render_seconds": 12.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 35.87835774415464
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 29.14673303788336
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "wrong_agreed": 1,
+        "correct_agreed": 1
+      }
+    },
+    "mrhisum_video_1865": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_1865",
+      "query": "Highlight of this video.",
+      "duration": 280,
+      "metrics": {
+        "Direct": {
+          "mAP50": 51.26453651067961,
+          "mAP15": 19.96580171693602,
+          "F1": 61.904757777777746
+        },
+        "M3": {
+          "mAP50": 53.25304330625501,
+          "mAP15": 21.68584656084656,
+          "F1": 61.904757777777746
+        },
+        "M4": {
+          "mAP50": 53.25304330625501,
+          "mAP15": 21.68584656084656,
+          "F1": 61.904757777777746
+        },
+        "M5": {
+          "mAP50": 53.25304330625501,
+          "mAP15": 21.68584656084656,
+          "F1": 61.904757777777746
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                22.0,
+                26.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.9591287042628627
+          },
+          "greedy": {
+            "spans": [
+              [
+                22.0,
+                26.0
+              ],
+              [
+                168.0,
+                176.0
+              ],
+              [
+                226.0,
+                230.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 6.148015299273555
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                22.0,
+                26.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.9591287042628627
+          },
+          "greedy": {
+            "spans": [
+              [
+                22.0,
+                26.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.9591287042628627
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                22.0,
+                26.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.9591287042628627
+          },
+          "greedy": {
+            "spans": [
+              [
+                22.0,
+                26.0
+              ],
+              [
+                226.0,
+                230.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 2.4944529722800963
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                22.0,
+                26.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.9591287042628627
+          },
+          "greedy": {
+            "spans": [
+              [
+                22.0,
+                26.0
+              ],
+              [
+                168.0,
+                176.0
+              ],
+              [
+                226.0,
+                230.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 6.148015299273555
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 7.549983824892339
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 7.762932617564583
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "correct_agreed": 1
+      }
+    },
+    "mrhisum_video_2718": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_2718",
+      "query": "Highlight of this video.",
+      "duration": 202,
+      "metrics": {
+        "Direct": {
+          "mAP50": 76.64180927870443,
+          "mAP15": 34.46714846714847,
+          "F1": 59.999995960000014
+        },
+        "M3": {
+          "mAP50": 70.74281970908145,
+          "mAP15": 38.19109601718297,
+          "F1": 59.999995960000014
+        },
+        "M4": {
+          "mAP50": 70.74281970908145,
+          "mAP15": 38.19109601718297,
+          "F1": 59.999995960000014
+        },
+        "M5": {
+          "mAP50": 70.74281970908145,
+          "mAP15": 38.19109601718297,
+          "F1": 59.999995960000014
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                16.0,
+                20.0
+              ],
+              [
+                60.0,
+                64.0
+              ],
+              [
+                70.0,
+                74.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 6.788085358048765
+          },
+          "greedy": {
+            "spans": [
+              [
+                16.0,
+                20.0
+              ],
+              [
+                60.0,
+                64.0
+              ],
+              [
+                70.0,
+                74.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 6.788085358048765
+          },
+          "render_seconds": 12.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                16.0,
+                20.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.960542037543812
+          },
+          "greedy": {
+            "spans": [
+              [
+                70.0,
+                74.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 2.2579177206266032
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                16.0,
+                20.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.960542037543812
+          },
+          "greedy": {
+            "spans": [
+              [
+                16.0,
+                20.0
+              ],
+              [
+                70.0,
+                74.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 4.2184597581704155
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                16.0,
+                20.0
+              ],
+              [
+                60.0,
+                64.0
+              ],
+              [
+                70.0,
+                74.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 6.788085358048765
+          },
+          "greedy": {
+            "spans": [
+              [
+                16.0,
+                20.0
+              ],
+              [
+                60.0,
+                64.0
+              ],
+              [
+                70.0,
+                74.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 6.788085358048765
+          },
+          "render_seconds": 12.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 15.753803409398573
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 15.472302703051092
+        }
+      },
+      "agreed_pair_diagnostics": {}
+    },
+    "mrhisum_video_16773": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_16773",
+      "query": "Highlight of this video.",
+      "duration": 240,
+      "metrics": {
+        "Direct": {
+          "mAP50": 54.40058716130394,
+          "mAP15": 22.882560648892987,
+          "F1": 67.60562923229517
+        },
+        "M3": {
+          "mAP50": 56.80449630778579,
+          "mAP15": 23.429189857761283,
+          "F1": 67.60562923229517
+        },
+        "M4": {
+          "mAP50": 56.80449630778579,
+          "mAP15": 23.429189857761283,
+          "F1": 67.60562923229517
+        },
+        "M5": {
+          "mAP50": 56.80449630778579,
+          "mAP15": 23.429189857761283,
+          "F1": 67.60562923229517
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                216.0,
+                222.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 3.0674134788072034
+          },
+          "greedy": {
+            "spans": [
+              [
+                116.0,
+                120.0
+              ],
+              [
+                210.0,
+                214.0
+              ],
+              [
+                216.0,
+                220.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 4.687327108683133
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                116.0,
+                120.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.1366590555656935
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                216.0,
+                222.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 3.0674134788072034
+          },
+          "greedy": {
+            "spans": [
+              [
+                116.0,
+                120.0
+              ],
+              [
+                210.0,
+                214.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 2.7727613051093765
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                216.0,
+                222.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 6.0,
+            "human_coverage_pct": 3.0674134788072034
+          },
+          "greedy": {
+            "spans": [
+              [
+                116.0,
+                120.0
+              ],
+              [
+                210.0,
+                214.0
+              ],
+              [
+                216.0,
+                220.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 12.0,
+            "human_coverage_pct": 4.687327108683133
+          },
+          "render_seconds": 6.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 9.939384398553443
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 8.139243561523514
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "no_agreed_winner": 1,
+        "correct_agreed": 1
+      }
+    },
+    "mrhisum_video_21096": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_21096",
+      "query": "Highlight of this video.",
+      "duration": 194,
+      "metrics": {
+        "Direct": {
+          "mAP50": 33.869856041085846,
+          "mAP15": 9.903443015334437,
+          "F1": 75.86206389060663
+        },
+        "M3": {
+          "mAP50": 34.330381378080844,
+          "mAP15": 10.181278123754254,
+          "F1": 75.86206389060663
+        },
+        "M4": {
+          "mAP50": 34.330381378080844,
+          "mAP15": 10.181278123754254,
+          "F1": 75.86206389060663
+        },
+        "M5": {
+          "mAP50": 34.330381378080844,
+          "mAP15": 10.181278123754254,
+          "F1": 75.86206389060663
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                24.0,
+                28.0
+              ],
+              [
+                84.0,
+                88.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 2.787216717445717
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                84.0,
+                88.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 2.193167244847834
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                24.0,
+                28.0
+              ],
+              [
+                84.0,
+                88.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 2.787216717445717
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [],
+            "count": 0,
+            "seconds": 0,
+            "human_coverage_pct": 0.0
+          },
+          "greedy": {
+            "spans": [
+              [
+                24.0,
+                28.0
+              ],
+              [
+                84.0,
+                88.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 2.787216717445717
+          },
+          "render_seconds": 0.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 7.624232436257916
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 8.578853840343335
+        }
+      },
+      "agreed_pair_diagnostics": {}
+    },
+    "mrhisum_video_10906": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_10906",
+      "query": "Highlight of this video.",
+      "duration": 189,
+      "metrics": {
+        "Direct": {
+          "mAP50": 63.5479581172534,
+          "mAP15": 16.22208093763821,
+          "F1": 28.57142664285718
+        },
+        "M3": {
+          "mAP50": 65.06357499664736,
+          "mAP15": 20.39272030651341,
+          "F1": 28.571426642857183
+        },
+        "M4": {
+          "mAP50": 65.06357499664736,
+          "mAP15": 20.39272030651341,
+          "F1": 28.571426642857183
+        },
+        "M5": {
+          "mAP50": 65.06357499664736,
+          "mAP15": 20.39272030651341,
+          "F1": 28.571426642857183
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                128.0,
+                136.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 8.0,
+            "human_coverage_pct": 2.8398133417438243
+          },
+          "greedy": {
+            "spans": [
+              [
+                54.0,
+                58.0
+              ],
+              [
+                128.0,
+                136.0
+              ],
+              [
+                154.0,
+                158.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 15.632264694124009
+          },
+          "render_seconds": 8.0,
+          "stop_reason": [
+            "stop",
+            "failed_final_completeness"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                154.0,
+                158.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 11.577740930935564
+          },
+          "greedy": {
+            "spans": [
+              [
+                54.0,
+                58.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.2147104214446192
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                154.0,
+                158.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 11.577740930935564
+          },
+          "greedy": {
+            "spans": [
+              [
+                54.0,
+                58.0
+              ],
+              [
+                154.0,
+                158.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 8.0,
+            "human_coverage_pct": 12.792451352380182
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "stop"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                128.0,
+                136.0
+              ],
+              [
+                154.0,
+                158.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 12.0,
+            "human_coverage_pct": 14.417554272679387
+          },
+          "greedy": {
+            "spans": [
+              [
+                54.0,
+                58.0
+              ],
+              [
+                128.0,
+                136.0
+              ],
+              [
+                154.0,
+                158.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 15.632264694124009
+          },
+          "render_seconds": 12.0,
+          "stop_reason": [
+            "stop"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 23.0,
+          "human_coverage_pct": 17.083820317802754
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 23.0,
+          "human_coverage_pct": 13.473817478080152
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "no_agreed_winner": 2
+      }
+    },
+    "mrhisum_video_6643": {
+      "complete": true,
+      "dataset": "mrhisum",
+      "source_video": "video_6643",
+      "query": "Highlight of this video.",
+      "duration": 218,
+      "metrics": {
+        "Direct": {
+          "mAP50": 63.859246880179896,
+          "mAP15": 17.614607614607614,
+          "F1": 71.8749951035156
+        },
+        "M3": {
+          "mAP50": 66.497016353322,
+          "mAP15": 17.614607614607614,
+          "F1": 71.8749951035156
+        },
+        "M4": {
+          "mAP50": 66.497016353322,
+          "mAP15": 17.614607614607614,
+          "F1": 71.8749951035156
+        },
+        "M5": {
+          "mAP50": 66.497016353322,
+          "mAP15": 17.614607614607614,
+          "F1": 71.8749951035156
+        }
+      },
+      "budgets": {
+        "30": {
+          "selected": {
+            "spans": [
+              [
+                50.0,
+                54.0
+              ],
+              [
+                98.0,
+                102.0
+              ],
+              [
+                154.0,
+                162.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 6.633048026328313
+          },
+          "greedy": {
+            "spans": [
+              [
+                50.0,
+                54.0
+              ],
+              [
+                100.0,
+                102.0
+              ],
+              [
+                154.0,
+                162.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 14.0,
+            "human_coverage_pct": 5.911173943923285
+          },
+          "render_seconds": 16.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        },
+        "5": {
+          "selected": {
+            "spans": [
+              [
+                98.0,
+                102.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 4.0,
+            "human_coverage_pct": 1.4455474811893816
+          },
+          "greedy": {
+            "spans": [
+              [
+                100.0,
+                102.0
+              ]
+            ],
+            "count": 1,
+            "seconds": 2.0,
+            "human_coverage_pct": 0.7236733987843534
+          },
+          "render_seconds": 4.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "10": {
+          "selected": {
+            "spans": [
+              [
+                100.0,
+                102.0
+              ],
+              [
+                154.0,
+                162.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 10.0,
+            "human_coverage_pct": 3.1257160911482003
+          },
+          "greedy": {
+            "spans": [
+              [
+                50.0,
+                54.0
+              ],
+              [
+                100.0,
+                102.0
+              ]
+            ],
+            "count": 2,
+            "seconds": 6.0,
+            "human_coverage_pct": 3.5091312515594386
+          },
+          "render_seconds": 10.0,
+          "stop_reason": [
+            "no_eligible_version_fits"
+          ]
+        },
+        "60": {
+          "selected": {
+            "spans": [
+              [
+                50.0,
+                54.0
+              ],
+              [
+                98.0,
+                102.0
+              ],
+              [
+                154.0,
+                162.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 16.0,
+            "human_coverage_pct": 6.633048026328313
+          },
+          "greedy": {
+            "spans": [
+              [
+                50.0,
+                54.0
+              ],
+              [
+                100.0,
+                102.0
+              ],
+              [
+                154.0,
+                162.0
+              ]
+            ],
+            "count": 3,
+            "seconds": 14.0,
+            "human_coverage_pct": 5.911173943923285
+          },
+          "render_seconds": 16.0,
+          "stop_reason": [
+            "three_event_cap"
+          ]
+        }
+      },
+      "seeds": {
+        "seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 11.34844341036086
+        },
+        "plain_seeds": {
+          "count": 12,
+          "seconds": 24.0,
+          "human_coverage_pct": 15.270923033896132
+        }
+      },
+      "agreed_pair_diagnostics": {
+        "wrong_agreed": 1
+      }
+    }
+  },
+  "coverage": "Integral of human importance over selected duration union divided by full-video mass. QV uses VeryGood annotator fraction. Mr.HiSum uses native 1s importance. Empty selection has zero coverage when denominator is positive.",
+  "primary_budget_seconds": 30,
+  "annotation_split": "Read only after prediction and all clips were sealed.",
+  "new_inference_calls": 0
+}
