@@ -24527,12 +24527,9 @@
       "source": "MERIT:docs/highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md",
       "destination": "docs/highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md",
       "source_sha256": "d87dc89966aa2e6a76fb458dd7464ccda51055c619f2130a81b5a34f379f3286",
-      "publication_sha256": "b38acb171372eff33206805f1932dc880055760c4b2bd52f5421550333cad0c3",
-      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26",
-      "publication_changes": "portable repository links and machine-path aliases",
-      "local_only_references": [
-        "$HIGHLIGHTJEV_ROOT/valen_m3_independent_ablation_svh_remaining117_20261126_v1/status.json"
-      ]
+      "publication_sha256": "8436a7daaf9f4155a81d161baf795f373a212eea17bf1c13d8352b0f88bd48cc",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh",
+      "publication_changes": "Add completed SVHighlights 201-game evaluation, six-arm ablation and Qwen seven-game semantic partition; replace the live-status snapshot with published report links."
     },
     {
       "source": "MERIT:docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26.pptx",
@@ -24540,6 +24537,92 @@
       "source_sha256": "2a6ba85652ba8c7ad2c4365be2242df988b8d6a6e354f3085a0b37012e74380e",
       "publication_sha256": "2a6ba85652ba8c7ad2c4365be2242df988b8d6a6e354f3085a0b37012e74380e",
       "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/report.md",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/report.md",
+      "source_sha256": "9586d02b9904ad3bd3820f8a924badcc47722358b61da1a4886901b749abed04",
+      "publication_sha256": "9586d02b9904ad3bd3820f8a924badcc47722358b61da1a4886901b749abed04",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/per_game.csv",
+      "source_sha256": "f9525f11cdee3a438b000c0905e61cabcc19dfd09f4247c5213fbb79c762a2ff",
+      "publication_sha256": "07ca8805c046911d4f26e06827ce8d439f060b7401ba0960f362754cbf3073df",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh",
+      "publication_changes": "Normalize CSV line endings to LF."
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/results.json",
+      "destination": "docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/results.json",
+      "source_sha256": "e7a85fc0a680948115f19b70b7d1ee1daba0c9c20cce01bb275826bbd07c4c45",
+      "publication_sha256": "e7a85fc0a680948115f19b70b7d1ee1daba0c9c20cce01bb275826bbd07c4c45",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/report.md",
+      "source_sha256": "03abde7215b191a07d8b6bfbae5683985abe4b33286658c7658b7fef1cccb02f",
+      "publication_sha256": "03abde7215b191a07d8b6bfbae5683985abe4b33286658c7658b7fef1cccb02f",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/per_game.csv",
+      "source_sha256": "931efb8af4039e05d47e1d90b04122e391adaa9021c74fa60bf3b5b6acc16d36",
+      "publication_sha256": "b3b42e9e77cb108554f62ae252621f4b324e9194f642807b79e6d164d71a8038",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh",
+      "publication_changes": "Normalize CSV line endings to LF."
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/results.json",
+      "source_sha256": "f40f760edd9f4ce2499a8fc8ba0342d5ba5a3a9abb933f5c37ce890f13c1de0e",
+      "publication_sha256": "f40f760edd9f4ce2499a8fc8ba0342d5ba5a3a9abb933f5c37ce890f13c1de0e",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/boundary_visual_audit.md",
+      "destination": "docs/artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/boundary_visual_audit.md",
+      "source_sha256": "d898ec5803711ff544b5efff1fee26f4af2f17f8b8744bf364a2ae429eb86e72",
+      "publication_sha256": "494fb00b4c31581603e457f90472725812d18afd8179b632acca32ea802f19a9",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh",
+      "publication_changes": "Use the portable alias for local frozen run blocks.",
+      "local_only_references": [
+        "$HIGHLIGHTJEV_ROOT/svh_qwen35_evidence_semantic_partition7_20261126_v2/blocks/"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_svh_qwen35_semantic_partition7_protocol_2026-11-26.md",
+      "destination": "docs/highlightjev_svh_qwen35_semantic_partition7_protocol_2026-11-26.md",
+      "source_sha256": "988ba4eb24107f67e4923b91a0807819c32fbcc34621a9c1a0bae8a8d3ff3e76",
+      "publication_sha256": "01ea19c2091e83b01c458ff0e45bdd8110f7969b880a90fcbe421336441e8789",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh",
+      "publication_changes": "Label research-only source links and link the published results.",
+      "local_only_references": [
+        "$MERIT_ROOT/diagnostics/svh_qwen_semantic_partition.py",
+        "$MERIT_ROOT/diagnostics/svh_qwen_segment_evidence.py",
+        "$MERIT_ROOT/diagnostics/svh_qwen_segment_recover.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_svh_qwen35_event_boundaries7_protocol_2026-11-26.md",
+      "destination": "docs/highlightjev_svh_qwen35_event_boundaries7_protocol_2026-11-26.md",
+      "source_sha256": "185eb664a04ff6ec11a7b402355c05703c032ba1e242562c2fc10df1108cfdaa",
+      "publication_sha256": "75d95693a3a5914c602e4f745bbd10521c274746fecd7471c82656c780597c71",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh",
+      "publication_changes": "Record pre-inference stop and switch to full-video segmentation; label the research-only execution entry.",
+      "local_only_references": [
+        "$MERIT_ROOT/diagnostics/svh_qwen_event_boundaries.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx",
+      "destination": "docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx",
+      "source_sha256": "badba403c12011be0b5ae1d073084c9bf332bc904903889b90f7a7b43d82cd0f",
+      "publication_sha256": "badba403c12011be0b5ae1d073084c9bf332bc904903889b90f7a7b43d82cd0f",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
     }
   ],
   "indexes": [
@@ -24547,15 +24630,15 @@
       "source": "MERIT:README.md",
       "destination": "README.md",
       "source_sha256": "40a6fd4a9bb88865be45fa1dfff2c8b32b97b1677ab38fda7f8ecb9ccda45bf1",
-      "publication_sha256": "e42a0ad2ca862477ad5e927d448ee7d73ca5235402cd681f5ac4707bfa837039",
-      "basis": "curated_publication_index_with_2026_11_26_weekly_progress"
+      "publication_sha256": "b472f1a5797209d8f8d2c144c13f39a6ddd10eb4da7e9cb37fe9696d4c246850",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
       "source_sha256": "692a0641de7e2e1871cfdbcd509ff09443032311f0c7a663d90218494be59164",
-      "publication_sha256": "ec1f631fa695a29345da4e0b13fccc2130e87f72239b4713f23a9c7ba1d82d7e",
-      "basis": "curated_publication_index_with_2026_11_26_weekly_progress"
+      "publication_sha256": "716b6999528c921017049f610f5bdb40acfd66132c67fea44445484d664e69b7",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
     }
   ],
   "previous_validation": {
@@ -26293,10 +26376,20 @@
       "2026-11-26"
     ],
     "report": "docs/highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md",
-    "presentation": "docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26.pptx",
-    "presentation_pages": 11,
-    "presentation_notes_pages": 11,
-    "evidence": "Cited result reports, relevant validation protocols, and selected metric tables.",
-    "local_only": "Raw video, model, caches, live status and unselected run outputs stay in the research environment."
+    "presentation": "docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx",
+    "presentation_pages": 15,
+    "presentation_notes_pages": 15,
+    "evidence": "Cited results and protocols, SVHighlights 201-game six-arm final results, and Qwen seven-game exploratory results with boundary audit and per-game tables.",
+    "local_only": "Raw video, model, caches, live status and unselected run outputs stay in the research environment.",
+    "svhighlights_final_report": "docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/report.md",
+    "svhighlights_protocol": "docs/highlightjev_svhighlights_independent_ablation_full201_protocol_2026-11-26.md",
+    "svhighlights_eligible_games": 201,
+    "svhighlights_new_games": 117,
+    "svhighlights_reused_games": 84,
+    "semantic_partition_final_report": "docs/artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/report.md",
+    "semantic_partition_protocol": "docs/highlightjev_svh_qwen35_semantic_partition7_protocol_2026-11-26.md",
+    "semantic_partition_boundary_audit": "docs/artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/boundary_visual_audit.md",
+    "semantic_partition_games": 7,
+    "previous_presentation": "docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26.pptx"
   }
 }

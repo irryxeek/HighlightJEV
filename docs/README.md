@@ -1,10 +1,12 @@
 # 文档索引
 
-**组会汇报（2026-11-17 至 11-26）** · [11 页可编辑 PPT](presentations/HighlightJEV_组会汇报_2026-11-17至11-26.pptx) · [周报与详细实验依据](highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md)。覆盖 QV 查询重排、Mr.HiSum 全量复评、SVHighlights 扩样及事件复评消融。扩评至 201 场的页面为制作时进度。
+**组会汇报（2026-11-17 至 11-26）** · [15 页可编辑 PPT](presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx) · [周报与实验依据](highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md)。汇报包含 Valen M1–M6 流程、QV 查询重排、Mr.HiSum 全量复评及 SVHighlights 对照。
+
+SVHighlights 201 场的完整事件独立复评使 HL-mAP 从 16.15 提高至 17.39。[六组正式结果](artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/report.md) · [早期扩样结果](artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/report.md) · [执行协议](highlightjev_svhighlights_independent_ablation_full201_protocol_2026-11-26.md)。另有七场探索性对照，Qwen3.5 语义分段加 Valen 得 17.46，固定三格得 18.00。[七场结果](artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/report.md) · [分段协议](highlightjev_svh_qwen35_semantic_partition7_protocol_2026-11-26.md)。
 
 **上次组会汇报（2026-11-17）：[HighlightJEV PPT，16页](presentations/HighlightJEV_组会汇报_2026-11-17.pptx) · [逐页讲稿](presentations/HighlightJEV_组会汇报_2026-11-17_讲稿.md) · [制作工程与预览](../projects/highlightjev_results_20261117/README.md)。** 包含全量对照、事件流程、原帧案例与下一步讨论；3张原生图表、5张原生表格，16页均有讲稿。
 
-**11 月 17 日阶段结果：[完整汇总](highlightjev_current_experiment_results_2026-11-17.md)。** QV val1550、Mr.HiSum可用test1888及SVHighlights35已完成；QV单query TG mAP45.90，Mr加权QA mAP50为60.96。最新全片事件首次评分仅在QV20/Mr20完成，尚未确认精度收益，见[结果与边界](highlightjev_full_event_first_qv20_mr20_results_2026-11-17.md)。下方历史启动条目保留当时状态，当前结论以汇总和各轮最终报告为准。
+**11 月 17 日历史阶段结果：[完整汇总](highlightjev_current_experiment_results_2026-11-17.md)。** QV val1550、Mr.HiSum可用test1888及SVHighlights35已完成；QV单query TG mAP45.90，Mr加权QA mAP50为60.96。当时的全片事件首次评分仅在QV20/Mr20完成，尚未确认精度收益，见[结果与边界](highlightjev_full_event_first_qv20_mr20_results_2026-11-17.md)。下方历史启动条目保留当时状态，当前结论以汇总和各轮最终报告为准。
 
 **Valen 五维 score 小规模测试（2026-11-17）：[完整结果](highlightjev_valen_score_qv20_mr20_results_2026-11-17.md) · [协议](highlightjev_valen_score_qv20_mr20_protocol_2026-11-17.md) · [执行与核验](highlightjev_valen_score_qv20_mr20_execution_2026-11-17.md)。** QV20/Mr20全部完成，780次forward零失败。Valen max的QV mAP34.91低于旧QA44.82；Mr mAP50 64.99低于67.29，F1 60.41高于56.01但配对区间跨零。
 

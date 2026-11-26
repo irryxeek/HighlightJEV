@@ -2,7 +2,7 @@
 
 2026 年 11 月 17 日至 11 月 26 日。11 月 17 日已在上次组会出现的五维 QA、TG 和事件排序读数用作本期起点。
 
-本期把实验重点收敛到 **Valen 整体高光初评加候选事件独立复评**。目前最清楚的收益来自 SVHighlights，两批扩展样本共 49 场，HL-mAP 从 16.90 提到 18.31。Mr.HiSum 在 1,888 条原片可用的测试视频上提高 0.184 个百分点。QV 有可复现的查询匹配重排收益，事件复评能否进一步提升仍待验证。组会上可讨论通用高光和查询条件高光是否共用复评规则，以及下一轮怎样拆开赛事上的观察范围和写回范围。
+本期把实验重点收敛到 **Valen 整体高光初评加候选事件独立复评**。在 SVHighlights 已完成的 201 场可评比赛上，HL-mAP 从 16.15 提到 17.39，Hit@1 从 33.33% 提到 38.81%。Mr.HiSum 在 1,888 条原片可用的测试视频上提高 0.184 个百分点。QV 有可复现的查询匹配重排收益，事件复评能否进一步提升仍待验证。组会上可讨论通用高光和查询条件高光是否共用复评规则，以及下一轮怎样拆开赛事上的观察范围和写回范围。
 
 ## 1. 建立 Valen 基线，拆解原完整流程
 
@@ -20,13 +20,14 @@
 | 数据集和对照 | 当前结果 | 消融支持的判断 |
 | --- | --- | --- |
 | Mr.HiSum 1,888 条，Direct 等名额提名 | mAP50 61.981 → 62.164（+0.184 个百分点，95% 区间 [0.027, 0.340]）。mAP15 29.480 → 29.772，摘要 F1 56.553 → 56.598，两项区间跨 0。再加双视图后 mAP50 为 62.125。 | 固定 160 条，换回 Direct 整体评分题下降 0.546 个百分点，减帧下降 0.245，两项区间排除 0。拆开事件下降 0.435，区间跨 0。换提示的点估计最大，三种消融的两两差值仍不确定。 |
-| SVHighlights 扩展 49 场，原开发样本以外的两批扩展 | HL-mAP 16.90 → 18.31（+1.403 个百分点，95% 区间 [0.816, 2.062]）。Hit@1 38.78% → 44.90%。84 场合计的 HL-mAP 为 16.04 → 17.25。 | 拆成三个单元逐个复评下降 1.548，只把旧事件偏移写回峰值下降 1.026，六帧减三帧下降 0.595，三项区间均排除 0。换回 Direct 评分题仅下降 0.124，区间跨 0。 |
+| SVHighlights 全部可评的 201 场，新增 117 场并复用 84 场 | HL-mAP 16.15 → 17.39（+1.239 个百分点，95% 配对区间 [0.942, 1.552]）。Hit@1 33.33% → 38.81%。仅看新增 117 场，HL-mAP 16.24 → 17.50（+1.263 个百分点）。 | 拆成三个单元逐个复评下降 1.501，把同一事件偏移只写峰值下降 0.939，六帧减三帧下降 0.649，三项区间均排除 0。换回 Direct 评分题下降 0.094，区间跨 0。 |
 
-Mr.HiSum 的全量版本跳过单独的五维提名评分，12 个名额及两秒初分仍固定。SVHighlights 的事件由三个原生时间单元组成，单元通常持续几十秒，最终才投影到官方两秒网格。两库的完整事件消融同时影响可见邻窗、打分范围和写回粒度。仅写峰值的 CPU 对照单独控制了写回范围。[Mr.HiSum 全量](artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/report.md) · [Mr.HiSum 消融](artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/report.md) · [SVHighlights 扩样](artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/report.md)
+Mr.HiSum 的全量版本跳过单独的五维提名评分，12 个名额及两秒初分仍固定。SVHighlights 的事件由三个原生时间单元组成，单元通常持续几十秒，最终才投影到官方两秒网格。两库的完整事件消融同时影响可见邻窗、打分范围和写回粒度。仅写峰值的 CPU 对照单独控制了写回范围。[Mr.HiSum 全量](artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/report.md) · [Mr.HiSum 消融](artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/report.md) · [SVHighlights 201 场](artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/report.md) · [早期扩样 49 场](artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/report.md)
 
 早先用三秒格和六个候选事件跑过一版全量。完整事件复评在 QV 的 mAP 下降 0.868 个百分点，Mr.HiSum mAP50 基本持平、摘要 F1 下降 3.015。随后才恢复原两秒流程，并按实际可用媒体完成了表中的 Mr.HiSum 对照。QV 同一两秒版本仍待全量验证。[三秒版全量](artifacts/highlightjev_valen_m3_native3_full_2026-11-24/report.md)
 
-## 4. 进行中与下次汇报
+## 4. 语义分段与后续验证
 
-- **SVHighlights 可评全集。** 11 月 26 日下午已启动剩余 117 场，沿用全部六组并复用原 84 场，完成后覆盖 201 场。另有 69 场的标注比当前官方时间网格多一格，50 场缺本地原片。正式评测封存后分别报告新增 117 场、排除原开发 20 场的 181 场、以及全部可评 201 场。在此之前，组会图表使用已完成的 84 场。[全量范围和执行协议](highlightjev_svhighlights_independent_ablation_full201_protocol_2026-11-26.md) · 实时进度（本地资料 `$HIGHLIGHTJEV_ROOT/valen_m3_independent_ablation_svh_remaining117_20261126_v1/status.json`）
+- **SVHighlights 评测范围。** 正式结果分别报告新增 117 场、排除最早 20 场开发样本的 181 场，以及全部可评的 201 场。另有 69 场的标注比当前官方时间网格多一格，50 场缺本地原片。[执行协议](highlightjev_svhighlights_independent_ablation_full201_protocol_2026-11-26.md) · [正式结果](artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/report.md)
+- **Qwen3.5 语义分段。** 七种运动各一场，语义分段接 Valen 复评的 HL-mAP 为 17.46，固定三格为 18.00，差值为 −0.541 个百分点，描述性配对区间 [−1.971, +0.773]。49 个批次接缝中有 44 个被选为切点，分段同时改变候选和复评覆盖。[七场结果](artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/report.md) · [分界抽查](artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/boundary_visual_audit.md)
 - **后续待验证。** 在 SVHighlights 上固定事件分和候选，继续核对观测范围与写回范围各自的影响。QV 后续以锁首位及原等名额候选为对照，验证扩充全片候选后是否真正转化为 mAP。Mr.HiSum 保留独立复评作为对照，摘要 F1 单列，避免用 mAP 增量推断成片收益。
