@@ -24,6 +24,8 @@
 
 Mr.HiSum 的全量版本跳过单独的五维提名评分，12 个名额及两秒初分仍固定。SVHighlights 的事件由三个原生时间单元组成，单元通常持续几十秒，最终才投影到官方两秒网格。两库的完整事件消融同时影响可见邻窗、打分范围和写回粒度。仅写峰值的 CPU 对照单独控制了写回范围。[Mr.HiSum 全量](artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/report.md) · [Mr.HiSum 消融](artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/report.md) · [SVHighlights 201 场](artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/report.md) · [早期扩样 49 场](artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/report.md)
 
+在同一批 Mr.HiSum 160 条视频上，固定事件分和改分幅度，只把调整写回种子窗。相对写回整个事件，mAP50 为 62.362 → 62.076（−0.286 个百分点，95% 配对区间 [−0.610, +0.037]），mAP15 为 30.242 → 30.250，摘要 F1 为 55.018 → 55.622（+0.604 个百分点，区间 [+0.089, +1.224]）。摘要 F1 有 8 条上升、2 条下降、150 条持平。[消融报告](artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/report.md) · [逐视频指标](artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/per_case.csv)
+
 早先用三秒格和六个候选事件跑过一版全量。完整事件复评在 QV 的 mAP 下降 0.868 个百分点，Mr.HiSum mAP50 基本持平、摘要 F1 下降 3.015。随后才恢复原两秒流程，并按实际可用媒体完成了表中的 Mr.HiSum 对照。QV 同一两秒版本仍待全量验证。[三秒版全量](artifacts/highlightjev_valen_m3_native3_full_2026-11-24/report.md)
 
 ## 4. 语义分段与后续验证

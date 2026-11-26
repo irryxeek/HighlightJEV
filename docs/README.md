@@ -1,6 +1,8 @@
 # 文档索引
 
-**组会汇报（2026-11-17 至 11-26）** · [15 页可编辑 PPT](presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx) · [周报与实验依据](highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md)。汇报包含 Valen M1–M6 流程、QV 查询重排、Mr.HiSum 全量复评及 SVHighlights 对照。
+**组会汇报（2026-11-17 至 11-26）** · [16 页可编辑 PPT](presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx) · [周报与实验依据](highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md)。汇报包含 Valen M1–M6 流程、QV 查询重排、Mr.HiSum 全量复评与写回消融，以及 SVHighlights 对照。
+
+Mr.HiSum 两页分别展示 1,888 条全量复评和 160 条写回消融。[全量正式结果](artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/report.md) · [写回消融与逐视频结果](artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/report.md)。
 
 SVHighlights 201 场的完整事件独立复评使 HL-mAP 从 16.15 提高至 17.39。[六组正式结果](artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/report.md) · [早期扩样结果](artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/report.md) · [执行协议](highlightjev_svhighlights_independent_ablation_full201_protocol_2026-11-26.md)。另有七场探索性对照，Qwen3.5 语义分段加 Valen 得 17.46，固定三格得 18.00。[七场结果](artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/report.md) · [分段协议](highlightjev_svh_qwen35_semantic_partition7_protocol_2026-11-26.md)。
 

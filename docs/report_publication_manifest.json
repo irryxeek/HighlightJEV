@@ -24527,9 +24527,9 @@
       "source": "MERIT:docs/highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md",
       "destination": "docs/highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md",
       "source_sha256": "d87dc89966aa2e6a76fb458dd7464ccda51055c619f2130a81b5a34f379f3286",
-      "publication_sha256": "8436a7daaf9f4155a81d161baf795f373a212eea17bf1c13d8352b0f88bd48cc",
+      "publication_sha256": "f123b0b1ae95e25236d5a26a391f75c62f544979c8fbd8ae7acaeb9e7aeb0c53",
       "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh",
-      "publication_changes": "Add completed SVHighlights 201-game evaluation, six-arm ablation and Qwen seven-game semantic partition; replace the live-status snapshot with published report links."
+      "publication_changes": "Add completed SVHighlights 201-game evaluation, six-arm ablation and Qwen seven-game semantic partition; replace the live-status snapshot with published report links. Include the Mr.HiSum 160-video seed-only writeback comparison and per-video reference."
     },
     {
       "source": "MERIT:docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26.pptx",
@@ -24618,11 +24618,12 @@
       ]
     },
     {
-      "source": "MERIT:docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx",
+      "source": "MERIT:docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26_流程与提名版.pptx",
       "destination": "docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx",
-      "source_sha256": "badba403c12011be0b5ae1d073084c9bf332bc904903889b90f7a7b43d82cd0f",
-      "publication_sha256": "badba403c12011be0b5ae1d073084c9bf332bc904903889b90f7a7b43d82cd0f",
-      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
+      "source_sha256": "a1a583c3e43b5e07ea98ecab7bc98f26ebe21060546ac9b3eff6101d1d0b95f1",
+      "publication_sha256": "a1a583c3e43b5e07ea98ecab7bc98f26ebe21060546ac9b3eff6101d1d0b95f1",
+      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_mr_writeback",
+      "publication_changes": "Publish the revised 16-slide deck at the existing release path."
     }
   ],
   "indexes": [
@@ -24630,14 +24631,14 @@
       "source": "MERIT:README.md",
       "destination": "README.md",
       "source_sha256": "40a6fd4a9bb88865be45fa1dfff2c8b32b97b1677ab38fda7f8ecb9ccda45bf1",
-      "publication_sha256": "b472f1a5797209d8f8d2c144c13f39a6ddd10eb4da7e9cb37fe9696d4c246850",
+      "publication_sha256": "b286b8c106a34f384c521ec0ed60b4d0810a682d0f4a08189d55265389984933",
       "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
       "source_sha256": "692a0641de7e2e1871cfdbcd509ff09443032311f0c7a663d90218494be59164",
-      "publication_sha256": "716b6999528c921017049f610f5bdb40acfd66132c67fea44445484d664e69b7",
+      "publication_sha256": "0ef16e5c49521898914d44e8c8fb171a3b8f9c2feef78e92ed90d494df1b8a20",
       "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
     }
   ],
@@ -26377,9 +26378,9 @@
     ],
     "report": "docs/highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md",
     "presentation": "docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx",
-    "presentation_pages": 15,
-    "presentation_notes_pages": 15,
-    "evidence": "Cited results and protocols, SVHighlights 201-game six-arm final results, and Qwen seven-game exploratory results with boundary audit and per-game tables.",
+    "presentation_pages": 16,
+    "presentation_notes_pages": 16,
+    "evidence": "Cited results and protocols, SVHighlights 201-game six-arm final results, and Qwen seven-game exploratory results with boundary audit and per-game tables. Includes the Mr.HiSum 160-video writeback comparison and full-pipeline diagram.",
     "local_only": "Raw video, model, caches, live status and unselected run outputs stay in the research environment.",
     "svhighlights_final_report": "docs/artifacts/highlightjev_valen_m3_independent_ablation_svh_full201_2026-11-26/report.md",
     "svhighlights_protocol": "docs/highlightjev_svhighlights_independent_ablation_full201_protocol_2026-11-26.md",
@@ -26390,6 +26391,10 @@
     "semantic_partition_protocol": "docs/highlightjev_svh_qwen35_semantic_partition7_protocol_2026-11-26.md",
     "semantic_partition_boundary_audit": "docs/artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/boundary_visual_audit.md",
     "semantic_partition_games": 7,
-    "previous_presentation": "docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26.pptx"
+    "previous_presentation": "docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26.pptx",
+    "mrhisum_writeback_ablation_report": "docs/artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/report.md",
+    "mrhisum_full_report": "docs/artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/report.md",
+    "mrhisum_writeback_ablation_videos": 160,
+    "mrhisum_writeback_ablation_page": 11
   }
 }
