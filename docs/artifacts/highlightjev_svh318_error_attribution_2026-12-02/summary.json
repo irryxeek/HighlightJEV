@@ -1,0 +1,733 @@
+{
+  "all": {
+    "games": 318,
+    "source_videos": 317,
+    "classes": {
+      "hit": 159,
+      "positive_in_winning_event": 125,
+      "positive_only_in_other_events": 34
+    },
+    "gt": 85513,
+    "pool_gt": 19276,
+    "pool_bins": 132249,
+    "bins": 1146513,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 1372,
+    "failed_top1_fullspan_has_gt": 127,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 95,
+    "failed_top1_owned_gt_one_local_frame_hits": 94,
+    "failed_top1_ties_include_positive": 33,
+    "failed_top1_unique_winner": 92,
+    "hit_pattern_D_Daudio_MT": {
+      "000": 106,
+      "101": 8,
+      "100": 11,
+      "111": 68,
+      "010": 30,
+      "011": 33,
+      "110": 12,
+      "001": 50
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__down": 119,
+      "up__up": 166,
+      "down__up": 23,
+      "down__down": 6,
+      "up__unchanged": 4
+    },
+    "positive_pool_coverage_macro": 0.24849201017937947,
+    "ap": {
+      "Direct": 15.709286870668214,
+      "DirectAudio": 18.00853875162477,
+      "MT": 19.232744121666645,
+      "oracle_within": 26.39576550141308,
+      "oracle_six_pool": 31.682695815412227
+    },
+    "hit": {
+      "direct": 99,
+      "audio": 143,
+      "mt": 159,
+      "oracle_within": 279,
+      "oracle_six_pool": 318
+    }
+  },
+  "previous_hit_now_miss": {
+    "games": 23,
+    "source_videos": 23,
+    "classes": {
+      "positive_in_winning_event": 18,
+      "positive_only_in_other_events": 5
+    },
+    "gt": 6954,
+    "pool_gt": 1705,
+    "pool_bins": 8976,
+    "bins": 78163,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 98,
+    "failed_top1_fullspan_has_gt": 18,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 17,
+    "failed_top1_owned_gt_one_local_frame_hits": 17,
+    "failed_top1_ties_include_positive": 4,
+    "failed_top1_unique_winner": 17,
+    "hit_pattern_D_Daudio_MT": {
+      "100": 11,
+      "110": 12
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__up": 10,
+      "up__down": 11,
+      "down__up": 1,
+      "down__down": 1
+    },
+    "positive_pool_coverage_macro": 0.2748501931845164,
+    "ap": {
+      "Direct": 20.39011147700734,
+      "DirectAudio": 22.263045072346696,
+      "MT": 23.503499407151313,
+      "oracle_within": 31.468843122095766,
+      "oracle_six_pool": 38.057829857675024
+    },
+    "hit": {
+      "direct": 23,
+      "audio": 12,
+      "mt": 0,
+      "oracle_within": 18,
+      "oracle_six_pool": 23
+    }
+  },
+  "AP_decreased": {
+    "games": 36,
+    "source_videos": 36,
+    "classes": {
+      "hit": 10,
+      "positive_in_winning_event": 16,
+      "positive_only_in_other_events": 10
+    },
+    "gt": 8705,
+    "pool_gt": 1349,
+    "pool_bins": 15165,
+    "bins": 132281,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 129,
+    "failed_top1_fullspan_has_gt": 16,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 15,
+    "failed_top1_owned_gt_one_local_frame_hits": 15,
+    "failed_top1_ties_include_positive": 6,
+    "failed_top1_unique_winner": 14,
+    "hit_pattern_D_Daudio_MT": {
+      "010": 3,
+      "000": 19,
+      "011": 4,
+      "110": 3,
+      "001": 5,
+      "100": 1,
+      "111": 1
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__down": 22,
+      "down__down": 6,
+      "down__up": 8
+    },
+    "positive_pool_coverage_macro": 0.18420606811244322,
+    "ap": {
+      "Direct": 13.416746955772968,
+      "DirectAudio": 14.641177712235248,
+      "MT": 12.452503537063613,
+      "oracle_within": 15.637623175929933,
+      "oracle_six_pool": 20.571611421433722
+    },
+    "hit": {
+      "direct": 5,
+      "audio": 11,
+      "mt": 10,
+      "oracle_within": 24,
+      "oracle_six_pool": 36
+    }
+  },
+  "american_football": {
+    "games": 40,
+    "source_videos": 40,
+    "classes": {
+      "hit": 17,
+      "positive_in_winning_event": 22,
+      "positive_only_in_other_events": 1
+    },
+    "gt": 15837,
+    "pool_gt": 2518,
+    "pool_bins": 19273,
+    "bins": 167006,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 224,
+    "failed_top1_fullspan_has_gt": 23,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 17,
+    "failed_top1_owned_gt_one_local_frame_hits": 17,
+    "failed_top1_ties_include_positive": 7,
+    "failed_top1_unique_winner": 11,
+    "hit_pattern_D_Daudio_MT": {
+      "000": 14,
+      "101": 5,
+      "100": 2,
+      "111": 5,
+      "010": 5,
+      "011": 3,
+      "110": 2,
+      "001": 4
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__down": 29,
+      "up__up": 9,
+      "down__up": 2
+    },
+    "positive_pool_coverage_macro": 0.16382068599224164,
+    "ap": {
+      "Direct": 14.536814649400267,
+      "DirectAudio": 17.368827623400126,
+      "MT": 16.563684056544645,
+      "oracle_within": 22.03945922698561,
+      "oracle_six_pool": 25.821517134909026
+    },
+    "hit": {
+      "direct": 14,
+      "audio": 15,
+      "mt": 17,
+      "oracle_within": 39,
+      "oracle_six_pool": 40
+    }
+  },
+  "baseball": {
+    "games": 40,
+    "source_videos": 40,
+    "classes": {
+      "hit": 16,
+      "positive_in_winning_event": 22,
+      "positive_only_in_other_events": 2
+    },
+    "gt": 9545,
+    "pool_gt": 1835,
+    "pool_bins": 21707,
+    "bins": 188211,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 179,
+    "failed_top1_fullspan_has_gt": 22,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 15,
+    "failed_top1_owned_gt_one_local_frame_hits": 15,
+    "failed_top1_ties_include_positive": 3,
+    "failed_top1_unique_winner": 15,
+    "hit_pattern_D_Daudio_MT": {
+      "001": 9,
+      "000": 18,
+      "010": 6,
+      "011": 5,
+      "111": 2
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__up": 22,
+      "up__down": 18
+    },
+    "positive_pool_coverage_macro": 0.19491261045066638,
+    "ap": {
+      "Direct": 8.844696063708273,
+      "DirectAudio": 11.181610525903201,
+      "MT": 11.350582963277736,
+      "oracle_within": 18.44295412440569,
+      "oracle_six_pool": 24.20728673683409
+    },
+    "hit": {
+      "direct": 2,
+      "audio": 13,
+      "mt": 16,
+      "oracle_within": 37,
+      "oracle_six_pool": 40
+    }
+  },
+  "basketball": {
+    "games": 40,
+    "source_videos": 40,
+    "classes": {
+      "hit": 8,
+      "positive_in_winning_event": 18,
+      "positive_only_in_other_events": 14
+    },
+    "gt": 11789,
+    "pool_gt": 1342,
+    "pool_bins": 15056,
+    "bins": 129863,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 137,
+    "failed_top1_fullspan_has_gt": 18,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 13,
+    "failed_top1_owned_gt_one_local_frame_hits": 13,
+    "failed_top1_ties_include_positive": 2,
+    "failed_top1_unique_winner": 24,
+    "hit_pattern_D_Daudio_MT": {
+      "111": 3,
+      "000": 25,
+      "001": 4,
+      "010": 4,
+      "100": 2,
+      "110": 1,
+      "011": 1
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__down": 20,
+      "up__up": 17,
+      "down__down": 1,
+      "up__unchanged": 2
+    },
+    "positive_pool_coverage_macro": 0.1263315925515332,
+    "ap": {
+      "Direct": 12.874689715147468,
+      "DirectAudio": 14.052473746716217,
+      "MT": 14.301699503441696,
+      "oracle_within": 18.780660255302553,
+      "oracle_six_pool": 23.537200106464827
+    },
+    "hit": {
+      "direct": 6,
+      "audio": 9,
+      "mt": 8,
+      "oracle_within": 26,
+      "oracle_six_pool": 40
+    }
+  },
+  "ice_hockey": {
+    "games": 40,
+    "source_videos": 40,
+    "classes": {
+      "hit": 34,
+      "positive_in_winning_event": 5,
+      "positive_only_in_other_events": 1
+    },
+    "gt": 10211,
+    "pool_gt": 3428,
+    "pool_bins": 14679,
+    "bins": 127650,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 192,
+    "failed_top1_fullspan_has_gt": 5,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 5,
+    "failed_top1_owned_gt_one_local_frame_hits": 5,
+    "failed_top1_ties_include_positive": 4,
+    "failed_top1_unique_winner": 2,
+    "hit_pattern_D_Daudio_MT": {
+      "111": 22,
+      "010": 4,
+      "001": 5,
+      "011": 7,
+      "000": 1,
+      "110": 1
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__up": 29,
+      "down__up": 1,
+      "up__down": 10
+    },
+    "positive_pool_coverage_macro": 0.33592179054763976,
+    "ap": {
+      "Direct": 23.171233006489278,
+      "DirectAudio": 27.122972782308146,
+      "MT": 29.022192541255077,
+      "oracle_within": 37.097776819555335,
+      "oracle_six_pool": 41.06603183899138
+    },
+    "hit": {
+      "direct": 23,
+      "audio": 34,
+      "mt": 34,
+      "oracle_within": 39,
+      "oracle_six_pool": 40
+    }
+  },
+  "race": {
+    "games": 40,
+    "source_videos": 40,
+    "classes": {
+      "hit": 20,
+      "positive_in_winning_event": 15,
+      "positive_only_in_other_events": 5
+    },
+    "gt": 13795,
+    "pool_gt": 3228,
+    "pool_bins": 19169,
+    "bins": 169463,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 161,
+    "failed_top1_fullspan_has_gt": 15,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 13,
+    "failed_top1_owned_gt_one_local_frame_hits": 13,
+    "failed_top1_ties_include_positive": 4,
+    "failed_top1_unique_winner": 11,
+    "hit_pattern_D_Daudio_MT": {
+      "010": 2,
+      "001": 7,
+      "111": 7,
+      "000": 14,
+      "100": 2,
+      "011": 5,
+      "110": 2,
+      "101": 1
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__up": 20,
+      "up__down": 10,
+      "down__up": 7,
+      "down__down": 2,
+      "up__unchanged": 1
+    },
+    "positive_pool_coverage_macro": 0.2345742974290818,
+    "ap": {
+      "Direct": 17.506541406994796,
+      "DirectAudio": 18.814264538774797,
+      "MT": 20.9559521043255,
+      "oracle_within": 27.094781623885638,
+      "oracle_six_pool": 33.37238105783905
+    },
+    "hit": {
+      "direct": 12,
+      "audio": 16,
+      "mt": 20,
+      "oracle_within": 33,
+      "oracle_six_pool": 40
+    }
+  },
+  "rugby": {
+    "games": 40,
+    "source_videos": 40,
+    "classes": {
+      "hit": 20,
+      "positive_in_winning_event": 16,
+      "positive_only_in_other_events": 4
+    },
+    "gt": 7090,
+    "pool_gt": 2266,
+    "pool_bins": 13333,
+    "bins": 114385,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 159,
+    "failed_top1_fullspan_has_gt": 17,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 13,
+    "failed_top1_owned_gt_one_local_frame_hits": 12,
+    "failed_top1_ties_include_positive": 1,
+    "failed_top1_unique_winner": 13,
+    "hit_pattern_D_Daudio_MT": {
+      "000": 17,
+      "111": 13,
+      "100": 3,
+      "011": 5,
+      "001": 2
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__up": 35,
+      "up__down": 5
+    },
+    "positive_pool_coverage_macro": 0.3249095843091386,
+    "ap": {
+      "Direct": 14.9831944387582,
+      "DirectAudio": 17.490113552205496,
+      "MT": 21.04102175415607,
+      "oracle_within": 32.51324525309002,
+      "oracle_six_pool": 39.46129797467027
+    },
+    "hit": {
+      "direct": 16,
+      "audio": 18,
+      "mt": 20,
+      "oracle_within": 35,
+      "oracle_six_pool": 40
+    }
+  },
+  "soccer": {
+    "games": 38,
+    "source_videos": 37,
+    "classes": {
+      "hit": 21,
+      "positive_in_winning_event": 14,
+      "positive_only_in_other_events": 3
+    },
+    "gt": 6642,
+    "pool_gt": 2934,
+    "pool_bins": 13953,
+    "bins": 120386,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 166,
+    "failed_top1_fullspan_has_gt": 14,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 10,
+    "failed_top1_owned_gt_one_local_frame_hits": 10,
+    "failed_top1_ties_include_positive": 11,
+    "failed_top1_unique_winner": 5,
+    "hit_pattern_D_Daudio_MT": {
+      "111": 10,
+      "010": 7,
+      "001": 8,
+      "110": 4,
+      "101": 2,
+      "100": 1,
+      "000": 5,
+      "011": 1
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__up": 20,
+      "up__down": 16,
+      "down__up": 1,
+      "up__unchanged": 1
+    },
+    "positive_pool_coverage_macro": 0.45609708492242224,
+    "ap": {
+      "Direct": 20.385131892875194,
+      "DirectAudio": 24.192722339455834,
+      "MT": 26.029510900855474,
+      "oracle_within": 34.97396603894513,
+      "oracle_six_pool": 40.69108372514567
+    },
+    "hit": {
+      "direct": 17,
+      "audio": 22,
+      "mt": 21,
+      "oracle_within": 34,
+      "oracle_six_pool": 38
+    }
+  },
+  "volleyball": {
+    "games": 40,
+    "source_videos": 40,
+    "classes": {
+      "hit": 23,
+      "positive_in_winning_event": 13,
+      "positive_only_in_other_events": 4
+    },
+    "gt": 10604,
+    "pool_gt": 1725,
+    "pool_bins": 15079,
+    "bins": 129549,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 154,
+    "failed_top1_fullspan_has_gt": 13,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 9,
+    "failed_top1_owned_gt_one_local_frame_hits": 9,
+    "failed_top1_ties_include_positive": 1,
+    "failed_top1_unique_winner": 11,
+    "hit_pattern_D_Daudio_MT": {
+      "001": 11,
+      "000": 12,
+      "111": 6,
+      "011": 6,
+      "110": 2,
+      "100": 1,
+      "010": 2
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "down__up": 12,
+      "up__up": 14,
+      "up__down": 11,
+      "down__down": 3
+    },
+    "positive_pool_coverage_macro": 0.16174868896946426,
+    "ap": {
+      "Direct": 13.605786043082599,
+      "DirectAudio": 14.154534083625872,
+      "MT": 14.937147488436409,
+      "oracle_within": 20.65219069601129,
+      "oracle_six_pool": 25.75518734393021
+    },
+    "hit": {
+      "direct": 9,
+      "audio": 16,
+      "mt": 23,
+      "oracle_within": 36,
+      "oracle_six_pool": 40
+    }
+  },
+  "original201": {
+    "games": 201,
+    "source_videos": 201,
+    "classes": {
+      "hit": 103,
+      "positive_in_winning_event": 85,
+      "positive_only_in_other_events": 13
+    },
+    "gt": 53537,
+    "pool_gt": 12996,
+    "pool_bins": 84220,
+    "bins": 731231,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 889,
+    "failed_top1_fullspan_has_gt": 85,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 64,
+    "failed_top1_owned_gt_one_local_frame_hits": 64,
+    "failed_top1_ties_include_positive": 25,
+    "failed_top1_unique_winner": 54,
+    "hit_pattern_D_Daudio_MT": {
+      "000": 59,
+      "101": 5,
+      "100": 8,
+      "111": 46,
+      "010": 23,
+      "011": 24,
+      "110": 8,
+      "001": 28
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__down": 64,
+      "up__up": 110,
+      "down__up": 21,
+      "down__down": 5,
+      "up__unchanged": 1
+    },
+    "positive_pool_coverage_macro": 0.2626420494199008,
+    "ap": {
+      "Direct": 16.153334071403957,
+      "DirectAudio": 18.371014117923945,
+      "MT": 19.879512172091943,
+      "oracle_within": 27.596086595037097,
+      "oracle_six_pool": 32.98888144292034
+    },
+    "hit": {
+      "direct": 67,
+      "audio": 101,
+      "mt": 103,
+      "oracle_within": 183,
+      "oracle_six_pool": 201
+    }
+  },
+  "tail69": {
+    "games": 69,
+    "source_videos": 69,
+    "classes": {
+      "hit": 43,
+      "positive_in_winning_event": 20,
+      "positive_only_in_other_events": 6
+    },
+    "gt": 19114,
+    "pool_gt": 4561,
+    "pool_bins": 30268,
+    "bins": 261953,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 318,
+    "failed_top1_fullspan_has_gt": 21,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 15,
+    "failed_top1_owned_gt_one_local_frame_hits": 15,
+    "failed_top1_ties_include_positive": 6,
+    "failed_top1_unique_winner": 12,
+    "hit_pattern_D_Daudio_MT": {
+      "011": 8,
+      "000": 19,
+      "001": 15,
+      "101": 3,
+      "111": 17,
+      "110": 3,
+      "010": 3,
+      "100": 1
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__up": 33,
+      "up__down": 33,
+      "down__up": 2,
+      "up__unchanged": 1
+    },
+    "positive_pool_coverage_macro": 0.26918325748868965,
+    "ap": {
+      "Direct": 16.21169017080771,
+      "DirectAudio": 19.18053383044892,
+      "MT": 19.96653827161042,
+      "oracle_within": 27.008299420453863,
+      "oracle_six_pool": 32.117821065480946
+    },
+    "hit": {
+      "direct": 24,
+      "audio": 31,
+      "mt": 43,
+      "oracle_within": 63,
+      "oracle_six_pool": 69
+    }
+  },
+  "mirror47": {
+    "games": 47,
+    "source_videos": 47,
+    "classes": {
+      "hit": 12,
+      "positive_in_winning_event": 20,
+      "positive_only_in_other_events": 15
+    },
+    "gt": 12665,
+    "pool_gt": 1621,
+    "pool_bins": 17440,
+    "bins": 150453,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 160,
+    "failed_top1_fullspan_has_gt": 21,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 16,
+    "failed_top1_owned_gt_one_local_frame_hits": 15,
+    "failed_top1_ties_include_positive": 2,
+    "failed_top1_unique_winner": 26,
+    "hit_pattern_D_Daudio_MT": {
+      "111": 5,
+      "000": 28,
+      "001": 6,
+      "010": 4,
+      "100": 2,
+      "110": 1,
+      "011": 1
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__down": 22,
+      "up__up": 22,
+      "down__down": 1,
+      "up__unchanged": 2
+    },
+    "positive_pool_coverage_macro": 0.15230426825508533,
+    "ap": {
+      "Direct": 12.82636091775644,
+      "DirectAudio": 14.36193332623159,
+      "MT": 14.9826005589121,
+      "oracle_within": 19.973205740217036,
+      "oracle_six_pool": 25.07255009425834
+    },
+    "hit": {
+      "direct": 8,
+      "audio": 11,
+      "mt": 12,
+      "oracle_within": 32,
+      "oracle_six_pool": 47
+    }
+  },
+  "archive1": {
+    "games": 1,
+    "source_videos": 1,
+    "classes": {
+      "hit": 1
+    },
+    "gt": 197,
+    "pool_gt": 98,
+    "pool_bins": 321,
+    "bins": 2876,
+    "n_no_gt_in_6": 0,
+    "n_positive_events": 5,
+    "failed_top1_fullspan_has_gt": 0,
+    "failed_top1_fullspan_gt_one_local_frame_hits": 0,
+    "failed_top1_owned_gt_one_local_frame_hits": 0,
+    "failed_top1_ties_include_positive": 0,
+    "failed_top1_unique_winner": 0,
+    "hit_pattern_D_Daudio_MT": {
+      "001": 1
+    },
+    "AP_direction_D_to_Daudio__Daudio_to_MT": {
+      "up__up": 1
+    },
+    "positive_pool_coverage_macro": 0.49746192893401014,
+    "ap": {
+      "Direct": 27.287491600012586,
+      "DirectAudio": 35.67378468010319,
+      "MT": 38.357317089524514,
+      "oracle_within": 44.72669404538692,
+      "oracle_six_pool": 49.79259132577369
+    },
+    "hit": {
+      "direct": 0,
+      "audio": 0,
+      "mt": 1,
+      "oracle_within": 1,
+      "oracle_six_pool": 1
+    }
+  },
+  "annotation_use": "post hoc counting and frozen-score permutation only"
+}
