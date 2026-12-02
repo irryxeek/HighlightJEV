@@ -1,0 +1,182 @@
+{
+  "added": {
+    "soccer_1": {
+      "Direct": {
+        "HL-mAP": 27.287491600012586,
+        "Hit@1": 0,
+        "standard_AP": 29.1816078554073
+      },
+      "MT": {
+        "HL-mAP": 38.357317089524514,
+        "Hit@1": 100,
+        "standard_AP": 47.11033590310614
+      }
+    }
+  },
+  "covered_games": 318,
+  "excluded_ids": [
+    "soccer_30",
+    "soccer_37"
+  ],
+  "official_games": 320,
+  "overall": {
+    "Direct": {
+      "HL-mAP": 15.709286870668217,
+      "Hit@1": 31.132075471698112,
+      "hits": 99,
+      "standard_AP": 16.128982669619962
+    },
+    "MT": {
+      "HL-mAP": 19.232744121666645,
+      "Hit@1": 50,
+      "hits": 159,
+      "standard_AP": 19.247926464249314
+    },
+    "MT_minus_Direct_pp": {
+      "HL-mAP": {
+        "bootstrap_95ci_pp": [
+          3.0864394120730148,
+          3.977774596572817
+        ],
+        "improved": 282,
+        "mean_pp": 3.52345725099843,
+        "n_cases": 318,
+        "n_source_videos": 317,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 36
+      },
+      "Hit@1": {
+        "bootstrap_95ci_pp": [
+          12.89308176100629,
+          24.9211356466877
+        ],
+        "improved": 83,
+        "mean_pp": 18.867924528301888,
+        "n_cases": 318,
+        "n_source_videos": 317,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 212,
+        "worse": 23
+      },
+      "standard_AP": {
+        "bootstrap_95ci_pp": [
+          2.7082719886098756,
+          3.5416380254490876
+        ],
+        "improved": 272,
+        "mean_pp": 3.1189437946293537,
+        "n_cases": 318,
+        "n_source_videos": 317,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 46
+      }
+    },
+    "games": 318,
+    "unique_sources": 317
+  },
+  "provenance": {
+    "soccer_1": {
+      "audio_clock": {
+        "crop": {
+          "anchors": [
+            {
+              "best_lag_cells": 0,
+              "correlation_lag0": 0.9937127864552199,
+              "start_s": 226
+            },
+            {
+              "best_lag_cells": 0,
+              "correlation_lag0": 0.995692147618761,
+              "start_s": 2816
+            },
+            {
+              "best_lag_cells": 0,
+              "correlation_lag0": 0.9932127936517056,
+              "start_s": 5404
+            }
+          ],
+          "audio_channels": 2,
+          "avg_correlation_lag0": 0.9942059092418954,
+          "best_average_correlation": 0.9942059092418954,
+          "best_lag_cells": 0,
+          "group": "crop",
+          "vid": "soccer_1"
+        },
+        "original": {
+          "anchors": [
+            {
+              "best_lag_cells": 0,
+              "correlation_lag0": 0.9936909275484761,
+              "start_s": 226
+            },
+            {
+              "best_lag_cells": 0,
+              "correlation_lag0": 0.9957520963930411,
+              "start_s": 2816
+            },
+            {
+              "best_lag_cells": 0,
+              "correlation_lag0": 0.9932370280534301,
+              "start_s": 5404
+            }
+          ],
+          "audio_channels": 2,
+          "avg_correlation_lag0": 0.9942266839983157,
+          "best_average_correlation": 0.9942266839983157,
+          "best_lag_cells": 0,
+          "group": "original",
+          "vid": "soccer_1"
+        }
+      },
+      "crop_receipt": "$HIGHLIGHTJEV_ROOT/svh_completion320_20261202_v2/runs/soccer_1/ready/soccer_1.json",
+      "prediction_seal_sha256": "174432d8c665afcf615a9a0fc7e8393010e52c6286ab868298b6321e243f6e8e",
+      "source": {
+        "archive_url": "https://web.archive.org/web/20240318074328id_/http://wayback-fakeurl.archive.org/yt/21fJiYJNcik",
+        "ffprobe": {
+          "format": {
+            "duration": "5772.016250",
+            "size": "546872787",
+            "start_time": "0.000000"
+          },
+          "programs": [],
+          "streams": [
+            {
+              "avg_frame_rate": "25/1",
+              "codec_name": "h264",
+              "codec_type": "video",
+              "duration": "5772.000000",
+              "height": 720,
+              "index": 0,
+              "start_time": "0.000000",
+              "time_base": "1/12800",
+              "width": 1280
+            },
+            {
+              "avg_frame_rate": "0/0",
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "duration": "5772.016327",
+              "index": 1,
+              "start_time": "0.000000",
+              "time_base": "1/44100"
+            }
+          ]
+        },
+        "original_sha256": "81e4832f82c9e463d4dd7f4a13ee8596c0616fd55a36293f1c625fa7866b8509",
+        "path": "$HIGHLIGHTJEV_ROOT/svh_completion320_20261202_v2/candidates/soccer_1/21fJiYJNcik.mp4",
+        "source_video_id": "21fJiYJNcik"
+      }
+    }
+  },
+  "reused317_sha256": "5cf755b7151b34e31324762cfb8c6669666cfcb790a982c43157c4554f7f1326",
+  "submission": "$HIGHLIGHTJEV_ROOT/svh_completion320_20261202_v2/evaluation/svhighlights_318_predictions.json.gz",
+  "submission_sha256": "15f7a6567a45585fad35c901ecda1cec21abc451a678c27f19aa9db589c63154"
+}

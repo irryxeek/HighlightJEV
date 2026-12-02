@@ -1,5 +1,7 @@
 # HighlightJEV：视频高光检测与预算选片
 
+**12 月 2 日组会材料** · [本周进展](docs/highlightjev_weekly_progress_2026-11-30_to_2026-12-02.md) · [可编辑 PPT](docs/presentations/HighlightJEV_组会汇报_2026-11-30至12-02.pptx) · [PDF 预览](docs/presentations/HighlightJEV_组会汇报_2026-11-30至12-02.pdf) · [11 月 26 日师姐提问与后续回应](docs/meetings/2026-11-26_师姐提问与后续回应.md)。
+
 **组会汇报（2026-11-17 至 11-26）** · [16 页可编辑 PPT](docs/presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx) · [周报与实验依据](docs/highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md)。汇报包含 Valen M1–M6 流程、QV 查询重排、Mr.HiSum 全量复评与写回消融，以及 SVHighlights 对照。
 
 Mr.HiSum 两页分别展示 1,888 条全量复评和 160 条写回消融。[全量正式结果](docs/artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/report.md) · [写回消融与逐视频结果](docs/artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/report.md)。

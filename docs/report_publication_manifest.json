@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-02",
   "scope": "All active MERIT docs/*.md except the curated index, plus related QVHighlights-ZeroShot docs/*.md. Historical frozen plan publications retained. Raw experiment artifacts are not implicitly published.",
   "standing_user_instruction": "Whenever pushing project updates, include newly created or updated reports, analyses, research plans, and document indexes.",
   "path_aliases": {
@@ -24624,6 +24624,181 @@
       "publication_sha256": "a1a583c3e43b5e07ea98ecab7bc98f26ebe21060546ac9b3eff6101d1d0b95f1",
       "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_mr_writeback",
       "publication_changes": "Publish the revised 16-slide deck at the existing release path."
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_m3_asr_qv200_mr200_2026-12-01_v2/report.md",
+      "destination": "docs/artifacts/highlightjev_m3_asr_qv200_mr200_2026-12-01_v2/report.md",
+      "source_sha256": "ba53039012e3a7bf669f6e28c63d6f6532aea4c2b846c9308f99f8328d4ac258",
+      "publication_sha256": "e0a36216e7fa0f5697f43f0bea8ebad653196ddf22fa32e8ac1e61f2f601898c",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_m6_closeout_2026-12-01/evaluation.md",
+      "destination": "docs/artifacts/highlightjev_m6_closeout_2026-12-01/evaluation.md",
+      "source_sha256": "f7fc1046629d2884e08f197199c07261b29829ace6bbdb9932ebdd406d728c71",
+      "publication_sha256": "afc51b077051d18d6e9a8955864c14caff364abd60e5a9cc6100b5a665011d34",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_m6_contiguous_2026-12-01/blind_status.md",
+      "destination": "docs/artifacts/highlightjev_m6_contiguous_2026-12-01/blind_status.md",
+      "source_sha256": "1b579403190ca3d0bbb3151ee31541edb3e80e4c740459d7823f719329f3ec6c",
+      "publication_sha256": "3b384921ada9ba406dcc586218dbd4955cbeb80c90655da00bd38a3d223823c7",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_m6_contiguous_2026-12-01/report.md",
+      "destination": "docs/artifacts/highlightjev_m6_contiguous_2026-12-01/report.md",
+      "source_sha256": "e63831546bd3197949a82f106af274b8da1651957d7d7b6e9f31e59c5481f448",
+      "publication_sha256": "5a751feec00e45db95d952acf1134bea0f47843bf2d88ac43e95526db24f65cb",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_mr_entity_clip_2026-12-01/report.md",
+      "destination": "docs/artifacts/highlightjev_mr_entity_clip_2026-12-01/report.md",
+      "source_sha256": "d443d3041cac7e6e719d5912ce1b402b2cefeeeb02d7e24dc51ee8735fe82920",
+      "publication_sha256": "f6f09c3e85147853a9b134aeee211e72c9b0a534df3306b3b3cf1fc590a9c142",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_mr_joint200_2026-12-01/report.md",
+      "destination": "docs/artifacts/highlightjev_mr_joint200_2026-12-01/report.md",
+      "source_sha256": "adb9bdf971c58d7b49c5c2871b27a167ea01080f237dc8cd9aa596ce9eac1907",
+      "publication_sha256": "cdea279cd3aea11a724557675229e5c0f60e3ab0402151eb9a9bc9c411241610",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_mr_m4_state_change40_2026-11-30/report.md",
+      "destination": "docs/artifacts/highlightjev_mr_m4_state_change40_2026-11-30/report.md",
+      "source_sha256": "a977b4bdc74cd4dab599e77b3069b8938164433aff0289c0fddba56179ae6dbb",
+      "publication_sha256": "02367efa2f2c20f6d88b8c7e13466db19f217ec5b5f7c4cd4a06701abaaa3948",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_qv_panel200_2026-12-01/report.md",
+      "destination": "docs/artifacts/highlightjev_qv_panel200_2026-12-01/report.md",
+      "source_sha256": "aabcdc0b46ee3a63c8d5273644802aa2e46389cc103d1c6e43c62d169bbb2b43",
+      "publication_sha256": "6273652023769e77f0b9d5f575adce8904841259cc1009de36b61e2784b92d82",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_stage_flow_2026-11-26/HighlightJEV_M1-M6_阶段详解.pdf",
+      "destination": "docs/artifacts/highlightjev_stage_flow_2026-11-26/HighlightJEV_M1-M6_阶段详解.pdf",
+      "source_sha256": "0637eaf8fdc7391b2fa02007b02b80440d83955a04ec89efae2063a7a46b3e15",
+      "publication_sha256": "0637eaf8fdc7391b2fa02007b02b80440d83955a04ec89efae2063a7a46b3e15",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_317_2026-12-02/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_317_2026-12-02/report.md",
+      "source_sha256": "60300844de43203972a04060d8ce1e14d46c926e6b30350842a488a1e0c6422c",
+      "publication_sha256": "d27c4ca20df9c06d17d25af1ba15efb391403008d31c79287f8ee2c3de43e165",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_audio_cap_2026-12-01/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_audio_cap_2026-12-01/report.md",
+      "source_sha256": "1de636e64db3163cbfb9e66508eb0c2220b3b4e2691e27eb066d32a223e30a26",
+      "publication_sha256": "88669733617f2c655deadb1cd2b71b7f5434465999bfd592a6ef308f6262cbbd",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_completion320_2026-12-01/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_completion320_2026-12-01/report.md",
+      "source_sha256": "c3b6bc2956d955a9ee7774ea1bd63fd9cf25ef08a597a3ab35771697effdc967",
+      "publication_sha256": "9b562de798675e2a1ee62f7206e4915007bc7fc57ead039f8e7fa1cc00959e9f",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_completion320_2026-12-02/svhighlights_318_per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_completion320_2026-12-02/svhighlights_318_per_game.csv",
+      "source_sha256": "ea355e2185760b17265bdd51229799ed49a71509034c2dc3023628259dd374ba",
+      "publication_sha256": "b6c9498a45f141fe37de6e811b7ae873b5c54f667d9b50804668da0b685d7979",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_completion320_2026-12-02/svhighlights_318_results.json",
+      "destination": "docs/artifacts/highlightjev_svh_completion320_2026-12-02/svhighlights_318_results.json",
+      "source_sha256": "c08cb8021f4cd66b9edd9c7d20833fb24e3f43e0b70e99b5124e8dc3ba75df22",
+      "publication_sha256": "cda9b87a72e9f6a38e6ef9fb51abb6bbb00ebc250c739c3e6287862c30f8f364",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m2_anchor_event_full5_201_2026-11-30/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_m2_anchor_event_full5_201_2026-11-30/report.md",
+      "source_sha256": "c4333397a7e9cda8b4ec5e425837e461a21d7576946b4e3252431d647cc1685f",
+      "publication_sha256": "f757f5dea922accbe2c03b0dac791f55aa4659cce985165b2d201b9ecee95f89",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m2_fixed7_201_2026-11-30/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_m2_fixed7_201_2026-11-30/report.md",
+      "source_sha256": "938f54df79840ddd045250a9f1befdc8bc2f11aada6a91258900b55092ff5940",
+      "publication_sha256": "79bd1353068afa07148265612b02adfb606bc2ed392cab55af26b0d7268723b0",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/report.md",
+      "source_sha256": "22926e1ab5dba17cd46f72389499162aa1f045ace449c7c4c9b076fb353372fe",
+      "publication_sha256": "ce00b2a81ccfaec4e0936a33016572b2d86c7e14c9f2fde8554b7ac547c8efd0",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_trainingfree_micro_2026-12-01/report.md",
+      "destination": "docs/artifacts/highlightjev_trainingfree_micro_2026-12-01/report.md",
+      "source_sha256": "ae27c53fb814749c206161dfdda61d63c99c9876cd3df64d1d8cca503ee9f293",
+      "publication_sha256": "8aa6e06f80aa3e9a7dace80538ca4f49b80d03a93dbdd06a92b85947990fc1b9",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_trainingfree_upgrade_2026-12-01/report.md",
+      "destination": "docs/artifacts/highlightjev_trainingfree_upgrade_2026-12-01/report.md",
+      "source_sha256": "036a6fd8270b344190a14f3fd3d6e6cfa612ff665e4e5e84cc865e28c5456f35",
+      "publication_sha256": "cfee11bd5c5996038625103f5e72efcb3f4a28e5a40ea28e7a8e54f409b08ab7",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_mrhisum_m2_negative40_2026-11-29.md",
+      "destination": "docs/highlightjev_mrhisum_m2_negative40_2026-11-29.md",
+      "source_sha256": "b47f41eecd7fb6fbdf0d2e9f024e29e9bd56188ca97ec7981dda287179eed6fc",
+      "publication_sha256": "2b8d59ede699bb5c8ab8a5054cd4e2c20c9562f12292e69144468f9a0512af20",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_svh_m4_crossgrid_8h_2026-11-30.md",
+      "destination": "docs/highlightjev_svh_m4_crossgrid_8h_2026-11-30.md",
+      "source_sha256": "b018f72c301842e44e4c3965156b646855ea8e3a3d484af1fd07fa7abbda0645",
+      "publication_sha256": "f20768176de9ece3ece54834c7900cb434f5128ccb4a6e38b913285df5bb9887",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_weekly_progress_2026-11-30_to_2026-12-02.md",
+      "destination": "docs/highlightjev_weekly_progress_2026-11-30_to_2026-12-02.md",
+      "source_sha256": "0441868e8906f840ce593653c3851d59a25486b2dc2f857d12b3bd929876a750",
+      "publication_sha256": "0441868e8906f840ce593653c3851d59a25486b2dc2f857d12b3bd929876a750",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/meetings/2026-11-26_师姐提问与后续回应.md",
+      "destination": "docs/meetings/2026-11-26_师姐提问与后续回应.md",
+      "source_sha256": "15af846e8ffb95aac52386f90c7771061366f42bec79c6f36fda9497ee7d3a62",
+      "publication_sha256": "15af846e8ffb95aac52386f90c7771061366f42bec79c6f36fda9497ee7d3a62",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/presentations/HighlightJEV_组会汇报_2026-11-30至12-02.pdf",
+      "destination": "docs/presentations/HighlightJEV_组会汇报_2026-11-30至12-02.pdf",
+      "source_sha256": "afb894fbdcc93b1994d60ee71b0e82fd91fe9932a0bc4e3c2dff0906f2ac7101",
+      "publication_sha256": "afb894fbdcc93b1994d60ee71b0e82fd91fe9932a0bc4e3c2dff0906f2ac7101",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
+    },
+    {
+      "source": "MERIT:docs/presentations/HighlightJEV_组会汇报_2026-11-30至12-02.pptx",
+      "destination": "docs/presentations/HighlightJEV_组会汇报_2026-11-30至12-02.pptx",
+      "source_sha256": "181038b699c34537443fdad18bd12c46739baf4e53229ff755cdb774d67daa13",
+      "publication_sha256": "181038b699c34537443fdad18bd12c46739baf4e53229ff755cdb774d67daa13",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
     }
   ],
   "indexes": [
@@ -24631,15 +24806,15 @@
       "source": "MERIT:README.md",
       "destination": "README.md",
       "source_sha256": "40a6fd4a9bb88865be45fa1dfff2c8b32b97b1677ab38fda7f8ecb9ccda45bf1",
-      "publication_sha256": "b286b8c106a34f384c521ec0ed60b4d0810a682d0f4a08189d55265389984933",
-      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
+      "publication_sha256": "f4fb01906df300bf6ac7226c3f25f8b7e8a994c7d4618ad23cb0e78d245b56d8",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
       "source_sha256": "692a0641de7e2e1871cfdbcd509ff09443032311f0c7a663d90218494be59164",
-      "publication_sha256": "0ef16e5c49521898914d44e8c8fb171a3b8f9c2feef78e92ed90d494df1b8a20",
-      "basis": "highlightjev_weekly_progress_2026_11_17_to_2026_11_26_completed_svh"
+      "publication_sha256": "8a2926f7e12d7b2cf4b67ec398bec9f2e8519be9dccc3ad90378769a4adadbea",
+      "basis": "weekly_progress_and_meeting_followup_2026_12_02"
     }
   ],
   "previous_validation": {
