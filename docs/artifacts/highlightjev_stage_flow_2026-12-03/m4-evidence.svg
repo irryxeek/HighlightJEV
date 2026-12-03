@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Noto Sans CJK SC" version="1.1" lang="zh-CN" data-pptx-page-role="content">
+  <rect x="0" y="0" width="1600" height="900" fill="#FFFFFF" stroke="none" stroke-width="1" rx="0" data-pptx-role="background" id="page-background"/>
+  <g id="header" data-pptx-bounds="70 50 1461 152"><rect x="70" y="50" width="8" height="26" fill="#087465" stroke="none" stroke-width="1" rx="0"/>
+  <text x="91" y="71" font-size="21" fill="#087465" font-weight="700" text-anchor="start">HighlightJEV  /  M4  定向补证</text>
+  <text x="1530" y="71" font-size="19" fill="#516862" font-weight="400" text-anchor="end">2026.12.03</text>
+  <text x="70" y="132" font-size="46" fill="#173A36" font-weight="700" text-anchor="start">缺证时重看指定事件，再判断加分落在哪格</text>
+  <text x="70" y="177" font-size="24" fill="#516862" font-weight="400" text-anchor="start">M4 是体育三格实验的可选诊断。冻结检测在 M3 常规提供候选内解说，M4 则按事件记录取新画面。</text>
+  <line x1="70" y1="200" x2="1530" y2="200" stroke="#C9D8D1" stroke-width="2"/>
+  </g><g id="footer" data-pptx-bounds="70 833 1461 43"><line x1="70" y1="834" x2="1530" y2="834" stroke="#C9D8D1" stroke-width="2"/>
+  <text x="70" y="870" font-size="19" fill="#516862" font-weight="400" text-anchor="start">HighlightJEV  ·  六阶段架构与实验路径</text>
+  <text x="1530" y="870" font-size="19" fill="#516862" font-weight="400" text-anchor="end">05 / 07</text>
+  </g><g id="flow" data-pptx-bounds="70 229 1151 30"><text x="70" y="255" font-size="30" fill="#087465" font-weight="700" text-anchor="start">读取 M3 记录</text>
+  <line x1="335" y1="246" x2="454.0" y2="246.0" stroke="#167568" stroke-width="3"/>
+  <polygon points="465.000,246.000 453.000,251.760 453.000,240.240" fill="#167568"/>
+  <text x="495" y="255" font-size="30" fill="#087465" font-weight="700" text-anchor="start">补画面并重评事件</text>
+  <line x1="830" y1="246" x2="942.0" y2="246.0" stroke="#167568" stroke-width="3"/>
+  <polygon points="953.000,246.000 941.000,251.760 941.000,240.240" fill="#167568"/>
+  <text x="982" y="255" font-size="30" fill="#087465" font-weight="700" text-anchor="start">逐格核验升分位置</text>
+  </g><g id="trigger" data-pptx-bounds="70 287 298 144"><text x="70" y="308" font-size="24" fill="#173A36" font-weight="400" text-anchor="start">从六个三格候选中，筛出</text>
+  <text x="70" y="345" font-size="24" fill="#173A36" font-weight="400" text-anchor="start">M3 充分性 p ≤ 0.50 的事件。</text>
+  <text x="70" y="391" font-size="23" fill="#516862" font-weight="400" text-anchor="start">按峰值初分从高到低，</text>
+  <text x="70" y="428" font-size="23" fill="#516862" font-weight="400" text-anchor="start">每场最多回看两个。</text>
+  </g><g id="review" data-pptx-bounds="495 287 353 144"><text x="495" y="308" font-size="24" fill="#173A36" font-weight="400" text-anchor="start">每个格的中点各补 1 帧。</text>
+  <text x="495" y="345" font-size="23" fill="#173A36" font-weight="400" text-anchor="start">同一全场概览 + 原 6 帧 + 新 3 帧。</text>
+  <text x="495" y="391" font-size="23" fill="#516862" font-weight="400" text-anchor="start">再次问整段集锦贡献和证据充分性，</text>
+  <text x="495" y="428" font-size="23" fill="#516862" font-weight="400" text-anchor="start">获得新的事件分和整段偏移。</text>
+  </g><g id="local-gate" data-pptx-bounds="983 287 426 144"><text x="982" y="308" font-size="24" fill="#173A36" font-weight="600" text-anchor="start">“目标格内有值得剪入集锦的时刻吗？”</text>
+  <text x="982" y="348" font-size="23" fill="#173A36" font-weight="400" text-anchor="start">只对获得正偏移的事件逐格提问。</text>
+  <text x="982" y="391" font-size="23" fill="#516862" font-weight="400" text-anchor="start">该格回答“是”的概率 &gt; 0.50 才继承加分，</text>
+  <text x="982" y="428" font-size="23" fill="#516862" font-weight="400" text-anchor="start">其余格恢复 M3 原分。</text>
+  </g><g id="soccer-example" data-pptx-bounds="70 461 1461 303"><line x1="70" y1="462" x2="1530" y2="462" stroke="#C9D8D1" stroke-width="2"/>
+  <text x="70" y="512" font-size="29" fill="#173A36" font-weight="700" text-anchor="start">足球第 32 场</text>
+  <text x="290" y="512" font-size="22" fill="#516862" font-weight="400" text-anchor="start">整段复评得到 +0.0974，局部判断保留其中一格</text>
+  <text x="112" y="563" font-size="22" fill="#516862" font-weight="400" text-anchor="start">原生格</text>
+  <text x="112" y="615" font-size="22" fill="#173A36" font-weight="400" text-anchor="start">局部“是”概率</text>
+  <text x="112" y="663" font-size="22" fill="#173A36" font-weight="400" text-anchor="start">本格写回</text>
+  <text x="112" y="711" font-size="22" fill="#173A36" font-weight="400" text-anchor="start">人工高光时长</text>
+  <rect x="766" y="535" width="196" height="195" fill="#E8F2EE" stroke="none" stroke-width="1" rx="6"/>
+  <text x="440" y="563" font-size="23" fill="#173A36" font-weight="700" text-anchor="middle">160</text>
+  <text x="440" y="615" font-size="26" fill="#173A36" font-weight="600" text-anchor="middle">0.365</text>
+  <text x="440" y="663" font-size="23" fill="#173A36" font-weight="400" text-anchor="middle">恢复原分</text>
+  <text x="440" y="711" font-size="23" fill="#173A36" font-weight="400" text-anchor="middle">0 秒</text>
+  <text x="652" y="563" font-size="23" fill="#173A36" font-weight="700" text-anchor="middle">161</text>
+  <text x="652" y="615" font-size="26" fill="#173A36" font-weight="600" text-anchor="middle">0.460</text>
+  <text x="652" y="663" font-size="23" fill="#173A36" font-weight="400" text-anchor="middle">恢复原分</text>
+  <text x="652" y="711" font-size="23" fill="#173A36" font-weight="400" text-anchor="middle">0 秒</text>
+  <text x="864" y="563" font-size="23" fill="#087465" font-weight="700" text-anchor="middle">162</text>
+  <text x="864" y="615" font-size="26" fill="#087465" font-weight="600" text-anchor="middle">0.635</text>
+  <text x="864" y="663" font-size="23" fill="#087465" font-weight="600" text-anchor="middle">保留 +0.0974</text>
+  <text x="864" y="711" font-size="23" fill="#087465" font-weight="600" text-anchor="middle">2.7 秒</text>
+  <line x1="89" y1="580" x2="962" y2="580" stroke="#C9D8D1" stroke-width="2"/>
+  <text x="88" y="761" font-size="21" fill="#516862" font-weight="400" text-anchor="start">2.7 秒是第 162 格内的标注时长。三张新增中点帧的时间戳均在标注外。</text>
+  </g><g id="results" data-pptx-bounds="998 493 533 285"><rect x="998" y="493" width="532" height="284" fill="#F4F7F4" stroke="none" stroke-width="1" rx="10"/>
+  <text x="1024" y="540" font-size="27" fill="#173A36" font-weight="700" text-anchor="start">103 场复验</text>
+  <text x="1024" y="585" font-size="23" fill="#516862" font-weight="400" text-anchor="start">升分的背景两秒窗</text>
+  <text x="1024" y="642" font-size="46" fill="#087465" font-weight="700" text-anchor="start">851 → 680</text>
+  <text x="1024" y="685" font-size="22" fill="#173A36" font-weight="400" text-anchor="start">相对整段写回，HL-mAP +0.007 个百分点。</text>
+  <text x="1024" y="723" font-size="22" fill="#173A36" font-weight="400" text-anchor="start">95% 配对区间 [−0.001, +0.023]。</text>
+  <text x="1024" y="755" font-size="21" fill="#516862" font-weight="400" text-anchor="start">另一批 35 场为 −0.071 个百分点。</text>
+  </g><g id="source" data-pptx-bounds="70 795 1006 19"><text x="70" y="811" font-size="18" fill="#516862" font-weight="400" text-anchor="start">体育数据取自 11 月 30 日跨三格补证复验。另在 Mr.HiSum 40 条上，状态变化补证相对原 M3 的 mAP50 差为 −0.003 个百分点。</text>
+</g></svg>

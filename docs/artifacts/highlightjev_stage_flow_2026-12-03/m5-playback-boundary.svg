@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Noto Sans CJK SC" version="1.1" lang="zh-CN" data-pptx-page-role="content">
+  <rect x="0" y="0" width="1600" height="900" fill="#FFFFFF" stroke="none" stroke-width="1" rx="0" data-pptx-role="background" id="page-background"/>
+  <g id="header" data-pptx-bounds="70 50 1461 152"><rect x="70" y="50" width="8" height="26" fill="#087465" stroke="none" stroke-width="1" rx="0"/>
+  <text x="91" y="71" font-size="21" fill="#087465" font-weight="700" text-anchor="start">HighlightJEV  /  M5  播放边界</text>
+  <text x="1530" y="71" font-size="19" fill="#516862" font-weight="400" text-anchor="end">2026.12.03</text>
+  <text x="70" y="132" font-size="46" fill="#173A36" font-weight="700" text-anchor="start">围绕同一个两秒核心，选出十秒播放区间</text>
+  <text x="70" y="177" font-size="24" fill="#516862" font-weight="400" text-anchor="start">体育成片实验沿用每场六个候选事件、原片时间轴和冻结的检测曲线。Valen 只看画面，逐事件决定从哪里开始播。</text>
+  <line x1="70" y1="200" x2="1530" y2="200" stroke="#C9D8D1" stroke-width="2"/>
+  </g><g id="footer" data-pptx-bounds="70 833 1461 43"><line x1="70" y1="834" x2="1530" y2="834" stroke="#C9D8D1" stroke-width="2"/>
+  <text x="70" y="870" font-size="19" fill="#516862" font-weight="400" text-anchor="start">HighlightJEV  ·  六阶段架构与实验路径</text>
+  <text x="1530" y="870" font-size="19" fill="#516862" font-weight="400" text-anchor="end">06 / 07</text>
+  </g><g id="flow" data-pptx-bounds="69 222 549 434"><text x="70" y="247" font-size="29" fill="#173A36" font-weight="700" text-anchor="start">程序怎样确定选项</text>
+  <text x="70" y="292" font-size="22" fill="#193B3A" font-weight="400" text-anchor="start">在事件负责的时间格内，取冻结分最高的两秒。</text>
+  <text x="70" y="327" font-size="22" fill="#193B3A" font-weight="400" text-anchor="start">同分取早。围绕核心按两秒步长列出至多五个</text>
+  <text x="70" y="362" font-size="22" fill="#193B3A" font-weight="400" text-anchor="start">十秒版本，每个都完整包含核心且位于事件内。</text>
+  <line x1="70" y1="389" x2="617" y2="389" stroke="#CCDAD3" stroke-width="1.5"/>
+  <text x="70" y="429" font-size="27" fill="#173A36" font-weight="700" text-anchor="start">Valen 看到什么</text>
+  <text x="70" y="469" font-size="22" fill="#193B3A" font-weight="400" text-anchor="start">全场概览、该事件的六张复评帧，以及备选</text>
+  <text x="70" y="504" font-size="22" fill="#193B3A" font-weight="400" text-anchor="start">区间并集内约每秒一张的带时间戳原帧。</text>
+  <rect x="70" y="530" width="547" height="125" fill="#E8F2EE" stroke="none" stroke-width="1" rx="9"/>
+  <text x="90" y="560" font-size="19" fill="#087465" font-weight="700" text-anchor="start">选择题意译</text>
+  <text x="90" y="597" font-size="22" fill="#173A36" font-weight="600" text-anchor="start">“只播哪十秒，最能交代动作的发起和结果，</text>
+  <text x="90" y="630" font-size="22" fill="#173A36" font-weight="600" text-anchor="start">又能避开无关画面或重复回放？”</text>
+  </g><g id="basketball-example" data-pptx-bounds="650 222 881 434"><rect x="650" y="222" width="880" height="433" fill="#F4F7F4" stroke="none" stroke-width="1" rx="10"/>
+  <text x="679" y="260" font-size="26" fill="#173A36" font-weight="700" text-anchor="start">篮球第 26 场 · 冻结分最高的候选事件</text>
+  <text x="679" y="296" font-size="21" fill="#516862" font-weight="400" text-anchor="start">五段都长 10 秒。色块标出共同核心 6404–6406 秒。</text>
+  <line x1="905" y1="349" x2="905" y2="534" stroke="#CCDAD3" stroke-width="1"/>
+  <text x="905" y="338" font-size="18" fill="#516862" font-weight="500" text-anchor="middle">6396</text>
+  <line x1="1025" y1="349" x2="1025" y2="534" stroke="#CCDAD3" stroke-width="1"/>
+  <text x="1025" y="338" font-size="18" fill="#516862" font-weight="500" text-anchor="middle">6400</text>
+  <line x1="1145" y1="349" x2="1145" y2="534" stroke="#CCDAD3" stroke-width="1"/>
+  <text x="1145" y="338" font-size="18" fill="#516862" font-weight="500" text-anchor="middle">6404</text>
+  <line x1="1205" y1="349" x2="1205" y2="534" stroke="#CCDAD3" stroke-width="1"/>
+  <text x="1205" y="338" font-size="18" fill="#516862" font-weight="500" text-anchor="middle">6406</text>
+  <line x1="1325" y1="349" x2="1325" y2="534" stroke="#CCDAD3" stroke-width="1"/>
+  <text x="1325" y="338" font-size="18" fill="#516862" font-weight="500" text-anchor="middle">6410</text>
+  <line x1="1445" y1="349" x2="1445" y2="534" stroke="#CCDAD3" stroke-width="1"/>
+  <text x="1445" y="338" font-size="18" fill="#516862" font-weight="500" text-anchor="middle">6414</text>
+  <text x="679" y="373" font-size="19" fill="#087465" font-weight="700" text-anchor="start">M5 选定</text>
+  <rect x="905" y="356" width="300" height="19" fill="#BDDCD2" stroke="none" stroke-width="1" rx="3"/>
+  <rect x="1145" y="356" width="60" height="19" fill="#087465" stroke="none" stroke-width="1" rx="2"/>
+  <text x="679" y="411" font-size="19" fill="#516862" font-weight="400" text-anchor="start">备选</text>
+  <rect x="965" y="394" width="300" height="19" fill="#DCE5DF" stroke="none" stroke-width="1" rx="3"/>
+  <rect x="1145" y="394" width="60" height="19" fill="#6B8A7E" stroke="none" stroke-width="1" rx="2"/>
+  <text x="679" y="449" font-size="19" fill="#9A571C" font-weight="700" text-anchor="start">机械居中</text>
+  <rect x="1025" y="432" width="300" height="19" fill="#F1E1CC" stroke="none" stroke-width="1" rx="3"/>
+  <rect x="1145" y="432" width="60" height="19" fill="#9A571C" stroke="none" stroke-width="1" rx="2"/>
+  <text x="679" y="487" font-size="19" fill="#516862" font-weight="400" text-anchor="start">备选</text>
+  <rect x="1085" y="470" width="300" height="19" fill="#DCE5DF" stroke="none" stroke-width="1" rx="3"/>
+  <rect x="1145" y="470" width="60" height="19" fill="#6B8A7E" stroke="none" stroke-width="1" rx="2"/>
+  <text x="679" y="525" font-size="19" fill="#516862" font-weight="400" text-anchor="start">备选</text>
+  <rect x="1145" y="508" width="300" height="19" fill="#DCE5DF" stroke="none" stroke-width="1" rx="3"/>
+  <rect x="1145" y="508" width="60" height="19" fill="#6B8A7E" stroke="none" stroke-width="1" rx="2"/>
+  <text x="679" y="576" font-size="21" fill="#193B3A" font-weight="400" text-anchor="start">无法判断或并列时沿用居中版，只有一个合法版本时直接复用。</text>
+  <text x="679" y="619" font-size="21" fill="#087465" font-weight="700" text-anchor="start">输出</text>
+  <text x="742" y="619" font-size="20" fill="#193B3A" font-weight="400" text-anchor="start">每场六个事件各保留一个十秒区间，连同事件 ID 和起止点交给 M6。</text>
+  </g><g id="paired-evaluation" data-pptx-bounds="70 674 1461 109"><rect x="70" y="674" width="1460" height="108" fill="#F5F8F6" stroke="none" stroke-width="1" rx="9"/>
+  <line x1="1005" y1="691" x2="1005" y2="766" stroke="#CCDAD3" stroke-width="1.5"/>
+  <text x="90" y="706" font-size="21" fill="#087465" font-weight="700" text-anchor="start">体育正式评价 · 24 场（另有 8 场流程检查）</text>
+  <text x="90" y="740" font-size="21" fill="#193B3A" font-weight="400" text-anchor="start">按核心分取同三段，同序各播 720 秒。机械居中命中 236 秒，M5 命中 252 秒。</text>
+  <text x="90" y="766" font-size="19" fill="#516862" font-weight="400" text-anchor="start">每场平均多 0.67 秒，配对 95% 区间为 −0.17 至 +1.58 秒。</text>
+  <text x="1028" y="706" font-size="21" fill="#9A571C" font-weight="700" text-anchor="start">短视频开发 · QV20 + Mr.HiSum20</text>
+  <text x="1028" y="739" font-size="21" fill="#193B3A" font-weight="400" text-anchor="start">另行检查前后邻窗，分步选起止点，</text>
+  <text x="1028" y="766" font-size="20" fill="#193B3A" font-weight="400" text-anchor="start">核验完整性后可保留多个播放版本。</text>
+  </g><g id="source" data-pptx-bounds="70 795 698 21"><text x="70" y="811" font-size="18" fill="#516862" font-weight="400" text-anchor="start">依据　SVHighlights 成片协议、篮球第 26 场 M5 决策记录及 24 场正式结果（12 月 2 日）</text>
+</g></svg>

@@ -2,6 +2,8 @@
 
 **12 月 3 日组会材料（11 月 26 日会后至 12 月 3 日）** · [本周进展](highlightjev_weekly_progress_2026-11-26_to_2026-12-03.md) · [15 页可编辑 PPT](presentations/HighlightJEV_组会汇报_2026-11-26至12-03.pptx) · [PDF 预览](presentations/HighlightJEV_组会汇报_2026-11-26至12-03.pdf) · [上次组会提问与后续回应](meetings/2026-11-26_师姐提问与后续回应.md)。实验结果截至 12 月 2 日晚。
 
+[六阶段架构详图与成片评价](artifacts/highlightjev_stage_flow_2026-12-03/README.md) · [可编辑流程图 PPT](artifacts/highlightjev_stage_flow_2026-12-03/HighlightJEV_M1-M6_阶段详解.pptx)
+
 **组会汇报（2026-11-17 至 11-26）** · [16 页可编辑 PPT](presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx) · [周报与实验依据](highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md)。汇报包含 Valen M1–M6 流程、QV 查询重排、Mr.HiSum 全量复评与写回消融，以及 SVHighlights 对照。
 
 Mr.HiSum 两页分别展示 1,888 条全量复评和 160 条写回消融。[全量正式结果](artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/report.md) · [写回消融与逐视频结果](artifacts/highlightjev_valen_m3_independent_ablation_mr160_2026-11-26/report.md)。

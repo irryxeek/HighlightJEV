@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Noto Sans CJK SC" version="1.1" lang="zh-CN" data-pptx-page-role="content">
+  <rect x="0" y="0" width="1600" height="900" fill="#FFFFFF" stroke="none" stroke-width="1" rx="0" data-pptx-role="background" id="page-background"/>
+  <g id="header" data-pptx-bounds="70 50 1461 152"><rect x="70" y="50" width="8" height="26" fill="#087465" stroke="none" stroke-width="1" rx="0"/>
+  <text x="91" y="71" font-size="21" fill="#087465" font-weight="700" text-anchor="start">HighlightJEV  /  M3  事件独立复评</text>
+  <text x="1530" y="71" font-size="19" fill="#516862" font-weight="400" text-anchor="end">2026.12.03</text>
+  <text x="70" y="132" font-size="46" fill="#173A36" font-weight="700" text-anchor="start">逐个事件问两题，通过门槛后统一修正归属格</text>
+  <text x="70" y="177" font-size="24" fill="#516862" font-weight="400" text-anchor="start">SVHighlights 冻结方案每场独立复评六个五格事件。程序保存区间、原分和回答，每次只传入所需材料。</text>
+  <line x1="70" y1="200" x2="1530" y2="200" stroke="#C9D8D1" stroke-width="2"/>
+  </g><g id="footer" data-pptx-bounds="70 833 1461 43"><line x1="70" y1="834" x2="1530" y2="834" stroke="#C9D8D1" stroke-width="2"/>
+  <text x="70" y="870" font-size="19" fill="#516862" font-weight="400" text-anchor="start">HighlightJEV  ·  六阶段架构与实验路径</text>
+  <text x="1530" y="870" font-size="19" fill="#516862" font-weight="400" text-anchor="end">04 / 07</text>
+  </g><g id="flow" data-pptx-bounds="70 229 1181 30"><text x="70" y="255" font-size="30" fill="#087465" font-weight="700" text-anchor="start">输入一个五格事件</text>
+  <line x1="388" y1="245" x2="487.0" y2="245.0" stroke="#167568" stroke-width="3"/>
+  <polygon points="498.000,245.000 486.000,250.760 486.000,239.240" fill="#167568"/>
+  <text x="532" y="255" font-size="30" fill="#087465" font-weight="700" text-anchor="start">Valen 回答两题</text>
+  <line x1="857" y1="245" x2="970.0" y2="245.0" stroke="#167568" stroke-width="3"/>
+  <polygon points="981.000,245.000 969.000,250.760 969.000,239.240" fill="#167568"/>
+  <text x="1012" y="255" font-size="30" fill="#087465" font-weight="700" text-anchor="start">程序按充分性写回</text>
+  </g><g id="model-evidence" data-pptx-bounds="70 286 349 186"><text x="70" y="307" font-size="24" fill="#173A36" font-weight="600" text-anchor="start">固定的全场概览与观看目标</text>
+  <text x="70" y="349" font-size="24" fill="#173A36" font-weight="400" text-anchor="start">该区间的 6 张带时间戳画面</text>
+  <text x="70" y="390" font-size="23" fill="#173A36" font-weight="400" text-anchor="start">与该区间重叠的 WhisperX 解说词，</text>
+  <text x="70" y="426" font-size="23" fill="#173A36" font-weight="400" text-anchor="start">按比赛绝对时间排序。</text>
+  <text x="70" y="469" font-size="22" fill="#516862" font-weight="400" text-anchor="start">没有解说词时沿用纯视觉复评。</text>
+  </g><g id="questions" data-pptx-bounds="532 286 349 181"><text x="532" y="307" font-size="24" fill="#173A36" font-weight="600" text-anchor="start">这段事件对本项运动的短集锦</text>
+  <text x="532" y="341" font-size="24" fill="#173A36" font-weight="600" text-anchor="start">有多大贡献？</text>
+  <text x="532" y="375" font-size="22" fill="#516862" font-weight="400" text-anchor="start">0–4 档的期望值除以 4，得事件分 S。</text>
+  <text x="532" y="422" font-size="24" fill="#173A36" font-weight="600" text-anchor="start">可见证据足以判断这段的贡献吗？</text>
+  <text x="532" y="461" font-size="22" fill="#516862" font-weight="400" text-anchor="start">记录回答“是”的概率 p。</text>
+  </g><g id="writeback" data-pptx-bounds="1012 285 426 186"><text x="1012" y="306" font-size="28" fill="#087465" font-weight="700" text-anchor="start">p &gt; 0.50</text>
+  <text x="1012" y="344" font-size="23" fill="#173A36" font-weight="400" text-anchor="start">S 减去五格初分的时长加权均值。</text>
+  <text x="1012" y="379" font-size="23" fill="#173A36" font-weight="400" text-anchor="start">差值限于 ±0.25，只加到归属该事件的格，</text>
+  <text x="1012" y="414" font-size="23" fill="#173A36" font-weight="400" text-anchor="start">各格最终分数限制在 [0, 1]。</text>
+  <text x="1012" y="464" font-size="26" fill="#516862" font-weight="700" text-anchor="start">p ≤ 0.50</text>
+  <text x="1144" y="464" font-size="23" fill="#173A36" font-weight="400" text-anchor="start">保留各格的初分。</text>
+  </g><g id="volleyball-example" data-pptx-bounds="70 504 1461 273"><rect x="70" y="504" width="1460" height="272" fill="#F4F7F4" stroke="none" stroke-width="1" rx="10"/>
+  <text x="95" y="547" font-size="29" fill="#173A36" font-weight="700" text-anchor="start">排球第 34 场</text>
+  <text x="302" y="547" font-size="23" fill="#516862" font-weight="400" text-anchor="start">3,550.82–3,659.24 秒，五个原生格</text>
+  <line x1="956" y1="533" x2="956" y2="749" stroke="#C9D8D1" stroke-width="2"/>
+  <rect x="103.0" y="623" width="162.2" height="35" fill="#E8F2EE" stroke="#A9C7BA" stroke-width="1" rx="0"/>
+  <rect x="265.2" y="623" width="162.2" height="35" fill="#E8F2EE" stroke="#A9C7BA" stroke-width="1" rx="0"/>
+  <rect x="427.4" y="623" width="162.2" height="35" fill="#E8F2EE" stroke="#A9C7BA" stroke-width="1" rx="0"/>
+  <rect x="589.5999999999999" y="623" width="162.2" height="35" fill="#E8F2EE" stroke="#A9C7BA" stroke-width="1" rx="0"/>
+  <rect x="751.8" y="623" width="162.2" height="35" fill="#E8F2EE" stroke="#A9C7BA" stroke-width="1" rx="0"/>
+  <rect x="140.06870010087746" y="632" width="7" height="17" fill="#087465" stroke="none" stroke-width="1" rx="2"/>
+  <rect x="302.23597492434124" y="632" width="7" height="17" fill="#087465" stroke="none" stroke-width="1" rx="2"/>
+  <rect x="464.40324974780157" y="632" width="7" height="17" fill="#087465" stroke="none" stroke-width="1" rx="2"/>
+  <rect x="545.4868871595336" y="632" width="7" height="17" fill="#087465" stroke="none" stroke-width="1" rx="2"/>
+  <rect x="707.6541619829939" y="632" width="7" height="17" fill="#087465" stroke="none" stroke-width="1" rx="2"/>
+  <rect x="869.8214368064577" y="632" width="7" height="17" fill="#087465" stroke="none" stroke-width="1" rx="2"/>
+  <text x="102" y="595" font-size="22" fill="#087465" font-weight="600" text-anchor="start">3,556 秒的输入帧落入人工高光</text>
+  <line x1="143.56870010087746" y1="602" x2="143.56870010087746" y2="623" stroke="#087465" stroke-width="2"/>
+  <rect x="485.85534659172794" y="623" width="14.96008070327133" height="35" fill="none" stroke="#9A571C" stroke-width="3" rx="0"/>
+  <line x1="493.33538694336363" y1="600" x2="493.33538694336363" y2="622" stroke="#9A571C" stroke-width="2"/>
+  <text x="519" y="595" font-size="22" fill="#9A571C" font-weight="600" text-anchor="start">3,602–3,604 秒背景排到全场第一</text>
+  <text x="102" y="695" font-size="23" fill="#173A36" font-weight="400" text-anchor="start">3,559–3,564 秒，解说报出局末比分 28–26。</text>
+  <text x="102" y="737" font-size="21" fill="#516862" font-weight="400" text-anchor="start">绿色短线标出六张局部帧的实际时间。</text>
+  <text x="987" y="585" font-size="29" fill="#173A36" font-weight="700" text-anchor="start">S = 0.74545</text>
+  <text x="1248" y="585" font-size="29" fill="#087465" font-weight="700" text-anchor="start">p = 0.665</text>
+  <text x="987" y="634" font-size="22" fill="#173A36" font-weight="400" text-anchor="start">五格初分均值 0.54656，归属格各加 0.19889。</text>
+  <text x="987" y="691" font-size="24" fill="#087465" font-weight="700" text-anchor="start">最终检测曲线</text>
+  <text x="987" y="730" font-size="22" fill="#173A36" font-weight="400" text-anchor="start">投影到两秒格，再融合全场音量与起音。</text>
+  </g><g id="source" data-pptx-bounds="70 795 820 21"><text x="70" y="811" font-size="18" fill="#516862" font-weight="400" text-anchor="start">依据　12 月 1 日体育检测冻结协议与 WhisperX 输入协议，12 月 2 日 318 场错误归因（排球第 34 场）。</text>
+</g></svg>
