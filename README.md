@@ -1,5 +1,7 @@
 # HighlightJEV：视频高光检测与预算选片
 
+**12 月 3 日技术说明**覆盖 M1–M6 的输入、模型判断和写回，以及三库结果和 SVHighlights 318 场配对实验。[技术说明与实验结果](docs/highlightjev_technical_report_2026-12-03.md)
+
 **12 月 3 日组会材料（11 月 26 日会后至 12 月 3 日）** · [本周进展](docs/highlightjev_weekly_progress_2026-11-26_to_2026-12-03.md) · [19 页可编辑 PPT（含 ICML 投稿讨论）](docs/presentations/HighlightJEV_组会汇报_2026-11-26至12-03.pptx) · [PDF 预览](docs/presentations/HighlightJEV_组会汇报_2026-11-26至12-03.pdf) · [上次组会提问与后续回应](docs/meetings/2026-11-26_师姐提问与后续回应.md)。实验结果截至 12 月 2 日晚。
 
 [六阶段架构详图与成片评价](docs/artifacts/highlightjev_stage_flow_2026-12-03/README.md) · [可编辑流程图 PPT](docs/artifacts/highlightjev_stage_flow_2026-12-03/HighlightJEV_M1-M6_阶段详解.pptx)

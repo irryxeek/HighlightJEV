@@ -1,0 +1,944 @@
+{
+  "groups": {
+    "all201": {
+      "arms": {
+        "DT": {
+          "HL-mAP": 19.678159977080416,
+          "Hit@1": 50.74626865671642,
+          "hits": 102,
+          "standard_AP": 19.834827690894
+        },
+        "DV": {
+          "HL-mAP": 19.234842389483283,
+          "Hit@1": 51.243781094527364,
+          "hits": 103,
+          "standard_AP": 19.02700727151345
+        },
+        "MT": {
+          "HL-mAP": 19.879512172091943,
+          "Hit@1": 51.243781094527364,
+          "hits": 103,
+          "standard_AP": 20.058105181354183
+        },
+        "MV": {
+          "HL-mAP": 19.394942685925802,
+          "Hit@1": 53.233830845771145,
+          "hits": 107,
+          "standard_AP": 19.196576372926888
+        }
+      },
+      "effects": {
+        "交互": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.11622565425786392,
+              0.19590787472285331
+            ],
+            "improved": 52,
+            "mean_pp": 0.04125189856901554,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 104,
+            "worse": 45
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -3.9800995024875623,
+              0.4975124378109453
+            ],
+            "improved": 1,
+            "mean_pp": -1.492537313432836,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 196,
+            "worse": 4
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              -0.09453264777897934,
+              0.20291147082102337
+            ],
+            "improved": 54,
+            "mean_pp": 0.053708389046744284,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 104,
+            "worse": 43
+          }
+        },
+        "原六席增加解说": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.10027934306069895,
+              0.7875620150373018
+            ],
+            "improved": 111,
+            "mean_pp": 0.44331758759712914,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 90
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -7.462686567164179,
+              6.965174129353234
+            ],
+            "improved": 27,
+            "mean_pp": -0.4975124378109453,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 146,
+            "worse": 28
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              0.4492453009116919,
+              1.1738225068143466
+            ],
+            "improved": 125,
+            "mean_pp": 0.807820419380551,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 76
+          }
+        },
+        "均值六席增加解说": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.13273341578224276,
+              0.8538110786404786
+            ],
+            "improved": 110,
+            "mean_pp": 0.48456948616614487,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 91
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -9.45273631840796,
+              4.975124378109452
+            ],
+            "improved": 25,
+            "mean_pp": -1.9900497512437811,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 147,
+            "worse": 29
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              0.48247762005513206,
+              1.2581035644981995
+            ],
+            "improved": 123,
+            "mean_pp": 0.8615288084272954,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 78
+          }
+        },
+        "有解说时更换提名": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.060543139113218396,
+              0.3503926701427329
+            ],
+            "improved": 56,
+            "mean_pp": 0.20135219501153145,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 110,
+            "worse": 35
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              0.0,
+              1.492537313432836
+            ],
+            "improved": 1,
+            "mean_pp": 0.4975124378109453,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 200,
+            "worse": 0
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              0.08997180789379236,
+              0.36884550908129865
+            ],
+            "improved": 59,
+            "mean_pp": 0.2232774904601816,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 110,
+            "worse": 32
+          }
+        },
+        "组合相较原视觉方案": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.2918588270315048,
+              1.0046027465189362
+            ],
+            "improved": 118,
+            "mean_pp": 0.6446697826086606,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 83
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -6.965174129353234,
+              7.462686567164179
+            ],
+            "improved": 27,
+            "mean_pp": 0.0,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 147,
+            "worse": 27
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              0.6638661505099243,
+              1.4124356771720419
+            ],
+            "improved": 131,
+            "mean_pp": 1.031097909840733,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 70
+          }
+        },
+        "视觉条件更换提名": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.013208680787681292,
+              0.3204693088258808
+            ],
+            "improved": 40,
+            "mean_pp": 0.1601002964425159,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 120,
+            "worse": 41
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              0.4975124378109453,
+              3.9800995024875623
+            ],
+            "improved": 4,
+            "mean_pp": 1.9900497512437811,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 197,
+            "worse": 0
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              0.023877165316864457,
+              0.32846195658311406
+            ],
+            "improved": 40,
+            "mean_pp": 0.16956910141343734,
+            "n_cases": 201,
+            "n_source_videos": 201,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 120,
+            "worse": 41
+          }
+        }
+      },
+      "n": 201
+    },
+    "original35": {
+      "arms": {
+        "DT": {
+          "HL-mAP": 17.797684931043513,
+          "Hit@1": 51.42857142857143,
+          "hits": 18,
+          "standard_AP": 17.617167215334337
+        },
+        "DV": {
+          "HL-mAP": 17.448394321456114,
+          "Hit@1": 40.0,
+          "hits": 14,
+          "standard_AP": 16.983253783496362
+        },
+        "MT": {
+          "HL-mAP": 17.874222943715434,
+          "Hit@1": 54.285714285714285,
+          "hits": 19,
+          "standard_AP": 17.722114260305244
+        },
+        "MV": {
+          "HL-mAP": 17.585120377025696,
+          "Hit@1": 42.857142857142854,
+          "hits": 15,
+          "standard_AP": 17.150075452471384
+        }
+      },
+      "effects": {
+        "交互": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.24350932665335448,
+              0.14251348375069606
+            ],
+            "improved": 5,
+            "mean_pp": -0.060188042897668076,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 19,
+            "worse": 11
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -8.571428571428571,
+              8.571428571428571
+            ],
+            "improved": 1,
+            "mean_pp": 0.0,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 33,
+            "worse": 1
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              -0.24896658961979784,
+              0.13820966974744656
+            ],
+            "improved": 5,
+            "mean_pp": -0.06187462400412091,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 19,
+            "worse": 11
+          }
+        },
+        "原六席增加解说": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.3271242303482288,
+              1.037311609257306
+            ],
+            "improved": 16,
+            "mean_pp": 0.3492906095874095,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 19
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -8.571428571428571,
+              31.428571428571427
+            ],
+            "improved": 9,
+            "mean_pp": 11.428571428571429,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 21,
+            "worse": 5
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              -0.0745008262892852,
+              1.3478660255761774
+            ],
+            "improved": 19,
+            "mean_pp": 0.6339134318379802,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 16
+          }
+        },
+        "均值六席增加解说": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.384505621338563,
+              0.9660658179535951
+            ],
+            "improved": 18,
+            "mean_pp": 0.2891025666897414,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 17
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -8.571428571428571,
+              28.571428571428573
+            ],
+            "improved": 8,
+            "mean_pp": 11.428571428571429,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 23,
+            "worse": 4
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              -0.09258541242261745,
+              1.237264010482552
+            ],
+            "improved": 21,
+            "mean_pp": 0.5720388078338593,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 14
+          }
+        },
+        "有解说时更换提名": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.24214845842065671,
+              0.4527140092122195
+            ],
+            "improved": 5,
+            "mean_pp": 0.07653801267191994,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 19,
+            "worse": 11
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              0.0,
+              8.571428571428571
+            ],
+            "improved": 1,
+            "mean_pp": 2.857142857142857,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 34,
+            "worse": 0
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              -0.24834974914651708,
+              0.5189907487304865
+            ],
+            "improved": 5,
+            "mean_pp": 0.1049470449709043,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 19,
+            "worse": 11
+          }
+        },
+        "组合相较原视觉方案": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.3140083120994841,
+              1.247303749499674
+            ],
+            "improved": 19,
+            "mean_pp": 0.4258286222593293,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 16
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -5.714285714285714,
+              34.285714285714285
+            ],
+            "improved": 9,
+            "mean_pp": 14.285714285714286,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 22,
+            "worse": 4
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              -0.022282066082169396,
+              1.5749093323610626
+            ],
+            "improved": 22,
+            "mean_pp": 0.7388604768088843,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 13
+          }
+        },
+        "视觉条件更换提名": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.15999952889448796,
+              0.5398628741422786
+            ],
+            "improved": 4,
+            "mean_pp": 0.136726055569588,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 21,
+            "worse": 10
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              0.0,
+              8.571428571428571
+            ],
+            "improved": 1,
+            "mean_pp": 2.857142857142857,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 34,
+            "worse": 0
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              -0.15703711805713574,
+              0.6087944464154109
+            ],
+            "improved": 5,
+            "mean_pp": 0.1668216689750252,
+            "n_cases": 35,
+            "n_source_videos": 35,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 21,
+            "worse": 9
+          }
+        }
+      },
+      "n": 35
+    },
+    "remaining166": {
+      "arms": {
+        "DT": {
+          "HL-mAP": 20.074645679558074,
+          "Hit@1": 50.602409638554214,
+          "hits": 84,
+          "standard_AP": 20.30240670682526
+        },
+        "DV": {
+          "HL-mAP": 19.61150312671793,
+          "Hit@1": 53.6144578313253,
+          "hits": 89,
+          "standard_AP": 19.457919151517054
+        },
+        "MT": {
+          "HL-mAP": 20.302314117833983,
+          "Hit@1": 50.602409638554214,
+          "hits": 84,
+          "standard_AP": 20.550633387599436
+        },
+        "MV": {
+          "HL-mAP": 19.776531726958957,
+          "Hit@1": 55.42168674698795,
+          "hits": 92,
+          "standard_AP": 19.628067530854253
+        }
+      },
+      "effects": {
+        "交互": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.12237664273600246,
+              0.24434265257836316
+            ],
+            "improved": 47,
+            "mean_pp": 0.06263983803488257,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 85,
+            "worse": 34
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -4.216867469879518,
+              0.0
+            ],
+            "improved": 0,
+            "mean_pp": -1.8072289156626506,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 163,
+            "worse": 3
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              -0.09670256743116872,
+              0.25253555238816616
+            ],
+            "improved": 49,
+            "mean_pp": 0.07807830143698695,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 85,
+            "worse": 32
+          }
+        },
+        "原六席增加解说": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.08612770189437613,
+              0.8580709198367023
+            ],
+            "improved": 95,
+            "mean_pp": 0.4631425528401425,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 71
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -10.843373493975903,
+              4.216867469879518
+            ],
+            "improved": 18,
+            "mean_pp": -3.0120481927710845,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 125,
+            "worse": 23
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              0.46289510716342597,
+              1.2638655661713356
+            ],
+            "improved": 106,
+            "mean_pp": 0.8444875553082015,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 60
+          }
+        },
+        "均值六席增加解说": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.12281200539889844,
+              0.9504592838800583
+            ],
+            "improved": 92,
+            "mean_pp": 0.525782390875025,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 74
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -12.650602409638553,
+              2.4096385542168677
+            ],
+            "improved": 17,
+            "mean_pp": -4.819277108433735,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 124,
+            "worse": 25
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              0.5080959218093205,
+              1.3759260794690125
+            ],
+            "improved": 102,
+            "mean_pp": 0.9225658567451887,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 64
+          }
+        },
+        "有解说时更换提名": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.07280949111557661,
+              0.3938066139985403
+            ],
+            "improved": 51,
+            "mean_pp": 0.22766843827590735,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 91,
+            "worse": 24
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "mean_pp": 0.0,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 166,
+            "worse": 0
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              0.10298591624491477,
+              0.40568363363936566
+            ],
+            "improved": 54,
+            "mean_pp": 0.24822668077418583,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 91,
+            "worse": 21
+          }
+        },
+        "组合相较原视觉方案": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.2942730157432726,
+              1.1002813770556248
+            ],
+            "improved": 99,
+            "mean_pp": 0.6908109911160498,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 67
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              -10.843373493975903,
+              4.216867469879518
+            ],
+            "improved": 18,
+            "mean_pp": -3.0120481927710845,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 125,
+            "worse": 23
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              0.6870851609927279,
+              1.52451573680721
+            ],
+            "improved": 109,
+            "mean_pp": 1.0927142360823876,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 57
+          }
+        },
+        "视觉条件更换提名": {
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.0019851764383748125,
+              0.3436808924760379
+            ],
+            "improved": 36,
+            "mean_pp": 0.16502860024102475,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 99,
+            "worse": 31
+          },
+          "Hit@1": {
+            "bootstrap_95ci_pp": [
+              0.0,
+              4.216867469879518
+            ],
+            "improved": 3,
+            "mean_pp": 1.8072289156626506,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 163,
+            "worse": 0
+          },
+          "standard_AP": {
+            "bootstrap_95ci_pp": [
+              0.009057036013030604,
+              0.34386875076925777
+            ],
+            "improved": 35,
+            "mean_pp": 0.17014837933719892,
+            "n_cases": 166,
+            "n_source_videos": 166,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 99,
+            "worse": 32
+          }
+        }
+      },
+      "n": 166
+    }
+  },
+  "prediction_seal_sha256": "3e26b6c2df2335d758eadcb2b44a796df37cfe1e1dc7150007c4e5b2bf9c65b8"
+}

@@ -1,0 +1,234 @@
+{
+  "all320_recorded_metrics": {
+    "all": {
+      "HL-Hit1": 28.44,
+      "HL-Hitk": 15.64,
+      "HL-IoU": 11.78,
+      "HL-mAP": 12.48
+    },
+    "american_football": {
+      "HL-Hit1": 15.0,
+      "HL-Hitk": 15.86,
+      "HL-IoU": 11.8,
+      "HL-mAP": 13.92
+    },
+    "baseball": {
+      "HL-Hit1": 35.0,
+      "HL-Hitk": 15.02,
+      "HL-IoU": 9.82,
+      "HL-mAP": 9.57
+    },
+    "basketball": {
+      "HL-Hit1": 17.5,
+      "HL-Hitk": 14.87,
+      "HL-IoU": 11.12,
+      "HL-mAP": 12.74
+    },
+    "brief": {
+      "Hit1": 28.44,
+      "Hitk": 15.64,
+      "IoU": 11.78,
+      "mAP": 12.48
+    },
+    "ice_hockey": {
+      "HL-Hit1": 40.0,
+      "HL-Hitk": 20.22,
+      "HL-IoU": 14.28,
+      "HL-mAP": 16.27
+    },
+    "race": {
+      "HL-Hit1": 35.0,
+      "HL-Hitk": 16.05,
+      "HL-IoU": 11.57,
+      "HL-mAP": 13.39
+    },
+    "rugby": {
+      "HL-Hit1": 30.0,
+      "HL-Hitk": 13.03,
+      "HL-IoU": 11.85,
+      "HL-mAP": 10.05
+    },
+    "soccer": {
+      "HL-Hit1": 30.0,
+      "HL-Hitk": 18.53,
+      "HL-IoU": 13.01,
+      "HL-mAP": 12.97
+    },
+    "volleyball": {
+      "HL-Hit1": 25.0,
+      "HL-Hitk": 11.51,
+      "HL-IoU": 10.83,
+      "HL-mAP": 10.94
+    }
+  },
+  "author_llama_reference": false,
+  "evaluation": {
+    "evaluator_sha256": "fbf9191cae964fdc1461c0f6a47b6b854df7aff7bc89ed3210814be617f9ef0d",
+    "labels_path_for_separate_evaluation": "$HIGHLIGHTJEV_LEGACY_ROOT/benchmark_data/SVHighlights/annotations/label.json",
+    "labels_sha256": "dea5697c5a736a9c7c2a926528ade204d6c75a56f1b9f8862808a76d763992f3",
+    "official_evaluator_revision": "a463fafbca8136bc6839bddc91216e494d970833",
+    "reze14_predictions": "$ZEROSHOT_ARTIFACT_ROOT/revalue_svhighlights_expand14_v1_2026-11-09/all14_baseline/predictions.json",
+    "reze14_sha256": "5d3a7311f69732914968ab0adf6593c8c04794da76cb39aa5d5c70042cd54472"
+  },
+  "groups": {
+    "all201": {
+      "Direct": {
+        "hit": 67,
+        "mAP": 16.153334071403957
+      },
+      "empty": 1041,
+      "five": {
+        "hit": 84,
+        "mAP": 17.65132371113447
+      },
+      "maximum": 707,
+      "minimum": 43,
+      "paired": {
+        "AP": {
+          "bootstrap_95ci_pp": [
+            4.395506200932643,
+            6.265579346473494
+          ],
+          "improved": 168,
+          "mean_pp": 5.319333246430393,
+          "n_cases": 201,
+          "n_source_videos": 201,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 0,
+          "worse": 33
+        },
+        "hit": {
+          "bootstrap_95ci_pp": [
+            5.460199004975136,
+            24.378109452736318
+          ],
+          "improved": 66,
+          "mean_pp": 14.925373134328359,
+          "n_cases": 201,
+          "n_source_videos": 201,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 99,
+          "worse": 36
+        }
+      },
+      "segments": 47667,
+      "tf": {
+        "hit": 54,
+        "mAP": 12.331990464704077
+      }
+    },
+    "original35": {
+      "Direct": {
+        "hit": 11,
+        "mAP": 14.83246381172748
+      },
+      "empty": 179,
+      "five": {
+        "hit": 16,
+        "mAP": 15.947330073987294
+      },
+      "maximum": 603,
+      "minimum": 71,
+      "paired": {
+        "AP": {
+          "bootstrap_95ci_pp": [
+            2.2508748128547995,
+            6.556448774275106
+          ],
+          "improved": 28,
+          "mean_pp": 4.261285048565785,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 0,
+          "worse": 7
+        },
+        "hit": {
+          "bootstrap_95ci_pp": [
+            0.0,
+            42.857142857142854
+          ],
+          "improved": 12,
+          "mean_pp": 22.857142857142858,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 19,
+          "worse": 4
+        }
+      },
+      "segments": 8839,
+      "tf": {
+        "hit": 8,
+        "mAP": 11.686045025421514
+      }
+    },
+    "remaining166": {
+      "Direct": {
+        "hit": 56,
+        "mAP": 16.43183081290201
+      },
+      "empty": 862,
+      "five": {
+        "hit": 68,
+        "mAP": 18.010599478002852
+      },
+      "maximum": 707,
+      "minimum": 43,
+      "paired": {
+        "AP": {
+          "bootstrap_95ci_pp": [
+            4.486373389416786,
+            6.609512760143086
+          ],
+          "improved": 140,
+          "mean_pp": 5.542415697787387,
+          "n_cases": 166,
+          "n_source_videos": 166,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 0,
+          "worse": 26
+        },
+        "hit": {
+          "bootstrap_95ci_pp": [
+            2.4096385542168677,
+            23.49397590361446
+          ],
+          "improved": 54,
+          "mean_pp": 13.25301204819277,
+          "n_cases": 166,
+          "n_source_videos": 166,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 80,
+          "worse": 32
+        }
+      },
+      "segments": 38828,
+      "tf": {
+        "hit": 46,
+        "mAP": 12.468183780215462
+      }
+    }
+  },
+  "model": "Qwen/Qwen3.5-9B",
+  "new_gpu_seconds": 0,
+  "new_model_calls": 0,
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "segment_spec_sha256": "7ef9ea732d078d58390025eb1d57b7929b1a7189903b2a4d264cf59a7c758229",
+  "source_metadata_sha256": "b109e57c803eab639e9d3abb156fca04c863a0e403cbd00d89ea1742039a7c11",
+  "tf_prediction_sha256": "163d3fff88e940237cbeb386a96dc001006ef715d8d70a0f18061f530abd0707",
+  "tf_step7_sha256": "da443f72bd7313b1c5f4f541b3f799ae9f04330d3af6e114619b6c3154468922",
+  "variant": "tf_selector_released_intermediates_qwen_variant"
+}

@@ -1,0 +1,614 @@
+{
+  "groups": {
+    "all173": {
+      "additional_hits": {
+        "delta_positive": 5,
+        "gate_passed": 5,
+        "old_successes_retained_any": 2,
+        "old_successes_retained_at_original_bins": 2,
+        "position_up": 5,
+        "sampled": 14
+      },
+      "events": 256,
+      "games": 173,
+      "metrics": {
+        "M3": {
+          "hits": 66,
+          "mAP": 17.22,
+          "raised_background": 0,
+          "raised_highlights": 0
+        },
+        "one_local": {
+          "hits": 66,
+          "mAP": 17.28,
+          "raised_background": 1178,
+          "raised_highlights": 297
+        },
+        "one_whole": {
+          "hits": 66,
+          "mAP": 17.29,
+          "raised_background": 1454,
+          "raised_highlights": 313
+        },
+        "three_local": {
+          "hits": 68,
+          "mAP": 17.37,
+          "raised_background": 1498,
+          "raised_highlights": 504
+        },
+        "three_whole": {
+          "hits": 68,
+          "mAP": 17.37,
+          "raised_background": 2020,
+          "raised_highlights": 528
+        }
+      },
+      "one": {
+        "events_down": 13,
+        "events_up": 40,
+        "frame_hit": 9,
+        "gate_passed": 53,
+        "hit_event_up": 4,
+        "hit_position_up": 4
+      },
+      "opportunities": 31,
+      "paired": {
+        "three_local_minus_M3": {
+          "bootstrap_95ci_pp": [
+            0.03230924855491335,
+            0.27468352601156076
+          ],
+          "hit_gained": [
+            "svh_ice_hockey_24",
+            "svh_soccer_7",
+            "svh_soccer_8",
+            "svh_volleyball_1",
+            "svh_race_9"
+          ],
+          "hit_lost": [
+            "svh_baseball_29",
+            "svh_race_6",
+            "svh_rugby_25"
+          ],
+          "improved": 30,
+          "mean_pp": 0.14300578034682085,
+          "n_cases": 173,
+          "n_source_videos": 173,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 116,
+          "worse": 27
+        },
+        "three_local_minus_one_local": {
+          "bootstrap_95ci_pp": [
+            -0.0043973988439306045,
+            0.19676878612716758
+          ],
+          "hit_gained": [
+            "svh_ice_hockey_24",
+            "svh_rugby_22",
+            "svh_soccer_8",
+            "svh_volleyball_1",
+            "svh_race_9"
+          ],
+          "hit_lost": [
+            "svh_race_10",
+            "svh_race_6",
+            "svh_rugby_25"
+          ],
+          "improved": 35,
+          "mean_pp": 0.08872832369942199,
+          "n_cases": 173,
+          "n_source_videos": 173,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 107,
+          "worse": 31
+        },
+        "three_local_minus_three_whole": {
+          "bootstrap_95ci_pp": [
+            -0.03919075144508665,
+            0.018728323699421966
+          ],
+          "hit_gained": [],
+          "hit_lost": [],
+          "improved": 21,
+          "mean_pp": -0.0045086705202311995,
+          "n_cases": 173,
+          "n_source_videos": 173,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 146,
+          "worse": 6
+        },
+        "three_whole_minus_one_whole": {
+          "bootstrap_95ci_pp": [
+            -0.008729768786127128,
+            0.19300867052023118
+          ],
+          "hit_gained": [
+            "svh_ice_hockey_24",
+            "svh_rugby_22",
+            "svh_soccer_8",
+            "svh_volleyball_1",
+            "svh_race_9"
+          ],
+          "hit_lost": [
+            "svh_race_10",
+            "svh_race_6",
+            "svh_rugby_25"
+          ],
+          "improved": 37,
+          "mean_pp": 0.0845664739884393,
+          "n_cases": 173,
+          "n_source_videos": 173,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 105,
+          "worse": 31
+        }
+      },
+      "three": {
+        "events_down": 14,
+        "events_up": 59,
+        "frame_hit": 23,
+        "gate_passed": 73,
+        "hit_event_up": 8,
+        "hit_position_up": 7
+      }
+    },
+    "dev35": {
+      "additional_hits": {
+        "delta_positive": 1,
+        "gate_passed": 1,
+        "old_successes_retained_any": 1,
+        "old_successes_retained_at_original_bins": 1,
+        "position_up": 1,
+        "sampled": 3
+      },
+      "events": 50,
+      "games": 35,
+      "metrics": {
+        "M3": {
+          "hits": 12,
+          "mAP": 15.76,
+          "raised_background": 0,
+          "raised_highlights": 0
+        },
+        "one_local": {
+          "hits": 12,
+          "mAP": 15.8,
+          "raised_background": 268,
+          "raised_highlights": 60
+        },
+        "one_whole": {
+          "hits": 12,
+          "mAP": 15.8,
+          "raised_background": 344,
+          "raised_highlights": 60
+        },
+        "three_local": {
+          "hits": 12,
+          "mAP": 15.9,
+          "raised_background": 283,
+          "raised_highlights": 82
+        },
+        "three_whole": {
+          "hits": 12,
+          "mAP": 15.9,
+          "raised_background": 374,
+          "raised_highlights": 82
+        }
+      },
+      "one": {
+        "events_down": 1,
+        "events_up": 9,
+        "frame_hit": 4,
+        "gate_passed": 10,
+        "hit_event_up": 2,
+        "hit_position_up": 2
+      },
+      "opportunities": 9,
+      "paired": {
+        "three_local_minus_M3": {
+          "bootstrap_95ci_pp": [
+            0.004000000000000066,
+            0.30714285714285694
+          ],
+          "hit_gained": [],
+          "hit_lost": [],
+          "improved": 6,
+          "mean_pp": 0.1411428571428571,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 25,
+          "worse": 4
+        },
+        "three_local_minus_one_local": {
+          "bootstrap_95ci_pp": [
+            0.009142857142857175,
+            0.2205714285714285
+          ],
+          "hit_gained": [],
+          "hit_lost": [],
+          "improved": 6,
+          "mean_pp": 0.10228571428571426,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 23,
+          "worse": 6
+        },
+        "three_local_minus_three_whole": {
+          "bootstrap_95ci_pp": [
+            0.001142857142857017,
+            0.02057142857142844
+          ],
+          "hit_gained": [],
+          "hit_lost": [],
+          "improved": 6,
+          "mean_pp": 0.00857142857142844,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 29,
+          "worse": 0
+        },
+        "three_whole_minus_one_whole": {
+          "bootstrap_95ci_pp": [
+            0.00400000000000014,
+            0.21942857142857145
+          ],
+          "hit_gained": [],
+          "hit_lost": [],
+          "improved": 7,
+          "mean_pp": 0.10000000000000007,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 22,
+          "worse": 6
+        }
+      },
+      "three": {
+        "events_down": 1,
+        "events_up": 11,
+        "frame_hit": 7,
+        "gate_passed": 12,
+        "hit_event_up": 2,
+        "hit_position_up": 2
+      }
+    },
+    "holdout103": {
+      "additional_hits": {
+        "delta_positive": 3,
+        "gate_passed": 3,
+        "old_successes_retained_any": 0,
+        "old_successes_retained_at_original_bins": 0,
+        "position_up": 3,
+        "sampled": 9
+      },
+      "events": 153,
+      "games": 103,
+      "metrics": {
+        "M3": {
+          "hits": 39,
+          "mAP": 17.34,
+          "raised_background": 0,
+          "raised_highlights": 0
+        },
+        "one_local": {
+          "hits": 39,
+          "mAP": 17.37,
+          "raised_background": 680,
+          "raised_highlights": 157
+        },
+        "one_whole": {
+          "hits": 39,
+          "mAP": 17.36,
+          "raised_background": 851,
+          "raised_highlights": 164
+        },
+        "three_local": {
+          "hits": 41,
+          "mAP": 17.45,
+          "raised_background": 1042,
+          "raised_highlights": 327
+        },
+        "three_whole": {
+          "hits": 41,
+          "mAP": 17.45,
+          "raised_background": 1325,
+          "raised_highlights": 342
+        }
+      },
+      "one": {
+        "events_down": 9,
+        "events_up": 23,
+        "frame_hit": 4,
+        "gate_passed": 32,
+        "hit_event_up": 1,
+        "hit_position_up": 1
+      },
+      "opportunities": 18,
+      "paired": {
+        "three_local_minus_M3": {
+          "bootstrap_95ci_pp": [
+            -0.007480582524271817,
+            0.2602985436893201
+          ],
+          "hit_gained": [
+            "svh_ice_hockey_24",
+            "svh_soccer_7",
+            "svh_soccer_8",
+            "svh_volleyball_1"
+          ],
+          "hit_lost": [
+            "svh_baseball_29",
+            "svh_race_6"
+          ],
+          "improved": 19,
+          "mean_pp": 0.11135922330097082,
+          "n_cases": 103,
+          "n_source_videos": 103,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 68,
+          "worse": 16
+        },
+        "three_local_minus_one_local": {
+          "bootstrap_95ci_pp": [
+            -0.03097087378640776,
+            0.24563592233009693
+          ],
+          "hit_gained": [
+            "svh_ice_hockey_24",
+            "svh_rugby_22",
+            "svh_soccer_8",
+            "svh_volleyball_1"
+          ],
+          "hit_lost": [
+            "svh_race_10",
+            "svh_race_6"
+          ],
+          "improved": 22,
+          "mean_pp": 0.08601941747572811,
+          "n_cases": 103,
+          "n_source_videos": 103,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 62,
+          "worse": 19
+        },
+        "three_local_minus_three_whole": {
+          "bootstrap_95ci_pp": [
+            -0.010584951456310826,
+            0.009611650485436826
+          ],
+          "hit_gained": [],
+          "hit_lost": [],
+          "improved": 9,
+          "mean_pp": -0.0003883495145631847,
+          "n_cases": 103,
+          "n_source_videos": 103,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 89,
+          "worse": 5
+        },
+        "three_whole_minus_one_whole": {
+          "bootstrap_95ci_pp": [
+            -0.02485679611650477,
+            0.2533058252427185
+          ],
+          "hit_gained": [
+            "svh_ice_hockey_24",
+            "svh_rugby_22",
+            "svh_soccer_8",
+            "svh_volleyball_1"
+          ],
+          "hit_lost": [
+            "svh_race_10",
+            "svh_race_6"
+          ],
+          "improved": 23,
+          "mean_pp": 0.09388349514563112,
+          "n_cases": 103,
+          "n_source_videos": 103,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 63,
+          "worse": 17
+        }
+      },
+      "three": {
+        "events_down": 9,
+        "events_up": 37,
+        "frame_hit": 13,
+        "gate_passed": 46,
+        "hit_event_up": 4,
+        "hit_position_up": 3
+      }
+    },
+    "test35": {
+      "additional_hits": {
+        "delta_positive": 1,
+        "gate_passed": 1,
+        "old_successes_retained_any": 1,
+        "old_successes_retained_at_original_bins": 1,
+        "position_up": 1,
+        "sampled": 2
+      },
+      "events": 53,
+      "games": 35,
+      "metrics": {
+        "M3": {
+          "hits": 15,
+          "mAP": 18.34,
+          "raised_background": 0,
+          "raised_highlights": 0
+        },
+        "one_local": {
+          "hits": 15,
+          "mAP": 18.5,
+          "raised_background": 230,
+          "raised_highlights": 80
+        },
+        "one_whole": {
+          "hits": 15,
+          "mAP": 18.57,
+          "raised_background": 259,
+          "raised_highlights": 89
+        },
+        "three_local": {
+          "hits": 15,
+          "mAP": 18.58,
+          "raised_background": 173,
+          "raised_highlights": 95
+        },
+        "three_whole": {
+          "hits": 15,
+          "mAP": 18.61,
+          "raised_background": 321,
+          "raised_highlights": 104
+        }
+      },
+      "one": {
+        "events_down": 3,
+        "events_up": 8,
+        "frame_hit": 1,
+        "gate_passed": 11,
+        "hit_event_up": 1,
+        "hit_position_up": 1
+      },
+      "opportunities": 4,
+      "paired": {
+        "three_local_minus_M3": {
+          "bootstrap_95ci_pp": [
+            -0.11971428571428516,
+            0.7274500000000004
+          ],
+          "hit_gained": [
+            "svh_race_9"
+          ],
+          "hit_lost": [
+            "svh_rugby_25"
+          ],
+          "improved": 5,
+          "mean_pp": 0.2380000000000004,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 23,
+          "worse": 7
+        },
+        "three_local_minus_one_local": {
+          "bootstrap_95ci_pp": [
+            -0.1788571428571425,
+            0.3617142857142861
+          ],
+          "hit_gained": [
+            "svh_race_9"
+          ],
+          "hit_lost": [
+            "svh_rugby_25"
+          ],
+          "improved": 7,
+          "mean_pp": 0.08314285714285741,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 22,
+          "worse": 6
+        },
+        "three_local_minus_three_whole": {
+          "bootstrap_95ci_pp": [
+            -0.1945714285714281,
+            0.07742857142857171
+          ],
+          "hit_gained": [],
+          "hit_lost": [],
+          "improved": 6,
+          "mean_pp": -0.029714285714285284,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 28,
+          "worse": 1
+        },
+        "three_whole_minus_one_whole": {
+          "bootstrap_95ci_pp": [
+            -0.2105714285714286,
+            0.31285714285714233
+          ],
+          "hit_gained": [
+            "svh_race_9"
+          ],
+          "hit_lost": [
+            "svh_rugby_25"
+          ],
+          "improved": 7,
+          "mean_pp": 0.04171428571428548,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 20,
+          "worse": 8
+        }
+      },
+      "three": {
+        "events_down": 4,
+        "events_up": 11,
+        "frame_hit": 3,
+        "gate_passed": 15,
+        "hit_event_up": 2,
+        "hit_position_up": 2
+      }
+    }
+  },
+  "implementation_sha256": "e1d797d0575f312a8f8adb68e2f18fa1265661b634a4a83abce388bb4379117f",
+  "jobs": {
+    "dev35": {
+      "cell_questions": 33,
+      "events": 50,
+      "games": 35
+    },
+    "holdout103": {
+      "cell_questions": 111,
+      "events": 153,
+      "games": 103
+    },
+    "test35": {
+      "cell_questions": 33,
+      "events": 53,
+      "games": 35
+    }
+  },
+  "labels_sha256": "dea5697c5a736a9c7c2a926528ade204d6c75a56f1b9f8862808a76d763992f3",
+  "prediction_seal": "$HIGHLIGHTJEV_ROOT/svh_m4_three_per_cell_20261203_v1/prediction_seal.json"
+}

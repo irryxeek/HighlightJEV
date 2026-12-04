@@ -1,0 +1,44 @@
+{
+  "arm": "MT",
+  "artifacts": {
+    "$HIGHLIGHTJEV_ROOT/svh_fused6_asr_20261201_v1/asr/prediction_seal.json": "6d2fd343c2af81ab03d1008aadf56c224821ca05790d0977264db6d893101ba2",
+    "$HIGHLIGHTJEV_ROOT/svh_fused6_asr_20261201_v1/mean6/factorial_evaluation/seal.json": "3e26b6c2df2335d758eadcb2b44a796df37cfe1e1dc7150007c4e5b2bf9c65b8",
+    "$HIGHLIGHTJEV_ROOT/svh_fused6_asr_20261201_v1/mean6/input_freeze.json": "8b3a287a6743640500fbaf373e7ee124969f6ee5aedb3c7b940bd55f77408cd5",
+    "$HIGHLIGHTJEV_ROOT/svh_fused6_asr_20261201_v1/mean6/prediction_seal.json": "9e180d614807d64b7b9fb45e1306ec2bd84dfaa0008e62b833361e1ed2b3abcf",
+    "$HIGHLIGHTJEV_ROOT/svh_fused6_asr_20261201_v1/mean6/transcript_seal.json": "ec8a93c449b0163e4ff371e443c4348ec867841cd14792a17735e4ad6e6c829c",
+    "$MERIT_ROOT/diagnostics/svh_audio_micro_replay.py": "19d612e1aff09da3b669113fee83511c71d884f70f0aedf9d914af3f168b6daf",
+    "$MERIT_ROOT/diagnostics/svh_fused6_nomination.py": "2cb1ad6c4a42025e01c3311d38b44e4e3606eb1a738ea0c86cda7568147651c2",
+    "$MERIT_ROOT/diagnostics/svh_mean6_factorial.py": "675229e25620ba3be6e11e26144deef04ffb64d4da3329c5fa149cb6b99b7aab",
+    "$MERIT_ROOT/diagnostics/svh_mean6_factorial_eval.py": "a641fb5ac30201ad86498e639e30eb6c5efe91177d5a9f03068cc6bdac09108e",
+    "$MERIT_ROOT/diagnostics/svh_mean6_transcripts.py": "7f225b0da0d28b0485877c79eeb3a29fde886c903d66a022373acf97639a73e4",
+    "$MERIT_ROOT/docs/artifacts/highlightjev_svh_fused6_asr_2026-12-01/nomination/nomination_seal.json": "b57db787e6d812e0c91fd919afd24f1c56541402a53faf3ea8632537d529f2ad",
+    "$MERIT_ROOT/docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/evaluation/results.json": "07b380d68c121476b99549ef12a9ffd3e5ecf83f4e134c0abd3e6ddb14f833e7",
+    "$MERIT_ROOT/docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/protocol.md": "c272694b8189c759757bd508d26a829589455ed7e5558bab5537911c000924b7"
+  },
+  "clip_count": 731231,
+  "criterion": "Official HL-mAP primary; supported by positive standard AP and paired comparisons. Hit@1 reported separately.",
+  "method": {
+    "audio": "frozen two-second normalized volume and signed difference versus local history; 0.25 x std(two-second Direct) times normalized audio cue added to final projected score, clamp [0,1]",
+    "candidate": "fixed centered five native cells inward shifted at edges; ownership determined by distance to selected seed with earlier tie",
+    "m3": "archived global overview + 6 sampled target frames + time-stamped official WhisperX words in target; original overall and enough questions",
+    "native_writeback": "gate p>0.5; offset=clip(event score minus duration-weighted original Direct mean,-0.25,+0.25); per-owned-cell score clipped to [0,1]",
+    "nomination": "inside_mean: six peaks from Direct + released two-second audio with duration-weighted mean over fully contained clips, using archived three-cell peak exclusion"
+  },
+  "metrics": {
+    "HL-mAP": 19.879512172091943,
+    "Hit@1": 51.243781094527364,
+    "hits": 103,
+    "standard_AP": 20.058105181354183
+  },
+  "model": "Valen-Decision-1.5-4B",
+  "model_revision": "9b0cacc976d7fb72f252ee1adb1564f5f15e462c",
+  "raw_video_count": 201,
+  "status": "frozen",
+  "subject": "SVHighlights highlight detection on the 201 locally evaluable games",
+  "submission": {
+    "format": "gzip compressed official prediction list, vid plus pred_saliency_scores",
+    "path": "$HIGHLIGHTJEV_ROOT/svh_fused6_asr_20261201_v1/mean6/release/svhighlights_201_predictions.json.gz",
+    "sha256": "346796062e93bbc1de648afb15035e606c6e6abbd15d5c71fa61a4d1fbe90e49"
+  },
+  "training": false
+}

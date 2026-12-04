@@ -1,0 +1,183 @@
+{
+  "evaluator_sha256": "fbf9191cae964fdc1461c0f6a47b6b854df7aff7bc89ed3210814be617f9ef0d",
+  "gpu_seconds": 0.0,
+  "groups": {
+    "all201": {
+      "argmax_minus_expected": {
+        "HL-mAP": {
+          "bootstrap_95ci_pp": [
+            -1.8089397731630885,
+            -0.8555470908775539
+          ],
+          "improved": 56,
+          "mean_pp": -1.3218781786186262,
+          "n_cases": 201,
+          "n_source_videos": 201,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 0,
+          "worse": 145
+        },
+        "Hit@1": {
+          "bootstrap_95ci_pp": [
+            -23.383084577114428,
+            -7.462686567164179
+          ],
+          "improved": 18,
+          "mean_pp": -15.422885572139304,
+          "n_cases": 201,
+          "n_source_videos": 201,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 134,
+          "worse": 49
+        }
+      },
+      "grade_probability_argmax_ties": 0,
+      "max_expected_reproduction_error": 0.0,
+      "metrics": {
+        "argmax": {
+          "HL-mAP": 14.831455892785332,
+          "hit1": 36,
+          "mean_native_distinct": 4.0049751243781095,
+          "native_tied_cell_fraction": 0.998153762437811,
+          "native_top_tied_games": 153,
+          "official_tied_cell_fraction": 0.9690576575664872,
+          "official_top_tied_games": 201
+        },
+        "expected": {
+          "HL-mAP": 16.153334071403957,
+          "hit1": 67,
+          "mean_native_distinct": 256.0,
+          "native_tied_cell_fraction": 0.0,
+          "native_top_tied_games": 0,
+          "official_tied_cell_fraction": 0.9299058710585301,
+          "official_top_tied_games": 201
+        }
+      },
+      "n_games": 201,
+      "native_cells": 51456
+    },
+    "original35": {
+      "argmax_minus_expected": {
+        "HL-mAP": {
+          "bootstrap_95ci_pp": [
+            -2.666784093650555,
+            -0.733564712701134
+          ],
+          "improved": 9,
+          "mean_pp": -1.677716270664309,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 0,
+          "worse": 26
+        },
+        "Hit@1": {
+          "bootstrap_95ci_pp": [
+            -34.285714285714285,
+            5.714285714285714
+          ],
+          "improved": 4,
+          "mean_pp": -14.285714285714286,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 22,
+          "worse": 9
+        }
+      },
+      "grade_probability_argmax_ties": 0,
+      "max_expected_reproduction_error": 0.0,
+      "metrics": {
+        "argmax": {
+          "HL-mAP": 13.15474754106317,
+          "hit1": 6,
+          "mean_native_distinct": 3.8,
+          "native_tied_cell_fraction": 0.9986607142857142,
+          "native_top_tied_games": 28,
+          "official_tied_cell_fraction": 0.9701329878443775,
+          "official_top_tied_games": 35
+        },
+        "expected": {
+          "HL-mAP": 14.83246381172748,
+          "hit1": 11,
+          "mean_native_distinct": 256.0,
+          "native_tied_cell_fraction": 0.0,
+          "native_top_tied_games": 0,
+          "official_tied_cell_fraction": 0.9319818618298212,
+          "official_top_tied_games": 35
+        }
+      },
+      "n_games": 35,
+      "native_cells": 8960
+    },
+    "remaining166": {
+      "argmax_minus_expected": {
+        "HL-mAP": {
+          "bootstrap_95ci_pp": [
+            -1.796520508187573,
+            -0.6998270234646592
+          ],
+          "improved": 47,
+          "mean_pp": -1.2468520748740548,
+          "n_cases": 166,
+          "n_source_videos": 166,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 0,
+          "worse": 119
+        },
+        "Hit@1": {
+          "bootstrap_95ci_pp": [
+            -24.096385542168676,
+            -7.816265060241182
+          ],
+          "improved": 14,
+          "mean_pp": -15.662650602409638,
+          "n_cases": 166,
+          "n_source_videos": 166,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 112,
+          "worse": 40
+        }
+      },
+      "grade_probability_argmax_ties": 0,
+      "max_expected_reproduction_error": 0.0,
+      "metrics": {
+        "argmax": {
+          "HL-mAP": 15.184978738027954,
+          "hit1": 30,
+          "mean_native_distinct": 4.048192771084337,
+          "native_tied_cell_fraction": 0.998046875,
+          "native_top_tied_games": 125,
+          "official_tied_cell_fraction": 0.9688224980667183,
+          "official_top_tied_games": 166
+        },
+        "expected": {
+          "HL-mAP": 16.43183081290201,
+          "hit1": 56,
+          "mean_native_distinct": 256.0,
+          "native_tied_cell_fraction": 0.0,
+          "native_top_tied_games": 0,
+          "official_tied_cell_fraction": 0.9294518812831658,
+          "official_top_tied_games": 166
+        }
+      },
+      "n_games": 166,
+      "native_cells": 42496
+    }
+  },
+  "labels_sha256": "dea5697c5a736a9c7c2a926528ade204d6c75a56f1b9f8862808a76d763992f3",
+  "new_model_requests": 0,
+  "prediction_seal_sha256": "39d862d361a210a01587a2b918d0cc5fd2ed51dc21e7ce84b9843a5d76cafe70"
+}

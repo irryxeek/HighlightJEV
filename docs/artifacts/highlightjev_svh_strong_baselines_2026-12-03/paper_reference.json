@@ -1,0 +1,51 @@
+{
+  "source": "https://arxiv.org/html/2606.06926v2#S4.T7",
+  "type": "deterministic bounds, not predictions or sampling intervals",
+  "assumptions": "The paper used these same 320 game IDs and game-wise macro metric in [0,100]; its reported values rounded to .01 percentage point. Removing two games gives [(320*(mean-.005)-200)/318,320*(mean+.005)/318]. Hit@1 uses the compatible integer win count in 320 games. Bounds rounded outwards to .001 pp.",
+  "methods": {
+    "TF-SELECTOR": {
+      "HL-mAP": {
+        "paper_320": "12.81",
+        "lower_318_pct": "12.256",
+        "upper_318_pct": "12.896"
+      },
+      "HL-Hit1": {
+        "paper_320": "26.56",
+        "lower_318_pct": "26.100",
+        "upper_318_pct": "26.730"
+      },
+      "HL-Hitk": {
+        "paper_320": "16.90",
+        "lower_318_pct": "16.372",
+        "upper_318_pct": "17.012"
+      },
+      "HL-IoU": {
+        "paper_320": "10.58",
+        "lower_318_pct": "10.012",
+        "upper_318_pct": "10.652"
+      }
+    },
+    "TRACE": {
+      "HL-mAP": {
+        "paper_320": "23.14",
+        "lower_318_pct": "22.651",
+        "upper_318_pct": "23.291"
+      },
+      "HL-Hit1": {
+        "paper_320": "23.12",
+        "lower_318_pct": "22.641",
+        "upper_318_pct": "23.271"
+      },
+      "HL-Hitk": {
+        "paper_320": "9.38",
+        "lower_318_pct": "8.805",
+        "upper_318_pct": "9.445"
+      },
+      "HL-IoU": {
+        "paper_320": "7.63",
+        "lower_318_pct": "7.044",
+        "upper_318_pct": "7.684"
+      }
+    }
+  }
+}

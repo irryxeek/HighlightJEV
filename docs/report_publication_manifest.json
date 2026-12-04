@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "scope": "All active MERIT docs/*.md except the curated index, plus related QVHighlights-ZeroShot docs/*.md. Historical frozen plan publications retained. Raw experiment artifacts are not implicitly published.",
   "standing_user_instruction": "Whenever pushing project updates, include newly created or updated reports, analyses, research plans, and document indexes.",
   "path_aliases": {
@@ -18,7 +18,8 @@
     "$HIGHLIGHTJEV_ROOT": "VideoJev research runs, weights and environment; not bundled",
     "$CODEX_SKILLS_ROOT": "installed local skills; not bundled",
     "$HIGHLIGHTJEV_LEGACY_ROOT": "historical HighlightJEV runs on a separate local volume",
-    "$TEMP_ROOT": "historical temporary runtime path"
+    "$TEMP_ROOT": "historical temporary runtime path",
+    "$LEGACY_DATA_ROOT": "historical research data volume"
   },
   "files": [
     {
@@ -25037,6 +25038,489 @@
       "source_sha256": "e95d4eb0ee97c92afdf5bc8eed121fe03c3fc153c03854029824a36b05d866ac",
       "publication_sha256": "e95d4eb0ee97c92afdf5bc8eed121fe03c3fc153c03854029824a36b05d866ac",
       "basis": "six_stage_flow_and_montage_evaluation_2026_12_03"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_audio_cap_2026-12-01/tf_reference/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_audio_cap_2026-12-01/tf_reference/per_game.csv",
+      "source_sha256": "13ebb867317cf7a5bde5091f100fe26911d22ed9d84918ce5c0b85ed2228026a",
+      "publication_sha256": "87e6529c470b137c1bab97ea3a38c33fd5a56c4ede31442f1c5e4d1ed7e09834",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_audio_cap_2026-12-01/tf_reference/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_audio_cap_2026-12-01/tf_reference/report.md",
+      "source_sha256": "fcae5588eb59457204b83436d4bbe4e2498f770bf1aad517ba7c96901d64e5a4",
+      "publication_sha256": "040d52c160fce6f04b312982a3f44d0faa8165206e318d43eff1ff4a37d36b69",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_audio_cap_2026-12-01/tf_reference/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_audio_cap_2026-12-01/tf_reference/results.json",
+      "source_sha256": "fb739d6ae67944c6020cb32e0ec419fc763b5af0dac49817b432876a73156088",
+      "publication_sha256": "86f3399a2d38c2874fd5060ba0fcfb9e28073f004e6e2d3602cdddd0c99dd179",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget10_2026-12-03/coverage.csv",
+      "destination": "docs/artifacts/highlightjev_svh_budget10_2026-12-03/coverage.csv",
+      "source_sha256": "0acc61eed5864ff0bb1285fef4abf4bab5945fe8fe518b92467b6dc88ea6ea3f",
+      "publication_sha256": "c0b343b918fcb805876e125b4475df518236a783d8bcc29ad7407eb485604d54",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget10_2026-12-03/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_budget10_2026-12-03/per_game.csv",
+      "source_sha256": "9ac83dd1b44cc0f37d9baa52b83dd01c0bef6c38528dce8aab0857b8af932679",
+      "publication_sha256": "7a817baaba92c5ff72c7e173332a58c268460f1051c8356a1f4db3378582f62e",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget10_2026-12-03/summary.json",
+      "destination": "docs/artifacts/highlightjev_svh_budget10_2026-12-03/summary.json",
+      "source_sha256": "fcf3a72b3525f6c91c2f7a89e5c02c8d86fc215c42eb029338529ef02b6e6cc0",
+      "publication_sha256": "fcf3a72b3525f6c91c2f7a89e5c02c8d86fc215c42eb029338529ef02b6e6cc0",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/budget_curve/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/budget_curve/per_game.csv",
+      "source_sha256": "206dd868cda84c19411c6a1d398c80f27bccf8078a9f5625c2c77c3e46a6be84",
+      "publication_sha256": "c96be2a40fea6b5ff3a1f56b2793bd033dda95b94b998c7b28201f912ec34015",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/budget_curve/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/budget_curve/report.md",
+      "source_sha256": "d9c6da1d0d0f0ac95b983a3861283dbf0eef71e0fee83ca4af5a60c798454782",
+      "publication_sha256": "d9c6da1d0d0f0ac95b983a3861283dbf0eef71e0fee83ca4af5a60c798454782",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/budget_curve/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/budget_curve/results.json",
+      "source_sha256": "f60882749edf952635900c0052fc5b9cbe701bf3ef3ad46374841c3897c291ab",
+      "publication_sha256": "b74cd533009b6de8cf9f08d762163e67f2a62f09bbd41210b6db7235de89b6fd",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/offset_control/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/offset_control/per_game.csv",
+      "source_sha256": "3512748fb9cf8a8fb8c896017c2caf2735954c500386392e96c30ed9ea758dfe",
+      "publication_sha256": "101680221107bd4b9ab3b35642f2cb3eec01e9f8910f3aca8e46df0614515e4d",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/offset_control/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/offset_control/report.md",
+      "source_sha256": "7e7935e320c7072912918c5b1f721f6a7e61723768dbc021ad8d9f5b15341315",
+      "publication_sha256": "7e7935e320c7072912918c5b1f721f6a7e61723768dbc021ad8d9f5b15341315",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/offset_control/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/offset_control/results.json",
+      "source_sha256": "f13abd3a859af1f93e47ef91242ba8857569fa7666b7b71946f378cee8c181d1",
+      "publication_sha256": "bb532b135ef29d30999fc1ea0638596fc578931ce835edbd7afdf589456c0311",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/ordinary_fixed5/method_cost.json",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/ordinary_fixed5/method_cost.json",
+      "source_sha256": "bd795a15891e8e68e7843c192ddd3e7710b6697ffa4ee57205b300117f4ef6e3",
+      "publication_sha256": "bd795a15891e8e68e7843c192ddd3e7710b6697ffa4ee57205b300117f4ef6e3",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/ordinary_fixed5/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/ordinary_fixed5/per_game.csv",
+      "source_sha256": "a460811fa4a574298f116945cc14eed9bb5481e6dbc8b60bae01388b61a60c86",
+      "publication_sha256": "101518ea344946a34f7ce54288965b37b6a72eb975f52569813a6f0e6c44928a",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/ordinary_fixed5/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/ordinary_fixed5/report.md",
+      "source_sha256": "cec8ebf650f7a9e73eb21d1ac0e9ee536e04aead636b8bd3fd715851da93a581",
+      "publication_sha256": "8c8efde822b4e7cb26d4a8e2dfa643ed2cb662fe9b69137d088a179150661c3c",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/ordinary_fixed5/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/ordinary_fixed5/results.json",
+      "source_sha256": "226584e44ad1558a5c274ecc776ffb0705c367b655c777159e3ea8d57ef743ab",
+      "publication_sha256": "226584e44ad1558a5c274ecc776ffb0705c367b655c777159e3ea8d57ef743ab",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/protocol.md",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/protocol.md",
+      "source_sha256": "55f8abf26fdf8215ac60e5e89fc473eb7edc0d51c8ab93fb5a1a6760d4a3933a",
+      "publication_sha256": "55f8abf26fdf8215ac60e5e89fc473eb7edc0d51c8ab93fb5a1a6760d4a3933a",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/report.md",
+      "source_sha256": "53ca67b45dfd1b2260330e57aa6b4d9deff51f9c59671c1af5a3fad7c9917821",
+      "publication_sha256": "1437ca202efbcd2b49f510d2ca5fae2f1b172d35cb207e72e10e8efd1a1ca755",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/score_propagation/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/score_propagation/per_game.csv",
+      "source_sha256": "5076d025565720de1b3d0e941c8ddc35f7d65fa5e398d9446e14dc9a4711eb6f",
+      "publication_sha256": "e057cc36823ce332bf5493e62ff088d451be213332ea48b7f23f4669ced4a516",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/score_propagation/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/score_propagation/report.md",
+      "source_sha256": "b6a265486993758377b374728066f74d9a851599fffddd50b2abd1acb47153db",
+      "publication_sha256": "b6a265486993758377b374728066f74d9a851599fffddd50b2abd1acb47153db",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/score_propagation/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/score_propagation/results.json",
+      "source_sha256": "8c9bfba114f7572dc3732a91190ee8a73d71fa49646e0e7ac878f38e10cc9f11",
+      "publication_sha256": "c68b0469d812ddcc634d5d009b82fa8ca116b346d3a72e83df7340cda9ed62d5",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/soft_readout/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/soft_readout/per_game.csv",
+      "source_sha256": "580ba72bea8a00c51f77462f4293b25f66453cc5ff7e47333b55b474d191474f",
+      "publication_sha256": "17d7432cbb320e193f267ed3dd02e6e556c8c208add2ab597ca20e78937c12b6",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/soft_readout/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/soft_readout/report.md",
+      "source_sha256": "4869a3c01a96adbc1875ff66ec805ffe7aabe100789ae58083ab1cf8ae034ec7",
+      "publication_sha256": "4869a3c01a96adbc1875ff66ec805ffe7aabe100789ae58083ab1cf8ae034ec7",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/soft_readout/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/soft_readout/results.json",
+      "source_sha256": "c7841d646d1b0d2f57bac0cd4fd9ad2fb945be7fb1364fcebce02764eee44885",
+      "publication_sha256": "c7841d646d1b0d2f57bac0cd4fd9ad2fb945be7fb1364fcebce02764eee44885",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/tail_nomination/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/tail_nomination/per_game.csv",
+      "source_sha256": "965466fbbc8e7bce2f42ea3c6e8226e41c64829445a79bb1fc869343a6c46ea7",
+      "publication_sha256": "870e548ce4cceaef0213a7f198faa6632121a3dda29e0b4218592fdf144ee87b",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/tail_nomination/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/tail_nomination/report.md",
+      "source_sha256": "e1167e190f920d9ed086165674279567f571dda2e737ba2e1af8359921a81e0e",
+      "publication_sha256": "56267501a3371772c4a17e9b9244d3522c1b1be90896db8ce8ec06cfc4381de3",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/tail_nomination/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_budget_baselines_2026-11-30/tail_nomination/results.json",
+      "source_sha256": "62fd791bb87eba53256b5f03c73dbd25972605dfd668d83649f1edf2ec495f2f",
+      "publication_sha256": "62fd791bb87eba53256b5f03c73dbd25972605dfd668d83649f1edf2ec495f2f",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_completion320_2026-12-01/official_320_roster.csv",
+      "destination": "docs/artifacts/highlightjev_svh_completion320_2026-12-01/official_320_roster.csv",
+      "source_sha256": "0e4851a7410295632265f5376a250a330eda4c1b49ebe3ea3cdc4877e110fa50",
+      "publication_sha256": "58a8cfda5016529a916bf32dc2018bafb4b41f211ce48909b1689de75495c423",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/controls/audio_ties.csv",
+      "destination": "docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/controls/audio_ties.csv",
+      "source_sha256": "f5afd8423f30b226978e7ff712d3e0cbccb52212b36601242fdacde58485a53a",
+      "publication_sha256": "c941127ab69d6cb47ff59ce40f15627164366d504e235eae3e7f59dd39454424",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/controls/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/controls/per_game.csv",
+      "source_sha256": "f111634a4a67f07f8261c497c4c1db8b246cdb64192d2a11567fb37bd73c5bab",
+      "publication_sha256": "9ae096427010d1332ee026f984c1421a0cd003d53427883c007b56d3adeaa47d",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/controls/raw_volume_comparisons.json",
+      "destination": "docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/controls/raw_volume_comparisons.json",
+      "source_sha256": "f1f6e2798d74a904443b878d47150fbde234875014aaa108ee6eb59b5c3b90b6",
+      "publication_sha256": "f1f6e2798d74a904443b878d47150fbde234875014aaa108ee6eb59b5c3b90b6",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/controls/summary.json",
+      "destination": "docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/controls/summary.json",
+      "source_sha256": "1c299a3f1ab3a77c0d0bfeb1979ccd9266872ab02cb13375f0e96b7f16583a3a",
+      "publication_sha256": "1c299a3f1ab3a77c0d0bfeb1979ccd9266872ab02cb13375f0e96b7f16583a3a",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/controls/volume_at_top.csv",
+      "destination": "docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/controls/volume_at_top.csv",
+      "source_sha256": "f1410bd49c259c16504e1912d8b7f52226f0549ec62f7d569a3df8bea0cc6afc",
+      "publication_sha256": "9cb18773d53d8b080d0d23c9a33a781d92a0a90974d0284c7bb9effbc3c18bb6",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/localization/forward_audit.json",
+      "destination": "docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/localization/forward_audit.json",
+      "source_sha256": "cda0a3e28495fb8f39e2267965325f3f7acb63455d6be52ae9087b4daa678641",
+      "publication_sha256": "cda0a3e28495fb8f39e2267965325f3f7acb63455d6be52ae9087b4daa678641",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/localization/official_batch_metrics.json",
+      "destination": "docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/localization/official_batch_metrics.json",
+      "source_sha256": "039b003a3f07c95e3e00fe2dc1cb96739ffca80754cd66c0c00d65ac4b169392",
+      "publication_sha256": "039b003a3f07c95e3e00fe2dc1cb96739ffca80754cd66c0c00d65ac4b169392",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/localization/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/localization/per_game.csv",
+      "source_sha256": "23fb339edbdad0a75033df86fedccfe6e7e61c22e6f200573e925a04166397ae",
+      "publication_sha256": "063d1f35911fff3a7bd7eb4117e40c4b2e57c7ae19967675d052fad7098a00ac",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/localization/summary.json",
+      "destination": "docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/localization/summary.json",
+      "source_sha256": "14577a03fb8b115083006eafbbae0a87194a9a44a5600c67056474af03fc757e",
+      "publication_sha256": "14577a03fb8b115083006eafbbae0a87194a9a44a5600c67056474af03fc757e",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/localization/top_changes.csv",
+      "destination": "docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/localization/top_changes.csv",
+      "source_sha256": "c7464f3b1a6dc7a5dfd60f0fca8da3cc3e08a1885390db0565af7d2f0770c4c1",
+      "publication_sha256": "8c0b6c599dfaa95ab160f9ca2365285a2ee7bd910b4e362894cd33d3199f2796",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_event_2s_318_2026-12-03/report.md",
+      "source_sha256": "3ddd9dc3761e48406b59b4ec3652c10abfdb20390f3a031efffb2d782b454f5d",
+      "publication_sha256": "a740212aa2862d432414d98d3cbe6c12a8520feebbec87c9180fd6429a2571a3",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_local_direct_2026-12-03/input_parity.json",
+      "destination": "docs/artifacts/highlightjev_svh_local_direct_2026-12-03/input_parity.json",
+      "source_sha256": "ea882fff4377b37c05ac253f3d404b8b75ef58ad52bdf0dc3a25ba4862d33aa7",
+      "publication_sha256": "6813037b2437bb4a1b6a661e2bbd98dcff9d6516ddd4e30e2d07d21afb4d726e",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_local_direct_2026-12-03/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_local_direct_2026-12-03/per_game.csv",
+      "source_sha256": "8529ae666085996a91b806003fa60bcf1ad81e9adc019810c888bf82c4573b19",
+      "publication_sha256": "bcedf701fe7144dd6ebfa66926919db0b9e2dbaebbbd388a2d9a32e1fd196d25",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_local_direct_2026-12-03/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_local_direct_2026-12-03/report.md",
+      "source_sha256": "3fa850c10939405e4f790b0552ec2b4d36eb9296a63875ac99992302f533df10",
+      "publication_sha256": "3fa850c10939405e4f790b0552ec2b4d36eb9296a63875ac99992302f533df10",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_local_direct_2026-12-03/summary.json",
+      "destination": "docs/artifacts/highlightjev_svh_local_direct_2026-12-03/summary.json",
+      "source_sha256": "c5717a15afa9f872a503eedbfcaf67b0ad467657ff2b41e1414a54365dbdb149",
+      "publication_sha256": "c5717a15afa9f872a503eedbfcaf67b0ad467657ff2b41e1414a54365dbdb149",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m1_windows16_32_2026-12-03/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_m1_windows16_32_2026-12-03/per_game.csv",
+      "source_sha256": "274bef8fe129f504aea2259f00ddd17d99d36f34cc45fcf2fd511da6f0e98aad",
+      "publication_sha256": "6b90dcc89f8341c2138f2ac4a8dd7442350500ddac289b78db78826943a43189",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m1_windows16_32_2026-12-03/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_m1_windows16_32_2026-12-03/report.md",
+      "source_sha256": "483dacd39c8d397105584474ab125787c24a6ee1a1a70b54530a863fb99cf625",
+      "publication_sha256": "9c030a9cef9536881a0d1826a968a4cc2065959c1aac98d7ec362df2da34c118",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m1_windows16_32_2026-12-03/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_m1_windows16_32_2026-12-03/results.json",
+      "source_sha256": "1baa18c4cda98615a7520ca8baef06500098425322e63a6986655fdbc8d61a8d",
+      "publication_sha256": "1baa18c4cda98615a7520ca8baef06500098425322e63a6986655fdbc8d61a8d",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m4_three_per_cell_2026-12-03/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_m4_three_per_cell_2026-12-03/per_game.csv",
+      "source_sha256": "3ef02f275b766b6f05a0617cd180c41506c37e8818b2e6a2445339bf7523716a",
+      "publication_sha256": "a062c2175ca64d1459ec0af009c1f3929c85c147088ee2cadaad047ec359da04",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m4_three_per_cell_2026-12-03/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_m4_three_per_cell_2026-12-03/report.md",
+      "source_sha256": "a3b7393607473e330f956d333ea6e982071d7d0346fd1f35fed7a1da22692492",
+      "publication_sha256": "b0ffcc00222221722614355368c031e407aee431bd0be47a4c35cc31f07383b2",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m4_three_per_cell_2026-12-03/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_m4_three_per_cell_2026-12-03/results.json",
+      "source_sha256": "181c47b11a3a9810ed21584576e16090028853b4dee286ae944bb2b86dcb65d6",
+      "publication_sha256": "532c93c58785c4360dbd8a650a599a91a58d0b4f182d4ae2ae497a4a4f4dd5fa",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m4_three_per_cell_318_2026-12-03/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_m4_three_per_cell_318_2026-12-03/per_game.csv",
+      "source_sha256": "de5974748f896cc6b70aabf576cff14077d1c3fc53feb2f3c222836e4c4f3a85",
+      "publication_sha256": "6259bd18624ed716131d79eefab57fd4cc2673b1cc60abdfb578bb28bd738a1e",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m4_three_per_cell_318_2026-12-03/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_m4_three_per_cell_318_2026-12-03/report.md",
+      "source_sha256": "53c8811392fcac2b17694e78c29b71569bc528b2fc62a520d0751bfac8a574ea",
+      "publication_sha256": "610bd3a51452c2c7596450f9d6372a0452e7bb4b26030b99e62f46eeb4554374",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m4_three_per_cell_318_2026-12-03/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_m4_three_per_cell_318_2026-12-03/results.json",
+      "source_sha256": "b5b7d4f1c9468af0b25fde34645880016150511ff3dd8d92c9807e6669490aae",
+      "publication_sha256": "b5b7d4f1c9468af0b25fde34645880016150511ff3dd8d92c9807e6669490aae",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/detection_freeze.json",
+      "destination": "docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/detection_freeze.json",
+      "source_sha256": "d2da2182cae87ca3f443b1efe2aed2f4a0da137747316931beb63c25e6828a1c",
+      "publication_sha256": "2687b650d5102e5791447212a291b239d519d6fa1fdf7b8c7eb3b8bee13ab918",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/evaluation/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/evaluation/per_game.csv",
+      "source_sha256": "0783cf9d9ce50b3fbcb3b05ed06111df7b4b21a924e7df483125019373790c45",
+      "publication_sha256": "13728d33000d7b7a3de36fda47774db422dd47753e9ebfb7d0f7b64048cc8e94",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/evaluation/protocol.md",
+      "destination": "docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/evaluation/protocol.md",
+      "source_sha256": "22777636c32b45f497bd00c47e8b90c56c933c181e6d8477d31eb390b34c62b8",
+      "publication_sha256": "22777636c32b45f497bd00c47e8b90c56c933c181e6d8477d31eb390b34c62b8",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/evaluation/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/evaluation/report.md",
+      "source_sha256": "7b0439ddf996d289699642631be7bc2e3fc632aaefb76f9a7e48f1dfe005c542",
+      "publication_sha256": "7b0439ddf996d289699642631be7bc2e3fc632aaefb76f9a7e48f1dfe005c542",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/evaluation/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_mean6_factorial_2026-12-01/evaluation/results.json",
+      "source_sha256": "07b380d68c121476b99549ef12a9ffd3e5ecf83f4e134c0abd3e6ddb14f833e7",
+      "publication_sha256": "07b380d68c121476b99549ef12a9ffd3e5ecf83f4e134c0abd3e6ddb14f833e7",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_strong_baselines_2026-12-03/paper_reference.json",
+      "destination": "docs/artifacts/highlightjev_svh_strong_baselines_2026-12-03/paper_reference.json",
+      "source_sha256": "746f58c17ff5fd25bb557f3a0fcffd06e08808cc4c8a63a22cc12fc99ae778f0",
+      "publication_sha256": "746f58c17ff5fd25bb557f3a0fcffd06e08808cc4c8a63a22cc12fc99ae778f0",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_strong_baselines_2026-12-03/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_strong_baselines_2026-12-03/per_game.csv",
+      "source_sha256": "8b618c18afe9af15b567bf589a921280716ca11d8b9d5912c9e8147bf0094d7a",
+      "publication_sha256": "38a6f94b40bb28a8790cf434dc64b4afad8afad1d1584fc69761e13e567ff0dc",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_strong_baselines_2026-12-03/provenance.json",
+      "destination": "docs/artifacts/highlightjev_svh_strong_baselines_2026-12-03/provenance.json",
+      "source_sha256": "f3fd8dd5fdfcaf4229e068f94cb720b2d7f6ed61a127dd4b3e6fe3e456c7f79b",
+      "publication_sha256": "b4969e3b0a05277d414a3c4405ea82752a4c4ee1d5b136dba6b8fdd9fe880302",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_strong_baselines_2026-12-03/summary.json",
+      "destination": "docs/artifacts/highlightjev_svh_strong_baselines_2026-12-03/summary.json",
+      "source_sha256": "187621f05eb0fa9b5286f0cafed324fe569c44902d3717c381693e8a31ca8ef6",
+      "publication_sha256": "187621f05eb0fa9b5286f0cafed324fe569c44902d3717c381693e8a31ca8ef6",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_trainingfree_micro_2026-12-01/qv_transfer_results.json",
+      "destination": "docs/artifacts/highlightjev_trainingfree_micro_2026-12-01/qv_transfer_results.json",
+      "source_sha256": "b7aff21abbb9175e3ab7276ecd5f2b082ceddb7f0629a44eed4c7212d347af68",
+      "publication_sha256": "b7aff21abbb9175e3ab7276ecd5f2b082ceddb7f0629a44eed4c7212d347af68",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_trainingfree_upgrade_2026-12-01/mr1888_results.json",
+      "destination": "docs/artifacts/highlightjev_trainingfree_upgrade_2026-12-01/mr1888_results.json",
+      "source_sha256": "5874e00d3298456d5b61ca64c1561f8338fc73b0a572cc541ad0b6a5c304a69a",
+      "publication_sha256": "5874e00d3298456d5b61ca64c1561f8338fc73b0a572cc541ad0b6a5c304a69a",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_trainingfree_upgrade_2026-12-01/qv_new272_encoder_only_results.json",
+      "destination": "docs/artifacts/highlightjev_trainingfree_upgrade_2026-12-01/qv_new272_encoder_only_results.json",
+      "source_sha256": "03521b875869e5442ced3f7d5c64ff44268d92875c85bcb66842df7e0b64b155",
+      "publication_sha256": "03521b875869e5442ced3f7d5c64ff44268d92875c85bcb66842df7e0b64b155",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_svh_budget10_protocol_2026-12-03.md",
+      "destination": "docs/highlightjev_svh_budget10_protocol_2026-12-03.md",
+      "source_sha256": "fdcb72abbbd9ecce33f1205961d6f5330ca9dc681e1fa98ba1f2f2d7397ac98e",
+      "publication_sha256": "fdcb72abbbd9ecce33f1205961d6f5330ca9dc681e1fa98ba1f2f2d7397ac98e",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_svh_budget10_results_2026-12-03.md",
+      "destination": "docs/highlightjev_svh_budget10_results_2026-12-03.md",
+      "source_sha256": "4c4f60e3c0d5cd662da44242b96db09a14267be4a5da224b26d7d516947c0820",
+      "publication_sha256": "99e74a681eb9ffb84bee2e8752fe5d824a43c6e61bc7925d55984e06ea9bb817",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_svh_local_direct_protocol_2026-12-03.md",
+      "destination": "docs/highlightjev_svh_local_direct_protocol_2026-12-03.md",
+      "source_sha256": "5a1305a3465348ad66c5f9056a2f9bff05dc8f1b30fb54162604940eab250e45",
+      "publication_sha256": "5a1305a3465348ad66c5f9056a2f9bff05dc8f1b30fb54162604940eab250e45",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_svh_strong_baselines_2026-12-03.md",
+      "destination": "docs/highlightjev_svh_strong_baselines_2026-12-03.md",
+      "source_sha256": "b40bd0aa7f840a52d63dc3fd628c48e75b52818e591bc3b3d7ed45080403bdad",
+      "publication_sha256": "2c9142e31099539144b7b5e01f5eabe412a76fa7e56daec257c4853238ac4a56",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_technical_report_2026-12-03.md",
+      "destination": "docs/highlightjev_technical_report_2026-12-03.md",
+      "source_sha256": "e21f3df3cf85e4c0843c5cc380a5324c844e00417f92dced87b18f99b11c51c1",
+      "publication_sha256": "bd55058f477c1611b860f366466e3adcec597a3118361b58d0fe3c59ce2ef74d",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
     }
   ],
   "indexes": [
@@ -25044,15 +25528,15 @@
       "source": "MERIT:README.md",
       "destination": "README.md",
       "source_sha256": "fa64ae7c439b2934a049846cb6a6e0399a7635e4f83c504a53e2e7f2d7044870",
-      "publication_sha256": "31e9c989c384d323bf5720861a5ddfb97c2bae3759e8ca4cbbe591b5c5ce3e68",
-      "basis": "weekly_meeting_icml_readiness_2026_12_03"
+      "publication_sha256": "0f97fd4f0b642cb4d45c294bc629fd200c317307dddceb27954eb8933747e9c9",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
-      "source_sha256": "af39cdef56c827cba2b14d69a394e59a71e6fb38f8774fa3ba655d69be96b1df",
-      "publication_sha256": "a0061217d4f53abdb15c1db671fe251bd2e368c1b9ed6268849331d2fdb666f9",
-      "basis": "weekly_meeting_icml_readiness_2026_12_03"
+      "source_sha256": "1a56a57dd723cd184409f9d75b16cd2bff035d14caa198a9800b576988d06c71",
+      "publication_sha256": "76aac76ea22dd40a3960b717f445ec7a9a8e312c4bfedf82310bf45a807593ba",
+      "basis": "highlightjev_technical_report_publication_2026_12_04"
     }
   ],
   "previous_validation": {
@@ -26809,5 +27293,13 @@
     "mrhisum_full_report": "docs/artifacts/highlightjev_valen_m3_exact2_direct_mr1888_2026-11-25/report.md",
     "mrhisum_writeback_ablation_videos": 160,
     "mrhisum_writeback_ablation_page": 11
+  },
+  "highlightjev_technical_report_publication_2026_12_04": {
+    "scope": "M1–M6 technical report, linked experiment reports, selected result tables, and README indexes",
+    "report_paths": 21,
+    "evidence_paths": 48,
+    "release_base": "77d34125dbd78373236e1c98efcec9a113093bd6",
+    "key_report": "docs/highlightjev_technical_report_2026-12-03.md",
+    "local_research_paths_use_aliases": true
   }
 }

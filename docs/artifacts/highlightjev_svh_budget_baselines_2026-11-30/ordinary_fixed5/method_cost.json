@@ -1,0 +1,229 @@
+{
+  "groups": {
+    "all201": {
+      "event_input_tokens": {
+        "mean": 10432.152570480928,
+        "p50": 10429.0,
+        "p95": 10470.0,
+        "sum": 12581176
+      },
+      "event_request_seconds": {
+        "mean": 1.471086143343939,
+        "p50": 1.4519011405063793,
+        "p95": 1.5154945977556054,
+        "sum": 1774.1298888727906
+      },
+      "failed": 0,
+      "forward_attempts": 1206,
+      "games": 201,
+      "gate_mean_absolute_diff": 0.16721574817139687,
+      "gate_transitions": {
+        "0_to_0": 61,
+        "0_to_1": 367,
+        "1_to_1": 778
+      },
+      "mean_new_enough": 0.7471248209486013,
+      "mean_old_enough": 0.5800630001043365,
+      "older_fixed3_ordinary": {
+        "Hit1": 74,
+        "mAP": 17.297949017435723
+      },
+      "ordinary_five_vs_ordinary_three": {
+        "hit1_pp": {
+          "bootstrap_95ci_pp": [
+            -0.4975124378109453,
+            8.457711442786069
+          ],
+          "improved": 15,
+          "mean_pp": 3.9800995024875623,
+          "n_cases": 201,
+          "n_source_videos": 201,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 179,
+          "worse": 7
+        },
+        "mAP_pp": {
+          "bootstrap_95ci_pp": [
+            -0.08399393286517953,
+            0.3644146026865044
+          ],
+          "improved": 105,
+          "mean_pp": 0.13820382223365799,
+          "n_cases": 201,
+          "n_source_videos": 201,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 0,
+          "worse": 96
+        }
+      },
+      "per_source_input_tokens": {
+        "mean": 62592.91542288557,
+        "p50": 62574.0,
+        "p95": 62816.0,
+        "sum": 12581176
+      },
+      "per_source_sum_request_seconds": {
+        "mean": 8.826516860063634,
+        "p50": 8.845968384004664,
+        "p95": 9.062905389029766,
+        "sum": 1774.1298888727906
+      }
+    },
+    "original35": {
+      "event_input_tokens": {
+        "mean": 10434.185714285713,
+        "p50": 10429.0,
+        "p95": 10477.0,
+        "sum": 2191179
+      },
+      "event_request_seconds": {
+        "mean": 1.4722217059859153,
+        "p50": 1.4477410399995279,
+        "p95": 1.5174177786946528,
+        "sum": 309.1665582570422
+      },
+      "failed": 0,
+      "forward_attempts": 210,
+      "games": 35,
+      "gate_mean_absolute_diff": 0.16493742987914037,
+      "gate_transitions": {
+        "0_to_0": 7,
+        "0_to_1": 60,
+        "1_to_1": 143
+      },
+      "mean_new_enough": 0.7601208076093827,
+      "mean_old_enough": 0.5955266496351271,
+      "older_fixed3_ordinary": {
+        "Hit1": 12,
+        "mAP": 15.71998355793085
+      },
+      "ordinary_five_vs_ordinary_three": {
+        "hit1_pp": {
+          "bootstrap_95ci_pp": [
+            0.0,
+            25.714285714285715
+          ],
+          "improved": 5,
+          "mean_pp": 11.428571428571429,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 29,
+          "worse": 1
+        },
+        "mAP_pp": {
+          "bootstrap_95ci_pp": [
+            -0.2753899767546258,
+            0.5947401218356833
+          ],
+          "improved": 19,
+          "mean_pp": 0.16265569969179425,
+          "n_cases": 35,
+          "n_source_videos": 35,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 0,
+          "worse": 16
+        }
+      },
+      "per_source_input_tokens": {
+        "mean": 62605.114285714284,
+        "p50": 62574.0,
+        "p95": 62810.3,
+        "sum": 2191179
+      },
+      "per_source_sum_request_seconds": {
+        "mean": 8.833330235915492,
+        "p50": 8.84574424699531,
+        "p95": 9.124375865186447,
+        "sum": 309.1665582570422
+      }
+    },
+    "remaining166": {
+      "event_input_tokens": {
+        "mean": 10431.723895582329,
+        "p50": 10429.0,
+        "p95": 10470.0,
+        "sum": 10389997
+      },
+      "event_request_seconds": {
+        "mean": 1.4708467174856912,
+        "p50": 1.4626521904865513,
+        "p95": 1.5153883792518172,
+        "sum": 1464.9633306157484
+      },
+      "failed": 0,
+      "forward_attempts": 996,
+      "games": 166,
+      "gate_mean_absolute_diff": 0.16769611648602925,
+      "gate_transitions": {
+        "0_to_0": 54,
+        "0_to_1": 307,
+        "1_to_1": 635
+      },
+      "mean_new_enough": 0.7443847032791594,
+      "mean_old_enough": 0.5768025920707361,
+      "older_fixed3_ordinary": {
+        "Hit1": 62,
+        "mAP": 17.630652578174704
+      },
+      "ordinary_five_vs_ordinary_three": {
+        "hit1_pp": {
+          "bootstrap_95ci_pp": [
+            -2.4096385542168677,
+            7.228915662650603
+          ],
+          "improved": 10,
+          "mean_pp": 2.4096385542168677,
+          "n_cases": 166,
+          "n_source_videos": 166,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 150,
+          "worse": 6
+        },
+        "mAP_pp": {
+          "bootstrap_95ci_pp": [
+            -0.12542790098690423,
+            0.3900320397153712
+          ],
+          "improved": 86,
+          "mean_pp": 0.13304830590212322,
+          "n_cases": 166,
+          "n_source_videos": 166,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 0,
+          "worse": 80
+        }
+      },
+      "per_source_input_tokens": {
+        "mean": 62590.343373493975,
+        "p50": 62574.0,
+        "p95": 62814.0,
+        "sum": 10389997
+      },
+      "per_source_sum_request_seconds": {
+        "mean": 8.825080304914147,
+        "p50": 8.860322183958488,
+        "p95": 9.047161039001367,
+        "sum": 1464.9633306157484
+      }
+    }
+  },
+  "measurements": "Trial forward time includes model forward, CUDA sync and head readout, excluding input compile, model load and worker lifecycle.",
+  "ordinary_fixed3_csv_sha256": "4c6acc42f9bdeeb20595f3d5521eb9a951383a560dcbdeb5002d22035d8f444c",
+  "prediction_seal_sha256": "641e4e95f0586e44f4e71078aa473bcc7423ee00eea4693456c7de95a86d4e0f",
+  "results_sha256": "226584e44ad1558a5c274ecc776ffb0705c367b655c777159e3ea8d57ef743ab",
+  "scope": "Ordinary fixed-five M3 only, excluding M1 and archived controls",
+  "worker_seconds": 2497.574621394975
+}

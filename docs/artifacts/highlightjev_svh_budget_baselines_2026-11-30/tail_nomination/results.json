@@ -1,0 +1,277 @@
+{
+  "decision": "P(4) 在其余 166 场的覆盖率未建立对原第六与最高 Direct 对照的共同增益，保留原提名方案，本方向结束在 CPU 覆盖诊断。",
+  "gpu_seconds": 0,
+  "groups": {
+    "all201": {
+      "comparisons": {
+        "fixed5": {
+          "bootstrap_95ci_pp": [
+            -0.8333692863666615,
+            0.07519868290501082
+          ],
+          "games_down": 54,
+          "games_up": 42,
+          "mean_pp": -0.3769437184751379,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42
+        },
+        "high_direct": {
+          "bootstrap_95ci_pp": [
+            -0.6008204647267742,
+            0.10906334503121543
+          ],
+          "games_down": 27,
+          "games_up": 22,
+          "mean_pp": -0.24167713509584493,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42
+        },
+        "random": {
+          "bootstrap_95ci_pp": [
+            -0.4433171952322031,
+            0.37761837424207795
+          ],
+          "games_down": 36,
+          "games_up": 37,
+          "mean_pp": -0.03709786992097318,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42
+        }
+      },
+      "games_with_direct_margin_pool": 177,
+      "metrics": {
+        "fixed5": {
+          "candidate_seconds": 166550.19807324212,
+          "changed": 0,
+          "coverage_pct": 23.063911269916833,
+          "covered_gt_seconds": 24674.694833007823,
+          "covered_gt_windows": 12451,
+          "found_gt_seconds": 0,
+          "found_gt_windows": 0,
+          "lost_gt_seconds": 0,
+          "lost_gt_windows": 0
+        },
+        "grade4": {
+          "candidate_seconds": 166550.19807324212,
+          "changed": 114,
+          "coverage_pct": 22.686967551441697,
+          "covered_gt_seconds": 24271.425365234383,
+          "covered_gt_windows": 12249,
+          "found_gt_seconds": 1409.442003906249,
+          "found_gt_windows": 710,
+          "lost_gt_seconds": 1812.711471679691,
+          "lost_gt_windows": 912
+        },
+        "high_direct": {
+          "candidate_seconds": 166550.19807324212,
+          "changed": 114,
+          "coverage_pct": 22.928644686537538,
+          "covered_gt_seconds": 24529.98123144532,
+          "covered_gt_windows": 12378,
+          "found_gt_seconds": 1649.9978701171879,
+          "found_gt_windows": 830,
+          "lost_gt_seconds": 1794.711471679691,
+          "lost_gt_windows": 903
+        },
+        "random": {
+          "candidate_seconds": 166550.19807324212,
+          "changed": 114,
+          "coverage_pct": 22.724065421362656,
+          "covered_gt_seconds": 24311.114150390626,
+          "covered_gt_windows": 12267,
+          "found_gt_seconds": 1442.6088242187532,
+          "found_gt_windows": 725,
+          "lost_gt_seconds": 1806.1895068359408,
+          "lost_gt_windows": 909
+        }
+      },
+      "n_games": 201,
+      "triggered_games": 114
+    },
+    "original35": {
+      "comparisons": {
+        "fixed5": {
+          "bootstrap_95ci_pp": [
+            -0.8341590286392284,
+            1.1686948571778233
+          ],
+          "games_down": 11,
+          "games_up": 7,
+          "mean_pp": 0.14665719643167568,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42
+        },
+        "high_direct": {
+          "bootstrap_95ci_pp": [
+            -0.4172535894075575,
+            0.32387620964231245
+          ],
+          "games_down": 5,
+          "games_up": 3,
+          "mean_pp": -0.054827966042925676,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42
+        },
+        "random": {
+          "bootstrap_95ci_pp": [
+            -0.6825165333964321,
+            1.0576472968033794
+          ],
+          "games_down": 7,
+          "games_up": 7,
+          "mean_pp": 0.13747508593290675,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42
+        }
+      },
+      "games_with_direct_margin_pool": 32,
+      "metrics": {
+        "fixed5": {
+          "candidate_seconds": 29818.544551106766,
+          "changed": 0,
+          "coverage_pct": 19.377285827796673,
+          "covered_gt_seconds": 3623.7462226562557,
+          "covered_gt_windows": 1826,
+          "found_gt_seconds": 0,
+          "found_gt_windows": 0,
+          "lost_gt_seconds": 0,
+          "lost_gt_windows": 0
+        },
+        "grade4": {
+          "candidate_seconds": 29818.544551106763,
+          "changed": 21,
+          "coverage_pct": 19.523943024228345,
+          "covered_gt_seconds": 3651.1725849609425,
+          "covered_gt_windows": 1842,
+          "found_gt_seconds": 304.9441279296875,
+          "found_gt_windows": 154,
+          "lost_gt_seconds": 277.5177656249998,
+          "lost_gt_windows": 138
+        },
+        "high_direct": {
+          "candidate_seconds": 29818.544551106763,
+          "changed": 21,
+          "coverage_pct": 19.57877099027127,
+          "covered_gt_seconds": 3661.4259628906307,
+          "covered_gt_windows": 1847,
+          "found_gt_seconds": 309.19750585937504,
+          "found_gt_windows": 156,
+          "lost_gt_seconds": 271.5177656249998,
+          "lost_gt_windows": 135
+        },
+        "random": {
+          "candidate_seconds": 29818.544551106766,
+          "changed": 21,
+          "coverage_pct": 19.386467938295436,
+          "covered_gt_seconds": 3625.4633691406298,
+          "covered_gt_windows": 1828,
+          "found_gt_seconds": 281.7171464843748,
+          "found_gt_windows": 142,
+          "lost_gt_seconds": 280.0,
+          "lost_gt_windows": 140
+        }
+      },
+      "n_games": 35,
+      "triggered_games": 21
+    },
+    "remaining166": {
+      "comparisons": {
+        "fixed5": {
+          "bootstrap_95ci_pp": [
+            -0.9958822221437994,
+            0.0065007953404909976
+          ],
+          "games_down": 43,
+          "games_up": 35,
+          "mean_pp": -0.4878581721034958,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42
+        },
+        "high_direct": {
+          "bootstrap_95ci_pp": [
+            -0.7209231847821442,
+            0.13222403393182497
+          ],
+          "games_down": 22,
+          "games_up": 19,
+          "mean_pp": -0.2812574202068928,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42
+        },
+        "random": {
+          "bootstrap_95ci_pp": [
+            -0.5256457928863554,
+            0.3715018264840618
+          ],
+          "games_down": 29,
+          "games_up": 30,
+          "mean_pp": -0.07407768310610971,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42
+        }
+      },
+      "games_with_direct_margin_pool": 145,
+      "metrics": {
+        "fixed5": {
+          "candidate_seconds": 136731.6535221354,
+          "changed": 0,
+          "coverage_pct": 23.84484964302478,
+          "covered_gt_seconds": 21050.948610351566,
+          "covered_gt_windows": 10625,
+          "found_gt_seconds": 0,
+          "found_gt_windows": 0,
+          "lost_gt_seconds": 0,
+          "lost_gt_windows": 0
+        },
+        "grade4": {
+          "candidate_seconds": 136731.6535221354,
+          "changed": 93,
+          "coverage_pct": 23.356991470921294,
+          "covered_gt_seconds": 20620.252780273448,
+          "covered_gt_windows": 10407,
+          "found_gt_seconds": 1104.4978759765615,
+          "found_gt_windows": 556,
+          "lost_gt_seconds": 1535.1937060546911,
+          "lost_gt_windows": 774
+        },
+        "high_direct": {
+          "candidate_seconds": 136731.6535221354,
+          "changed": 93,
+          "coverage_pct": 23.63824889112818,
+          "covered_gt_seconds": 20868.55526855469,
+          "covered_gt_windows": 10531,
+          "found_gt_seconds": 1340.8003642578128,
+          "found_gt_windows": 674,
+          "lost_gt_seconds": 1523.1937060546911,
+          "lost_gt_windows": 768
+        },
+        "random": {
+          "candidate_seconds": 136731.6535221354,
+          "changed": 93,
+          "coverage_pct": 23.431069154027387,
+          "covered_gt_seconds": 20685.65078125,
+          "covered_gt_windows": 10439,
+          "found_gt_seconds": 1160.8916777343784,
+          "found_gt_windows": 583,
+          "lost_gt_seconds": 1526.1895068359408,
+          "lost_gt_windows": 769
+        }
+      },
+      "n_games": 166,
+      "triggered_games": 93
+    }
+  },
+  "new_m3_requests": 0,
+  "nomination_seal_sha256": "c25f3765b89416622ba4d667c066be5826180664ab308a49d55cd163a06dfe5f",
+  "official_labels_sha256": "dea5697c5a736a9c7c2a926528ade204d6c75a56f1b9f8862808a76d763992f3",
+  "recommend_m3_validation": false
+}
