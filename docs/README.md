@@ -1,5 +1,9 @@
 # 文档索引
 
+12 月 6 日技术报告记录了全片评分、赛事候选复评和两秒排序的实现，并用 40 场篮球解释额外提问何时改变首位。[HighlightJEV 技术报告](highlightjev_technical_report_2026-12-06.md)
+
+12 月 5–6 日的赛事研究补充了动作题对照、篮球首位错误归因和额外提问实验。[实验计划](highlightjev_svh_next_plan_2026-12-05.md) · [35 场与 116 场动作题对照](artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/report.md) · [篮球 40 场错误归因](artifacts/highlightjev_svh_basketball40_2026-12-05/report.md) · [篮球 40 场额外动作题](artifacts/highlightjev_svh_basketball_action_value_2026-12-06/report.md) · [12 月 3 日组会问答](meetings/2026-12-03_组会问答与待验证事项.md)
+
 **12 月 3 日技术说明**覆盖 M1–M6 的输入、模型判断和写回，以及三库结果和 SVHighlights 318 场配对实验。[技术说明与实验结果](highlightjev_technical_report_2026-12-03.md)
 
 **12 月 3 日组会材料（11 月 26 日会后至 12 月 3 日）** · [本周进展](highlightjev_weekly_progress_2026-11-26_to_2026-12-03.md) · [19 页可编辑 PPT（含 ICML 投稿讨论）](presentations/HighlightJEV_组会汇报_2026-11-26至12-03.pptx) · [PDF 预览](presentations/HighlightJEV_组会汇报_2026-11-26至12-03.pdf) · [上次组会提问与后续回应](meetings/2026-11-26_师姐提问与后续回应.md)。实验结果截至 12 月 2 日晚。

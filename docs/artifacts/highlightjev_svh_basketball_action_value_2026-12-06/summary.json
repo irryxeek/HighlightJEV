@@ -1,0 +1,292 @@
+{
+  "arms": {
+    "Action": {
+      "forward_seconds": 619.493601102964,
+      "forwards": 400,
+      "input_tokens": 4473928
+    },
+    "General": {
+      "forward_seconds": 622.6444627121091,
+      "forwards": 400,
+      "input_tokens": 4469128
+    }
+  },
+  "comparisons": {
+    "Action_minus_General": {
+      "hit1_corrected": [
+        "basketball_39",
+        "basketball_6"
+      ],
+      "hit1_lost": [
+        "basketball_26"
+      ],
+      "paired_pp": {
+        "HL-Hit1": {
+          "bootstrap_95ci_pp": [
+            -5.0,
+            12.5
+          ],
+          "improved": 2,
+          "mean_pp": 2.5,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 37,
+          "worse": 1
+        },
+        "HL-Hitk": {
+          "bootstrap_95ci_pp": [
+            -0.08691344271168895,
+            0.34818551999784586
+          ],
+          "improved": 13,
+          "mean_pp": 0.12040567482180453,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 20,
+          "worse": 7
+        },
+        "HL-IoU": {
+          "bootstrap_95ci_pp": [
+            -0.04376527277430976,
+            0.21046072085898962
+          ],
+          "improved": 13,
+          "mean_pp": 0.07678714759121383,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 18,
+          "worse": 9
+        },
+        "HL-mAP": {
+          "bootstrap_95ci_pp": [
+            -0.007928613816306596,
+            0.14909326679946866
+          ],
+          "improved": 22,
+          "mean_pp": 0.06848538593728812,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 3,
+          "worse": 15
+        }
+      }
+    },
+    "Action_minus_Old10": {
+      "hit1_corrected": [
+        "basketball_24",
+        "basketball_28",
+        "basketball_39",
+        "basketball_6"
+      ],
+      "hit1_lost": [],
+      "paired_pp": {
+        "HL-Hit1": {
+          "bootstrap_95ci_pp": [
+            2.5,
+            20.0
+          ],
+          "improved": 4,
+          "mean_pp": 10.0,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 36,
+          "worse": 0
+        },
+        "HL-Hitk": {
+          "bootstrap_95ci_pp": [
+            -0.10337539809866403,
+            0.3766072425050852
+          ],
+          "improved": 14,
+          "mean_pp": 0.126288886723118,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 18,
+          "worse": 8
+        },
+        "HL-IoU": {
+          "bootstrap_95ci_pp": [
+            -0.060969828092517414,
+            0.23024106701617597
+          ],
+          "improved": 17,
+          "mean_pp": 0.07740706323172356,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 13,
+          "worse": 10
+        },
+        "HL-mAP": {
+          "bootstrap_95ci_pp": [
+            -0.013797618535939396,
+            0.2928106098602182
+          ],
+          "improved": 21,
+          "mean_pp": 0.11206664864300844,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 3,
+          "worse": 16
+        }
+      }
+    },
+    "General_minus_Old10": {
+      "hit1_corrected": [
+        "basketball_24",
+        "basketball_26",
+        "basketball_28"
+      ],
+      "hit1_lost": [],
+      "paired_pp": {
+        "HL-Hit1": {
+          "bootstrap_95ci_pp": [
+            0.0,
+            17.5
+          ],
+          "improved": 3,
+          "mean_pp": 7.5,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 37,
+          "worse": 0
+        },
+        "HL-Hitk": {
+          "bootstrap_95ci_pp": [
+            -0.2517844663898667,
+            0.2629613099641876
+          ],
+          "improved": 12,
+          "mean_pp": 0.005883211901313468,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 15,
+          "worse": 13
+        },
+        "HL-IoU": {
+          "bootstrap_95ci_pp": [
+            -0.15087703832830954,
+            0.15515932928124396
+          ],
+          "improved": 14,
+          "mean_pp": 0.0006199156405097273,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 13,
+          "worse": 13
+        },
+        "HL-mAP": {
+          "bootstrap_95ci_pp": [
+            -0.11333323092069178,
+            0.2500769311681737
+          ],
+          "improved": 22,
+          "mean_pp": 0.04358126270572031,
+          "n_cases": 40,
+          "n_source_videos": 40,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "seed": 42,
+          "unchanged": 3,
+          "worse": 15
+        }
+      }
+    }
+  },
+  "evaluation_inputs": {
+    "evaluator_sha256": "fbf9191cae964fdc1461c0f6a47b6b854df7aff7bc89ed3210814be617f9ef0d",
+    "labels_path_for_separate_evaluation": "$LONGVT_ROOT/benchmark_data/SVHighlights/annotations/label.json",
+    "labels_sha256": "dea5697c5a736a9c7c2a926528ade204d6c75a56f1b9f8862808a76d763992f3",
+    "official_evaluator_revision": "a463fafbca8136bc6839bddc91216e494d970833",
+    "reze14_predictions": "$ZEROSHOT_ARTIFACT_ROOT/revalue_svhighlights_expand14_v1_2026-11-09/all14_baseline/predictions.json",
+    "reze14_sha256": "5d3a7311f69732914968ab0adf6593c8c04794da76cb39aa5d5c70042cd54472"
+  },
+  "evaluator_sha256": "6676693c837f723fe46367d4bc7595fd474172ee9856ad48a7bce6002a758447",
+  "extras": {
+    "Action": {
+      "mean_delta": 0.08061364036351674,
+      "mean_extra_score": 0.5823516489145742,
+      "mean_fused_score": 0.5920385987631018
+    },
+    "General": {
+      "mean_delta": 0.07389410407751618,
+      "mean_extra_score": 0.5609463346038867,
+      "mean_fused_score": 0.5813359416077578
+    }
+  },
+  "games": 40,
+  "metrics": {
+    "Action": {
+      "HL-Hit1": 30.0,
+      "HL-Hitk": 13.941419161333076,
+      "HL-IoU": 7.575448298007392,
+      "HL-mAP": 14.641372761950944,
+      "hit1_count": 12
+    },
+    "General": {
+      "HL-Hit1": 27.5,
+      "HL-Hitk": 13.821013486511273,
+      "HL-IoU": 7.4986611504161775,
+      "HL-mAP": 14.572887376013657,
+      "hit1_count": 11
+    },
+    "Old10": {
+      "HL-Hit1": 20.0,
+      "HL-Hitk": 13.81513027460996,
+      "HL-IoU": 7.498041234775668,
+      "HL-mAP": 14.529306113307934,
+      "hit1_count": 8
+    }
+  },
+  "new_forwards": 800,
+  "official_rounded_check": {
+    "Action": {
+      "HL-Hit1": 30.0,
+      "HL-mAP": 14.64
+    },
+    "General": {
+      "HL-Hit1": 27.5,
+      "HL-mAP": 14.57
+    },
+    "Old10": {
+      "HL-Hit1": 20.0,
+      "HL-mAP": 14.53
+    }
+  },
+  "prediction_sha256": "392f416f58589c48ddc7ee11e4c170d886b0438f291cac90beea903e46c52ccb",
+  "previous_prediction_sha256": "e4ec15d9dc1d95b7c146d4be38925d2c65f1a9182f62becaab3dacba1a50b41d",
+  "reused_old": 400,
+  "sources": 40
+}

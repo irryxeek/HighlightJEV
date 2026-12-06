@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-06",
   "scope": "All active MERIT docs/*.md except the curated index, plus related QVHighlights-ZeroShot docs/*.md. Historical frozen plan publications retained. Raw experiment artifacts are not implicitly published.",
   "standing_user_instruction": "Whenever pushing project updates, include newly created or updated reports, analyses, research plans, and document indexes.",
   "path_aliases": {
@@ -25521,6 +25521,143 @@
       "source_sha256": "e21f3df3cf85e4c0843c5cc380a5324c844e00417f92dced87b18f99b11c51c1",
       "publication_sha256": "bd55058f477c1611b860f366466e3adcec597a3118361b58d0fe3c59ce2ef74d",
       "basis": "highlightjev_technical_report_publication_2026_12_04"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_technical_report_2026-12-06.md",
+      "destination": "docs/highlightjev_technical_report_2026-12-06.md",
+      "source_sha256": "4087f3bec4885cb51688002a6b8669b5e18aed1360e2c25e85d377e5fb1061da",
+      "publication_sha256": "970b904f9a5e8358bb725cb306ada61f6ddbc20b8ac0a952dacb4885cff9eb3d",
+      "basis": "highlightjev_technical_report_publication_2026_12_06",
+      "local_only_references": [
+        "diagnostics/svh_audio_micro_replay.py",
+        "diagnostics/svh_basketball_action_value.py",
+        "diagnostics/svh_budget10_inputs.py",
+        "diagnostics/svh_fixed5_asr_transcripts.py",
+        "diagnostics/svh_fixed5_official_asr.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/highlightjev_svh_next_plan_2026-12-05.md",
+      "destination": "docs/highlightjev_svh_next_plan_2026-12-05.md",
+      "source_sha256": "17fc2303de72f449e756d0c58b73308b5dece31f7cb1b026390a981743a5ffa0",
+      "publication_sha256": "30aebbb8276b783364452d6615e7d6603e23a8abd7f9a306b00d278e9ece92d2",
+      "basis": "highlightjev_technical_report_publication_2026_12_06",
+      "local_only_references": [
+        "diagnostics/m3_evidence_svh_worker.py",
+        "diagnostics/svh_budget10_inputs.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/meetings/2026-12-03_组会问答与待验证事项.md",
+      "destination": "docs/meetings/2026-12-03_组会问答与待验证事项.md",
+      "source_sha256": "9fff6ab0901cef967edcc25698046ad9e9967a9213fb9f06406970ccd93aeec1",
+      "publication_sha256": "e6fd093207f2ed95ea07d65c5dc89c3f9820b2e9c5e4027f63aa3a7326d251ab",
+      "basis": "highlightjev_technical_report_publication_2026_12_06",
+      "local_only_references": [
+        "diagnostics/m3_evidence_svh_worker.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/report.md",
+      "source_sha256": "44d08e1073fbda50bbef442db11f87630bcb69038a3631da8822cb14c7f9d9a9",
+      "publication_sha256": "a61f21abe820d0cf1eb62ad85fa77f5b0b97b4348dbc0d6f542aa646fd1127f4",
+      "basis": "highlightjev_technical_report_publication_2026_12_06",
+      "local_only_references": [
+        "diagnostics/svh_m3_sports_questions.py",
+        "diagnostics/svh_m3_sports_questions_eval.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_basketball40_2026-12-05/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_basketball40_2026-12-05/report.md",
+      "source_sha256": "e4ed7ef1a80537b5226f8085092f77515e2d60d95cb0363dc44c16c066600932",
+      "publication_sha256": "a97391a62edf3488753e07a097ef7d41942f6717f748884f112d4dd20b00be9c",
+      "basis": "highlightjev_technical_report_publication_2026_12_06",
+      "local_only_references": [
+        "diagnostics/svh_basketball40_attribution.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_basketball_action_value_2026-12-06/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_basketball_action_value_2026-12-06/report.md",
+      "source_sha256": "57dffb5a0ffef7ede5730e6a6d9dca2b6fab9a2649fd04a3b89b43189067b821",
+      "publication_sha256": "e5a48c714e2e4182c0bca7d454270f63510e2d38a6eee7c649820ce69702071b",
+      "basis": "highlightjev_technical_report_publication_2026_12_06",
+      "local_only_references": [
+        "diagnostics/svh_basketball_action_value.py",
+        "diagnostics/svh_basketball_action_value_eval.py"
+      ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/dev35/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/dev35/per_game.csv",
+      "source_sha256": "dba949db8a37455b0cf727edfc04ab5a7141735a80d50901eb2d3611c0bb7308",
+      "publication_sha256": "dba949db8a37455b0cf727edfc04ab5a7141735a80d50901eb2d3611c0bb7308",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/dev35/per_event.csv",
+      "destination": "docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/dev35/per_event.csv",
+      "source_sha256": "f961b36924aed620860562dd600c2c2c6fa8b85939ef53cd6a2fb08eec6285bf",
+      "publication_sha256": "f961b36924aed620860562dd600c2c2c6fa8b85939ef53cd6a2fb08eec6285bf",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/dev35/summary.json",
+      "destination": "docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/dev35/summary.json",
+      "source_sha256": "525d409e333e013c2776dfaf41311eb8d03733b157543c6191af98975693ea53",
+      "publication_sha256": "444a72e86301edac5ecec0874430e1db810d2faeccc3d12063f682ee31b5e741",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/disjoint116/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/disjoint116/per_game.csv",
+      "source_sha256": "af056166f8c24cbbbb7ed453c810ef3cc162641ea47e4abbba58fb7d21f2c4c1",
+      "publication_sha256": "af056166f8c24cbbbb7ed453c810ef3cc162641ea47e4abbba58fb7d21f2c4c1",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/disjoint116/per_event.csv",
+      "destination": "docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/disjoint116/per_event.csv",
+      "source_sha256": "70095af3f238ec801042d9e82ee69fb92dd2358bb049c1e30cc8e6c5f48e1051",
+      "publication_sha256": "70095af3f238ec801042d9e82ee69fb92dd2358bb049c1e30cc8e6c5f48e1051",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/disjoint116/summary.json",
+      "destination": "docs/artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/disjoint116/summary.json",
+      "source_sha256": "66ad1fe4dc12309bbab0fe88863b2acc71ca13a76dd6a470f65bc6ae56d4a848",
+      "publication_sha256": "b1b1e768f01ab0f72c56dd31418e1557a9c2ac24be1cef0ad7f6271f96f6a389",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_basketball40_2026-12-05/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_basketball40_2026-12-05/per_game.csv",
+      "source_sha256": "fedc10e70975ff80c152c71252ae56b5333add7d7ec5c54480f3fcc3bcb89cb6",
+      "publication_sha256": "fedc10e70975ff80c152c71252ae56b5333add7d7ec5c54480f3fcc3bcb89cb6",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_basketball40_2026-12-05/summary.json",
+      "destination": "docs/artifacts/highlightjev_svh_basketball40_2026-12-05/summary.json",
+      "source_sha256": "40596141557a34e78fae28e8348d6a12423b811068f95d858f1959642cd9bfd0",
+      "publication_sha256": "40596141557a34e78fae28e8348d6a12423b811068f95d858f1959642cd9bfd0",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_basketball_action_value_2026-12-06/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_basketball_action_value_2026-12-06/per_game.csv",
+      "source_sha256": "85b7190cd6e1ddcb8faffce37a87bbd53e8558142d68f861cbdebe69a4022f1b",
+      "publication_sha256": "85b7190cd6e1ddcb8faffce37a87bbd53e8558142d68f861cbdebe69a4022f1b",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_basketball_action_value_2026-12-06/summary.json",
+      "destination": "docs/artifacts/highlightjev_svh_basketball_action_value_2026-12-06/summary.json",
+      "source_sha256": "0601f7b12b18cab41c13e895bb555287b7155bf2fa8c01dee8f2a3515869a4c5",
+      "publication_sha256": "1f819a10748eab3e3414b2421a4e66da7faa8f96ab6f05cd01ea43af30c1b4f5",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
     }
   ],
   "indexes": [
@@ -25528,15 +25665,15 @@
       "source": "MERIT:README.md",
       "destination": "README.md",
       "source_sha256": "fa64ae7c439b2934a049846cb6a6e0399a7635e4f83c504a53e2e7f2d7044870",
-      "publication_sha256": "0f97fd4f0b642cb4d45c294bc629fd200c317307dddceb27954eb8933747e9c9",
-      "basis": "highlightjev_technical_report_publication_2026_12_04"
+      "publication_sha256": "f2e1e1fcdd34f08ddf2ebeb3d841a7a26e93b004b78efbce38b3305a448aa249",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
-      "source_sha256": "1a56a57dd723cd184409f9d75b16cd2bff035d14caa198a9800b576988d06c71",
-      "publication_sha256": "76aac76ea22dd40a3960b717f445ec7a9a8e312c4bfedf82310bf45a807593ba",
-      "basis": "highlightjev_technical_report_publication_2026_12_04"
+      "source_sha256": "92c4e9834a75e12a4cbb7cb04e3a8605cafb3255612deb4536735b8cd72b16b0",
+      "publication_sha256": "62fed7121b4c1a46a2fdc8c16b1714aefb2d911a84b796b1a44fbf4c103f5184",
+      "basis": "highlightjev_technical_report_publication_2026_12_06"
     }
   ],
   "previous_validation": {
@@ -27301,5 +27438,14 @@
     "release_base": "77d34125dbd78373236e1c98efcec9a113093bd6",
     "key_report": "docs/highlightjev_technical_report_2026-12-03.md",
     "local_research_paths_use_aliases": true
+  },
+  "highlightjev_technical_report_publication_2026_12_06": {
+    "scope": "December 6 technical report and indexes with the linked December 5–6 experiment evidence",
+    "key_report": "docs/highlightjev_technical_report_2026-12-06.md",
+    "report_paths": 6,
+    "evidence_paths": 10,
+    "release_base": "304892f023975ad64d2e041e082a5c6ebe0b7ca7",
+    "local_research_paths_use_aliases": true,
+    "note": "The published plan links to the same 35-game cohort through its published per-game table."
   }
 }

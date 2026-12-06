@@ -1,0 +1,175 @@
+{
+  "all_m3_categories": {
+    "hit": 8,
+    "within_event": 21,
+    "wrong_event": 11
+  },
+  "coverage": {
+    "pool_2s": 24847,
+    "pool_positive_2s": 2296,
+    "positive_2s": 11789,
+    "total_2s": 129863
+  },
+  "games": 40,
+  "games_with_positives_in_pool": 40,
+  "labels_sha256": "dea5697c5a736a9c7c2a926528ade204d6c75a56f1b9f8862808a76d763992f3",
+  "metrics": {
+    "Direct": {
+      "Hit1": 6,
+      "mAP": 12.874689715147472
+    },
+    "DirectAudio": {
+      "Hit1": 9,
+      "mAP": 14.052473746716217
+    },
+    "DirectRawLevel": {
+      "Hit1": 9,
+      "mAP": 13.781247975509922
+    },
+    "GenericAction": {
+      "Hit1": 10,
+      "mAP": 14.709393348720138
+    },
+    "Old10": {
+      "Hit1": 8,
+      "mAP": 14.529306113307934
+    },
+    "Old10RawLevel": {
+      "Hit1": 10,
+      "mAP": 14.313521735004025
+    },
+    "Old6": {
+      "Hit1": 8,
+      "mAP": 14.301699503441693
+    },
+    "OracleAcrossPool": {
+      "Hit1": 40,
+      "mAP": 30.013606661346408
+    },
+    "OracleWithinEvent": {
+      "Hit1": 29,
+      "mAP": 21.21258232196572
+    },
+    "SportAction": {
+      "Hit1": 8,
+      "mAP": 14.585383945527662
+    },
+    "VolumeCue": {
+      "Hit1": 15,
+      "mAP": 20.28038796539645
+    },
+    "VolumeRaw": {
+      "Hit1": 23,
+      "mAP": 19.92396880990882
+    }
+  },
+  "model_calls": 0,
+  "paired_transitions": {
+    "DirectAudio_minus_VolumeCue": {
+      "correct": 6,
+      "lost": 12,
+      "map": {
+        "bootstrap_95ci_pp": [
+          -7.84109350052127,
+          -4.738961385294916
+        ],
+        "improved": 4,
+        "mean_pp": -6.227914218680233,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 36
+      }
+    },
+    "DirectAudio_minus_VolumeRaw": {
+      "correct": 5,
+      "lost": 19,
+      "map": {
+        "bootstrap_95ci_pp": [
+          -7.868713569202344,
+          -3.927491881881544
+        ],
+        "improved": 10,
+        "mean_pp": -5.871495063192606,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 30
+      }
+    },
+    "Old10_minus_DirectAudio": {
+      "correct": 4,
+      "lost": 5,
+      "map": {
+        "bootstrap_95ci_pp": [
+          0.07711184114249785,
+          0.9479838483452034
+        ],
+        "improved": 21,
+        "mean_pp": 0.4768323665917181,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 1,
+        "worse": 18
+      }
+    },
+    "Old10_minus_VolumeRaw": {
+      "correct": 4,
+      "lost": 19,
+      "map": {
+        "bootstrap_95ci_pp": [
+          -7.424382688749794,
+          -3.4408112445604515
+        ],
+        "improved": 8,
+        "mean_pp": -5.3946626966008875,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 32
+      }
+    },
+    "VolumeCue_minus_VolumeRaw": {
+      "correct": 3,
+      "lost": 11,
+      "map": {
+        "bootstrap_95ci_pp": [
+          -1.1118899557403639,
+          1.7936180209756976
+        ],
+        "improved": 22,
+        "mean_pp": 0.35641915548762715,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 0,
+        "worse": 18
+      }
+    }
+  },
+  "prediction_sha256": "e4ec15d9dc1d95b7c146d4be38925d2c65f1a9182f62becaab3dacba1a50b41d",
+  "raw_correct_in_pool": 8,
+  "raw_expected_hits_uniform_ties": 21.9499444999445,
+  "raw_games_with_top_ties": 26,
+  "raw_hit_m3_miss_categories": {
+    "raw_hit_in_other_event": 4,
+    "raw_hit_in_winning_event": 3,
+    "raw_hit_outside_pool": 12
+  },
+  "within_event_has_positive_frame": 14,
+  "within_event_positive_tied_at_top": 2
+}
