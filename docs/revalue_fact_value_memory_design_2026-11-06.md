@@ -146,6 +146,6 @@ flowchart TD
 - 本文是统一架构与后续验证设计；没有宣称已经实现完整事件图、联合读取或Agent回看闭环。
 - 本轮核对本地源码和作者论文，新增VideoTapestry作为近期参照；没有运行其代码、训练模型或做跨论文成绩对比。
 - 新增实验模型/API请求、实验token、GPU分配、GPU时间、worker和重试均为0；此前已授权后台任务的消耗另计。
-- 旧[记忆调研](revalue_memory_mechanism_and_related_work_2026-11-06.md)保留其历史状态；[F-read协议](revalue_tvsum_memory_read_protocol_2026-11-06.md)与[价值v4执行记录](revalue_tvsum_value_detail_execution_2026-11-06.md)保留独立实验含义。
+- 旧[记忆调研](revalue_memory_mechanism_and_related_work_2026-11-06.md)保留其历史状态；[F-read协议](archive/reports/2026-11/revalue-tvsum/memory-scoring/revalue_tvsum_memory_read_protocol_2026-11-06.md)与[价值v4执行记录](archive/reports/2026-11/revalue-tvsum/memory-scoring/revalue_tvsum_value_detail_execution_2026-11-06.md)保留独立实验含义。
 
 本项目要检验的假设是：**在固定上下文预算下，联合取回价值判断及其事实、比较依据，是否比两层依次装入更可靠地支持定位或高光选择。** 当前文献与结构检查支持这一问题值得测试，尚未证明它会提升指标。

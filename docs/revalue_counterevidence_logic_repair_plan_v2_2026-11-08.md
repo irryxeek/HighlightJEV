@@ -118,7 +118,7 @@
 
 主要依据：
 
-- [上一轮分析报告](revalue_tvsum_reason_visibility10_analysis_2026-11-08.md)
+- [上一轮分析报告](archive/reports/2026-11/revalue-tvsum/evidence-checks/revalue_tvsum_reason_visibility10_analysis_2026-11-08.md)
 - 完整语义审查（本地资料：`$MERIT_ROOT/comparisons/tvsum_reason_visibility10_v1_2026-11-08/semantic_review.md`）
 - 实际校验代码（本地资料：`$MERIT_ROOT/experiments/revalue_tvsum_reason_visibility10_v1/contract.py:120`）
 - 当前提示约束（本地资料：`$MERIT_ROOT/experiments/revalue_tvsum_reason_visibility10_v1/prompts.py:16`）

@@ -58,4 +58,4 @@ M3 的两个写回条件共享同一事件整体复评分，都限制改分幅�
 
 主要比较同一写回规则下替换名额产生的 mAP50 配对差值，同时报告 mAP15 和摘要 F1。对每个代理窗记录实际分数是否低于 Direct，并用官方 5 秒人工标记核对。全片统计也比较 GT50 负例和 GT15 高光块的降分，记录原高光被压低与背景被压低的变化。用原冻结预测作为对照，选窗和推理阶段不读取标注。
 
-Mr.HiSum 原四十条与三态写回（研究存档 `highlightjev_mrhisum_m3_tri_transfer_2026-11-29.md`） · SVHighlights 两类代理窗试验（研究存档 `highlightjev_svh_m2_boundary_negative7_2026-11-28.md`）
+Mr.HiSum 原四十条与三态写回（研究存档 [highlightjev_mrhisum_m3_tri_transfer_2026-11-29.md](<archive/reports/2026-11/highlightjev-long-video/mrhisum/highlightjev_mrhisum_m3_tri_transfer_2026-11-29.md>)） · SVHighlights 两类代理窗试验（研究存档 [highlightjev_svh_m2_boundary_negative7_2026-11-28.md](<archive/reports/2026-11/highlightjev-long-video/svhighlights/highlightjev_svh_m2_boundary_negative7_2026-11-28.md>)）

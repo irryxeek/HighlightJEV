@@ -1,6 +1,6 @@
 # ReVALUE R2 修复与重跑协议 v3
 
-日期：2026-10-26。用户已要求诊断、修复并重跑。依据[原执行方案 v3](revalue_execution_plan_v3_2026-10-23.md)与[R2 初版协议](revalue_r2_protocol_2026-10-25.md)；本文件明确记录新增的控制器规则与工程修复，不追溯改写旧运行。
+日期：2026-10-26。用户已要求诊断、修复并重跑。依据[原执行方案 v3](revalue_execution_plan_v3_2026-10-23.md)与[R2 初版协议](archive/reports/2026-10/revalue-r0-r2/revalue_r2_protocol_2026-10-25.md)；本文件明确记录新增的控制器规则与工程修复，不追溯改写旧运行。
 
 ## 保持的实验条件
 

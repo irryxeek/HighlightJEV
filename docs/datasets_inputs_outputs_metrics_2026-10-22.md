@@ -124,7 +124,7 @@ selected_shot_ids = [17, 83, 216, ...]
 | TVSum | 全 50 条已完成；分别报告固定 val10 与 all50 | [执行与结果](reze_tvsum_execution_2026-10-22.md) |
 | MR.HiSum | 官方 test 2,000 条中的可用 1,888 条；不是无缺失完整测试集 | [全量可用集报告](reze_mrhisum_full_execution_2026-10-21.md) |
 | QFVS | 4 条完整长视频、固定 4 查询已完成原基线；新概念提示结果尚未纳入汇总 | [原结果分析](reze_qfvs_analysis_2026-10-20.md)、[适配报告](reze_qfvs_adaptation_2026-10-22.md) |
-| SVHighlights | 部分视频可用，已接入评价；此前七场 REZE 计划启动失败，无有效指标 | [跨数据集执行记录](reze_cross_dataset_2026-10-20.md) |
+| SVHighlights | 部分视频可用，已接入评价；此前七场 REZE 计划启动失败，无有效指标 | [跨数据集执行记录](archive/reports/2026-10/reze-cross-dataset/reze_cross_dataset_2026-10-20.md) |
 | TVHighlights | 论文资料已保存；尚无本地视频与标注，无实验结果 | [获取记录](tvhighlights_download_2026-10-21.md) |
 
 已有实验结果、差异解释和后续适配判断见[跨数据集结果与分析](reze_cross_dataset_results_analysis_2026-10-22.md)。

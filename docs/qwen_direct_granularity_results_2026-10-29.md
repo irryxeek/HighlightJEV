@@ -17,7 +17,7 @@
 
 ## 2. 授权与执行
 
-沿用[10月28日冻结协议](qwen_direct_granularity_protocol_v1_2026-10-28.md)，用户于10月29日明确授权：独立40次尝试、零重试、327,680 token，两个顺序 worker、同时最多一卡，每 worker 生命周期900秒、累计1,800秒。原准备文件中的 `execution_authorized=false` 原样保留；本轮单独的 `authorization.json` 记录后来授权，没有回写历史。
+沿用[10月28日冻结协议](archive/reports/2026-10/qwen-direct/qwen_direct_granularity_protocol_v1_2026-10-28.md)，用户于10月29日明确授权：独立40次尝试、零重试、327,680 token，两个顺序 worker、同时最多一卡，每 worker 生命周期900秒、累计1,800秒。原准备文件中的 `execution_authorized=false` 原样保留；本轮单独的 `authorization.json` 记录后来授权，没有回写历史。
 
 原 QV20 全部保留，每条按 `N//4` 与 `3*N//4` 选两个2秒目标。目标已在读取标签或选择控制分数前冻结；每次仍输入同一整视频64帧、真实PTS、query与0–100评分含义。保留 Qwen3-VL-8B-Instruct BF16、原引擎及解码参数。不增加帧、裁剪、价值分类、记忆、比较或回看。
 

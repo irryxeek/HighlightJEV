@@ -19,7 +19,7 @@
 
 ## 2. 执行内容与控制
 
-依据[已冻结单变量协议](qwen_direct_temporal_output_protocol_v1_2026-10-28.md)和用户随后明确授权执行。保留所有原 QV20 及原顺序、同一 64 帧像素/PTS、原 query/任务文本、Qwen3-VL-8B-Instruct、引擎、解码参数、0–100 整数范围和评价。
+依据[已冻结单变量协议](archive/reports/2026-10/qwen-direct/qwen_direct_temporal_output_protocol_v1_2026-10-28.md)和用户随后明确授权执行。保留所有原 QV20 及原顺序、同一 64 帧像素/PTS、原 query/任务文本、Qwen3-VL-8B-Instruct、引擎、解码参数、0–100 整数范围和评价。
 
 唯一方法改动为输出表示：位置数组改成以 `0-2`、`2-4` 等秒区间为键的对象。保持等分合法，不增加价值分类、记忆、比较、回看、新采样或强制分差。导出时仅移除时间键，严格恢复原评分向量。
 

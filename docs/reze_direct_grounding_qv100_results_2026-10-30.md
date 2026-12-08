@@ -97,7 +97,7 @@
 - 100条CPU AutoProcessor与独立视频时间token展开一致；运行时逐条核对输入token哈希。11项CPU契约测试通过。
 - 所有预测退出后先写 `prediction_freeze.json`，再读取GT；非空预测逐query与官方MR AP/R1入口交叉核对。旧R1=42%/28%成功复算。
 - 210个受保护历史文件哈希未变；评价后账本哈希不变，未留所属推理进程。
-- [冻结协议v1.2](reze_direct_grounding_qv100_protocol_v1_2_2026-10-30.md)、[执行及失败记录](reze_direct_grounding_qv100_execution_2026-10-30.md)。
+- [冻结协议v1.2](archive/reports/2026-10/reze-grounding/reze_direct_grounding_qv100_protocol_v1_2_2026-10-30.md)、[执行及失败记录](archive/reports/2026-10/reze-grounding/reze_direct_grounding_qv100_execution_2026-10-30.md)。
 - 完整结果包（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/reze_direct_grounding_qv100_2026-10-30/README.md`）：全部100条原始响应、逐条CSV、指标、预算、源码与两次失败快照。
 - 逐样本对比CSV（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/reze_direct_grounding_qv100_2026-10-30/paired_per_query.csv`）、机器可读结果（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/reze_direct_grounding_qv100_2026-10-30/comparison.json`）。
 - 推理与解析源码（本地资料：`$MERIT_ROOT/experiments/reze_direct_grounding/README.md`）。大帧数组保留SSD，不复制进项目结果包。

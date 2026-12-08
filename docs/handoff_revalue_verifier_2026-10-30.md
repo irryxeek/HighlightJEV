@@ -11,7 +11,7 @@
 3. 当前模块是 **单区间 verifier**：用 query 相关度、五类价值证据和边界检查筛查 Direct 的潜在错误。第一阶段只验证能否发现反例和控制误报，不改区间、不重排、不新增回看。
 4. 用户原话“启动验证”已经授权冻结的 v1.1 运行，授权已写入实时 `authorization.json`，无需再次询问同一轮许可。它不授权新版本、额外请求、重试或扩大样本。
 
-依据：[grounding 主线](temporal_grounding_mainline_2026-10-29.md)、[当前协议](revalue_direct_verifier_plan_v1_1_2026-10-30.md)、[启动记录](revalue_direct_verifier_execution_2026-10-30.md)。旧文档的制定时状态保留为历史快照。
+依据：[grounding 主线](temporal_grounding_mainline_2026-10-29.md)、[当前协议](revalue_direct_verifier_plan_v1_1_2026-10-30.md)、[启动记录](archive/reports/2026-10/revalue-verifier/revalue_direct_verifier_execution_2026-10-30.md)。旧文档的制定时状态保留为历史快照。
 
 ## 2. 已确认事实：基线结果
 

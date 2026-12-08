@@ -19,7 +19,7 @@
 
 ## 2. 范围、运行终态与保留规则
 
-完整读取并沿用：[冻结协议](revalue_direct_verifier_plan_v1_1_2026-10-30.md)、[原结果](revalue_direct_verifier_results_2026-10-30.md)、[执行记录](revalue_direct_verifier_execution_2026-10-30.md)、[历史 handoff](handoff_revalue_verifier_2026-10-30.md)。这些文档本轮不覆盖。
+完整读取并沿用：[冻结协议](revalue_direct_verifier_plan_v1_1_2026-10-30.md)、[原结果](revalue_direct_verifier_results_2026-10-30.md)、[执行记录](archive/reports/2026-10/revalue-verifier/revalue_direct_verifier_execution_2026-10-30.md)、[历史 handoff](handoff_revalue_verifier_2026-10-30.md)。这些文档本轮不覆盖。
 
 开始前未发现新的暂停、取消、同等已完成诊断或同时进行的相同任务。其后真人询问价值字段与提示引导，本轮把该问题纳入现有输出的离线解释；该询问不构成新推理授权。
 

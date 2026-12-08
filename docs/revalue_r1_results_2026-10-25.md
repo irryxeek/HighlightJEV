@@ -26,6 +26,6 @@
 
 ## 后续及来源
 
-按[执行方案 v3](revalue_execution_plan_v3_2026-10-23.md)继续 R2 的 100 条候选附近配对观察，具体冻结规则见 [R2 协议](revalue_r2_protocol_2026-10-25.md)。保留原 P_pair 强对照，不根据这 20 条最高分修改已完成版本。
+按[执行方案 v3](revalue_execution_plan_v3_2026-10-23.md)继续 R2 的 100 条候选附近配对观察，具体冻结规则见 [R2 协议](archive/reports/2026-10/revalue-r0-r2/revalue_r2_protocol_2026-10-25.md)。保留原 P_pair 强对照，不根据这 20 条最高分修改已完成版本。
 
 本地原始来源：`$ZEROSHOT_ARTIFACT_ROOT/revalue_r01_v4_2026-10-25/R1/results/`。`evaluation.json` SHA-256 为 `18086ae53ce7f0c3732d0a69441dbcbb1d6e7fe503a87567d1c7293345b34eea`，已与运行完成凭证核对。原始预测、逐查询结果、匿名证据及空白人工审阅表保留在该目录；本报告不包含视频或模型。

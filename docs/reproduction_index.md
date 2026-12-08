@@ -15,7 +15,7 @@
 | REZE / QFVS | [`reze_qfvs`](../baselines/zeroshot/experiments/reze_qfvs/README.md) | `--scope pilot4` / `full180` | [报告](reze_qfvs_analysis_2026-10-20.md)，仅四查询完成 |
 | REZE / MR.HiSum | [`reze_mrhisum`](../baselines/zeroshot/experiments/reze_mrhisum/README.md) | `--count 100` / `--all-verified` | [全量可用集报告](reze_mrhisum_full_execution_2026-10-21.md)，1,888 / 2,000 |
 | REZE / TVSum | [`reze_tvsum`](../baselines/zeroshot/experiments/reze_tvsum/README.md) | 固定 UMT 标注、val10 / all50 | [报告](reze_tvsum_execution_2026-10-22.md)，50 条完成 |
-| REZE / SVHighlights | [`reze_svhighlights`](../baselines/zeroshot/experiments/reze_svhighlights/README.md) | 历史配对池与七场清单 | [范围与失败记录](reze_cross_dataset_2026-10-20.md)，无有效指标；发布版修复 GPU 寻址，尚未重跑 |
+| REZE / SVHighlights | [`reze_svhighlights`](../baselines/zeroshot/experiments/reze_svhighlights/README.md) | 历史配对池与七场清单 | [范围与失败记录](archive/reports/2026-10/reze-cross-dataset/reze_cross_dataset_2026-10-20.md)，无有效指标；发布版修复 GPU 寻址，尚未重跑 |
 
 TVHighlights 与 TVSum 是不同数据集。TVHighlights 尚无可用数据和实验实现，不能用 TVSum 结果代替。
 

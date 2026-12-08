@@ -4,7 +4,7 @@
 
 日期：2026-10-29。状态：**20/20 推理完成、CPU 评价与独立审计通过，worker 已退出。**
 
-本轮响应“做一下 qv 上 grounding 相关的 direct 测试，主要目的是找出反例”。原始授权、冻结规则见[协议 v1](qwen_direct_grounding_protocol_v1_2026-10-29.md)。全部预测及复核产物见结果包（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/grounding_qv20_v1_2026-10-29/README.md`）。
+本轮响应“做一下 qv 上 grounding 相关的 direct 测试，主要目的是找出反例”。原始授权、冻结规则见[协议 v1](archive/reports/2026-10/qwen-direct/qwen_direct_grounding_protocol_v1_2026-10-29.md)。全部预测及复核产物见结果包（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/grounding_qv20_v1_2026-10-29/README.md`）。
 
 ## 1. 实际做了什么
 
@@ -143,7 +143,7 @@ CPU准备先发现xgrammar0.1.27把最大128秒误编译为可接受129秒；在
 
 ## 8. 产物与复查入口
 
-- 实验协议：[qwen_direct_grounding_protocol_v1_2026-10-29.md](qwen_direct_grounding_protocol_v1_2026-10-29.md)。
+- 实验协议：[qwen_direct_grounding_protocol_v1_2026-10-29.md](archive/reports/2026-10/qwen-direct/qwen_direct_grounding_protocol_v1_2026-10-29.md)。
 - 运行原件：`$ZEROSHOT_ARTIFACT_ROOT/qwen_direct_grounding_qv20_v1_2026-10-29/`。
 - 项目内结果包：grounding_qv20_v1_2026-10-29（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/grounding_qv20_v1_2026-10-29/README.md`）。
 - 实现：experiments/direct_grounding（本地资料：`$MERIT_ROOT/experiments/direct_grounding/README.md`），包括CPU准备、契约、worker、监督器和评价；运行以 `source_snapshot/` 为准。

@@ -1,6 +1,6 @@
 # HighlightJEV 下一轮实验方案：让全片候选竞争高光名额
 
-2026-11-24 执行更新。全时轴双参照排序已在 QVHighlights、Mr.HiSum 和 SVHighlights 各 20 个源上完成。当前默认方案和同源结果见[三库回退记录](highlightjev_valen_baseline_rollback_2026-11-24.md)。下文记录试验前的设计与预期。
+2026-11-24 执行更新。全时轴双参照排序已在 QVHighlights、Mr.HiSum 和 SVHighlights 各 20 个源上完成。当前默认方案和同源结果见[三库回退记录](archive/reports/2026-11/highlightjev-valen/highlightjev_valen_baseline_rollback_2026-11-24.md)。下文记录试验前的设计与预期。
 
 ## Material Passport
 
@@ -17,21 +17,21 @@
 | 已完成的实验 | 对下一步有约束力的发现 |
 | --- | --- |
 | QV100 首位复核 | 锁定原第一名为 44.671 mAP，在两个已有首位之间逐视频按标注选最优仅到 44.825。实际 Valen 复核为 44.655，Hit@1 从 73 到 75。[上限](artifacts/highlightjev_valen_qv100_top1_vote_oracle_2026-11-24/report.md) · [实测](artifacts/highlightjev_valen_qv_choice_top1_review_2026-11-24/report.md) |
-| 同一 QV100 的全片候选 | 每视频候选数相同，按全片分取前 K，命中高票窗从 409/699 到 466/699，召回增加 8.15 个百分点。同时有 324 个旧事件失去全部代表。这是已完成的名单对照，下游 mAP 仍待测。[候选诊断](highlightjev_valen_qv_m3_and_candidate_diagnosis_2026-11-23.md) |
-| 两库的独立事件复评和五维信号 | 在另一批 QV100/Mr100 上，独立复评相对 Direct 的主指标为 +0.621/+0.474 个百分点；再加双向比较为 +0.084/+0.062。情绪辅助在新 QV100 上只改变两条视频的 AP，均值 +0.032。[阶段分解](highlightjev_valen_stage_overview_qv100_mr100_2026-11-19.md) · [情绪复验](highlightjev_valen_emotion_replication_results_2026-11-20.md) |
+| 同一 QV100 的全片候选 | 每视频候选数相同，按全片分取前 K，命中高票窗从 409/699 到 466/699，召回增加 8.15 个百分点。同时有 324 个旧事件失去全部代表。这是已完成的名单对照，下游 mAP 仍待测。[候选诊断](archive/reports/2026-11/highlightjev-valen/highlightjev_valen_qv_m3_and_candidate_diagnosis_2026-11-23.md) |
+| 两库的独立事件复评和五维信号 | 在另一批 QV100/Mr100 上，独立复评相对 Direct 的主指标为 +0.621/+0.474 个百分点；再加双向比较为 +0.084/+0.062。情绪辅助在新 QV100 上只改变两条视频的 AP，均值 +0.032。[阶段分解](highlightjev_valen_stage_overview_qv100_mr100_2026-11-19.md) · [情绪复验](archive/reports/2026-11/highlightjev-valen/highlightjev_valen_emotion_replication_results_2026-11-20.md) |
 | Mr.HiSum100 并列措辞 | 140 对里，并列从 63 到 76。只有 5 条视频的分数曲线改变，100 条摘要的每一秒均相同。mAP50 增加 0.0713 个百分点。[对照报告](artifacts/highlightjev_valen_mr100_tie_sentence_2026-11-24/report.md) · 逐秒核验（本地资料 `$MERIT_ROOT/docs/artifacts/highlightjev_valen_mr100_tie_sentence_2026-11-24/selected_seconds_comparison.json`） |
-| 已做过的全片路线 | 全片分事件、排序、继承上下文再五维评分在开发 QV20/Mr20 上相对原加权 QA 分别为 −0.46 mAP、−1.11 mAP50。旧 M6 也做过预算内逐段选择，但 40 条视频的合法候选都填不满 30 秒。[事件优先结果](highlightjev_full_event_first_qv20_mr20_results_2026-11-17.md) · [M6 结果](highlightjev_valen_flow_results_2026-11-18.md) |
+| 已做过的全片路线 | 全片分事件、排序、继承上下文再五维评分在开发 QV20/Mr20 上相对原加权 QA 分别为 −0.46 mAP、−1.11 mAP50。旧 M6 也做过预算内逐段选择，但 40 条视频的合法候选都填不满 30 秒。[事件优先结果](highlightjev_full_event_first_qv20_mr20_results_2026-11-17.md) · [M6 结果](archive/reports/2026-11/highlightjev-valen/highlightjev_valen_flow_results_2026-11-18.md) |
 
 ## 第一优先：QV 全时轴相对评分能否提高最终检测精度
 
 **假设。** 让每个两秒窗都与同一视频内的参照片段比较，可以识别原初分低估的高光，并允许它们从候选池外直接进入前五。开发试验只产生一份全片相对评分，随后用三种写回范围重放，以区分判断质量和候选资格的作用。
 
-1. **固定三个对照。** 基线 S 沿用原两秒窗高光分 D，除原第一名外，其余按 D × 查询匹配概率 P 排序。A 在原来保护事件代表的 K 个窗上复核；B 在 S 的全片前 K 上复核。A、B 共用全片概览、原查询、真实局部帧、模型、K 和同一个复核器。S 直接复用；A、B 的交集只推理一次。有对应存档的源另列单 query TG 作为外部强基线，并注明覆盖分母。旧全量上的 TG 为 45.90、三秒 Valen Direct 为 42.24，不能把这两个数直接与新队列比较。[全量基线](highlightjev_valen_highlight_full_results_2026-11-17.md)
+1. **固定三个对照。** 基线 S 沿用原两秒窗高光分 D，除原第一名外，其余按 D × 查询匹配概率 P 排序。A 在原来保护事件代表的 K 个窗上复核；B 在 S 的全片前 K 上复核。A、B 共用全片概览、原查询、真实局部帧、模型、K 和同一个复核器。S 直接复用；A、B 的交集只推理一次。有对应存档的源另列单 query TG 作为外部强基线，并注明覆盖分母。旧全量上的 TG 为 45.90、三秒 Valen Direct 为 42.24，不能把这两个数直接与新队列比较。[全量基线](archive/reports/2026-11/highlightjev-valen/highlightjev_valen_highlight_full_results_2026-11-17.md)
 2. **给全片的每个窗一把相同的尺。** 预先取 S 排名第 50、85 百分位的两个参照窗（分数从低至高）。每个两秒窗与两个参照分别做 AB/BA，问哪个更值得作为这条查询的高光。不给模型看旧分或百分位。四选项与提示全程固定。先把方向映射回物理窗，用“选目标”的概率加上一半并列及缺证概率，再跨方向和参照平均；自比记 0.5。一对缺任一方向则该对记 0.5。A、B 只依此重排各自池内原来占有的全片排名位置。**主方案 C** 让全视频的窗都按该分排序，同分沿用 S，原池外的窗也可排第一。A/B 给出相同 K 下改变候选资格的差异；C 对 S 是系统层面的改善，另报全轴评分多花的算力。所有条件共用同一份原生比较记录。
 3. **先算这项操作能触及的空间。** 在已分析的 QV100 上重用两份名单，计算每位标注者各自在合法池内把正例排在负例前所达的 AP，再取均值。它是允许三人使用不同排列的乐观上界。另报共享同一排列、按三人票数排序的可达参考。列出共同命中、新找回和让出的窗，按源报告进入前五的数量、事件数及集中度。只改名单而冻结所有分数时，全片 mAP 必须与 S 完全相同。
 4. **实测终点。** 主指标是全部源上的 VeryGood mAP，辅报 Hit@1、同 K 的两票以上窗召回、原池外新进前五的高票窗和被挤出的高票窗。统计改善/变差/持平及去掉最大受益源的结果。B 的上界若比 S 高不到 2 个百分点，停止为 K 窗路线单独投入推理。C 在 20 个不同开发源做一次全片验证，按实际窗数 N 预封存最多 4 × ΣN 次判断；按旧 QV100 平均约 75 窗估算，约 6,000 次，上限以名单为准。归档有相同输入的直接复用。若 C 在技术核验后优于 S，并在池外找回高票窗且净进入前五数为正，再进入按源独立的确认阶段。若只需 B 就达到 C 的效果，优先确认成本较低的 B；选定路线后仅设一个主对照。
 
-此前有 202 个高票漏窗同时排在 D 和 S 的前 K 之外，其中 131 个的查询匹配概率已超过 0.90。这个子集说明了全轴读出的意义；模型测试仍按源预选并评分所有窗。若 C 也无法提升，检查双向位置偏差、参照窗饱和，以及它对同样符合 query 的真实高低票窗能否区分。届时应重新评估冻结模型本身的高光偏好信号。[池外证据诊断](highlightjev_valen_qv_m2_event_preservation_and_evidence_2026-11-23.md)
+此前有 202 个高票漏窗同时排在 D 和 S 的前 K 之外，其中 131 个的查询匹配概率已超过 0.90。这个子集说明了全轴读出的意义；模型测试仍按源预选并评分所有窗。若 C 也无法提升，检查双向位置偏差、参照窗饱和，以及它对同样符合 query 的真实高低票窗能否区分。届时应重新评估冻结模型本身的高光偏好信号。[池外证据诊断](archive/reports/2026-11/highlightjev-valen/highlightjev_valen_qv_m2_event_preservation_and_evidence_2026-11-23.md)
 
 ## 第二优先：Mr.HiSum 同时长的两份完整摘要，Valen 能否选对
 
@@ -46,6 +46,6 @@
 
 20 源用于工程和方向筛查。确认阶段按源隔离并冻结名单、评分、回退、资源和评价规则；QV 一源一 query。100 源只是初始规模，先用开发源的逐视频配对差估计目标效应的精度。正式报告用源视频配对 95% 区间，各库分别判定。建议把相对可部署基线的 **+1 个主指标百分点**作为值得继续的量级，同时要求优于同成本对照、配对区间下界高于零，并报告去掉最大受益源的敏感性。2 点上界和 1 点收益都是本方案建议的工程决策值。
 
-Mr.HiSum 可用 test 视频已有基础推理记录。后续从中排除参与诊断、设计或调参的源，只能称为本方法的开发留出。若要求从未参与任何实验的新源，已冻结的官方 val100 仍需配套 RGB 原片。[来源与可用性核验](highlightjev_valen_emotion_replication_results_2026-11-20.md)
+Mr.HiSum 可用 test 视频已有基础推理记录。后续从中排除参与诊断、设计或调参的源，只能称为本方法的开发留出。若要求从未参与任何实验的新源，已冻结的官方 val100 仍需配套 RGB 原片。[来源与可用性核验](archive/reports/2026-11/highlightjev-valen/highlightjev_valen_emotion_replication_results_2026-11-20.md)
 
 五维分先用于冻结后的错例分层，Valen 继续承担所有新增视觉判断。SVHighlights 保留为主方法成立后的长视频迁移检验。已有体育 35 场中，自适应五维加权 mAP 13.02，单 query 为 13.54。近期先完成两库的 CPU 可达空间清单，再决定哪一项值得进入 GPU 阶段。[SVHighlights35 对照](highlightjev_svh_context35_results_2026-11-15.md)

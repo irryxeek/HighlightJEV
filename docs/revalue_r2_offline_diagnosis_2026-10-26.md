@@ -1,6 +1,6 @@
 # ReVALUE R2 离线诊断：回看为什么没有转化为排序收益
 
-日期：2026-10-26。按[现阶段实验方案](revalue_current_experiment_plan_2026-10-26.md)步骤一执行，使用已完成 R2 v3 的不可变产物。离线诊断没有调用模型；新的观察对照按[独立协议](revalue_r2_observation_probe_protocol_2026-10-26.md)另行计费。
+日期：2026-10-26。按[现阶段实验方案](revalue_current_experiment_plan_2026-10-26.md)步骤一执行，使用已完成 R2 v3 的不可变产物。离线诊断没有调用模型；新的观察对照按[独立协议](archive/reports/2026-10/revalue-r0-r2/revalue_r2_observation_probe_protocol_2026-10-26.md)另行计费。
 
 ## 1. 已完成的检查与结论
 

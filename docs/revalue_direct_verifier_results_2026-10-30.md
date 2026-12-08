@@ -237,7 +237,7 @@ CPU 自动汇总时间：2026-10-30T12:40:59.717898+00:00。实验终止状态�
 - 原始运行目录：`$ZEROSHOT_ARTIFACT_ROOT/revalue_direct_verifier_v1_1_2026-10-30`。
 - 完整归档（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/revalue_verifier_v1_1_2026-10-30/README.md`）。
 - [冻结协议](revalue_direct_verifier_plan_v1_1_2026-10-30.md)。
-- [执行记录](revalue_direct_verifier_execution_2026-10-30.md)。
+- [执行记录](archive/reports/2026-10/revalue-verifier/revalue_direct_verifier_execution_2026-10-30.md)。
 
 响应冻结 SHA256：`732aab70d5353d9711b6b45b92eec76886bb88ff86e352310ad391dcf92b23ad`。
 评价 SHA256：`ce370b4b65e65bcfc2acc9018358ace1fc7fb822b81a1006a228fdb5ef19bde6`。

@@ -13,7 +13,7 @@
 
 ## 指标与科学边界
 
-Top-5沿用旧UMT评价。mAP15/50读取`revalue_tvsum_map15_map50_supplement_2026-11-10.md`对应冻结结果：原2秒格、20人GT均值最高比例二值化、全片sklearn AP。不是IoU阈值，也不与HiVid或Mr.HiSum不同协议数字直接横比。
+Top-5沿用旧UMT评价。mAP15/50读取[revalue_tvsum_map15_map50_supplement_2026-11-10.md](<archive/reports/2026-11/revalue-tvsum/ranking-consistency/revalue_tvsum_map15_map50_supplement_2026-11-10.md>)对应冻结结果：原2秒格、20人GT均值最高比例二值化、全片sklearn AP。不是IoU阈值，也不与HiVid或Mr.HiSum不同协议数字直接横比。
 
 核验slot-rank与记忆native导出分列。失败、弃权和原回退不删改；前端不重新评分、排序、裁剪或解释旧失败。所有视频均为已用于开发的样本，full50包含UMT训练划分。
 

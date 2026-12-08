@@ -57,4 +57,4 @@ $MERIT_PY scripts/audit_qfvs_videos.py --root "$QFVS_ROOT"
 
 下载由独立用户服务完成；首轮直连缓慢，切换本机已有代理后约 6 分钟下载完成。服务器忽略 Range 请求，因此第二次从头下载，没有把完整响应追加到旧文件。两次尝试、服务配置和日志均保留在 `raw/`。下载脚本通过 Ruff 检查；另检查了路径越界拒绝、解压哈希/CRC，以及服务器忽略 Range 时重新下载的行为。
 
-下载阶段未执行模型推理。随后已接入 REZE 的原生 5 秒片段接口、摘要选择与语义 F1 评估，并启动固定 4 查询测试，见[推理执行记录](reze_qfvs_execution_2026-10-20.md)。
+下载阶段未执行模型推理。随后已接入 REZE 的原生 5 秒片段接口、摘要选择与语义 F1 评估，并启动固定 4 查询测试，见[推理执行记录](archive/reports/2026-10/reze-cross-dataset/reze_qfvs_execution_2026-10-20.md)。

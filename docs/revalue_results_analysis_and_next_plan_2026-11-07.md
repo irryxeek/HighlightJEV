@@ -53,7 +53,7 @@ F-local和FV-local最新一轮720/720请求完成，两个worker退出，零重�
 - D也使用详细的五维高光选择标准，并非“不判断价值”；它只是没有预先生成的文字记忆。
 - D最终读取全部密集帧，F/FV最终读取旧稀疏选择帧与文字。二者是不同上下文成本的系统比较，不是同视觉token条件的纯记忆消融。总成本还须计入建库。
 
-依据：[最新结果](revalue_tvsum_fact_local_40v_results_2026-11-07.md)、[执行与固定条件](revalue_tvsum_fact_local_40v_execution_2026-11-07.md)、[旧V读取诊断](revalue_tvsum_value_read_40v_diagnosis_2026-11-07.md)。
+依据：[最新结果](revalue_tvsum_fact_local_40v_results_2026-11-07.md)、[执行与固定条件](archive/reports/2026-11/revalue-tvsum/evidence-checks/revalue_tvsum_fact_local_40v_execution_2026-11-07.md)、[旧V读取诊断](revalue_tvsum_value_read_40v_diagnosis_2026-11-07.md)。
 
 ### 2.2 不要将不同版本混为一轮
 

@@ -75,7 +75,7 @@
 - 缓存核验原成本：100 次、492778 token、11647.924 GPU 秒；新 CPU 接入实验消耗为 0 模型请求／0 GPU 秒。缓存复用不代表实际部署没有 verifier 成本。
 - 16 项冻结源码 CPU 回归通过，官方 UMT 与独立指标核对通过；406 份历史绑定不变。
 
-- [冻结协议](revalue_tvsum_fact_verifier_integration_protocol_2026-11-08.md)
+- [冻结协议](archive/reports/2026-11/revalue-tvsum/evidence-checks/revalue_tvsum_fact_verifier_integration_protocol_2026-11-08.md)
 - 逐视频 CSV（本地资料：`$MERIT_ROOT/comparisons/tvsum_fact_verifier10_integration_v1_2026-11-08/per_video.csv`）
 - 全部替换（本地资料：`$MERIT_ROOT/comparisons/tvsum_fact_verifier10_integration_v1_2026-11-08/all_accepted_replacements.json`）
 - 完整评价（本地资料：`$MERIT_ROOT/comparisons/tvsum_fact_verifier10_integration_v1_2026-11-08/evaluation.json`）

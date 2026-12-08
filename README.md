@@ -76,7 +76,7 @@ SVHighlights 201 场的完整事件独立复评使 HL-mAP 从 16.15 提高至 17
 
 **此前容量与输出结果：[ReVALUE 来源压缩与 37 次观察输出探针](docs/revalue_memory_compaction_results_2026-10-26.md)。** 14 视图节省 25.30% token，累计补回 104 个旧事实 ID；135 项 CPU 测试通过。字符限制修复改善句子完整性，但视觉内容仍未通过，A/B/C 和新 100 条未启动。原[下一轮计划](docs/revalue_next_experiment_plan_2026-10-26.md)保留为快照，实际顺序见新协议。
 
-**此前来源修复：[ReVALUE 来源绑定修复与 672 次单帧验证](docs/revalue_frame_grounding_repair_results_2026-10-26.md)。** 来源时间、片外引用与空描述入库已修复，86 项测试通过；固定跨场景错误得到纠正，但仍有视觉误判与记忆容量代价，单帧观察未晋级正式评分。见[本轮冻结协议](docs/revalue_frame_grounding_repair_protocol_2026-10-26.md)、[此前 28 次观察对照](docs/revalue_r2_observation_probe_results_2026-10-26.md)及[离线诊断](docs/revalue_r2_offline_diagnosis_2026-10-26.md)。R3/R4 未启动。
+**此前来源修复：[ReVALUE 来源绑定修复与 672 次单帧验证](docs/revalue_frame_grounding_repair_results_2026-10-26.md)。** 来源时间、片外引用与空描述入库已修复，86 项测试通过；固定跨场景错误得到纠正，但仍有视觉误判与记忆容量代价，单帧观察未晋级正式评分。见[本轮冻结协议](docs/archive/reports/2026-10/revalue-r0-r2/revalue_frame_grounding_repair_protocol_2026-10-26.md)、[此前 28 次观察对照](docs/archive/reports/2026-10/revalue-r0-r2/revalue_r2_observation_probe_results_2026-10-26.md)及[离线诊断](docs/revalue_r2_offline_diagnosis_2026-10-26.md)。R3/R4 未启动。
 
 **整体框架与阶段快照：[现阶段方案](docs/revalue_current_experiment_plan_2026-10-26.md)。** 父 R2 修复版完成 100/100、零技术回退、7 条配对观察，观察组 mAP / Hit@1 为 44.41 / 71.00，精度未过门槛；后续观察诊断未新增 HD 指标，下一轮细化安排见上方新计划。[总体设计 v3](docs/revalue_execution_plan_v3_2026-10-23.md)、[R2 修复协议](docs/revalue_r2_repair_protocol_v3_2026-10-26.md)、[故障诊断](docs/revalue_r2_diagnosis_2026-10-26.md)及[启动快照](docs/revalue_r2_repair_execution_2026-10-26.md)保留。[ReVALUE 代码入口](baselines/zeroshot/experiments/revalue/README.md)。
 

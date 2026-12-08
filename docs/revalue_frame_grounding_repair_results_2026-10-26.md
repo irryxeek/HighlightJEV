@@ -2,7 +2,7 @@
 
 日期：2026-10-26。**已修复来源时间丢失、片外事实直接归属候选、标点描述进入事实库三个工程问题，并完成 672 次同源画面验证。固定错误帧的跨场景描述得到纠正，但视觉细节误判、记忆容量和成本问题仍在；本轮不把单帧观察器替换进正式评分。**
 
-执行依据：[冻结协议](revalue_frame_grounding_repair_protocol_2026-10-26.md)、[上一轮观察诊断](revalue_r2_observation_probe_results_2026-10-26.md)。没有新增 HD 指标，未改历史预测，未运行新 100 条 R2 或 R3/R4。
+执行依据：[冻结协议](archive/reports/2026-10/revalue-r0-r2/revalue_frame_grounding_repair_protocol_2026-10-26.md)、[上一轮观察诊断](archive/reports/2026-10/revalue-r0-r2/revalue_r2_observation_probe_results_2026-10-26.md)。没有新增 HD 指标，未改历史预测，未运行新 100 条 R2 或 R3/R4。
 
 ## 1. 实际代码修复
 

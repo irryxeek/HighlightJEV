@@ -124,4 +124,4 @@
 
 证据：[全40描述性结果、5案例与像素来源](artifacts/revalue_generic_highlight_tvsum_8b_new40_cases_2026-11-10/analysis.json)、[5,906条响应哈希](artifacts/revalue_generic_highlight_tvsum_8b_new40_cases_2026-11-10/raw_result_hashes.json)、[分析脚本](artifacts/revalue_generic_highlight_tvsum_8b_new40_cases_2026-11-10/analyze_cases.py)。
 
-关联：[全50正式对比](revalue_generic_highlight_tvsum_full50_8b27b_results_v2_2026-11-10.md)、[27B低AP案例诊断](revalue_generic_highlight_tvsum_27b_low_ap_cases_2026-11-10.md)。
+关联：[全50正式对比](revalue_generic_highlight_tvsum_full50_8b27b_results_v2_2026-11-10.md)、[27B低AP案例诊断](archive/reports/2026-11/revalue-generic-highlight/revalue_generic_highlight_tvsum_27b_low_ap_cases_2026-11-10.md)。

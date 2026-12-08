@@ -12,4 +12,4 @@
 
 冻结 29,952 次 Direct、702 次完整事件复评、3,510 次消融判断，共 34,164 次正式请求，单请求最多 16,384 个逻辑 token。媒体准备与可运行比赛推理并行，使用 GPU 0–5 中的空闲卡，保留 6、7 号。所有请求留账，已完成槽位按输入身份复用。封存后用同一官方评价器计算 HL-mAP、Hit@1、Hit@k 和 IoU，并按源视频配对重采样。分别报告新增 117 场、去掉原开发 20 场的 181 场、完整可评 201 场。
 
-[上轮扩样协议](highlightjev_svhighlights_independent_ablation_extend14_protocol_2026-11-26.md)
+[上轮扩样协议](archive/reports/2026-11/highlightjev-long-video/svhighlights/highlightjev_svhighlights_independent_ablation_extend14_protocol_2026-11-26.md)

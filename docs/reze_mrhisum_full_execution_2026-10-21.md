@@ -73,4 +73,4 @@ systemctl --user status reze-mrhisum-full1888-shard1.service
 systemctl --user status reze-mrhisum-full1888-aggregate.timer
 ```
 
-此前的 [100 条试跑报告](reze_mrhisum_execution_2026-10-21.md)仍单独保留。本轮结果应表述为“全部可用测试视频上的迁移测试”，并注明 1,888/2,000 的覆盖率，不能称为官方完整 2,000 条测试成绩。
+此前的 [100 条试跑报告](archive/reports/2026-10/reze-cross-dataset/reze_mrhisum_execution_2026-10-21.md)仍单独保留。本轮结果应表述为“全部可用测试视频上的迁移测试”，并注明 1,888/2,000 的覆盖率，不能称为官方完整 2,000 条测试成绩。

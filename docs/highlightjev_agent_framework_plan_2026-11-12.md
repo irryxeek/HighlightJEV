@@ -36,7 +36,7 @@
 | 固定时间间隔去重仅有弱且不确定的收益，也可能损伤连续有效动作 | 按事件身份及过程关系合并/去重，不能把相邻都当重复 |
 | V15 曾出现“自身前后变化被当作双方比较依据”和“证据未知却给胜负/tie” | 证据角色和来源绑定；事件可观察、贡献成立、相对优先三个判断分开 |
 
-来源：[8B 低 AP 诊断](revalue_generic_highlight_tvsum_8b_improvement_diagnosis_2026-11-10.md)、[背景实验](revalue_generic_highlight_tvsum_context10_results_2026-11-10.md)、[V15 契约与语义诊断](revalue_tvsum_value15_consistency50_diagnosis_2026-11-09.md)。后40条关键贡献版为 55.8007，旧修订版为 53.5694 Top-5 mAP，但配对差值区间跨零，且目标和品牌规则同时改变，不能认定单模块收益已确立。[结果报告](revalue_generic_highlight_tvsum_new40_core_value_results_2026-11-10.md)
+来源：[8B 低 AP 诊断](revalue_generic_highlight_tvsum_8b_improvement_diagnosis_2026-11-10.md)、[背景实验](archive/reports/2026-11/revalue-generic-highlight/revalue_generic_highlight_tvsum_context10_results_2026-11-10.md)、[V15 契约与语义诊断](revalue_tvsum_value15_consistency50_diagnosis_2026-11-09.md)。后40条关键贡献版为 55.8007，旧修订版为 53.5694 Top-5 mAP，但配对差值区间跨零，且目标和品牌规则同时改变，不能认定单模块收益已确立。[结果报告](revalue_generic_highlight_tvsum_new40_core_value_results_2026-11-10.md)
 
 ## 3. 完整流程与层级
 

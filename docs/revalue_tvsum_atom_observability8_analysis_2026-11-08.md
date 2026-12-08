@@ -88,8 +88,8 @@ a1 最终 unknown 是因为 `event_sequence` 只引用一个时点，规则为 `
 
 后续诊断只读取已保存响应并在 CPU 重放控制规则；没有新增模型调用、实验 token 或 GPU worker，也没有产生新预测或新评分。
 
-- [冻结协议](revalue_tvsum_atom_observability8_protocol_2026-11-08.md)
-- [自动运行结果](revalue_tvsum_atom_observability8_results_2026-11-08.md)
+- [冻结协议](archive/reports/2026-11/revalue-tvsum/evidence-checks/revalue_tvsum_atom_observability8_protocol_2026-11-08.md)
+- [自动运行结果](archive/reports/2026-11/revalue-tvsum/evidence-checks/revalue_tvsum_atom_observability8_results_2026-11-08.md)
 - 源码目录（本地资料：`$MERIT_ROOT/experiments/revalue_tvsum_atom_observability8_v3`）
 - 离线审计脚本（本地资料：`$MERIT_ROOT/comparisons/tvsum_atom_observability8_v3_2026-11-08/diagnose_completed.py`）
 - 完成核验收据（本地资料：`$MERIT_ROOT/comparisons/tvsum_atom_observability8_v3_2026-11-08/completion_validation_receipt.json`）

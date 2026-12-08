@@ -18,7 +18,7 @@
 
 沿用原Direct Grounding：Qwen3-VL-8B-Instruct BF16、整视频均匀64帧和真实PTS、相同像素处理与提示，输出一个连续区间或not_found/uncertain。没有评分数组、候选比较、记忆、回看、音频或模型训练。评价为单区间对任一GT的最大IoU，不计算HD mAP。
 
-原协议：[expand100 v1](qwen_direct_grounding_expand100_protocol_v1_2026-10-29.md)；运行组织修订：[冷启动分批 v1.1](qwen_direct_grounding_expand100_runtime_amendment_v1_1_2026-10-29.md)。
+原协议：[expand100 v1](archive/reports/2026-10/qwen-direct/qwen_direct_grounding_expand100_protocol_v1_2026-10-29.md)；运行组织修订：[冷启动分批 v1.1](archive/reports/2026-10/qwen-direct/qwen_direct_grounding_expand100_runtime_amendment_v1_1_2026-10-29.md)。
 
 ## 2. 固定100条分母的结果
 

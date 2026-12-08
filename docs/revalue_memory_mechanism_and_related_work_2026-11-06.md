@@ -124,7 +124,7 @@ Aha另核对了[官方代码中的SinkCache实现](https://github.com/aiden200/A
 
 因此，**固定读取规则限制证据进入上下文**是可复现事实；“它导致掉分”“价值文本造成注意力干扰”“片头被过度奖励”目前仍是待检验解释。删除NA或加长价值描述不能被当成已证明的修复。
 
-来源：[全50离线分析](revalue_tvsum_full50_analysis_and_next_plan_2026-11-06.md)、[夜间D-relative对照结果](revalue_tvsum_overnight_results_2026-11-06.md)。本报告复用这些分析，没有重算评价或重新审阅视频。
+来源：[全50离线分析](archive/reports/2026-11/revalue-tvsum/memory-scoring/revalue_tvsum_full50_analysis_and_next_plan_2026-11-06.md)、[夜间D-relative对照结果](revalue_tvsum_overnight_results_2026-11-06.md)。本报告复用这些分析，没有重算评价或重新审阅视频。
 
 ## 6. 建议如何借鉴，先改哪一部分
 
