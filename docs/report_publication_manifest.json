@@ -25525,8 +25525,8 @@
     {
       "source": "MERIT:docs/highlightjev_technical_report_2026-12-06.md",
       "destination": "docs/highlightjev_technical_report_2026-12-06.md",
-      "source_sha256": "093efec9574d74d8cd66d0e37e4bccf98238e5d8a6e2b6fffeb3657beed0b4a3",
-      "publication_sha256": "c4857c1e7c6583ca2f56d895d80aa2dae3bc87b0a329fb0385a67512411436ea",
+      "source_sha256": "b65edbe2f7e9d6b5288773e0e0617d637efff98744f08151f7231dd5aba206bf",
+      "publication_sha256": "58c14bc1d5e683e02e7067a6f020467286016c78aa570eb5a83a7123c449aea3",
       "basis": "research_workspace_markdown_with_local_provenance",
       "local_only_references": [
         "$MERIT_ROOT/diagnostics/svh_audio_micro_replay.py",
@@ -25814,29 +25814,53 @@
     {
       "source": "MERIT:docs/highlightjev_mainline.md",
       "destination": "docs/highlightjev_mainline.md",
-      "source_sha256": "e6ff3cfc066259623594aa8bde300f8219bae25bb44ad29b9301edcb9fd1dc93",
-      "publication_sha256": "9d15bba7f73bfc7642feddc12ed2871be9646b441106e3112067f1faeab29637",
+      "source_sha256": "7ef5625c39d9ce116367a8abfa477dfaa5118efe9ea3464b042af9ad07761a61",
+      "publication_sha256": "80be91592d45689067acf2c81503b40b6652a6c827204fcef97aa435d03b65d3",
       "basis": "research_workspace_markdown_with_local_provenance",
       "local_only_references": [
         "$MERIT_ROOT/diagnostics/svh_global_anchor_run.py",
         "$MERIT_ROOT/diagnostics/svh_m1_window_batch.py",
         "$MERIT_ARTIFACT_ROOT/svh_m1_windows16_32_318_20261207_v1/cases/svh_basketball_21/responses/Grouped32Tiled_000.json"
       ]
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/report.md",
+      "destination": "docs/artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/report.md",
+      "source_sha256": "c6312e1da37163c17f92d368f1c19a77911241d25b8c919054c204b8f42c6759",
+      "publication_sha256": "c6312e1da37163c17f92d368f1c19a77911241d25b8c919054c204b8f42c6759",
+      "basis": "research_workspace_frozen_evaluation_result",
+      "local_only_references": []
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/results.json",
+      "destination": "docs/artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/results.json",
+      "source_sha256": "012497a10bccdd2d210514f7b2bff43337aa3792c2e30da65b5a942d7b5e2e11",
+      "publication_sha256": "012497a10bccdd2d210514f7b2bff43337aa3792c2e30da65b5a942d7b5e2e11",
+      "basis": "research_workspace_frozen_evaluation_result",
+      "local_only_references": []
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/per_game.csv",
+      "destination": "docs/artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/per_game.csv",
+      "source_sha256": "4c377b63221bcb1542d84c7598aef4c6069ae542d3d53ee447de22195abb0891",
+      "publication_sha256": "0caa3a5f9fd165670f6bf070bc7563fca450e1d8a7b365558905ff3cf427f0e9",
+      "basis": "research_workspace_frozen_evaluation_result_with_lf_line_endings",
+      "local_only_references": []
     }
   ],
   "indexes": [
     {
       "source": "MERIT:README.md",
       "destination": "README.md",
-      "source_sha256": "37ee1127c4f6e8c8223e8253c9f6e9b19937a9de0a46943e2b174a7f92cf11e4",
-      "publication_sha256": "83a7655291bd78d21215d5768138e6ce3e156f57f8b664c8814b2336028a937f",
+      "source_sha256": "d0b2d5fa1ea733aebe56eebf3f8a5d41b2242e09551b03fb3362c1a36ac14ca6",
+      "publication_sha256": "1ec74d20c0c1468f595395bcb46423a6584fbaa6598f71d9a8a23b48aa616c6e",
       "basis": "curated_index_with_mainline_diagrams"
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
-      "source_sha256": "2c4da45b04e55559c15245ec72b43fcab084095f5afcd6ec006af95052185555",
-      "publication_sha256": "0938cbbe52b9179e0c8f9b6db9ec0ea65d3941f2ee42644f8d5b992cb2097c66",
+      "source_sha256": "9a1366c8202aff0f3a005fe03a57b2881d5260690c539aa84ae730b956cbeb23",
+      "publication_sha256": "f9b263c9f57e2774e82a98535542568c8b542cd7121e3577dbb856ab9a25ca35",
       "basis": "curated_index_with_mainline_diagrams"
     }
   ],
@@ -27644,5 +27668,15 @@
       "docs/artifacts/highlightjev_svh_m1_m3_flow_2026-12-08/m1-m3-flow.png",
       "docs/artifacts/highlightjev_svh_m3_event_review_2026-12-08/m3-event-review.png"
     ]
+  },
+  "highlightjev_valen_32window_ten_event_results_publication_2026_12_08": {
+    "technical_report": "docs/highlightjev_technical_report_2026-12-06.md",
+    "experiment_report": "docs/artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/report.md",
+    "result_artifacts": [
+      "docs/artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/results.json",
+      "docs/artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/per_game.csv"
+    ],
+    "full_evaluation_games": 318,
+    "gemini_paired_games": 20
   }
 }

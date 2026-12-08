@@ -1,0 +1,1080 @@
+{
+  "control_files_sha256": {
+    "grouped": "5fe9e4d93d40d4846226e35dcf7c3c974434701afaa5a8c1361ee7aa8a48d8a0",
+    "raw": "f111634a4a67f07f8261c497c4c1db8b246cdb64192d2a11567fb37bd73c5bab",
+    "singleton": "9ac83dd1b44cc0f37d9baa52b83dd01c0bef6c38528dce8aab0857b8af932679"
+  },
+  "gemini20_protocol_sha256": "63e9025cba45c5d475d90060affdb0470e124c4851b02a7b701ed93b3a14e5a4",
+  "groups": {
+    "all318": {
+      "cost": {
+        "extra_down": 25,
+        "extra_pass": 696,
+        "extra_up": 671,
+        "forward_seconds": 1023.319354517269,
+        "fresh": 657,
+        "input_tokens": 7509825,
+        "reused": 2523
+      },
+      "games": 318,
+      "metrics": {
+        "audio32": {
+          "HL-Hit1": 46.22641509433962,
+          "HL-Hitk": 21.33940127658983,
+          "HL-IoU": 12.355075254820969,
+          "HL-mAP": 19.222295973129953,
+          "hit_games": 147
+        },
+        "direct32": {
+          "HL-Hit1": 35.22012578616352,
+          "HL-Hitk": 19.572759094163086,
+          "HL-IoU": 11.390420781252216,
+          "HL-mAP": 17.34737673835317,
+          "hit_games": 112
+        },
+        "raw": {
+          "HL-Hit1": 54.716981132075475,
+          "HL-Hitk": 23.525253043660385,
+          "HL-IoU": 14.147171304650929,
+          "HL-mAP": 18.40402861409899,
+          "hit_games": 174
+        },
+        "single10": {
+          "HL-Hit1": 50.0,
+          "HL-Hitk": 23.06487122287414,
+          "HL-IoU": 13.533774343794782,
+          "HL-mAP": 19.850788163505694,
+          "hit_games": 159
+        },
+        "single6": {
+          "HL-Hit1": 50.0,
+          "HL-Hitk": 21.709098241126224,
+          "HL-IoU": 12.639957396600906,
+          "HL-mAP": 19.232744121666645,
+          "hit_games": 159
+        },
+        "valen10": {
+          "HL-Hit1": 54.40251572327044,
+          "HL-Hitk": 23.304107297970333,
+          "HL-IoU": 13.71157825705161,
+          "HL-mAP": 20.784890181154562,
+          "hit_games": 173
+        },
+        "valen6": {
+          "HL-Hit1": 53.459119496855344,
+          "HL-Hitk": 22.38764145473968,
+          "HL-IoU": 13.115763749189828,
+          "HL-mAP": 20.236958287066585,
+          "hit_games": 170
+        }
+      },
+      "paired": {
+        "valen10-audio32": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              2.19435736677116,
+              14.420062695924765
+            ],
+            "improved": 64,
+            "mean_pp": 8.176100628930818,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 216,
+            "worse": 38
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              1.4857432397431654,
+              2.4322908356461856
+            ],
+            "improved": 213,
+            "mean_pp": 1.964706021380504,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 11,
+            "worse": 94
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              1.0314010255521728,
+              1.6847233578460086
+            ],
+            "improved": 216,
+            "mean_pp": 1.3565030022306392,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 7,
+            "worse": 95
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              1.159773674530887,
+              1.9559582974251821
+            ],
+            "improved": 211,
+            "mean_pp": 1.5625942080246091,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 107
+          },
+          "gained_first": [
+            "race_6",
+            "baseball_32",
+            "soccer_5",
+            "baseball_13",
+            "basketball_30",
+            "soccer_2",
+            "rugby_16",
+            "american_football_38",
+            "basketball_27",
+            "soccer_6",
+            "american_football_13",
+            "rugby_39",
+            "basketball_35",
+            "american_football_17",
+            "race_4",
+            "soccer_9",
+            "american_football_30",
+            "ice_hockey_20",
+            "rugby_10",
+            "soccer_39",
+            "basketball_33",
+            "basketball_28",
+            "volleyball_32",
+            "volleyball_39",
+            "american_football_12",
+            "rugby_18",
+            "rugby_22",
+            "volleyball_5",
+            "race_32",
+            "baseball_22",
+            "race_21",
+            "volleyball_27",
+            "basketball_29",
+            "volleyball_29",
+            "basketball_22",
+            "basketball_26",
+            "soccer_26",
+            "american_football_40",
+            "soccer_4",
+            "race_24",
+            "soccer_21",
+            "soccer_13",
+            "baseball_6",
+            "american_football_31",
+            "baseball_24",
+            "rugby_40",
+            "race_38",
+            "rugby_35",
+            "baseball_16",
+            "rugby_14",
+            "race_22",
+            "race_20",
+            "ice_hockey_17",
+            "american_football_36",
+            "soccer_35",
+            "ice_hockey_40",
+            "race_23",
+            "baseball_3",
+            "volleyball_16",
+            "soccer_22",
+            "basketball_7",
+            "volleyball_35",
+            "basketball_5",
+            "baseball_28"
+          ],
+          "lost_first": [
+            "soccer_17",
+            "rugby_2",
+            "rugby_6",
+            "baseball_18",
+            "ice_hockey_24",
+            "baseball_40",
+            "soccer_34",
+            "american_football_7",
+            "race_16",
+            "race_30",
+            "volleyball_24",
+            "american_football_21",
+            "american_football_29",
+            "soccer_25",
+            "basketball_4",
+            "race_8",
+            "baseball_30",
+            "basketball_23",
+            "rugby_12",
+            "rugby_20",
+            "race_10",
+            "rugby_38",
+            "rugby_25",
+            "race_1",
+            "ice_hockey_8",
+            "basketball_40",
+            "basketball_6",
+            "soccer_16",
+            "volleyball_37",
+            "volleyball_19",
+            "volleyball_2",
+            "ice_hockey_11",
+            "baseball_39",
+            "basketball_38",
+            "baseball_38",
+            "american_football_25",
+            "basketball_39",
+            "race_37"
+          ]
+        },
+        "valen10-raw": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -7.570977917981073,
+              7.210031347962382
+            ],
+            "improved": 72,
+            "mean_pp": -0.31446540880503143,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 173,
+            "worse": 73
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -1.8013752236416596,
+              1.3492353710919753
+            ],
+            "improved": 159,
+            "mean_pp": -0.22114574569004997,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 157
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -1.4552195700555064,
+              0.5909204621882315
+            ],
+            "improved": 149,
+            "mean_pp": -0.4355930475993199,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 169
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              1.0266629558574056,
+              3.7234073038071234
+            ],
+            "improved": 184,
+            "mean_pp": 2.3808615670555673,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 134
+          },
+          "gained_first": [
+            "race_6",
+            "baseball_32",
+            "baseball_13",
+            "basketball_30",
+            "soccer_11",
+            "american_football_34",
+            "ice_hockey_12",
+            "ice_hockey_38",
+            "ice_hockey_29",
+            "soccer_6",
+            "volleyball_30",
+            "soccer_1",
+            "race_12",
+            "basketball_35",
+            "race_4",
+            "soccer_9",
+            "race_33",
+            "american_football_30",
+            "rugby_29",
+            "ice_hockey_2",
+            "volleyball_8",
+            "soccer_39",
+            "ice_hockey_3",
+            "ice_hockey_10",
+            "volleyball_39",
+            "american_football_12",
+            "rugby_15",
+            "ice_hockey_26",
+            "volleyball_5",
+            "volleyball_1",
+            "volleyball_27",
+            "ice_hockey_27",
+            "ice_hockey_15",
+            "soccer_36",
+            "ice_hockey_35",
+            "race_15",
+            "basketball_22",
+            "american_football_32",
+            "ice_hockey_39",
+            "american_football_40",
+            "baseball_9",
+            "volleyball_26",
+            "race_3",
+            "american_football_28",
+            "baseball_25",
+            "race_26",
+            "race_24",
+            "volleyball_21",
+            "american_football_31",
+            "ice_hockey_18",
+            "race_7",
+            "ice_hockey_7",
+            "race_9",
+            "volleyball_7",
+            "baseball_16",
+            "race_22",
+            "american_football_3",
+            "race_20",
+            "american_football_11",
+            "ice_hockey_17",
+            "american_football_36",
+            "soccer_35",
+            "ice_hockey_19",
+            "volleyball_3",
+            "ice_hockey_30",
+            "volleyball_16",
+            "volleyball_9",
+            "soccer_22",
+            "ice_hockey_32",
+            "volleyball_35",
+            "american_football_9",
+            "volleyball_6"
+          ],
+          "lost_first": [
+            "basketball_32",
+            "volleyball_25",
+            "soccer_17",
+            "volleyball_10",
+            "american_football_1",
+            "rugby_2",
+            "rugby_17",
+            "volleyball_23",
+            "ice_hockey_24",
+            "baseball_40",
+            "baseball_21",
+            "rugby_33",
+            "baseball_37",
+            "baseball_33",
+            "basketball_21",
+            "race_27",
+            "volleyball_17",
+            "soccer_34",
+            "american_football_24",
+            "rugby_8",
+            "volleyball_24",
+            "american_football_21",
+            "american_football_29",
+            "soccer_25",
+            "basketball_20",
+            "basketball_17",
+            "basketball_4",
+            "basketball_19",
+            "race_40",
+            "baseball_30",
+            "baseball_23",
+            "rugby_12",
+            "volleyball_31",
+            "rugby_37",
+            "rugby_20",
+            "basketball_36",
+            "baseball_31",
+            "volleyball_13",
+            "race_10",
+            "rugby_38",
+            "race_25",
+            "rugby_4",
+            "ice_hockey_14",
+            "baseball_29",
+            "rugby_13",
+            "american_football_6",
+            "race_36",
+            "rugby_26",
+            "rugby_28",
+            "american_football_4",
+            "race_1",
+            "rugby_36",
+            "basketball_40",
+            "rugby_9",
+            "soccer_14",
+            "basketball_6",
+            "american_football_39",
+            "soccer_16",
+            "soccer_24",
+            "rugby_11",
+            "baseball_39",
+            "basketball_38",
+            "soccer_3",
+            "baseball_38",
+            "basketball_25",
+            "american_football_25",
+            "basketball_15",
+            "race_18",
+            "race_37",
+            "basketball_18",
+            "volleyball_11",
+            "rugby_24",
+            "basketball_3"
+          ]
+        },
+        "valen10-single10": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -1.8927444794952681,
+              10.904278621495315
+            ],
+            "improved": 61,
+            "mean_pp": 4.40251572327044,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 210,
+            "worse": 47
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.44195622710051674,
+              0.8991028424397821
+            ],
+            "improved": 139,
+            "mean_pp": 0.23923607509619474,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 17,
+            "worse": 162
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.27867047467841477,
+              0.6308887873103034
+            ],
+            "improved": 141,
+            "mean_pp": 0.177803913256827,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 15,
+            "worse": 162
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.43450106253500104,
+              1.4321282446070485
+            ],
+            "improved": 168,
+            "mean_pp": 0.934102017648869,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 150
+          },
+          "gained_first": [
+            "race_6",
+            "american_football_8",
+            "american_football_37",
+            "soccer_28",
+            "soccer_7",
+            "soccer_5",
+            "baseball_13",
+            "baseball_7",
+            "soccer_2",
+            "ice_hockey_31",
+            "rugby_16",
+            "american_football_38",
+            "basketball_27",
+            "basketball_24",
+            "rugby_39",
+            "volleyball_14",
+            "soccer_9",
+            "american_football_30",
+            "rugby_10",
+            "basketball_33",
+            "basketball_12",
+            "basketball_28",
+            "volleyball_32",
+            "volleyball_39",
+            "american_football_12",
+            "baseball_35",
+            "race_32",
+            "baseball_22",
+            "race_21",
+            "volleyball_27",
+            "basketball_29",
+            "ice_hockey_34",
+            "volleyball_29",
+            "basketball_22",
+            "american_football_32",
+            "basketball_26",
+            "soccer_32",
+            "ice_hockey_39",
+            "american_football_14",
+            "american_football_40",
+            "american_football_33",
+            "baseball_20",
+            "ice_hockey_16",
+            "american_football_28",
+            "race_26",
+            "race_24",
+            "soccer_21",
+            "soccer_13",
+            "baseball_6",
+            "baseball_34",
+            "american_football_31",
+            "baseball_24",
+            "rugby_40",
+            "race_22",
+            "race_23",
+            "american_football_23",
+            "baseball_3",
+            "soccer_22",
+            "volleyball_35",
+            "american_football_9",
+            "basketball_5"
+          ],
+          "lost_first": [
+            "volleyball_25",
+            "volleyball_10",
+            "rugby_6",
+            "rugby_17",
+            "american_football_5",
+            "volleyball_23",
+            "baseball_27",
+            "baseball_40",
+            "rugby_33",
+            "volleyball_4",
+            "volleyball_17",
+            "soccer_34",
+            "race_16",
+            "race_30",
+            "volleyball_24",
+            "american_football_29",
+            "basketball_4",
+            "race_8",
+            "basketball_19",
+            "race_40",
+            "baseball_30",
+            "volleyball_31",
+            "rugby_37",
+            "rugby_20",
+            "basketball_31",
+            "rugby_38",
+            "race_25",
+            "rugby_4",
+            "ice_hockey_14",
+            "baseball_29",
+            "rugby_26",
+            "race_1",
+            "ice_hockey_8",
+            "basketball_40",
+            "basketball_1",
+            "american_football_39",
+            "soccer_16",
+            "race_13",
+            "volleyball_19",
+            "volleyball_2",
+            "rugby_32",
+            "american_football_22",
+            "ice_hockey_11",
+            "rugby_34",
+            "soccer_3",
+            "american_football_25",
+            "volleyball_11"
+          ]
+        },
+        "valen10-valen6": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -1.2578616352201257,
+              3.1545741324921135
+            ],
+            "improved": 8,
+            "mean_pp": 0.9433962264150944,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 305,
+            "worse": 5
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              0.5385611551753369,
+              1.2985998345235474
+            ],
+            "improved": 157,
+            "mean_pp": 0.9164658432306546,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 61,
+            "worse": 100
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              0.3304725983150393,
+              0.8624809859585033
+            ],
+            "improved": 157,
+            "mean_pp": 0.5958145078617813,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 60,
+            "worse": 101
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              0.3443153721200643,
+              0.7537509138103842
+            ],
+            "improved": 171,
+            "mean_pp": 0.5479318940879755,
+            "n_cases": 318,
+            "n_source_videos": 317,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 34,
+            "worse": 113
+          },
+          "gained_first": [
+            "baseball_11",
+            "race_4",
+            "volleyball_32",
+            "rugby_18",
+            "basketball_29",
+            "race_26",
+            "baseball_24",
+            "baseball_28"
+          ],
+          "lost_first": [
+            "rugby_2",
+            "baseball_18",
+            "basketball_31",
+            "basketball_40",
+            "ice_hockey_11"
+          ]
+        }
+      },
+      "sources": 317
+    },
+    "gemini20": {
+      "cost": {
+        "extra_down": 3,
+        "extra_pass": 47,
+        "extra_up": 44,
+        "forward_seconds": 67.69546222989447,
+        "fresh": 43,
+        "input_tokens": 490639,
+        "reused": 157
+      },
+      "games": 20,
+      "metrics": {
+        "gemini10": {
+          "HL-Hit1": 55.0,
+          "HL-Hitk": 29.786004110294165,
+          "HL-IoU": 18.082103124218655,
+          "HL-mAP": 23.51084471458521,
+          "hit_games": 11
+        },
+        "valen10": {
+          "HL-Hit1": 60.0,
+          "HL-Hitk": 23.861105448309132,
+          "HL-IoU": 14.000420904864644,
+          "HL-mAP": 21.88263661306852,
+          "hit_games": 12
+        },
+        "valen6": {
+          "HL-Hit1": 65.0,
+          "HL-Hitk": 23.35003266145924,
+          "HL-IoU": 13.639475308805046,
+          "HL-mAP": 21.686352167655613,
+          "hit_games": 13
+        }
+      },
+      "paired": {
+        "gemini10-valen10": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -40.0,
+              30.0
+            ],
+            "improved": 5,
+            "mean_pp": -5.0,
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 9,
+            "worse": 6
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              2.369791187796226,
+              9.206035919466622
+            ],
+            "improved": 15,
+            "mean_pp": 5.924898661985024,
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 5
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              1.6607710566077838,
+              6.364712168732394
+            ],
+            "improved": 15,
+            "mean_pp": 4.08168221935401,
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 5
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -1.193600467379377,
+              4.839118112991788
+            ],
+            "improved": 14,
+            "mean_pp": 1.628208101516688,
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 6
+          },
+          "gained_first": [
+            "rugby_2",
+            "rugby_6",
+            "american_football_21",
+            "baseball_5",
+            "volleyball_38"
+          ],
+          "lost_first": [
+            "soccer_27",
+            "baseball_7",
+            "ice_hockey_36",
+            "ice_hockey_22",
+            "race_24",
+            "race_22"
+          ]
+        },
+        "valen10-valen6": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -15.0,
+              0.0
+            ],
+            "improved": 0,
+            "mean_pp": -5.0,
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 19,
+            "worse": 1
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.9285264550836829,
+              2.063166111247323
+            ],
+            "improved": 8,
+            "mean_pp": 0.5110727868498914,
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 4,
+            "worse": 8
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.5436775210429782,
+              1.3434843974924064
+            ],
+            "improved": 8,
+            "mean_pp": 0.3609455960595976,
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 4,
+            "worse": 8
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.2445484640735605,
+              0.7706675174651086
+            ],
+            "improved": 6,
+            "mean_pp": 0.19628444541290876,
+            "n_cases": 20,
+            "n_source_videos": 20,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 3,
+            "worse": 11
+          },
+          "gained_first": [],
+          "lost_first": [
+            "rugby_2"
+          ]
+        }
+      },
+      "sources": 20
+    },
+    "new19": {
+      "cost": {
+        "extra_down": 3,
+        "extra_pass": 47,
+        "extra_up": 44,
+        "forward_seconds": 62.17157549597323,
+        "fresh": 40,
+        "input_tokens": 457528,
+        "reused": 150
+      },
+      "games": 19,
+      "metrics": {
+        "gemini10": {
+          "HL-Hit1": 52.63157894736842,
+          "HL-Hitk": 28.76072814875938,
+          "HL-IoU": 17.313567302998628,
+          "HL-mAP": 21.627692889530636,
+          "hit_games": 10
+        },
+        "valen10": {
+          "HL-Hit1": 57.89473684210526,
+          "HL-Hitk": 23.450838130516292,
+          "HL-IoU": 13.747575521539371,
+          "HL-mAP": 21.101284290780306,
+          "hit_games": 11
+        },
+        "valen6": {
+          "HL-Hit1": 63.1578947368421,
+          "HL-Hitk": 22.912866775937452,
+          "HL-IoU": 13.367632788845055,
+          "HL-mAP": 20.894669085082512,
+          "hit_games": 12
+        }
+      },
+      "paired": {
+        "gemini10-valen10": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -36.8421052631579,
+              26.31578947368421
+            ],
+            "improved": 5,
+            "mean_pp": -5.2631578947368425,
+            "n_cases": 19,
+            "n_source_videos": 19,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 8,
+            "worse": 6
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              1.716265038054647,
+              8.503593021420677
+            ],
+            "improved": 14,
+            "mean_pp": 5.30989001824309,
+            "n_cases": 19,
+            "n_source_videos": 19,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 5
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              1.165888899780198,
+              5.657553010346169
+            ],
+            "improved": 14,
+            "mean_pp": 3.5659917814592568,
+            "n_cases": 19,
+            "n_source_videos": 19,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 5
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -1.7970496592375806,
+              2.7508383355805166
+            ],
+            "improved": 13,
+            "mean_pp": 0.5264085987503225,
+            "n_cases": 19,
+            "n_source_videos": 19,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 0,
+            "worse": 6
+          },
+          "gained_first": [
+            "rugby_2",
+            "rugby_6",
+            "american_football_21",
+            "baseball_5",
+            "volleyball_38"
+          ],
+          "lost_first": [
+            "soccer_27",
+            "baseball_7",
+            "ice_hockey_36",
+            "ice_hockey_22",
+            "race_24",
+            "race_22"
+          ]
+        },
+        "valen10-valen6": {
+          "HL-Hit1": {
+            "bootstrap_95ci_pp": [
+              -15.789473684210526,
+              0.0
+            ],
+            "improved": 0,
+            "mean_pp": -5.2631578947368425,
+            "n_cases": 19,
+            "n_source_videos": 19,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 18,
+            "worse": 1
+          },
+          "HL-Hitk": {
+            "bootstrap_95ci_pp": [
+              -0.9832565210417521,
+              2.2159774992349344
+            ],
+            "improved": 8,
+            "mean_pp": 0.537971354578833,
+            "n_cases": 19,
+            "n_source_videos": 19,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 3,
+            "worse": 8
+          },
+          "HL-IoU": {
+            "bootstrap_95ci_pp": [
+              -0.5793399215116547,
+              1.4174986679789363
+            ],
+            "improved": 8,
+            "mean_pp": 0.3799427326943132,
+            "n_cases": 19,
+            "n_source_videos": 19,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 3,
+            "worse": 8
+          },
+          "HL-mAP": {
+            "bootstrap_95ci_pp": [
+              -0.25780054201942765,
+              0.8102579725909463
+            ],
+            "improved": 6,
+            "mean_pp": 0.2066152056977987,
+            "n_cases": 19,
+            "n_source_videos": 19,
+            "resamples": 10000,
+            "resampling_unit": "source_video",
+            "seed": 42,
+            "unchanged": 2,
+            "worse": 11
+          },
+          "gained_first": [],
+          "lost_first": [
+            "rugby_2"
+          ]
+        }
+      },
+      "sources": 19
+    }
+  },
+  "labels_sha256": "dea5697c5a736a9c7c2a926528ade204d6c75a56f1b9f8862808a76d763992f3",
+  "official_all318_rounded": {
+    "HL-Hit1": 54.4,
+    "HL-Hitk": 23.3,
+    "HL-IoU": 13.71,
+    "HL-mAP": 20.78
+  },
+  "official_evaluator_sha256": "fbf9191cae964fdc1461c0f6a47b6b854df7aff7bc89ed3210814be617f9ef0d",
+  "prediction_seal_sha256": "9b6239742ee35cbe7a40a2f4660402a8e9c48355eb9b7bf6848cb43fbeeb8429",
+  "protocol_sha256": "3c7f513501a123a84582184819f258ddb1ea5ca8584626a6e8d8d562d92c33ae"
+}
