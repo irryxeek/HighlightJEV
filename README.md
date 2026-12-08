@@ -1,5 +1,7 @@
 # HighlightJEV：视频高光检测与预算选片
 
+体育高光的当前流程采用 32 窗初评、十事件复评。[实验主线与 M1–M3 框图](docs/highlightjev_mainline.md)
+
 12 月 6 日技术报告介绍逐窗评分、候选复评和两秒排序，并附三库结果与篮球错例。[新版技术报告](docs/highlightjev_technical_report_2026-12-06.md) · [文档索引](docs/README.md)
 
 **12 月 3 日技术说明**覆盖 M1–M6 的输入、模型判断和写回，以及三库结果和 SVHighlights 318 场配对实验。[技术说明与实验结果](docs/highlightjev_technical_report_2026-12-03.md)

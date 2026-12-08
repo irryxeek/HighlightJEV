@@ -1,0 +1,6769 @@
+{
+  "groups": {
+    "added294": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -6.825938566552901,
+                2.7027027027027026
+              ],
+              "improved": 22,
+              "mean_pp": -2.0408163265306123,
+              "n_cases": 294,
+              "n_source_videos": 293,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 244,
+              "worse": 28
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.13462818083303027,
+                0.2527274751361926
+              ],
+              "improved": 164,
+              "mean_pp": 0.06251913489645236,
+              "n_cases": 294,
+              "n_source_videos": 293,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 130
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -5.067997022446175,
+                4.09556313993174
+              ],
+              "improved": 23,
+              "mean_pp": -0.3401360544217687,
+              "n_cases": 294,
+              "n_source_videos": 293,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 247,
+              "worse": 24
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.10142634296339399,
+                0.2421305649158413
+              ],
+              "improved": 159,
+              "mean_pp": 0.07023388890418313,
+              "n_cases": 294,
+              "n_source_videos": 293,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 135
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -5.802047781569966,
+                3.389830508474576
+              ],
+              "improved": 22,
+              "mean_pp": -1.3605442176870748,
+              "n_cases": 294,
+              "n_source_videos": 293,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 246,
+              "worse": 26
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.16371392648739416,
+                0.34944545423523615
+              ],
+              "improved": 159,
+              "mean_pp": 0.09337853372290258,
+              "n_cases": 294,
+              "n_source_videos": 293,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 135
+            }
+          },
+          "mae": 0.023027276424671988,
+          "rho": 0.9114447189381586,
+          "same_seeds": 1234,
+          "total_seeds": 1764
+        }
+      },
+      "games": 294,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 21466.9212256599,
+          "input_tokens": 103026502,
+          "max_input_tokens": null,
+          "requests": 2352
+        },
+        "64": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 27706.750900843064,
+          "input_tokens": 93393106,
+          "max_input_tokens": 79768,
+          "requests": 1176
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 45.23809523809524,
+          "direct_audio_HL-Hitk": 21.283562829866543,
+          "direct_audio_HL-IoU": 12.30984068854153,
+          "direct_audio_HL-mAP": 19.174269027938227,
+          "event_positive_bins": 19073,
+          "hit1_games": {
+            "direct_audio": 133,
+            "m1": 105,
+            "mt": 154
+          },
+          "m1_HL-Hit1": 35.714285714285715,
+          "m1_HL-Hitk": 19.54487971621896,
+          "m1_HL-IoU": 11.367080936768323,
+          "m1_HL-mAP": 17.300943226040136,
+          "mt_HL-Hit1": 52.38095238095238,
+          "mt_HL-Hitk": 22.337421736545267,
+          "mt_HL-IoU": 13.063254077536527,
+          "mt_HL-mAP": 20.14060581468454,
+          "positive_bins": 78351
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 43.197278911564624,
+          "direct_audio_HL-Hitk": 21.43428833557122,
+          "direct_audio_HL-IoU": 12.390714592616128,
+          "direct_audio_HL-mAP": 19.236788162834678,
+          "event_positive_bins": 19248,
+          "hit1_games": {
+            "direct_audio": 127,
+            "m1": 104,
+            "mt": 150
+          },
+          "m1_HL-Hit1": 35.374149659863946,
+          "m1_HL-Hitk": 19.79715214354661,
+          "m1_HL-IoU": 11.460612064107835,
+          "m1_HL-mAP": 17.371177114944317,
+          "mt_HL-Hit1": 51.02040816326531,
+          "mt_HL-Hitk": 22.381820836285872,
+          "mt_HL-IoU": 13.074322180439598,
+          "mt_HL-mAP": 20.233984348407446,
+          "positive_bins": 78351
+        }
+      },
+      "source_videos": 293
+    },
+    "disjoint116": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -15.517241379310345,
+                -2.586206896551724
+              ],
+              "improved": 3,
+              "mean_pp": -8.620689655172415,
+              "n_cases": 116,
+              "n_source_videos": 116,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 100,
+              "worse": 13
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.09146086522329486,
+                0.4033507722867303
+              ],
+              "improved": 68,
+              "mean_pp": 0.16253266924735182,
+              "n_cases": 116,
+              "n_source_videos": 116,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 48
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -7.758620689655173,
+                4.310344827586207
+              ],
+              "improved": 6,
+              "mean_pp": -1.7241379310344827,
+              "n_cases": 116,
+              "n_source_videos": 116,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 102,
+              "worse": 8
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.11714320680156343,
+                0.39603353952112896
+              ],
+              "improved": 64,
+              "mean_pp": 0.13559171879722695,
+              "n_cases": 116,
+              "n_source_videos": 116,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 52
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -7.758620689655173,
+                5.172413793103448
+              ],
+              "improved": 7,
+              "mean_pp": -0.8620689655172413,
+              "n_cases": 116,
+              "n_source_videos": 116,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 101,
+              "worse": 8
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                0.0359788155510694,
+                0.6369678291671245
+              ],
+              "improved": 73,
+              "mean_pp": 0.3300554002206518,
+              "n_cases": 116,
+              "n_source_videos": 116,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 43
+            }
+          },
+          "mae": 0.023399636600551995,
+          "rho": 0.9099573195456231,
+          "same_seeds": 488,
+          "total_seeds": 696
+        }
+      },
+      "games": 116,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 8469.355138781131,
+          "input_tokens": 40646714,
+          "max_input_tokens": null,
+          "requests": 928
+        },
+        "64": {
+          "configured_arm_failed_attempts": 1,
+          "forward_seconds": 10950.128157207393,
+          "input_tokens": 36846134,
+          "max_input_tokens": 79768,
+          "requests": 464
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 43.10344827586207,
+          "direct_audio_HL-Hitk": 17.99970888526363,
+          "direct_audio_HL-IoU": 10.266890127564439,
+          "direct_audio_HL-mAP": 17.127933410589574,
+          "event_positive_bins": 6426,
+          "hit1_games": {
+            "direct_audio": 50,
+            "m1": 33,
+            "mt": 59
+          },
+          "m1_HL-Hit1": 28.448275862068964,
+          "m1_HL-Hitk": 15.86440305346716,
+          "m1_HL-IoU": 9.106839032442712,
+          "m1_HL-mAP": 15.328984723298634,
+          "mt_HL-Hit1": 50.86206896551724,
+          "mt_HL-Hitk": 18.938579753273366,
+          "mt_HL-IoU": 10.950530383562858,
+          "mt_HL-mAP": 18.012255257266332,
+          "positive_bins": 31688
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 34.48275862068966,
+          "direct_audio_HL-Hitk": 18.255300696978743,
+          "direct_audio_HL-IoU": 10.409255819896403,
+          "direct_audio_HL-mAP": 17.29046607983692,
+          "event_positive_bins": 6601,
+          "hit1_games": {
+            "direct_audio": 40,
+            "m1": 31,
+            "mt": 58
+          },
+          "m1_HL-Hit1": 26.724137931034484,
+          "m1_HL-Hitk": 16.664311187818257,
+          "m1_HL-IoU": 9.485877852799712,
+          "m1_HL-mAP": 15.464576442095863,
+          "mt_HL-Hit1": 50.0,
+          "mt_HL-Hitk": 19.400999989920674,
+          "mt_HL-IoU": 11.2663475262529,
+          "mt_HL-mAP": 18.342310657486983,
+          "positive_bins": 31688
+        }
+      },
+      "source_videos": 116
+    },
+    "full318": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -6.94006309148265,
+                1.8927444794952681
+              ],
+              "improved": 23,
+              "mean_pp": -2.5157232704402515,
+              "n_cases": 318,
+              "n_source_videos": 317,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 264,
+              "worse": 31
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.09506312060115867,
+                0.26724272037805585
+              ],
+              "improved": 177,
+              "mean_pp": 0.08700814786208312,
+              "n_cases": 318,
+              "n_source_videos": 317,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 141
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -4.702194357366771,
+                4.088050314465409
+              ],
+              "improved": 24,
+              "mean_pp": -0.31446540880503143,
+              "n_cases": 318,
+              "n_source_videos": 317,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 269,
+              "worse": 25
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.09239603681233285,
+                0.23624287210450878
+              ],
+              "improved": 170,
+              "mean_pp": 0.07166796466765231,
+              "n_cases": 318,
+              "n_source_videos": 317,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 148
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -5.3627760252365935,
+                3.470031545741325
+              ],
+              "improved": 25,
+              "mean_pp": -0.9433962264150944,
+              "n_cases": 318,
+              "n_source_videos": 317,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 265,
+              "worse": 28
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.09124721413845953,
+                0.4053104289430311
+              ],
+              "improved": 174,
+              "mean_pp": 0.15431517854682839,
+              "n_cases": 318,
+              "n_source_videos": 317,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 144
+            }
+          },
+          "mae": 0.02309774260907622,
+          "rho": 0.9114127159655431,
+          "same_seeds": 1336,
+          "total_seeds": 1908
+        }
+      },
+      "games": 318,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 23228.070363000617,
+          "input_tokens": 111436893,
+          "max_input_tokens": null,
+          "requests": 2544
+        },
+        "64": {
+          "configured_arm_failed_attempts": 1,
+          "forward_seconds": 29978.270104679046,
+          "input_tokens": 101017065,
+          "max_input_tokens": 79768,
+          "requests": 1272
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 46.22641509433962,
+          "direct_audio_HL-Hitk": 21.33940127658983,
+          "direct_audio_HL-IoU": 12.355075254820969,
+          "direct_audio_HL-mAP": 19.222295973129953,
+          "event_positive_bins": 20687,
+          "hit1_games": {
+            "direct_audio": 147,
+            "m1": 112,
+            "mt": 170
+          },
+          "m1_HL-Hit1": 35.22012578616352,
+          "m1_HL-Hitk": 19.572759094163086,
+          "m1_HL-IoU": 11.390420781252216,
+          "m1_HL-mAP": 17.34737673835317,
+          "mt_HL-Hit1": 53.459119496855344,
+          "mt_HL-Hitk": 22.38764145473968,
+          "mt_HL-IoU": 13.115763749189828,
+          "mt_HL-mAP": 20.236958287066585,
+          "positive_bins": 85513
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 43.710691823899374,
+          "direct_audio_HL-Hitk": 21.525480168168382,
+          "direct_audio_HL-IoU": 12.45461778418239,
+          "direct_audio_HL-mAP": 19.30930412099204,
+          "event_positive_bins": 20993,
+          "hit1_games": {
+            "direct_audio": 139,
+            "m1": 111,
+            "mt": 167
+          },
+          "m1_HL-Hit1": 34.905660377358494,
+          "m1_HL-Hitk": 19.87415933842793,
+          "m1_HL-IoU": 11.510264925731683,
+          "m1_HL-mAP": 17.41904470302082,
+          "mt_HL-Hit1": 52.515723270440255,
+          "mt_HL-Hitk": 22.552539569629687,
+          "mt_HL-IoU": 13.213561813850587,
+          "mt_HL-mAP": 20.391273465613416,
+          "positive_bins": 85513
+        }
+      },
+      "source_videos": 317
+    },
+    "original201": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -4.975124378109452,
+                6.965174129353234
+              ],
+              "improved": 20,
+              "mean_pp": 0.9950248756218906,
+              "n_cases": 201,
+              "n_source_videos": 201,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 163,
+              "worse": 18
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.18873331172483088,
+                0.304563032840135
+              ],
+              "improved": 109,
+              "mean_pp": 0.06196149676932554,
+              "n_cases": 201,
+              "n_source_videos": 201,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 92
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -4.477611940298507,
+                6.4800995024873815
+              ],
+              "improved": 18,
+              "mean_pp": 0.9950248756218906,
+              "n_cases": 201,
+              "n_source_videos": 201,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 167,
+              "worse": 16
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.15205927258500257,
+                0.26003740137820336
+              ],
+              "improved": 106,
+              "mean_pp": 0.05592334467559671,
+              "n_cases": 201,
+              "n_source_videos": 201,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 95
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -6.965174129353234,
+                4.975124378109452
+              ],
+              "improved": 18,
+              "mean_pp": -0.9950248756218906,
+              "n_cases": 201,
+              "n_source_videos": 201,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 163,
+              "worse": 20
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.29512690234852984,
+                0.4122273931302012
+              ],
+              "improved": 101,
+              "mean_pp": 0.06675381205351115,
+              "n_cases": 201,
+              "n_source_videos": 201,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 100
+            }
+          },
+          "mae": 0.022945206383687584,
+          "rho": 0.9121754361916669,
+          "same_seeds": 843,
+          "total_seeds": 1206
+        }
+      },
+      "games": 201,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 14680.94787362055,
+          "input_tokens": 70439969,
+          "max_input_tokens": null,
+          "requests": 1608
+        },
+        "64": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 18929.118324296665,
+          "input_tokens": 63853457,
+          "max_input_tokens": 79721,
+          "requests": 804
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 47.76119402985075,
+          "direct_audio_HL-Hitk": 23.1604728454311,
+          "direct_audio_HL-IoU": 13.486578897287558,
+          "direct_audio_HL-mAP": 20.31793320363311,
+          "event_positive_bins": 14134,
+          "hit1_games": {
+            "direct_audio": 96,
+            "m1": 78,
+            "mt": 110
+          },
+          "m1_HL-Hit1": 38.80597014925373,
+          "m1_HL-Hitk": 21.62025966814541,
+          "m1_HL-IoU": 12.643245749096847,
+          "m1_HL-mAP": 18.415772295685567,
+          "mt_HL-Hit1": 54.72636815920398,
+          "mt_HL-Hitk": 24.256317070783616,
+          "mt_HL-IoU": 14.278303994284151,
+          "mt_HL-mAP": 21.377421085144725,
+          "positive_bins": 53537
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 48.756218905472636,
+          "direct_audio_HL-Hitk": 23.333272699641853,
+          "direct_audio_HL-IoU": 13.58111533319114,
+          "direct_audio_HL-mAP": 20.37989470040244,
+          "event_positive_bins": 14271,
+          "hit1_games": {
+            "direct_audio": 98,
+            "m1": 80,
+            "mt": 108
+          },
+          "m1_HL-Hit1": 39.80099502487562,
+          "m1_HL-Hitk": 21.651010584023485,
+          "m1_HL-IoU": 12.630046057528217,
+          "m1_HL-mAP": 18.471695640361165,
+          "mt_HL-Hit1": 53.73134328358209,
+          "mt_HL-Hitk": 24.27106095013985,
+          "mt_HL-IoU": 14.267980228250522,
+          "mt_HL-mAP": 21.444174897198238,
+          "positive_bins": 53537
+        }
+      },
+      "source_videos": 201
+    },
+    "pilot24": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -25.0,
+                8.333333333333334
+              ],
+              "improved": 1,
+              "mean_pp": -8.333333333333334,
+              "n_cases": 24,
+              "n_source_videos": 24,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 20,
+              "worse": 3
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.08777275817077015,
+                0.8962708575998306
+              ],
+              "improved": 13,
+              "mean_pp": 0.3869985566910599,
+              "n_cases": 24,
+              "n_source_videos": 24,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 11
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -12.5,
+                12.5
+              ],
+              "improved": 1,
+              "mean_pp": 0.0,
+              "n_cases": 24,
+              "n_source_videos": 24,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 22,
+              "worse": 1
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.3688935260264532,
+                0.5627633836873139
+              ],
+              "improved": 11,
+              "mean_pp": 0.08923539277014965,
+              "n_cases": 24,
+              "n_source_videos": 24,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 13
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -12.5,
+                20.833333333333332
+              ],
+              "improved": 3,
+              "mean_pp": 4.166666666666667,
+              "n_cases": 24,
+              "n_source_videos": 24,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 19,
+              "worse": 2
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                0.00443477851850991,
+                1.9383892448958635
+              ],
+              "improved": 15,
+              "mean_pp": 0.9007890776399199,
+              "n_cases": 24,
+              "n_source_videos": 24,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 9
+            }
+          },
+          "mae": 0.023960953368028073,
+          "rho": 0.9110206795510031,
+          "same_seeds": 102,
+          "total_seeds": 144
+        }
+      },
+      "games": 24,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 1761.1491373407189,
+          "input_tokens": 8410391,
+          "max_input_tokens": null,
+          "requests": 192
+        },
+        "64": {
+          "configured_arm_failed_attempts": 1,
+          "forward_seconds": 2271.519203835982,
+          "input_tokens": 7623959,
+          "max_input_tokens": 79650,
+          "requests": 96
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 58.333333333333336,
+          "direct_audio_HL-Hitk": 22.023422248950066,
+          "direct_audio_HL-IoU": 12.909198691744109,
+          "direct_audio_HL-mAP": 19.810626051728587,
+          "event_positive_bins": 1614,
+          "hit1_games": {
+            "direct_audio": 14,
+            "m1": 7,
+            "mt": 16
+          },
+          "m1_HL-Hit1": 29.166666666666668,
+          "m1_HL-Hitk": 19.91428147397859,
+          "m1_HL-IoU": 11.676333876179905,
+          "m1_HL-mAP": 17.916187264187847,
+          "mt_HL-Hit1": 66.66666666666667,
+          "mt_HL-Hitk": 23.0028330026212,
+          "mt_HL-IoU": 13.759007226942776,
+          "mt_HL-mAP": 21.417276073746603,
+          "positive_bins": 7162
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 50.0,
+          "direct_audio_HL-Hitk": 22.64258011748363,
+          "direct_audio_HL-IoU": 13.237431880869083,
+          "direct_audio_HL-mAP": 20.197624608419645,
+          "event_positive_bins": 1745,
+          "hit1_games": {
+            "direct_audio": 12,
+            "m1": 7,
+            "mt": 17
+          },
+          "m1_HL-Hit1": 29.166666666666668,
+          "m1_HL-Hitk": 20.81749747572407,
+          "m1_HL-IoU": 12.118512480623792,
+          "m1_HL-mAP": 18.005422656957997,
+          "mt_HL-Hit1": 70.83333333333333,
+          "mt_HL-Hitk": 24.643844053091456,
+          "mt_HL-IoU": 14.919247323135204,
+          "mt_HL-mAP": 22.31806515138652,
+          "positive_bins": 7162
+        }
+      },
+      "source_videos": 24
+    },
+    "sport_american_football": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -12.5,
+                12.5
+              ],
+              "improved": 3,
+              "mean_pp": 0.0,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 34,
+              "worse": 3
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.26331943504198774,
+                0.24581249453613174
+              ],
+              "improved": 19,
+              "mean_pp": -0.012704053605807175,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 21
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -12.5,
+                12.5
+              ],
+              "improved": 3,
+              "mean_pp": 0.0,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 34,
+              "worse": 3
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.2136930103599003,
+                0.12679703198587133
+              ],
+              "improved": 17,
+              "mean_pp": -0.04597545492985065,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 23
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -22.5,
+                7.5
+              ],
+              "improved": 3,
+              "mean_pp": -7.5,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 31,
+              "worse": 6
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.5100904292211168,
+                0.010238940971233814
+              ],
+              "improved": 15,
+              "mean_pp": -0.24295313620598974,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 25
+            }
+          },
+          "mae": 0.02193539995213119,
+          "rho": 0.9177471425097273,
+          "same_seeds": 166,
+          "total_seeds": 240
+        }
+      },
+      "games": 40,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 2918.4053311492316,
+          "input_tokens": 14035360,
+          "max_input_tokens": null,
+          "requests": 320
+        },
+        "64": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 3772.0386760600377,
+          "input_tokens": 12723752,
+          "max_input_tokens": 79680,
+          "requests": 160
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 52.5,
+          "direct_audio_HL-Hitk": 17.568257023905925,
+          "direct_audio_HL-IoU": 9.722076757937426,
+          "direct_audio_HL-mAP": 16.25020706763474,
+          "event_positive_bins": 2640,
+          "hit1_games": {
+            "direct_audio": 21,
+            "m1": 21,
+            "mt": 25
+          },
+          "m1_HL-Hit1": 52.5,
+          "m1_HL-Hitk": 15.016160492392931,
+          "m1_HL-IoU": 8.227027438961358,
+          "m1_HL-mAP": 13.879925385361137,
+          "mt_HL-Hit1": 62.5,
+          "mt_HL-Hitk": 16.53626873774921,
+          "mt_HL-IoU": 9.129465769721815,
+          "mt_HL-mAP": 16.114098715535533,
+          "positive_bins": 15837
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 52.5,
+          "direct_audio_HL-Hitk": 18.021827867644426,
+          "direct_audio_HL-IoU": 9.98595713346559,
+          "direct_audio_HL-mAP": 16.237503014028935,
+          "event_positive_bins": 2520,
+          "hit1_games": {
+            "direct_audio": 21,
+            "m1": 21,
+            "mt": 22
+          },
+          "m1_HL-Hit1": 52.5,
+          "m1_HL-Hitk": 15.4249286686812,
+          "m1_HL-IoU": 8.478224084938395,
+          "m1_HL-mAP": 13.833949930431285,
+          "mt_HL-Hit1": 55.0,
+          "mt_HL-Hitk": 15.860794457774688,
+          "mt_HL-IoU": 8.711834422378585,
+          "mt_HL-mAP": 15.871145579329546,
+          "positive_bins": 15837
+        }
+      },
+      "source_videos": 40
+    },
+    "sport_baseball": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -25.0,
+                7.5
+              ],
+              "improved": 4,
+              "mean_pp": -7.5,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 29,
+              "worse": 7
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.3176231567407578,
+                0.4200976169422478
+              ],
+              "improved": 24,
+              "mean_pp": 0.057515851007419114,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 16
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -12.5,
+                22.5
+              ],
+              "improved": 7,
+              "mean_pp": 5.0,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 28,
+              "worse": 5
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.15298289881308338,
+                0.3463226256786121
+              ],
+              "improved": 21,
+              "mean_pp": 0.09652308250620445,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 19
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -22.5,
+                7.5
+              ],
+              "improved": 3,
+              "mean_pp": -7.5,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 31,
+              "worse": 6
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.5157338111750976,
+                0.17924149404019765
+              ],
+              "improved": 20,
+              "mean_pp": -0.1490535149420001,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 20
+            }
+          },
+          "mae": 0.02388309334008709,
+          "rho": 0.90190046349279,
+          "same_seeds": 178,
+          "total_seeds": 240
+        }
+      },
+      "games": 40,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 2906.4909220151603,
+          "input_tokens": 14020054,
+          "max_input_tokens": null,
+          "requests": 320
+        },
+        "64": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 3803.6603580431547,
+          "input_tokens": 12706698,
+          "max_input_tokens": 79678,
+          "requests": 160
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 47.5,
+          "direct_audio_HL-Hitk": 16.771350261991728,
+          "direct_audio_HL-IoU": 9.227835986001201,
+          "direct_audio_HL-mAP": 12.154736477839984,
+          "event_positive_bins": 2220,
+          "hit1_games": {
+            "direct_audio": 19,
+            "m1": 13,
+            "mt": 20
+          },
+          "m1_HL-Hit1": 32.5,
+          "m1_HL-Hitk": 14.596352322867187,
+          "m1_HL-IoU": 7.98160224475402,
+          "m1_HL-mAP": 9.659622964640109,
+          "mt_HL-Hit1": 50.0,
+          "mt_HL-Hitk": 16.783463677022002,
+          "mt_HL-IoU": 9.238061059839453,
+          "mt_HL-mAP": 12.305778720363914,
+          "positive_bins": 9545
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 40.0,
+          "direct_audio_HL-Hitk": 16.36942342544207,
+          "direct_audio_HL-IoU": 9.005311308975017,
+          "direct_audio_HL-mAP": 12.212252328847402,
+          "event_positive_bins": 2117,
+          "hit1_games": {
+            "direct_audio": 16,
+            "m1": 15,
+            "mt": 17
+          },
+          "m1_HL-Hit1": 37.5,
+          "m1_HL-Hitk": 14.62035628746391,
+          "m1_HL-IoU": 7.947275664032635,
+          "m1_HL-mAP": 9.756146047146313,
+          "mt_HL-Hit1": 42.5,
+          "mt_HL-Hitk": 16.553563976623085,
+          "mt_HL-IoU": 9.083106590664716,
+          "mt_HL-mAP": 12.156725205421914,
+          "positive_bins": 9545
+        }
+      },
+      "source_videos": 40
+    },
+    "sport_basketball": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -17.5,
+                0.0
+              ],
+              "improved": 0,
+              "mean_pp": -7.5,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 37,
+              "worse": 3
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                0.07205559000274685,
+                0.5686572298525397
+              ],
+              "improved": 28,
+              "mean_pp": 0.3150488570248478,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 12
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -7.5,
+                0.0
+              ],
+              "improved": 0,
+              "mean_pp": -2.5,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 39,
+              "worse": 1
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.03169313673246055,
+                0.41397750506326436
+              ],
+              "improved": 25,
+              "mean_pp": 0.1785225894906558,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 15
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -15.0,
+                5.0
+              ],
+              "improved": 1,
+              "mean_pp": -5.0,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 36,
+              "worse": 3
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                0.12557646167628864,
+                0.8331235610619888
+              ],
+              "improved": 30,
+              "mean_pp": 0.47624328772854757,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 10
+            }
+          },
+          "mae": 0.02331054515024992,
+          "rho": 0.9024320675497826,
+          "same_seeds": 159,
+          "total_seeds": 240
+        }
+      },
+      "games": 40,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 2933.825895117072,
+          "input_tokens": 14009692,
+          "max_input_tokens": null,
+          "requests": 320
+        },
+        "64": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 3755.90526522859,
+          "input_tokens": 12699824,
+          "max_input_tokens": 79428,
+          "requests": 160
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 20.0,
+          "direct_audio_HL-Hitk": 10.398589657467362,
+          "direct_audio_HL-IoU": 5.568390659186255,
+          "direct_audio_HL-mAP": 12.618924018664758,
+          "event_positive_bins": 1243,
+          "hit1_games": {
+            "direct_audio": 8,
+            "m1": 3,
+            "mt": 13
+          },
+          "m1_HL-Hit1": 7.5,
+          "m1_HL-Hitk": 8.310083007999717,
+          "m1_HL-IoU": 4.486975288341971,
+          "m1_HL-mAP": 11.790922542585426,
+          "mt_HL-Hit1": 32.5,
+          "mt_HL-Hitk": 10.658189651510682,
+          "mt_HL-IoU": 5.7637780993464744,
+          "mt_HL-mAP": 13.047753265639244,
+          "positive_bins": 11789
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 12.5,
+          "direct_audio_HL-Hitk": 10.619638266644586,
+          "direct_audio_HL-IoU": 5.691709372720576,
+          "direct_audio_HL-mAP": 12.933972875689609,
+          "event_positive_bins": 1411,
+          "hit1_games": {
+            "direct_audio": 5,
+            "m1": 2,
+            "mt": 11
+          },
+          "m1_HL-Hit1": 5.0,
+          "m1_HL-Hitk": 9.181981274182785,
+          "m1_HL-IoU": 4.849608013313673,
+          "m1_HL-mAP": 11.96944513207608,
+          "mt_HL-Hit1": 27.5,
+          "mt_HL-Hitk": 11.338653468914476,
+          "mt_HL-IoU": 6.1447539735240015,
+          "mt_HL-mAP": 13.523996553367795,
+          "positive_bins": 11789
+        }
+      },
+      "source_videos": 40
+    },
+    "sport_ice_hockey": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -17.5,
+                7.5
+              ],
+              "improved": 2,
+              "mean_pp": -5.0,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 34,
+              "worse": 4
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -1.3775372664188015,
+                -0.1962917724889392
+              ],
+              "improved": 15,
+              "mean_pp": -0.7736301140772104,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 25
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -12.5,
+                17.5
+              ],
+              "improved": 5,
+              "mean_pp": 2.5,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 31,
+              "worse": 4
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -1.1057019060745488,
+                -0.08274769471310309
+              ],
+              "improved": 17,
+              "mean_pp": -0.5952054803789386,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 23
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -12.5,
+                12.5
+              ],
+              "improved": 3,
+              "mean_pp": 0.0,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 34,
+              "worse": 3
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -1.1634628341777145,
+                0.3185466174820381
+              ],
+              "improved": 17,
+              "mean_pp": -0.42674349347271257,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 23
+            }
+          },
+          "mae": 0.025024976219818702,
+          "rho": 0.9164550669489584,
+          "same_seeds": 170,
+          "total_seeds": 240
+        }
+      },
+      "games": 40,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 2941.201670382172,
+          "input_tokens": 14029838,
+          "max_input_tokens": null,
+          "requests": 320
+        },
+        "64": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 3780.0526275152806,
+          "input_tokens": 12720078,
+          "max_input_tokens": 79554,
+          "requests": 160
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 87.5,
+          "direct_audio_HL-Hitk": 34.48124729114788,
+          "direct_audio_HL-IoU": 21.059078936420768,
+          "direct_audio_HL-mAP": 30.93364022713653,
+          "event_positive_bins": 3700,
+          "hit1_games": {
+            "direct_audio": 35,
+            "m1": 27,
+            "mt": 36
+          },
+          "m1_HL-Hit1": 67.5,
+          "m1_HL-Hitk": 33.77059066797439,
+          "m1_HL-IoU": 20.71862782751095,
+          "m1_HL-mAP": 27.302173029668506,
+          "mt_HL-Hit1": 90.0,
+          "mt_HL-Hitk": 35.5221495995969,
+          "mt_HL-IoU": 21.805399327109086,
+          "mt_HL-mAP": 31.60791738689245,
+          "positive_bins": 10211
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 82.5,
+          "direct_audio_HL-Hitk": 34.0524702798572,
+          "direct_audio_HL-IoU": 20.6999353520293,
+          "direct_audio_HL-mAP": 30.16001011305932,
+          "event_positive_bins": 3682,
+          "hit1_games": {
+            "direct_audio": 33,
+            "m1": 28,
+            "mt": 36
+          },
+          "m1_HL-Hit1": 70.0,
+          "m1_HL-Hitk": 33.20655012297308,
+          "m1_HL-IoU": 20.29400240776766,
+          "m1_HL-mAP": 26.706967549289566,
+          "mt_HL-Hit1": 90.0,
+          "mt_HL-Hitk": 34.81795272477487,
+          "mt_HL-IoU": 21.305985014222497,
+          "mt_HL-mAP": 31.181173893419736,
+          "positive_bins": 10211
+        }
+      },
+      "source_videos": 40
+    },
+    "sport_race": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -10.0,
+                10.0
+              ],
+              "improved": 2,
+              "mean_pp": 0.0,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 36,
+              "worse": 2
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.5828950359337571,
+                0.6798210573391142
+              ],
+              "improved": 20,
+              "mean_pp": 0.056255567829626596,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 20
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -15.0,
+                5.0
+              ],
+              "improved": 1,
+              "mean_pp": -5.0,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 36,
+              "worse": 3
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.4365965073211853,
+                0.7298275864922692
+              ],
+              "improved": 19,
+              "mean_pp": 0.14513499255212575,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 21
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -5.0,
+                20.0
+              ],
+              "improved": 5,
+              "mean_pp": 7.5,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 33,
+              "worse": 2
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                0.030533002688091167,
+                1.8408051437079327
+              ],
+              "improved": 24,
+              "mean_pp": 0.8766498035720456,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 16
+            }
+          },
+          "mae": 0.021176290515467107,
+          "rho": 0.9103733155470358,
+          "same_seeds": 174,
+          "total_seeds": 240
+        }
+      },
+      "games": 40,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 2906.325452180812,
+          "input_tokens": 14017548,
+          "max_input_tokens": null,
+          "requests": 320
+        },
+        "64": {
+          "configured_arm_failed_attempts": 1,
+          "forward_seconds": 3768.4583435350796,
+          "input_tokens": 12705024,
+          "max_input_tokens": 79768,
+          "requests": 160
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 40.0,
+          "direct_audio_HL-Hitk": 23.958195960053427,
+          "direct_audio_HL-IoU": 13.918004896210698,
+          "direct_audio_HL-mAP": 21.586943376095427,
+          "event_positive_bins": 3339,
+          "hit1_games": {
+            "direct_audio": 16,
+            "m1": 17,
+            "mt": 17
+          },
+          "m1_HL-Hit1": 42.5,
+          "m1_HL-Hitk": 23.28251281025389,
+          "m1_HL-IoU": 13.659014311006064,
+          "m1_HL-mAP": 20.429135993344648,
+          "mt_HL-Hit1": 42.5,
+          "mt_HL-Hitk": 24.070804117883576,
+          "mt_HL-IoU": 13.992209029636303,
+          "mt_HL-mAP": 22.922219425968773,
+          "positive_bins": 13795
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 40.0,
+          "direct_audio_HL-Hitk": 24.30479316249176,
+          "direct_audio_HL-IoU": 14.108859610817408,
+          "direct_audio_HL-mAP": 21.64319894392505,
+          "event_positive_bins": 3561,
+          "hit1_games": {
+            "direct_audio": 16,
+            "m1": 15,
+            "mt": 20
+          },
+          "m1_HL-Hit1": 37.5,
+          "m1_HL-Hitk": 23.30096158229448,
+          "m1_HL-IoU": 13.580004544563284,
+          "m1_HL-mAP": 20.57427098589677,
+          "mt_HL-Hit1": 50.0,
+          "mt_HL-Hitk": 25.655942237347453,
+          "mt_HL-IoU": 15.037921362527943,
+          "mt_HL-mAP": 23.79886922954082,
+          "positive_bins": 13795
+        }
+      },
+      "source_videos": 40
+    },
+    "sport_rugby": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -22.5,
+                7.5
+              ],
+              "improved": 3,
+              "mean_pp": -7.5,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 31,
+              "worse": 6
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                0.3854382555588476,
+                1.4895861834893926
+              ],
+              "improved": 29,
+              "mean_pp": 0.9548128648557341,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 11
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -10.0,
+                20.0
+              ],
+              "improved": 5,
+              "mean_pp": 5.0,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 32,
+              "worse": 3
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                0.3913722572784525,
+                1.581723338352297
+              ],
+              "improved": 31,
+              "mean_pp": 0.9817645756281259,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 9
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -7.5,
+                17.5
+              ],
+              "improved": 4,
+              "mean_pp": 5.0,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 34,
+              "worse": 2
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.5281751047674793,
+                1.6920631035535396
+              ],
+              "improved": 26,
+              "mean_pp": 0.6235609466314094,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 14
+            }
+          },
+          "mae": 0.021579025966252073,
+          "rho": 0.9096546871423665,
+          "same_seeds": 157,
+          "total_seeds": 240
+        }
+      },
+      "games": 40,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 2922.6076320325956,
+          "input_tokens": 14006996,
+          "max_input_tokens": null,
+          "requests": 320
+        },
+        "64": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 3739.2872070136946,
+          "input_tokens": 12698032,
+          "max_input_tokens": 79419,
+          "requests": 160
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 30.0,
+          "direct_audio_HL-Hitk": 22.3722103665204,
+          "direct_audio_HL-IoU": 12.964101821442165,
+          "direct_audio_HL-mAP": 19.56360016571215,
+          "event_positive_bins": 2485,
+          "hit1_games": {
+            "direct_audio": 12,
+            "m1": 8,
+            "mt": 14
+          },
+          "m1_HL-Hit1": 20.0,
+          "m1_HL-Hitk": 19.123683747375406,
+          "m1_HL-IoU": 11.185372809401763,
+          "m1_HL-mAP": 18.19328295621343,
+          "mt_HL-Hit1": 35.0,
+          "mt_HL-Hitk": 26.500143442693606,
+          "mt_HL-IoU": 15.730211261670206,
+          "mt_HL-mAP": 22.693638737262056,
+          "positive_bins": 7090
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 22.5,
+          "direct_audio_HL-Hitk": 23.13003034871064,
+          "direct_audio_HL-IoU": 13.461119107021881,
+          "direct_audio_HL-mAP": 20.51841303056788,
+          "event_positive_bins": 2650,
+          "hit1_games": {
+            "direct_audio": 9,
+            "m1": 10,
+            "mt": 16
+          },
+          "m1_HL-Hit1": 25.0,
+          "m1_HL-Hitk": 20.575506535963548,
+          "m1_HL-IoU": 11.925334925109876,
+          "m1_HL-mAP": 19.175047531841557,
+          "mt_HL-Hit1": 40.0,
+          "mt_HL-Hitk": 27.445309000486827,
+          "mt_HL-IoU": 16.39490566026901,
+          "mt_HL-mAP": 23.31719968389347,
+          "positive_bins": 7090
+        }
+      },
+      "source_videos": 40
+    },
+    "sport_soccer": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                0.0,
+                13.513513513513514
+              ],
+              "improved": 2,
+              "mean_pp": 5.2631578947368425,
+              "n_cases": 38,
+              "n_source_videos": 37,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 36,
+              "worse": 0
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -1.0412670381886933,
+                0.342976943079174
+              ],
+              "improved": 15,
+              "mean_pp": -0.35100923039463783,
+              "n_cases": 38,
+              "n_source_videos": 37,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 23
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -15.384615384615385,
+                5.405405405405405
+              ],
+              "improved": 1,
+              "mean_pp": -5.2631578947368425,
+              "n_cases": 38,
+              "n_source_videos": 37,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 34,
+              "worse": 3
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -1.049730257263028,
+                0.13207574342107997
+              ],
+              "improved": 17,
+              "mean_pp": -0.4532576512896686,
+              "n_cases": 38,
+              "n_source_videos": 37,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 21
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -10.81081081081081,
+                5.405405405405405
+              ],
+              "improved": 1,
+              "mean_pp": -2.6315789473684212,
+              "n_cases": 38,
+              "n_source_videos": 37,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 35,
+              "worse": 2
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -1.11264241249989,
+                0.5655825208672218
+              ],
+              "improved": 20,
+              "mean_pp": -0.23066643061863085,
+              "n_cases": 38,
+              "n_source_videos": 37,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 18
+            }
+          },
+          "mae": 0.021878358783310226,
+          "rho": 0.9401227322282589,
+          "same_seeds": 175,
+          "total_seeds": 228
+        }
+      },
+      "games": 38,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 2779.8209999638493,
+          "input_tokens": 13308573,
+          "max_input_tokens": null,
+          "requests": 304
+        },
+        "64": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 3599.681157762301,
+          "input_tokens": 12064409,
+          "max_input_tokens": 79431,
+          "requests": 152
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 52.63157894736842,
+          "direct_audio_HL-Hitk": 30.107150437527,
+          "direct_audio_HL-IoU": 18.21648365284489,
+          "direct_audio_HL-mAP": 26.881127366085693,
+          "event_positive_bins": 3138,
+          "hit1_games": {
+            "direct_audio": 20,
+            "m1": 18,
+            "mt": 27
+          },
+          "m1_HL-Hit1": 47.36842105263158,
+          "m1_HL-Hitk": 28.200526926334454,
+          "m1_HL-IoU": 17.106698266302963,
+          "m1_HL-mAP": 24.120737053255397,
+          "mt_HL-Hit1": 71.05263157894737,
+          "mt_HL-Hitk": 33.51504227886635,
+          "mt_HL-IoU": 20.82612408906604,
+          "mt_HL-mAP": 28.876793214527396,
+          "positive_bins": 6642
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 57.89473684210526,
+          "direct_audio_HL-Hitk": 30.189823327099518,
+          "direct_audio_HL-IoU": 18.234261189202726,
+          "direct_audio_HL-mAP": 26.530118135691048,
+          "event_positive_bins": 3122,
+          "hit1_games": {
+            "direct_audio": 22,
+            "m1": 16,
+            "mt": 26
+          },
+          "m1_HL-Hit1": 42.10526315789474,
+          "m1_HL-Hitk": 27.516764059449724,
+          "m1_HL-IoU": 16.68975597324018,
+          "m1_HL-mAP": 23.66747940196573,
+          "mt_HL-Hit1": 68.42105263157895,
+          "mt_HL-Hitk": 32.799854677622015,
+          "mt_HL-IoU": 20.331574151653943,
+          "mt_HL-mAP": 28.646126783908766,
+          "positive_bins": 6642
+        }
+      },
+      "source_videos": 37
+    },
+    "sport_volleyball": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -15.0,
+                20.0
+              ],
+              "improved": 7,
+              "mean_pp": 2.5,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 27,
+              "worse": 6
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                0.03763214133277958,
+                0.8375160309697252
+              ],
+              "improved": 27,
+              "mean_pp": 0.4278745713438566,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 13
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -15.0,
+                7.5
+              ],
+              "improved": 2,
+              "mean_pp": -2.5,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 35,
+              "worse": 3
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.07820324846355768,
+                0.5727212375012904
+              ],
+              "improved": 23,
+              "mean_pp": 0.23959078296469843,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 17
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -12.5,
+                17.5
+              ],
+              "improved": 5,
+              "mean_pp": 2.5,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 31,
+              "worse": 4
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.22298324366761058,
+                0.8128843566525478
+              ],
+              "improved": 22,
+              "mean_pp": 0.2882348852236851,
+              "n_cases": 40,
+              "n_source_videos": 40,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 18
+            }
+          },
+          "mae": 0.02593328175400514,
+          "rho": 0.8940517531185623,
+          "same_seeds": 157,
+          "total_seeds": 240
+        }
+      },
+      "games": 40,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 2919.3924601597246,
+          "input_tokens": 14008832,
+          "max_input_tokens": null,
+          "requests": 320
+        },
+        "64": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 3759.186469520908,
+          "input_tokens": 12699248,
+          "max_input_tokens": 79429,
+          "requests": 160
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 40.0,
+          "direct_audio_HL-Hitk": 15.496596672151771,
+          "direct_audio_HL-IoU": 8.457699748425572,
+          "direct_audio_HL-mAP": 14.172130655518128,
+          "event_positive_bins": 1922,
+          "hit1_games": {
+            "direct_audio": 16,
+            "m1": 5,
+            "mt": 18
+          },
+          "m1_HL-Hit1": 12.5,
+          "m1_HL-Hitk": 14.713551169715283,
+          "m1_HL-IoU": 8.043861937991165,
+          "m1_HL-mAP": 13.741881997501821,
+          "mt_HL-Hit1": 45.0,
+          "mt_HL-Hitk": 16.071440173801438,
+          "mt_HL-IoU": 8.82637937412307,
+          "mt_HL-mAP": 14.759458576716352,
+          "positive_bins": 10604
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 42.5,
+          "direct_audio_HL-Hitk": 15.949051825403448,
+          "direct_audio_HL-IoU": 8.738771369477634,
+          "direct_audio_HL-mAP": 14.600005226861986,
+          "event_positive_bins": 1930,
+          "hit1_games": {
+            "direct_audio": 17,
+            "m1": 4,
+            "mt": 19
+          },
+          "m1_HL-Hit1": 10.0,
+          "m1_HL-Hitk": 15.548356412465784,
+          "m1_HL-IoU": 8.576888345263175,
+          "m1_HL-mAP": 13.981472780466515,
+          "mt_HL-Hit1": 47.5,
+          "mt_HL-Hitk": 16.46061176889374,
+          "mt_HL-IoU": 9.05431395245416,
+          "mt_HL-mAP": 15.047693461940037,
+          "positive_bins": 10604
+        }
+      },
+      "source_videos": 40
+    },
+    "supplement117": {
+      "comparisons": {
+        "64-32": {
+          "differences_pp": {
+            "direct_audio_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -15.384615384615385,
+                -2.5641025641025643
+              ],
+              "improved": 3,
+              "mean_pp": -8.547008547008547,
+              "n_cases": 117,
+              "n_source_videos": 117,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 101,
+              "worse": 13
+            },
+            "direct_audio_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.1296450830315678,
+                0.3805859554747187
+              ],
+              "improved": 68,
+              "mean_pp": 0.13003700999579487,
+              "n_cases": 117,
+              "n_source_videos": 117,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 49
+            },
+            "m1_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -9.401709401709402,
+                4.273504273504273
+              ],
+              "improved": 6,
+              "mean_pp": -2.5641025641025643,
+              "n_cases": 117,
+              "n_source_videos": 117,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 102,
+              "worse": 9
+            },
+            "m1_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                -0.1587235817449228,
+                0.35766817720765787
+              ],
+              "improved": 64,
+              "mean_pp": 0.09871641439759396,
+              "n_cases": 117,
+              "n_source_videos": 117,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 53
+            },
+            "mt_HL-Hit1": {
+              "bootstrap_95ci_pp": [
+                -7.6923076923076925,
+                5.982905982905983
+              ],
+              "improved": 7,
+              "mean_pp": -0.8547008547008547,
+              "n_cases": 117,
+              "n_source_videos": 117,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 102,
+              "worse": 8
+            },
+            "mt_HL-mAP": {
+              "bootstrap_95ci_pp": [
+                0.008231000091604672,
+                0.6159424013313235
+              ],
+              "improved": 73,
+              "mean_pp": 0.3047411158558606,
+              "n_cases": 117,
+              "n_source_videos": 117,
+              "resamples": 10000,
+              "resampling_unit": "source_video",
+              "seed": 42,
+              "unchanged": 0,
+              "worse": 44
+            }
+          },
+          "mae": 0.023359792021923363,
+          "rho": 0.9101024017309206,
+          "same_seeds": 493,
+          "total_seeds": 702
+        }
+      },
+      "games": 117,
+      "m1_cost": {
+        "32": {
+          "configured_arm_failed_attempts": 0,
+          "forward_seconds": 8547.122489380068,
+          "input_tokens": 40996924,
+          "max_input_tokens": null,
+          "requests": 936
+        },
+        "64": {
+          "configured_arm_failed_attempts": 1,
+          "forward_seconds": 11049.15178038238,
+          "input_tokens": 37163608,
+          "max_input_tokens": 79768,
+          "requests": 468
+        }
+      },
+      "metrics": {
+        "32": {
+          "direct_audio_HL-Hit1": 43.58974358974359,
+          "direct_audio_HL-Hitk": 18.210893709606104,
+          "direct_audio_HL-IoU": 10.411210022891192,
+          "direct_audio_HL-mAP": 17.340047397650164,
+          "event_positive_bins": 6553,
+          "hit1_games": {
+            "direct_audio": 51,
+            "m1": 34,
+            "mt": 60
+          },
+          "m1_HL-Hit1": 29.05982905982906,
+          "m1_HL-Hitk": 16.055258108090896,
+          "m1_HL-IoU": 9.238131733929382,
+          "m1_HL-mAP": 15.511927960371867,
+          "mt_HL-Hit1": 51.282051282051285,
+          "mt_HL-Hitk": 19.17735257589496,
+          "mt_HL-IoU": 11.118579225566245,
+          "mt_HL-mAP": 18.277701685240036,
+          "positive_bins": 31976
+        },
+        "64": {
+          "direct_audio_HL-Hit1": 35.042735042735046,
+          "direct_audio_HL-Hitk": 18.419785306406276,
+          "direct_audio_HL-IoU": 10.519352764090437,
+          "direct_audio_HL-mAP": 17.470084407645956,
+          "event_positive_bins": 6722,
+          "hit1_games": {
+            "direct_audio": 41,
+            "m1": 31,
+            "mt": 59
+          },
+          "m1_HL-Hit1": 26.495726495726494,
+          "m1_HL-Hitk": 16.82162001907147,
+          "m1_HL-IoU": 9.58653836597866,
+          "m1_HL-mAP": 15.610644374769462,
+          "mt_HL-Hit1": 50.427350427350426,
+          "mt_HL-Hitk": 19.6002079672148,
+          "mt_HL-IoU": 11.402125050650694,
+          "mt_HL-mAP": 18.5824428010959,
+          "positive_bins": 31976
+        }
+      },
+      "source_videos": 117
+    }
+  },
+  "per_game_cost": {
+    "american_football_1": {
+      "32": {
+        "forward_seconds": 77.89568629988935,
+        "input_tokens": 350865,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.8049631640315,
+        "input_tokens": 318081,
+        "max_input_tokens": 79556,
+        "requests": 4
+      }
+    },
+    "american_football_10": {
+      "32": {
+        "forward_seconds": 71.53255211201031,
+        "input_tokens": 350830,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.97360066010151,
+        "input_tokens": 318058,
+        "max_input_tokens": 79553,
+        "requests": 4
+      }
+    },
+    "american_football_11": {
+      "32": {
+        "forward_seconds": 71.45518705702852,
+        "input_tokens": 350949,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.89765694411471,
+        "input_tokens": 318137,
+        "max_input_tokens": 79564,
+        "requests": 4
+      }
+    },
+    "american_football_12": {
+      "32": {
+        "forward_seconds": 71.85088794690091,
+        "input_tokens": 350793,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.6312494679587,
+        "input_tokens": 318033,
+        "max_input_tokens": 79550,
+        "requests": 4
+      }
+    },
+    "american_football_13": {
+      "32": {
+        "forward_seconds": 72.89324453100562,
+        "input_tokens": 350796,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.67374621483032,
+        "input_tokens": 318036,
+        "max_input_tokens": 79550,
+        "requests": 4
+      }
+    },
+    "american_football_14": {
+      "32": {
+        "forward_seconds": 72.08843662391882,
+        "input_tokens": 350886,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.78334167192224,
+        "input_tokens": 318094,
+        "max_input_tokens": 79558,
+        "requests": 4
+      }
+    },
+    "american_football_15": {
+      "32": {
+        "forward_seconds": 72.31143078091554,
+        "input_tokens": 351035,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.24604554020334,
+        "input_tokens": 318191,
+        "max_input_tokens": 79593,
+        "requests": 4
+      }
+    },
+    "american_football_16": {
+      "32": {
+        "forward_seconds": 71.56321087898687,
+        "input_tokens": 350903,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.26489308918826,
+        "input_tokens": 318107,
+        "max_input_tokens": 79559,
+        "requests": 4
+      }
+    },
+    "american_football_17": {
+      "32": {
+        "forward_seconds": 72.07683082390577,
+        "input_tokens": 350900,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.2229277229635,
+        "input_tokens": 318104,
+        "max_input_tokens": 79559,
+        "requests": 4
+      }
+    },
+    "american_football_18": {
+      "32": {
+        "forward_seconds": 73.10853962111287,
+        "input_tokens": 350862,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.54788613505661,
+        "input_tokens": 318078,
+        "max_input_tokens": 79556,
+        "requests": 4
+      }
+    },
+    "american_football_19": {
+      "32": {
+        "forward_seconds": 72.22549897991121,
+        "input_tokens": 350886,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.58959498803597,
+        "input_tokens": 318094,
+        "max_input_tokens": 79558,
+        "requests": 4
+      }
+    },
+    "american_football_2": {
+      "32": {
+        "forward_seconds": 71.50460897176526,
+        "input_tokens": 350834,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.30318266886752,
+        "input_tokens": 318062,
+        "max_input_tokens": 79553,
+        "requests": 4
+      }
+    },
+    "american_football_20": {
+      "32": {
+        "forward_seconds": 71.97237756103277,
+        "input_tokens": 350780,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.77063781907782,
+        "input_tokens": 318024,
+        "max_input_tokens": 79549,
+        "requests": 4
+      }
+    },
+    "american_football_21": {
+      "32": {
+        "forward_seconds": 72.18263883097097,
+        "input_tokens": 350865,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.62611131882295,
+        "input_tokens": 318081,
+        "max_input_tokens": 79556,
+        "requests": 4
+      }
+    },
+    "american_football_22": {
+      "32": {
+        "forward_seconds": 71.00118506897707,
+        "input_tokens": 350914,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.7855729169678,
+        "input_tokens": 318114,
+        "max_input_tokens": 79560,
+        "requests": 4
+      }
+    },
+    "american_football_23": {
+      "32": {
+        "forward_seconds": 78.44948099425528,
+        "input_tokens": 350902,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.91092115303036,
+        "input_tokens": 318106,
+        "max_input_tokens": 79559,
+        "requests": 4
+      }
+    },
+    "american_football_24": {
+      "32": {
+        "forward_seconds": 72.80853541381657,
+        "input_tokens": 351257,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.07819493790157,
+        "input_tokens": 318341,
+        "max_input_tokens": 79680,
+        "requests": 4
+      }
+    },
+    "american_football_25": {
+      "32": {
+        "forward_seconds": 77.89614618907217,
+        "input_tokens": 350890,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.84477508498821,
+        "input_tokens": 318098,
+        "max_input_tokens": 79558,
+        "requests": 4
+      }
+    },
+    "american_football_26": {
+      "32": {
+        "forward_seconds": 72.9814934298629,
+        "input_tokens": 350902,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.30844051809981,
+        "input_tokens": 318106,
+        "max_input_tokens": 79559,
+        "requests": 4
+      }
+    },
+    "american_football_27": {
+      "32": {
+        "forward_seconds": 71.49350760201924,
+        "input_tokens": 350925,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.73249942611437,
+        "input_tokens": 318121,
+        "max_input_tokens": 79561,
+        "requests": 4
+      }
+    },
+    "american_football_28": {
+      "32": {
+        "forward_seconds": 72.07297186180949,
+        "input_tokens": 350771,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.5858705319697,
+        "input_tokens": 318019,
+        "max_input_tokens": 79548,
+        "requests": 4
+      }
+    },
+    "american_football_29": {
+      "32": {
+        "forward_seconds": 72.18646810390055,
+        "input_tokens": 350822,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.88236667786259,
+        "input_tokens": 318054,
+        "max_input_tokens": 79552,
+        "requests": 4
+      }
+    },
+    "american_football_3": {
+      "32": {
+        "forward_seconds": 72.15822454588488,
+        "input_tokens": 350891,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.12184342788532,
+        "input_tokens": 318099,
+        "max_input_tokens": 79558,
+        "requests": 4
+      }
+    },
+    "american_football_30": {
+      "32": {
+        "forward_seconds": 73.06223971582949,
+        "input_tokens": 350809,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.04111349408049,
+        "input_tokens": 318045,
+        "max_input_tokens": 79551,
+        "requests": 4
+      }
+    },
+    "american_football_31": {
+      "32": {
+        "forward_seconds": 78.2936944521498,
+        "input_tokens": 350900,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.07320367300417,
+        "input_tokens": 318104,
+        "max_input_tokens": 79559,
+        "requests": 4
+      }
+    },
+    "american_football_32": {
+      "32": {
+        "forward_seconds": 71.51171080407221,
+        "input_tokens": 350877,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.88053700677119,
+        "input_tokens": 318089,
+        "max_input_tokens": 79557,
+        "requests": 4
+      }
+    },
+    "american_football_33": {
+      "32": {
+        "forward_seconds": 72.02114895510022,
+        "input_tokens": 350808,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.6369799101958,
+        "input_tokens": 318044,
+        "max_input_tokens": 79551,
+        "requests": 4
+      }
+    },
+    "american_football_34": {
+      "32": {
+        "forward_seconds": 72.12423013604712,
+        "input_tokens": 350822,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.62960422004107,
+        "input_tokens": 318054,
+        "max_input_tokens": 79552,
+        "requests": 4
+      }
+    },
+    "american_football_35": {
+      "32": {
+        "forward_seconds": 72.27078423695639,
+        "input_tokens": 350817,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.65920195402578,
+        "input_tokens": 318049,
+        "max_input_tokens": 79552,
+        "requests": 4
+      }
+    },
+    "american_football_36": {
+      "32": {
+        "forward_seconds": 71.5550578670809,
+        "input_tokens": 350912,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 98.81614396010991,
+        "input_tokens": 318112,
+        "max_input_tokens": 79560,
+        "requests": 4
+      }
+    },
+    "american_football_37": {
+      "32": {
+        "forward_seconds": 71.53998564311769,
+        "input_tokens": 350834,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.90221195702907,
+        "input_tokens": 318062,
+        "max_input_tokens": 79553,
+        "requests": 4
+      }
+    },
+    "american_football_38": {
+      "32": {
+        "forward_seconds": 71.7579722389346,
+        "input_tokens": 350822,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.04345494497102,
+        "input_tokens": 318054,
+        "max_input_tokens": 79552,
+        "requests": 4
+      }
+    },
+    "american_football_39": {
+      "32": {
+        "forward_seconds": 71.78821391705424,
+        "input_tokens": 350865,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.79550132888835,
+        "input_tokens": 318081,
+        "max_input_tokens": 79556,
+        "requests": 4
+      }
+    },
+    "american_football_4": {
+      "32": {
+        "forward_seconds": 78.01937766501214,
+        "input_tokens": 350874,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.00979873584583,
+        "input_tokens": 318086,
+        "max_input_tokens": 79557,
+        "requests": 4
+      }
+    },
+    "american_football_40": {
+      "32": {
+        "forward_seconds": 71.5340668570716,
+        "input_tokens": 350843,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.9955528510036,
+        "input_tokens": 318067,
+        "max_input_tokens": 79554,
+        "requests": 4
+      }
+    },
+    "american_football_5": {
+      "32": {
+        "forward_seconds": 72.27314559882507,
+        "input_tokens": 350900,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.31858136504889,
+        "input_tokens": 318104,
+        "max_input_tokens": 79559,
+        "requests": 4
+      }
+    },
+    "american_football_6": {
+      "32": {
+        "forward_seconds": 78.20810511196032,
+        "input_tokens": 350878,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.07721009210218,
+        "input_tokens": 318090,
+        "max_input_tokens": 79557,
+        "requests": 4
+      }
+    },
+    "american_football_7": {
+      "32": {
+        "forward_seconds": 73.10861706209835,
+        "input_tokens": 350845,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.10292655974627,
+        "input_tokens": 318069,
+        "max_input_tokens": 79554,
+        "requests": 4
+      }
+    },
+    "american_football_8": {
+      "32": {
+        "forward_seconds": 72.33229251299053,
+        "input_tokens": 351182,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.26624939613976,
+        "input_tokens": 318290,
+        "max_input_tokens": 79650,
+        "requests": 4
+      }
+    },
+    "american_football_9": {
+      "32": {
+        "forward_seconds": 71.29554414597806,
+        "input_tokens": 350914,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.2040825310396,
+        "input_tokens": 318114,
+        "max_input_tokens": 79560,
+        "requests": 4
+      }
+    },
+    "baseball_1": {
+      "32": {
+        "forward_seconds": 72.62501943693496,
+        "input_tokens": 350366,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.19855978304986,
+        "input_tokens": 317578,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "baseball_10": {
+      "32": {
+        "forward_seconds": 71.58710530283861,
+        "input_tokens": 350362,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.22162339603528,
+        "input_tokens": 317574,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "baseball_11": {
+      "32": {
+        "forward_seconds": 72.71323634905275,
+        "input_tokens": 350322,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.17262256587856,
+        "input_tokens": 317550,
+        "max_input_tokens": 79425,
+        "requests": 4
+      }
+    },
+    "baseball_12": {
+      "32": {
+        "forward_seconds": 72.55078209529165,
+        "input_tokens": 350600,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.24056533211842,
+        "input_tokens": 317732,
+        "max_input_tokens": 79495,
+        "requests": 4
+      }
+    },
+    "baseball_13": {
+      "32": {
+        "forward_seconds": 71.99938343313988,
+        "input_tokens": 350711,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.9048027159879,
+        "input_tokens": 317807,
+        "max_input_tokens": 79540,
+        "requests": 4
+      }
+    },
+    "baseball_14": {
+      "32": {
+        "forward_seconds": 71.62807224609423,
+        "input_tokens": 350601,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.66198139509652,
+        "input_tokens": 317733,
+        "max_input_tokens": 79496,
+        "requests": 4
+      }
+    },
+    "baseball_15": {
+      "32": {
+        "forward_seconds": 73.02200564206578,
+        "input_tokens": 350959,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 102.08248018485028,
+        "input_tokens": 317971,
+        "max_input_tokens": 79633,
+        "requests": 4
+      }
+    },
+    "baseball_16": {
+      "32": {
+        "forward_seconds": 72.976081230212,
+        "input_tokens": 350391,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.2119339890778,
+        "input_tokens": 317595,
+        "max_input_tokens": 79431,
+        "requests": 4
+      }
+    },
+    "baseball_17": {
+      "32": {
+        "forward_seconds": 71.17757206677925,
+        "input_tokens": 350604,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.90072167408653,
+        "input_tokens": 317736,
+        "max_input_tokens": 79499,
+        "requests": 4
+      }
+    },
+    "baseball_18": {
+      "32": {
+        "forward_seconds": 71.76561437221244,
+        "input_tokens": 350426,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.17015219200402,
+        "input_tokens": 317618,
+        "max_input_tokens": 79434,
+        "requests": 4
+      }
+    },
+    "baseball_19": {
+      "32": {
+        "forward_seconds": 77.42267827386968,
+        "input_tokens": 350425,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.20181429805234,
+        "input_tokens": 317617,
+        "max_input_tokens": 79434,
+        "requests": 4
+      }
+    },
+    "baseball_2": {
+      "32": {
+        "forward_seconds": 77.58045048301574,
+        "input_tokens": 350426,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.4490260988241,
+        "input_tokens": 317618,
+        "max_input_tokens": 79434,
+        "requests": 4
+      }
+    },
+    "baseball_20": {
+      "32": {
+        "forward_seconds": 71.47068292309996,
+        "input_tokens": 350319,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.77060685283504,
+        "input_tokens": 317547,
+        "max_input_tokens": 79425,
+        "requests": 4
+      }
+    },
+    "baseball_21": {
+      "32": {
+        "forward_seconds": 72.19408788299188,
+        "input_tokens": 350379,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.55589969910216,
+        "input_tokens": 317587,
+        "max_input_tokens": 79430,
+        "requests": 4
+      }
+    },
+    "baseball_22": {
+      "32": {
+        "forward_seconds": 70.96665162185673,
+        "input_tokens": 350305,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.70286471396685,
+        "input_tokens": 317537,
+        "max_input_tokens": 79424,
+        "requests": 4
+      }
+    },
+    "baseball_23": {
+      "32": {
+        "forward_seconds": 72.68093355093151,
+        "input_tokens": 350362,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.5735541889444,
+        "input_tokens": 317574,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "baseball_24": {
+      "32": {
+        "forward_seconds": 71.49406437820289,
+        "input_tokens": 350318,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.47499200305901,
+        "input_tokens": 317546,
+        "max_input_tokens": 79425,
+        "requests": 4
+      }
+    },
+    "baseball_25": {
+      "32": {
+        "forward_seconds": 71.9705707442481,
+        "input_tokens": 350342,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.56632267404348,
+        "input_tokens": 317562,
+        "max_input_tokens": 79427,
+        "requests": 4
+      }
+    },
+    "baseball_26": {
+      "32": {
+        "forward_seconds": 71.34579898591619,
+        "input_tokens": 350259,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.94394742592704,
+        "input_tokens": 317507,
+        "max_input_tokens": 79420,
+        "requests": 4
+      }
+    },
+    "baseball_27": {
+      "32": {
+        "forward_seconds": 72.0543657640228,
+        "input_tokens": 350842,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.01474771602079,
+        "input_tokens": 317894,
+        "max_input_tokens": 79590,
+        "requests": 4
+      }
+    },
+    "baseball_28": {
+      "32": {
+        "forward_seconds": 72.60705312876962,
+        "input_tokens": 350474,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.11942986003123,
+        "input_tokens": 317650,
+        "max_input_tokens": 79451,
+        "requests": 4
+      }
+    },
+    "baseball_29": {
+      "32": {
+        "forward_seconds": 72.76588174677454,
+        "input_tokens": 350390,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.1929119580891,
+        "input_tokens": 317594,
+        "max_input_tokens": 79431,
+        "requests": 4
+      }
+    },
+    "baseball_3": {
+      "32": {
+        "forward_seconds": 72.05213200999424,
+        "input_tokens": 350425,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.37178187689278,
+        "input_tokens": 317617,
+        "max_input_tokens": 79434,
+        "requests": 4
+      }
+    },
+    "baseball_30": {
+      "32": {
+        "forward_seconds": 71.52595114172436,
+        "input_tokens": 350374,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.93307139491662,
+        "input_tokens": 317582,
+        "max_input_tokens": 79430,
+        "requests": 4
+      }
+    },
+    "baseball_31": {
+      "32": {
+        "forward_seconds": 77.80320361710619,
+        "input_tokens": 350362,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.1968952078605,
+        "input_tokens": 317574,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "baseball_32": {
+      "32": {
+        "forward_seconds": 71.63314306980465,
+        "input_tokens": 350840,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.33842679101508,
+        "input_tokens": 317892,
+        "max_input_tokens": 79588,
+        "requests": 4
+      }
+    },
+    "baseball_33": {
+      "32": {
+        "forward_seconds": 72.07090102694929,
+        "input_tokens": 351076,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.12371980305761,
+        "input_tokens": 318048,
+        "max_input_tokens": 79678,
+        "requests": 4
+      }
+    },
+    "baseball_34": {
+      "32": {
+        "forward_seconds": 71.602614114061,
+        "input_tokens": 350648,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.09208275692072,
+        "input_tokens": 317764,
+        "max_input_tokens": 79515,
+        "requests": 4
+      }
+    },
+    "baseball_35": {
+      "32": {
+        "forward_seconds": 72.73395196185447,
+        "input_tokens": 350331,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.53417750401422,
+        "input_tokens": 317555,
+        "max_input_tokens": 79426,
+        "requests": 4
+      }
+    },
+    "baseball_36": {
+      "32": {
+        "forward_seconds": 71.93842119828332,
+        "input_tokens": 350564,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.06931779207662,
+        "input_tokens": 317708,
+        "max_input_tokens": 79481,
+        "requests": 4
+      }
+    },
+    "baseball_37": {
+      "32": {
+        "forward_seconds": 71.25310001987964,
+        "input_tokens": 350995,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.224651315948,
+        "input_tokens": 317995,
+        "max_input_tokens": 79647,
+        "requests": 4
+      }
+    },
+    "baseball_38": {
+      "32": {
+        "forward_seconds": 71.24366901791655,
+        "input_tokens": 350399,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.2409044840606,
+        "input_tokens": 317599,
+        "max_input_tokens": 79432,
+        "requests": 4
+      }
+    },
+    "baseball_39": {
+      "32": {
+        "forward_seconds": 71.84685475507285,
+        "input_tokens": 350351,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.34026572597213,
+        "input_tokens": 317567,
+        "max_input_tokens": 79428,
+        "requests": 4
+      }
+    },
+    "baseball_4": {
+      "32": {
+        "forward_seconds": 71.41807271691505,
+        "input_tokens": 350708,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.73520583298523,
+        "input_tokens": 317804,
+        "max_input_tokens": 79537,
+        "requests": 4
+      }
+    },
+    "baseball_40": {
+      "32": {
+        "forward_seconds": 71.27305148984306,
+        "input_tokens": 350402,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.56216407788452,
+        "input_tokens": 317602,
+        "max_input_tokens": 79432,
+        "requests": 4
+      }
+    },
+    "baseball_5": {
+      "32": {
+        "forward_seconds": 72.61484280705918,
+        "input_tokens": 350387,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.22173054609448,
+        "input_tokens": 317591,
+        "max_input_tokens": 79431,
+        "requests": 4
+      }
+    },
+    "baseball_6": {
+      "32": {
+        "forward_seconds": 71.83745038323104,
+        "input_tokens": 350353,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.2760234331945,
+        "input_tokens": 317569,
+        "max_input_tokens": 79428,
+        "requests": 4
+      }
+    },
+    "baseball_7": {
+      "32": {
+        "forward_seconds": 77.1293284741696,
+        "input_tokens": 350391,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.42723348585423,
+        "input_tokens": 317595,
+        "max_input_tokens": 79431,
+        "requests": 4
+      }
+    },
+    "baseball_8": {
+      "32": {
+        "forward_seconds": 77.7271478290204,
+        "input_tokens": 350425,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.62808366911486,
+        "input_tokens": 317617,
+        "max_input_tokens": 79434,
+        "requests": 4
+      }
+    },
+    "baseball_9": {
+      "32": {
+        "forward_seconds": 72.18899472395424,
+        "input_tokens": 350840,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.01306162821129,
+        "input_tokens": 317892,
+        "max_input_tokens": 79588,
+        "requests": 4
+      }
+    },
+    "basketball_1": {
+      "32": {
+        "forward_seconds": 72.14271762000863,
+        "input_tokens": 350173,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.61424915201496,
+        "input_tokens": 317449,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "basketball_10": {
+      "32": {
+        "forward_seconds": 78.03196850605309,
+        "input_tokens": 350164,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.75588261999656,
+        "input_tokens": 317444,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "basketball_11": {
+      "32": {
+        "forward_seconds": 77.70984635490458,
+        "input_tokens": 350350,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.52102869108785,
+        "input_tokens": 317566,
+        "max_input_tokens": 79428,
+        "requests": 4
+      }
+    },
+    "basketball_12": {
+      "32": {
+        "forward_seconds": 72.8119474981213,
+        "input_tokens": 350284,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.33916590118315,
+        "input_tokens": 317524,
+        "max_input_tokens": 79422,
+        "requests": 4
+      }
+    },
+    "basketball_13": {
+      "32": {
+        "forward_seconds": 71.96029642398935,
+        "input_tokens": 350285,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.62703775102273,
+        "input_tokens": 317525,
+        "max_input_tokens": 79422,
+        "requests": 4
+      }
+    },
+    "basketball_14": {
+      "32": {
+        "forward_seconds": 71.79745279403869,
+        "input_tokens": 350173,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.44352167786565,
+        "input_tokens": 317449,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "basketball_15": {
+      "32": {
+        "forward_seconds": 72.49886280600913,
+        "input_tokens": 350255,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.72055344691034,
+        "input_tokens": 317503,
+        "max_input_tokens": 79420,
+        "requests": 4
+      }
+    },
+    "basketball_16": {
+      "32": {
+        "forward_seconds": 72.13351744611282,
+        "input_tokens": 350210,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.68648339505307,
+        "input_tokens": 317474,
+        "max_input_tokens": 79416,
+        "requests": 4
+      }
+    },
+    "basketball_17": {
+      "32": {
+        "forward_seconds": 78.03116154612508,
+        "input_tokens": 350284,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.05543579580262,
+        "input_tokens": 317524,
+        "max_input_tokens": 79422,
+        "requests": 4
+      }
+    },
+    "basketball_18": {
+      "32": {
+        "forward_seconds": 77.3910195598146,
+        "input_tokens": 350246,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.67389041709248,
+        "input_tokens": 317498,
+        "max_input_tokens": 79419,
+        "requests": 4
+      }
+    },
+    "basketball_19": {
+      "32": {
+        "forward_seconds": 72.19503773818724,
+        "input_tokens": 350201,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.56983609206509,
+        "input_tokens": 317469,
+        "max_input_tokens": 79415,
+        "requests": 4
+      }
+    },
+    "basketball_2": {
+      "32": {
+        "forward_seconds": 71.36411917803343,
+        "input_tokens": 350270,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.71793060423806,
+        "input_tokens": 317514,
+        "max_input_tokens": 79421,
+        "requests": 4
+      }
+    },
+    "basketball_20": {
+      "32": {
+        "forward_seconds": 71.96454962808639,
+        "input_tokens": 350230,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.00003433204256,
+        "input_tokens": 317486,
+        "max_input_tokens": 79418,
+        "requests": 4
+      }
+    },
+    "basketball_21": {
+      "32": {
+        "forward_seconds": 71.34933685080614,
+        "input_tokens": 350152,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.29542037798092,
+        "input_tokens": 317436,
+        "max_input_tokens": 79411,
+        "requests": 4
+      }
+    },
+    "basketball_22": {
+      "32": {
+        "forward_seconds": 72.53335500124376,
+        "input_tokens": 350153,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.75233325292356,
+        "input_tokens": 317437,
+        "max_input_tokens": 79411,
+        "requests": 4
+      }
+    },
+    "basketball_23": {
+      "32": {
+        "forward_seconds": 71.9186048930278,
+        "input_tokens": 350219,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.06466862396337,
+        "input_tokens": 317479,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "basketball_24": {
+      "32": {
+        "forward_seconds": 77.834418538725,
+        "input_tokens": 350186,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.52340883086435,
+        "input_tokens": 317458,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "basketball_25": {
+      "32": {
+        "forward_seconds": 72.58380370982923,
+        "input_tokens": 350285,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.69695348513778,
+        "input_tokens": 317525,
+        "max_input_tokens": 79422,
+        "requests": 4
+      }
+    },
+    "basketball_26": {
+      "32": {
+        "forward_seconds": 78.06559711217415,
+        "input_tokens": 350293,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.03427794808522,
+        "input_tokens": 317529,
+        "max_input_tokens": 79423,
+        "requests": 4
+      }
+    },
+    "basketball_27": {
+      "32": {
+        "forward_seconds": 72.14032264507841,
+        "input_tokens": 350322,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.01458315004129,
+        "input_tokens": 317550,
+        "max_input_tokens": 79425,
+        "requests": 4
+      }
+    },
+    "basketball_28": {
+      "32": {
+        "forward_seconds": 71.99765901500359,
+        "input_tokens": 350268,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.00659249688033,
+        "input_tokens": 317512,
+        "max_input_tokens": 79421,
+        "requests": 4
+      }
+    },
+    "basketball_29": {
+      "32": {
+        "forward_seconds": 72.19187230605166,
+        "input_tokens": 350210,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 98.8034821600886,
+        "input_tokens": 317474,
+        "max_input_tokens": 79416,
+        "requests": 4
+      }
+    },
+    "basketball_3": {
+      "32": {
+        "forward_seconds": 71.2157376249088,
+        "input_tokens": 350255,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.10239700891543,
+        "input_tokens": 317503,
+        "max_input_tokens": 79420,
+        "requests": 4
+      }
+    },
+    "basketball_30": {
+      "32": {
+        "forward_seconds": 71.38005040225107,
+        "input_tokens": 350258,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.6158631379949,
+        "input_tokens": 317506,
+        "max_input_tokens": 79420,
+        "requests": 4
+      }
+    },
+    "basketball_31": {
+      "32": {
+        "forward_seconds": 71.9620944270282,
+        "input_tokens": 350307,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.89313022710849,
+        "input_tokens": 317539,
+        "max_input_tokens": 79424,
+        "requests": 4
+      }
+    },
+    "basketball_32": {
+      "32": {
+        "forward_seconds": 71.98241770092864,
+        "input_tokens": 350190,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.62262831407133,
+        "input_tokens": 317462,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "basketball_33": {
+      "32": {
+        "forward_seconds": 72.7445953649003,
+        "input_tokens": 350285,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.7421087709954,
+        "input_tokens": 317525,
+        "max_input_tokens": 79422,
+        "requests": 4
+      }
+    },
+    "basketball_34": {
+      "32": {
+        "forward_seconds": 71.88585673680063,
+        "input_tokens": 350221,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.32426783198025,
+        "input_tokens": 317481,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "basketball_35": {
+      "32": {
+        "forward_seconds": 77.51301467325538,
+        "input_tokens": 350199,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.6708672529785,
+        "input_tokens": 317467,
+        "max_input_tokens": 79415,
+        "requests": 4
+      }
+    },
+    "basketball_36": {
+      "32": {
+        "forward_seconds": 72.49658621498384,
+        "input_tokens": 350293,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.79114723496605,
+        "input_tokens": 317529,
+        "max_input_tokens": 79423,
+        "requests": 4
+      }
+    },
+    "basketball_37": {
+      "32": {
+        "forward_seconds": 77.45198084518779,
+        "input_tokens": 350342,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.30498311214615,
+        "input_tokens": 317562,
+        "max_input_tokens": 79427,
+        "requests": 4
+      }
+    },
+    "basketball_38": {
+      "32": {
+        "forward_seconds": 71.2713001749944,
+        "input_tokens": 350152,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.88600062206388,
+        "input_tokens": 317436,
+        "max_input_tokens": 79411,
+        "requests": 4
+      }
+    },
+    "basketball_39": {
+      "32": {
+        "forward_seconds": 72.86812506604474,
+        "input_tokens": 350242,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.33181049721316,
+        "input_tokens": 317494,
+        "max_input_tokens": 79419,
+        "requests": 4
+      }
+    },
+    "basketball_4": {
+      "32": {
+        "forward_seconds": 72.12042854016181,
+        "input_tokens": 350267,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.35527132090647,
+        "input_tokens": 317511,
+        "max_input_tokens": 79421,
+        "requests": 4
+      }
+    },
+    "basketball_40": {
+      "32": {
+        "forward_seconds": 72.63550810189918,
+        "input_tokens": 350285,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.68286027607974,
+        "input_tokens": 317525,
+        "max_input_tokens": 79422,
+        "requests": 4
+      }
+    },
+    "basketball_5": {
+      "32": {
+        "forward_seconds": 71.81572705996223,
+        "input_tokens": 350175,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.12274166592397,
+        "input_tokens": 317451,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "basketball_6": {
+      "32": {
+        "forward_seconds": 72.51932811911684,
+        "input_tokens": 350246,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.44978695118334,
+        "input_tokens": 317498,
+        "max_input_tokens": 79419,
+        "requests": 4
+      }
+    },
+    "basketball_7": {
+      "32": {
+        "forward_seconds": 71.45457770396024,
+        "input_tokens": 350270,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.02827790984884,
+        "input_tokens": 317514,
+        "max_input_tokens": 79421,
+        "requests": 4
+      }
+    },
+    "basketball_8": {
+      "32": {
+        "forward_seconds": 78.02747582097072,
+        "input_tokens": 350258,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.46116153488401,
+        "input_tokens": 317506,
+        "max_input_tokens": 79420,
+        "requests": 4
+      }
+    },
+    "basketball_9": {
+      "32": {
+        "forward_seconds": 71.83362336829305,
+        "input_tokens": 350234,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.60319135698956,
+        "input_tokens": 317490,
+        "max_input_tokens": 79418,
+        "requests": 4
+      }
+    },
+    "ice_hockey_1": {
+      "32": {
+        "forward_seconds": 71.69263325177599,
+        "input_tokens": 350687,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.39188607595861,
+        "input_tokens": 317963,
+        "max_input_tokens": 79541,
+        "requests": 4
+      }
+    },
+    "ice_hockey_10": {
+      "32": {
+        "forward_seconds": 78.34436300990637,
+        "input_tokens": 350674,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.96793277806137,
+        "input_tokens": 317954,
+        "max_input_tokens": 79540,
+        "requests": 4
+      }
+    },
+    "ice_hockey_11": {
+      "32": {
+        "forward_seconds": 78.2047574709868,
+        "input_tokens": 350759,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.6731434839312,
+        "input_tokens": 318011,
+        "max_input_tokens": 79547,
+        "requests": 4
+      }
+    },
+    "ice_hockey_12": {
+      "32": {
+        "forward_seconds": 77.26512844709214,
+        "input_tokens": 350779,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.57601913798135,
+        "input_tokens": 318023,
+        "max_input_tokens": 79549,
+        "requests": 4
+      }
+    },
+    "ice_hockey_13": {
+      "32": {
+        "forward_seconds": 72.11913998995442,
+        "input_tokens": 350635,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.29281083599199,
+        "input_tokens": 317927,
+        "max_input_tokens": 79537,
+        "requests": 4
+      }
+    },
+    "ice_hockey_14": {
+      "32": {
+        "forward_seconds": 71.53787474276032,
+        "input_tokens": 350831,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.73255747102667,
+        "input_tokens": 318059,
+        "max_input_tokens": 79553,
+        "requests": 4
+      }
+    },
+    "ice_hockey_15": {
+      "32": {
+        "forward_seconds": 72.04801395279355,
+        "input_tokens": 350797,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.9177780620521,
+        "input_tokens": 318037,
+        "max_input_tokens": 79550,
+        "requests": 4
+      }
+    },
+    "ice_hockey_16": {
+      "32": {
+        "forward_seconds": 77.74385359184816,
+        "input_tokens": 350722,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.46988844207954,
+        "input_tokens": 317986,
+        "max_input_tokens": 79544,
+        "requests": 4
+      }
+    },
+    "ice_hockey_17": {
+      "32": {
+        "forward_seconds": 72.02552214299794,
+        "input_tokens": 350767,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.94210746104363,
+        "input_tokens": 318015,
+        "max_input_tokens": 79548,
+        "requests": 4
+      }
+    },
+    "ice_hockey_18": {
+      "32": {
+        "forward_seconds": 72.99685981194489,
+        "input_tokens": 350701,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.41862042213324,
+        "input_tokens": 317973,
+        "max_input_tokens": 79542,
+        "requests": 4
+      }
+    },
+    "ice_hockey_19": {
+      "32": {
+        "forward_seconds": 73.16940990078729,
+        "input_tokens": 350779,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.58119490300305,
+        "input_tokens": 318023,
+        "max_input_tokens": 79549,
+        "requests": 4
+      }
+    },
+    "ice_hockey_2": {
+      "32": {
+        "forward_seconds": 71.51331116596702,
+        "input_tokens": 350689,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.36718246282544,
+        "input_tokens": 317965,
+        "max_input_tokens": 79541,
+        "requests": 4
+      }
+    },
+    "ice_hockey_20": {
+      "32": {
+        "forward_seconds": 77.54430901980959,
+        "input_tokens": 350779,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.45672722905874,
+        "input_tokens": 318023,
+        "max_input_tokens": 79549,
+        "requests": 4
+      }
+    },
+    "ice_hockey_21": {
+      "32": {
+        "forward_seconds": 77.15292327885982,
+        "input_tokens": 350754,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.69053625897504,
+        "input_tokens": 318006,
+        "max_input_tokens": 79547,
+        "requests": 4
+      }
+    },
+    "ice_hockey_22": {
+      "32": {
+        "forward_seconds": 71.43720257712994,
+        "input_tokens": 350782,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.65916777122766,
+        "input_tokens": 318026,
+        "max_input_tokens": 79549,
+        "requests": 4
+      }
+    },
+    "ice_hockey_23": {
+      "32": {
+        "forward_seconds": 72.89209757896606,
+        "input_tokens": 350699,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.76066166500095,
+        "input_tokens": 317971,
+        "max_input_tokens": 79542,
+        "requests": 4
+      }
+    },
+    "ice_hockey_24": {
+      "32": {
+        "forward_seconds": 72.82295828917995,
+        "input_tokens": 350756,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.58109857200179,
+        "input_tokens": 318008,
+        "max_input_tokens": 79547,
+        "requests": 4
+      }
+    },
+    "ice_hockey_25": {
+      "32": {
+        "forward_seconds": 72.9829740410205,
+        "input_tokens": 350746,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.73182461725082,
+        "input_tokens": 318002,
+        "max_input_tokens": 79546,
+        "requests": 4
+      }
+    },
+    "ice_hockey_26": {
+      "32": {
+        "forward_seconds": 78.11025271203835,
+        "input_tokens": 350745,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.21742833394092,
+        "input_tokens": 318001,
+        "max_input_tokens": 79546,
+        "requests": 4
+      }
+    },
+    "ice_hockey_27": {
+      "32": {
+        "forward_seconds": 72.79247577709612,
+        "input_tokens": 350758,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.74130244902335,
+        "input_tokens": 318010,
+        "max_input_tokens": 79547,
+        "requests": 4
+      }
+    },
+    "ice_hockey_28": {
+      "32": {
+        "forward_seconds": 72.95256983605213,
+        "input_tokens": 350690,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 101.20832100010011,
+        "input_tokens": 317966,
+        "max_input_tokens": 79541,
+        "requests": 4
+      }
+    },
+    "ice_hockey_29": {
+      "32": {
+        "forward_seconds": 73.13240188197233,
+        "input_tokens": 350745,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.56234027596656,
+        "input_tokens": 318001,
+        "max_input_tokens": 79546,
+        "requests": 4
+      }
+    },
+    "ice_hockey_3": {
+      "32": {
+        "forward_seconds": 71.78146342199761,
+        "input_tokens": 350779,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.26970286807045,
+        "input_tokens": 318023,
+        "max_input_tokens": 79549,
+        "requests": 4
+      }
+    },
+    "ice_hockey_30": {
+      "32": {
+        "forward_seconds": 71.6205114631448,
+        "input_tokens": 350843,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.95613322011195,
+        "input_tokens": 318067,
+        "max_input_tokens": 79554,
+        "requests": 4
+      }
+    },
+    "ice_hockey_31": {
+      "32": {
+        "forward_seconds": 72.93533027917147,
+        "input_tokens": 350710,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.14509984408505,
+        "input_tokens": 317978,
+        "max_input_tokens": 79543,
+        "requests": 4
+      }
+    },
+    "ice_hockey_32": {
+      "32": {
+        "forward_seconds": 72.06783649581484,
+        "input_tokens": 350699,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.87983288103715,
+        "input_tokens": 317971,
+        "max_input_tokens": 79542,
+        "requests": 4
+      }
+    },
+    "ice_hockey_33": {
+      "32": {
+        "forward_seconds": 71.42385175905656,
+        "input_tokens": 350768,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.7003440289991,
+        "input_tokens": 318016,
+        "max_input_tokens": 79548,
+        "requests": 4
+      }
+    },
+    "ice_hockey_34": {
+      "32": {
+        "forward_seconds": 70.81568439910188,
+        "input_tokens": 350822,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.64520912920125,
+        "input_tokens": 318054,
+        "max_input_tokens": 79552,
+        "requests": 4
+      }
+    },
+    "ice_hockey_35": {
+      "32": {
+        "forward_seconds": 72.83762400317937,
+        "input_tokens": 350831,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.62098854919896,
+        "input_tokens": 318059,
+        "max_input_tokens": 79553,
+        "requests": 4
+      }
+    },
+    "ice_hockey_36": {
+      "32": {
+        "forward_seconds": 72.87681007222272,
+        "input_tokens": 350746,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.80869192210957,
+        "input_tokens": 318002,
+        "max_input_tokens": 79546,
+        "requests": 4
+      }
+    },
+    "ice_hockey_37": {
+      "32": {
+        "forward_seconds": 71.43903008091729,
+        "input_tokens": 350731,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 98.52261084294878,
+        "input_tokens": 317991,
+        "max_input_tokens": 79545,
+        "requests": 4
+      }
+    },
+    "ice_hockey_38": {
+      "32": {
+        "forward_seconds": 73.04332850384526,
+        "input_tokens": 350690,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.053515763022,
+        "input_tokens": 317966,
+        "max_input_tokens": 79541,
+        "requests": 4
+      }
+    },
+    "ice_hockey_39": {
+      "32": {
+        "forward_seconds": 72.92441400687676,
+        "input_tokens": 350742,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 98.9769529850455,
+        "input_tokens": 317998,
+        "max_input_tokens": 79546,
+        "requests": 4
+      }
+    },
+    "ice_hockey_4": {
+      "32": {
+        "forward_seconds": 78.43770296406001,
+        "input_tokens": 350711,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.79854889097624,
+        "input_tokens": 317979,
+        "max_input_tokens": 79543,
+        "requests": 4
+      }
+    },
+    "ice_hockey_40": {
+      "32": {
+        "forward_seconds": 72.82676768884994,
+        "input_tokens": 350797,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.88244587602094,
+        "input_tokens": 318037,
+        "max_input_tokens": 79550,
+        "requests": 4
+      }
+    },
+    "ice_hockey_5": {
+      "32": {
+        "forward_seconds": 71.46559989685193,
+        "input_tokens": 350767,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 98.90390753187239,
+        "input_tokens": 318015,
+        "max_input_tokens": 79548,
+        "requests": 4
+      }
+    },
+    "ice_hockey_6": {
+      "32": {
+        "forward_seconds": 72.03592978417873,
+        "input_tokens": 350782,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.97808927216101,
+        "input_tokens": 318026,
+        "max_input_tokens": 79549,
+        "requests": 4
+      }
+    },
+    "ice_hockey_7": {
+      "32": {
+        "forward_seconds": 71.84857593709603,
+        "input_tokens": 350756,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.66866101697087,
+        "input_tokens": 318008,
+        "max_input_tokens": 79547,
+        "requests": 4
+      }
+    },
+    "ice_hockey_8": {
+      "32": {
+        "forward_seconds": 78.30409443494864,
+        "input_tokens": 350713,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.50341378687881,
+        "input_tokens": 317981,
+        "max_input_tokens": 79543,
+        "requests": 4
+      }
+    },
+    "ice_hockey_9": {
+      "32": {
+        "forward_seconds": 72.03608271991834,
+        "input_tokens": 350677,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.79794939793646,
+        "input_tokens": 317957,
+        "max_input_tokens": 79540,
+        "requests": 4
+      }
+    },
+    "race_1": {
+      "32": {
+        "forward_seconds": 72.21667321410496,
+        "input_tokens": 350698,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.2576591707766,
+        "input_tokens": 317798,
+        "max_input_tokens": 79534,
+        "requests": 4
+      }
+    },
+    "race_10": {
+      "32": {
+        "forward_seconds": 71.35446180088911,
+        "input_tokens": 350735,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.421245755977,
+        "input_tokens": 317823,
+        "max_input_tokens": 79549,
+        "requests": 4
+      }
+    },
+    "race_11": {
+      "32": {
+        "forward_seconds": 71.9276726419339,
+        "input_tokens": 350378,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.84644557710271,
+        "input_tokens": 317586,
+        "max_input_tokens": 79430,
+        "requests": 4
+      }
+    },
+    "race_12": {
+      "32": {
+        "forward_seconds": 72.80634086811915,
+        "input_tokens": 350258,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.80083136702888,
+        "input_tokens": 317506,
+        "max_input_tokens": 79420,
+        "requests": 4
+      }
+    },
+    "race_13": {
+      "32": {
+        "forward_seconds": 71.68609656614717,
+        "input_tokens": 351128,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.270556815085,
+        "input_tokens": 318084,
+        "max_input_tokens": 79699,
+        "requests": 4
+      }
+    },
+    "race_14": {
+      "32": {
+        "forward_seconds": 78.13939036196098,
+        "input_tokens": 350342,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.23078784206882,
+        "input_tokens": 317562,
+        "max_input_tokens": 79427,
+        "requests": 4
+      }
+    },
+    "race_15": {
+      "32": {
+        "forward_seconds": 71.84702057891991,
+        "input_tokens": 350186,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.69346020300873,
+        "input_tokens": 317458,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "race_16": {
+      "32": {
+        "forward_seconds": 71.50224315992091,
+        "input_tokens": 350366,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.36706638301257,
+        "input_tokens": 317578,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "race_17": {
+      "32": {
+        "forward_seconds": 72.58319685503375,
+        "input_tokens": 350218,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.65765896404628,
+        "input_tokens": 317478,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "race_18": {
+      "32": {
+        "forward_seconds": 71.8259974650573,
+        "input_tokens": 350563,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.70070116908755,
+        "input_tokens": 317707,
+        "max_input_tokens": 79480,
+        "requests": 4
+      }
+    },
+    "race_19": {
+      "32": {
+        "forward_seconds": 71.42902983271051,
+        "input_tokens": 350376,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.2496961838333,
+        "input_tokens": 317584,
+        "max_input_tokens": 79430,
+        "requests": 4
+      }
+    },
+    "race_2": {
+      "32": {
+        "forward_seconds": 77.25560274580494,
+        "input_tokens": 349847,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.3573136079358,
+        "input_tokens": 317231,
+        "max_input_tokens": 79386,
+        "requests": 4
+      }
+    },
+    "race_20": {
+      "32": {
+        "forward_seconds": 72.85107231803704,
+        "input_tokens": 350699,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.18066285492387,
+        "input_tokens": 317799,
+        "max_input_tokens": 79535,
+        "requests": 4
+      }
+    },
+    "race_21": {
+      "32": {
+        "forward_seconds": 72.58478362776805,
+        "input_tokens": 350353,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.17113922606222,
+        "input_tokens": 317569,
+        "max_input_tokens": 79428,
+        "requests": 4
+      }
+    },
+    "race_22": {
+      "32": {
+        "forward_seconds": 72.35764461895451,
+        "input_tokens": 351192,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.27063396503218,
+        "input_tokens": 318124,
+        "max_input_tokens": 79721,
+        "requests": 4
+      }
+    },
+    "race_23": {
+      "32": {
+        "forward_seconds": 72.00140125316102,
+        "input_tokens": 350388,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.77959117200226,
+        "input_tokens": 317592,
+        "max_input_tokens": 79431,
+        "requests": 4
+      }
+    },
+    "race_24": {
+      "32": {
+        "forward_seconds": 72.79316048009787,
+        "input_tokens": 350066,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.88339740794618,
+        "input_tokens": 317378,
+        "max_input_tokens": 79404,
+        "requests": 4
+      }
+    },
+    "race_25": {
+      "32": {
+        "forward_seconds": 71.84880948008504,
+        "input_tokens": 350669,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.68846537196077,
+        "input_tokens": 317777,
+        "max_input_tokens": 79521,
+        "requests": 4
+      }
+    },
+    "race_26": {
+      "32": {
+        "forward_seconds": 71.3462639967911,
+        "input_tokens": 350414,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.43347478308715,
+        "input_tokens": 317610,
+        "max_input_tokens": 79433,
+        "requests": 4
+      }
+    },
+    "race_27": {
+      "32": {
+        "forward_seconds": 77.62106583395507,
+        "input_tokens": 350376,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.06782828189898,
+        "input_tokens": 317584,
+        "max_input_tokens": 79430,
+        "requests": 4
+      }
+    },
+    "race_28": {
+      "32": {
+        "forward_seconds": 73.06175782205537,
+        "input_tokens": 350802,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.27903851598967,
+        "input_tokens": 317866,
+        "max_input_tokens": 79573,
+        "requests": 4
+      }
+    },
+    "race_29": {
+      "32": {
+        "forward_seconds": 72.75629926798865,
+        "input_tokens": 350259,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.58094104600605,
+        "input_tokens": 317507,
+        "max_input_tokens": 79420,
+        "requests": 4
+      }
+    },
+    "race_3": {
+      "32": {
+        "forward_seconds": 70.41531192394905,
+        "input_tokens": 349899,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.39358838496264,
+        "input_tokens": 317267,
+        "max_input_tokens": 79390,
+        "requests": 4
+      }
+    },
+    "race_30": {
+      "32": {
+        "forward_seconds": 73.13289343484212,
+        "input_tokens": 350843,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.05580678605475,
+        "input_tokens": 317895,
+        "max_input_tokens": 79591,
+        "requests": 4
+      }
+    },
+    "race_31": {
+      "32": {
+        "forward_seconds": 71.93980480206665,
+        "input_tokens": 350376,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.80636171705555,
+        "input_tokens": 317584,
+        "max_input_tokens": 79430,
+        "requests": 4
+      }
+    },
+    "race_32": {
+      "32": {
+        "forward_seconds": 71.63588571792934,
+        "input_tokens": 350256,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.72083123703487,
+        "input_tokens": 317504,
+        "max_input_tokens": 79420,
+        "requests": 4
+      }
+    },
+    "race_33": {
+      "32": {
+        "forward_seconds": 72.45294976804871,
+        "input_tokens": 350426,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.43608352506999,
+        "input_tokens": 317618,
+        "max_input_tokens": 79434,
+        "requests": 4
+      }
+    },
+    "race_34": {
+      "32": {
+        "forward_seconds": 71.87583573826123,
+        "input_tokens": 350379,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.17044019210152,
+        "input_tokens": 317587,
+        "max_input_tokens": 79430,
+        "requests": 4
+      }
+    },
+    "race_35": {
+      "32": {
+        "forward_seconds": 72.4702294759918,
+        "input_tokens": 351350,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.38372340414207,
+        "input_tokens": 318230,
+        "max_input_tokens": 79768,
+        "requests": 4
+      }
+    },
+    "race_36": {
+      "32": {
+        "forward_seconds": 72.79725673503708,
+        "input_tokens": 350390,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.37484519102145,
+        "input_tokens": 317594,
+        "max_input_tokens": 79431,
+        "requests": 4
+      }
+    },
+    "race_37": {
+      "32": {
+        "forward_seconds": 72.24524713808205,
+        "input_tokens": 350210,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.78698048985098,
+        "input_tokens": 317474,
+        "max_input_tokens": 79416,
+        "requests": 4
+      }
+    },
+    "race_38": {
+      "32": {
+        "forward_seconds": 72.11015693400986,
+        "input_tokens": 350930,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.95239905815106,
+        "input_tokens": 317950,
+        "max_input_tokens": 79620,
+        "requests": 4
+      }
+    },
+    "race_39": {
+      "32": {
+        "forward_seconds": 78.00508937204722,
+        "input_tokens": 350330,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.11130802310072,
+        "input_tokens": 317554,
+        "max_input_tokens": 79426,
+        "requests": 4
+      }
+    },
+    "race_4": {
+      "32": {
+        "forward_seconds": 71.95350267703179,
+        "input_tokens": 350318,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 1,
+        "forward_seconds": 95.03655188612174,
+        "input_tokens": 317546,
+        "max_input_tokens": 79425,
+        "requests": 4
+      }
+    },
+    "race_40": {
+      "32": {
+        "forward_seconds": 72.75036317203194,
+        "input_tokens": 350319,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.79376650508493,
+        "input_tokens": 317547,
+        "max_input_tokens": 79425,
+        "requests": 4
+      }
+    },
+    "race_5": {
+      "32": {
+        "forward_seconds": 71.96190916490741,
+        "input_tokens": 350362,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.54756191791967,
+        "input_tokens": 317574,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "race_6": {
+      "32": {
+        "forward_seconds": 71.30082909623161,
+        "input_tokens": 349884,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.5411774108652,
+        "input_tokens": 317256,
+        "max_input_tokens": 79389,
+        "requests": 4
+      }
+    },
+    "race_7": {
+      "32": {
+        "forward_seconds": 72.0202487159986,
+        "input_tokens": 350309,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.43288229592144,
+        "input_tokens": 317541,
+        "max_input_tokens": 79424,
+        "requests": 4
+      }
+    },
+    "race_8": {
+      "32": {
+        "forward_seconds": 72.10486358893104,
+        "input_tokens": 350767,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.01892206200864,
+        "input_tokens": 317843,
+        "max_input_tokens": 79560,
+        "requests": 4
+      }
+    },
+    "race_9": {
+      "32": {
+        "forward_seconds": 71.35708993591834,
+        "input_tokens": 349887,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.70651778473984,
+        "input_tokens": 317259,
+        "max_input_tokens": 79389,
+        "requests": 4
+      }
+    },
+    "rugby_1": {
+      "32": {
+        "forward_seconds": 72.70093908521812,
+        "input_tokens": 350136,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.85992248705588,
+        "input_tokens": 317424,
+        "max_input_tokens": 79410,
+        "requests": 4
+      }
+    },
+    "rugby_10": {
+      "32": {
+        "forward_seconds": 78.28087308513932,
+        "input_tokens": 350161,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.35002304706722,
+        "input_tokens": 317441,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "rugby_11": {
+      "32": {
+        "forward_seconds": 72.71228243876249,
+        "input_tokens": 350189,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.68223267397843,
+        "input_tokens": 317461,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "rugby_12": {
+      "32": {
+        "forward_seconds": 72.24213435093407,
+        "input_tokens": 350178,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.83148331893608,
+        "input_tokens": 317454,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "rugby_13": {
+      "32": {
+        "forward_seconds": 72.58968971006107,
+        "input_tokens": 350190,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.19121189508587,
+        "input_tokens": 317462,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "rugby_14": {
+      "32": {
+        "forward_seconds": 77.84428491315339,
+        "input_tokens": 350161,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.77885157405399,
+        "input_tokens": 317441,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "rugby_15": {
+      "32": {
+        "forward_seconds": 72.74883485899772,
+        "input_tokens": 350162,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.26865043991711,
+        "input_tokens": 317442,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "rugby_16": {
+      "32": {
+        "forward_seconds": 72.6301693370333,
+        "input_tokens": 350164,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 98.76663625205401,
+        "input_tokens": 317444,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "rugby_17": {
+      "32": {
+        "forward_seconds": 72.58545613498427,
+        "input_tokens": 350164,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.8042117379373,
+        "input_tokens": 317444,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "rugby_18": {
+      "32": {
+        "forward_seconds": 71.45311042608228,
+        "input_tokens": 350164,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.17360771319363,
+        "input_tokens": 317444,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "rugby_19": {
+      "32": {
+        "forward_seconds": 72.83486455108505,
+        "input_tokens": 350178,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.84862024488393,
+        "input_tokens": 317454,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "rugby_2": {
+      "32": {
+        "forward_seconds": 72.64379792299587,
+        "input_tokens": 350150,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.95478901197203,
+        "input_tokens": 317434,
+        "max_input_tokens": 79411,
+        "requests": 4
+      }
+    },
+    "rugby_20": {
+      "32": {
+        "forward_seconds": 71.37145397718996,
+        "input_tokens": 350165,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.66118838218972,
+        "input_tokens": 317445,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "rugby_21": {
+      "32": {
+        "forward_seconds": 72.74889193905983,
+        "input_tokens": 350165,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.5613092938438,
+        "input_tokens": 317445,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "rugby_22": {
+      "32": {
+        "forward_seconds": 72.37024928501341,
+        "input_tokens": 350244,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.6827620108379,
+        "input_tokens": 317496,
+        "max_input_tokens": 79419,
+        "requests": 4
+      }
+    },
+    "rugby_23": {
+      "32": {
+        "forward_seconds": 72.63101853709668,
+        "input_tokens": 350222,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.05464743217453,
+        "input_tokens": 317482,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "rugby_24": {
+      "32": {
+        "forward_seconds": 72.01155314606149,
+        "input_tokens": 350173,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.65857999888249,
+        "input_tokens": 317449,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "rugby_25": {
+      "32": {
+        "forward_seconds": 72.58376017096452,
+        "input_tokens": 350221,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.54040364304092,
+        "input_tokens": 317481,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "rugby_26": {
+      "32": {
+        "forward_seconds": 72.8055899629835,
+        "input_tokens": 350178,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.72760868095793,
+        "input_tokens": 317454,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "rugby_27": {
+      "32": {
+        "forward_seconds": 72.74324869387783,
+        "input_tokens": 350162,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.72588589298539,
+        "input_tokens": 317442,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "rugby_28": {
+      "32": {
+        "forward_seconds": 71.8006162251113,
+        "input_tokens": 350201,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.60707245592494,
+        "input_tokens": 317469,
+        "max_input_tokens": 79415,
+        "requests": 4
+      }
+    },
+    "rugby_29": {
+      "32": {
+        "forward_seconds": 72.16890941583551,
+        "input_tokens": 350210,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.78656028409023,
+        "input_tokens": 317474,
+        "max_input_tokens": 79416,
+        "requests": 4
+      }
+    },
+    "rugby_3": {
+      "32": {
+        "forward_seconds": 71.27265443804208,
+        "input_tokens": 350219,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.30877523403615,
+        "input_tokens": 317479,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "rugby_30": {
+      "32": {
+        "forward_seconds": 72.35203748708591,
+        "input_tokens": 350150,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.89690007816534,
+        "input_tokens": 317434,
+        "max_input_tokens": 79411,
+        "requests": 4
+      }
+    },
+    "rugby_31": {
+      "32": {
+        "forward_seconds": 77.61359447496943,
+        "input_tokens": 350141,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.68477055605035,
+        "input_tokens": 317429,
+        "max_input_tokens": 79410,
+        "requests": 4
+      }
+    },
+    "rugby_32": {
+      "32": {
+        "forward_seconds": 71.83875440817792,
+        "input_tokens": 350221,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.37275653402321,
+        "input_tokens": 317481,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "rugby_33": {
+      "32": {
+        "forward_seconds": 72.17823776497971,
+        "input_tokens": 350219,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.71998059295584,
+        "input_tokens": 317479,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "rugby_34": {
+      "32": {
+        "forward_seconds": 77.64568985102233,
+        "input_tokens": 350186,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.46542758005671,
+        "input_tokens": 317458,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "rugby_35": {
+      "32": {
+        "forward_seconds": 72.03688198397867,
+        "input_tokens": 350189,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.64481846010312,
+        "input_tokens": 317461,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "rugby_36": {
+      "32": {
+        "forward_seconds": 74.95826374797616,
+        "input_tokens": 350098,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.5575237890007,
+        "input_tokens": 317398,
+        "max_input_tokens": 79407,
+        "requests": 4
+      }
+    },
+    "rugby_37": {
+      "32": {
+        "forward_seconds": 72.5797855281271,
+        "input_tokens": 350219,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.09997908584774,
+        "input_tokens": 317479,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "rugby_38": {
+      "32": {
+        "forward_seconds": 77.82932142005302,
+        "input_tokens": 350136,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.08302943408489,
+        "input_tokens": 317424,
+        "max_input_tokens": 79410,
+        "requests": 4
+      }
+    },
+    "rugby_39": {
+      "32": {
+        "forward_seconds": 72.10252736392431,
+        "input_tokens": 350152,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.38011534698308,
+        "input_tokens": 317436,
+        "max_input_tokens": 79411,
+        "requests": 4
+      }
+    },
+    "rugby_4": {
+      "32": {
+        "forward_seconds": 72.1837118800031,
+        "input_tokens": 350173,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.8983966569649,
+        "input_tokens": 317449,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "rugby_40": {
+      "32": {
+        "forward_seconds": 71.78791598312091,
+        "input_tokens": 350127,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.71940242813434,
+        "input_tokens": 317419,
+        "max_input_tokens": 79409,
+        "requests": 4
+      }
+    },
+    "rugby_5": {
+      "32": {
+        "forward_seconds": 72.19227330130525,
+        "input_tokens": 350177,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.49743873404805,
+        "input_tokens": 317453,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "rugby_6": {
+      "32": {
+        "forward_seconds": 71.42128063295968,
+        "input_tokens": 350123,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.15107177197933,
+        "input_tokens": 317415,
+        "max_input_tokens": 79409,
+        "requests": 4
+      }
+    },
+    "rugby_7": {
+      "32": {
+        "forward_seconds": 72.7005213550292,
+        "input_tokens": 350199,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.01409778208472,
+        "input_tokens": 317467,
+        "max_input_tokens": 79415,
+        "requests": 4
+      }
+    },
+    "rugby_8": {
+      "32": {
+        "forward_seconds": 72.59518552711233,
+        "input_tokens": 350164,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.46967148198746,
+        "input_tokens": 317444,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "rugby_9": {
+      "32": {
+        "forward_seconds": 72.81726671708748,
+        "input_tokens": 350165,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.8067929961253,
+        "input_tokens": 317445,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "soccer_1": {
+      "32": {
+        "forward_seconds": 72.10749292385299,
+        "input_tokens": 350177,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.29162013705354,
+        "input_tokens": 317453,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "soccer_10": {
+      "32": {
+        "forward_seconds": 72.83965814707335,
+        "input_tokens": 350177,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.07168098189868,
+        "input_tokens": 317453,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "soccer_11": {
+      "32": {
+        "forward_seconds": 76.66439631406683,
+        "input_tokens": 350199,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.19993961171713,
+        "input_tokens": 317467,
+        "max_input_tokens": 79415,
+        "requests": 4
+      }
+    },
+    "soccer_12": {
+      "32": {
+        "forward_seconds": 71.9901727399556,
+        "input_tokens": 350189,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.18129668105394,
+        "input_tokens": 317461,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "soccer_13": {
+      "32": {
+        "forward_seconds": 72.0564620551886,
+        "input_tokens": 350354,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.52469974406995,
+        "input_tokens": 317570,
+        "max_input_tokens": 79428,
+        "requests": 4
+      }
+    },
+    "soccer_14": {
+      "32": {
+        "forward_seconds": 72.11084794183262,
+        "input_tokens": 350376,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.43912422400899,
+        "input_tokens": 317584,
+        "max_input_tokens": 79430,
+        "requests": 4
+      }
+    },
+    "soccer_15": {
+      "32": {
+        "forward_seconds": 72.02206175716128,
+        "input_tokens": 350187,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.08212127897423,
+        "input_tokens": 317459,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "soccer_16": {
+      "32": {
+        "forward_seconds": 72.65841991791967,
+        "input_tokens": 350186,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.52600890188478,
+        "input_tokens": 317458,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "soccer_17": {
+      "32": {
+        "forward_seconds": 71.75814893713687,
+        "input_tokens": 350165,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.84928371105343,
+        "input_tokens": 317445,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "soccer_18": {
+      "32": {
+        "forward_seconds": 77.22936961299274,
+        "input_tokens": 350222,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.91386885184329,
+        "input_tokens": 317482,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "soccer_19": {
+      "32": {
+        "forward_seconds": 77.58081577497069,
+        "input_tokens": 350221,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.50544517394155,
+        "input_tokens": 317481,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "soccer_2": {
+      "32": {
+        "forward_seconds": 71.48951916513033,
+        "input_tokens": 350210,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 98.3117221299326,
+        "input_tokens": 317474,
+        "max_input_tokens": 79416,
+        "requests": 4
+      }
+    },
+    "soccer_20": {
+      "32": {
+        "forward_seconds": 71.66825762297958,
+        "input_tokens": 350199,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.69345247896854,
+        "input_tokens": 317467,
+        "max_input_tokens": 79415,
+        "requests": 4
+      }
+    },
+    "soccer_21": {
+      "32": {
+        "forward_seconds": 76.86733514908701,
+        "input_tokens": 350210,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.72138935304247,
+        "input_tokens": 317474,
+        "max_input_tokens": 79416,
+        "requests": 4
+      }
+    },
+    "soccer_22": {
+      "32": {
+        "forward_seconds": 72.81141357694287,
+        "input_tokens": 350366,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 101.27238619013224,
+        "input_tokens": 317578,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "soccer_23": {
+      "32": {
+        "forward_seconds": 72.56721421610564,
+        "input_tokens": 350219,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.49013900978025,
+        "input_tokens": 317479,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "soccer_24": {
+      "32": {
+        "forward_seconds": 72.4959549860796,
+        "input_tokens": 350255,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.56652957992628,
+        "input_tokens": 317503,
+        "max_input_tokens": 79420,
+        "requests": 4
+      }
+    },
+    "soccer_25": {
+      "32": {
+        "forward_seconds": 71.80892415205017,
+        "input_tokens": 350353,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.29573497001547,
+        "input_tokens": 317569,
+        "max_input_tokens": 79428,
+        "requests": 4
+      }
+    },
+    "soccer_26": {
+      "32": {
+        "forward_seconds": 72.3400653891731,
+        "input_tokens": 350186,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.01849454909097,
+        "input_tokens": 317458,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "soccer_27": {
+      "32": {
+        "forward_seconds": 71.75049799110275,
+        "input_tokens": 350165,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.01298533205409,
+        "input_tokens": 317445,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "soccer_28": {
+      "32": {
+        "forward_seconds": 76.39984694600571,
+        "input_tokens": 350190,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.45528497209307,
+        "input_tokens": 317462,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "soccer_29": {
+      "32": {
+        "forward_seconds": 72.79342322295997,
+        "input_tokens": 350199,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.66622171504423,
+        "input_tokens": 317467,
+        "max_input_tokens": 79415,
+        "requests": 4
+      }
+    },
+    "soccer_3": {
+      "32": {
+        "forward_seconds": 72.59671709907707,
+        "input_tokens": 350218,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.61915697704535,
+        "input_tokens": 317478,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "soccer_31": {
+      "32": {
+        "forward_seconds": 72.8202019938035,
+        "input_tokens": 350218,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.687128984835,
+        "input_tokens": 317478,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "soccer_32": {
+      "32": {
+        "forward_seconds": 71.84117817983497,
+        "input_tokens": 350218,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.69785609201062,
+        "input_tokens": 317478,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "soccer_33": {
+      "32": {
+        "forward_seconds": 72.10076914704405,
+        "input_tokens": 350187,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.04798863804899,
+        "input_tokens": 317459,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "soccer_34": {
+      "32": {
+        "forward_seconds": 72.04846457426902,
+        "input_tokens": 350201,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.60131233511493,
+        "input_tokens": 317469,
+        "max_input_tokens": 79415,
+        "requests": 4
+      }
+    },
+    "soccer_35": {
+      "32": {
+        "forward_seconds": 72.68046907207463,
+        "input_tokens": 350351,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.21507562906481,
+        "input_tokens": 317567,
+        "max_input_tokens": 79428,
+        "requests": 4
+      }
+    },
+    "soccer_36": {
+      "32": {
+        "forward_seconds": 72.00769280310487,
+        "input_tokens": 350189,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.41979095793795,
+        "input_tokens": 317461,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "soccer_38": {
+      "32": {
+        "forward_seconds": 77.7673505989369,
+        "input_tokens": 350210,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.02362317498773,
+        "input_tokens": 317474,
+        "max_input_tokens": 79416,
+        "requests": 4
+      }
+    },
+    "soccer_39": {
+      "32": {
+        "forward_seconds": 72.37274257512763,
+        "input_tokens": 350187,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.81304047303274,
+        "input_tokens": 317459,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "soccer_4": {
+      "32": {
+        "forward_seconds": 72.82936684403103,
+        "input_tokens": 350178,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.9961018859176,
+        "input_tokens": 317454,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "soccer_40": {
+      "32": {
+        "forward_seconds": 72.85400537715759,
+        "input_tokens": 350201,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.88904027093668,
+        "input_tokens": 317469,
+        "max_input_tokens": 79415,
+        "requests": 4
+      }
+    },
+    "soccer_5": {
+      "32": {
+        "forward_seconds": 71.89093219197821,
+        "input_tokens": 350221,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.32901398802642,
+        "input_tokens": 317481,
+        "max_input_tokens": 79417,
+        "requests": 4
+      }
+    },
+    "soccer_6": {
+      "32": {
+        "forward_seconds": 72.60606249398552,
+        "input_tokens": 350173,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.78569529391825,
+        "input_tokens": 317449,
+        "max_input_tokens": 79413,
+        "requests": 4
+      }
+    },
+    "soccer_7": {
+      "32": {
+        "forward_seconds": 71.94717208773363,
+        "input_tokens": 350231,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 97.28131357196253,
+        "input_tokens": 317487,
+        "max_input_tokens": 79418,
+        "requests": 4
+      }
+    },
+    "soccer_8": {
+      "32": {
+        "forward_seconds": 77.93151843606029,
+        "input_tokens": 350198,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.48699839797337,
+        "input_tokens": 317466,
+        "max_input_tokens": 79415,
+        "requests": 4
+      }
+    },
+    "soccer_9": {
+      "32": {
+        "forward_seconds": 71.51605794986244,
+        "input_tokens": 350387,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.69859151390847,
+        "input_tokens": 317591,
+        "max_input_tokens": 79431,
+        "requests": 4
+      }
+    },
+    "volleyball_1": {
+      "32": {
+        "forward_seconds": 72.48051169596147,
+        "input_tokens": 350255,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.64647386490833,
+        "input_tokens": 317503,
+        "max_input_tokens": 79420,
+        "requests": 4
+      }
+    },
+    "volleyball_10": {
+      "32": {
+        "forward_seconds": 72.43445948907174,
+        "input_tokens": 350247,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.86738631897606,
+        "input_tokens": 317499,
+        "max_input_tokens": 79419,
+        "requests": 4
+      }
+    },
+    "volleyball_11": {
+      "32": {
+        "forward_seconds": 71.90318616887089,
+        "input_tokens": 350042,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.43783096701372,
+        "input_tokens": 317362,
+        "max_input_tokens": 79402,
+        "requests": 4
+      }
+    },
+    "volleyball_12": {
+      "32": {
+        "forward_seconds": 71.27957765199244,
+        "input_tokens": 349957,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.50838569714688,
+        "input_tokens": 317305,
+        "max_input_tokens": 79395,
+        "requests": 4
+      }
+    },
+    "volleyball_13": {
+      "32": {
+        "forward_seconds": 71.71677229297347,
+        "input_tokens": 350247,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.04404914099723,
+        "input_tokens": 317499,
+        "max_input_tokens": 79419,
+        "requests": 4
+      }
+    },
+    "volleyball_14": {
+      "32": {
+        "forward_seconds": 77.75753328308929,
+        "input_tokens": 350088,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.13152736390475,
+        "input_tokens": 317392,
+        "max_input_tokens": 79406,
+        "requests": 4
+      }
+    },
+    "volleyball_15": {
+      "32": {
+        "forward_seconds": 72.58518030412961,
+        "input_tokens": 350161,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.92574631795287,
+        "input_tokens": 317441,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "volleyball_16": {
+      "32": {
+        "forward_seconds": 72.89154958503786,
+        "input_tokens": 350267,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.67864173802081,
+        "input_tokens": 317511,
+        "max_input_tokens": 79421,
+        "requests": 4
+      }
+    },
+    "volleyball_17": {
+      "32": {
+        "forward_seconds": 71.5113981240429,
+        "input_tokens": 350321,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.60360716795549,
+        "input_tokens": 317549,
+        "max_input_tokens": 79425,
+        "requests": 4
+      }
+    },
+    "volleyball_18": {
+      "32": {
+        "forward_seconds": 71.91075176105369,
+        "input_tokens": 350319,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.17810975690372,
+        "input_tokens": 317547,
+        "max_input_tokens": 79425,
+        "requests": 4
+      }
+    },
+    "volleyball_19": {
+      "32": {
+        "forward_seconds": 71.32490333204623,
+        "input_tokens": 350019,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.90686764998827,
+        "input_tokens": 317347,
+        "max_input_tokens": 79400,
+        "requests": 4
+      }
+    },
+    "volleyball_2": {
+      "32": {
+        "forward_seconds": 71.42963185615372,
+        "input_tokens": 350363,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.7487781009404,
+        "input_tokens": 317575,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "volleyball_20": {
+      "32": {
+        "forward_seconds": 71.9875459697796,
+        "input_tokens": 350281,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.6917836269131,
+        "input_tokens": 317521,
+        "max_input_tokens": 79422,
+        "requests": 4
+      }
+    },
+    "volleyball_21": {
+      "32": {
+        "forward_seconds": 72.76119437685702,
+        "input_tokens": 350123,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 100.2400595388608,
+        "input_tokens": 317415,
+        "max_input_tokens": 79409,
+        "requests": 4
+      }
+    },
+    "volleyball_22": {
+      "32": {
+        "forward_seconds": 71.96989068691619,
+        "input_tokens": 350366,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.89615125395358,
+        "input_tokens": 317578,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "volleyball_23": {
+      "32": {
+        "forward_seconds": 72.86746142699849,
+        "input_tokens": 349936,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.63709441595711,
+        "input_tokens": 317292,
+        "max_input_tokens": 79393,
+        "requests": 4
+      }
+    },
+    "volleyball_24": {
+      "32": {
+        "forward_seconds": 71.88210723991506,
+        "input_tokens": 350318,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.38650862895884,
+        "input_tokens": 317546,
+        "max_input_tokens": 79425,
+        "requests": 4
+      }
+    },
+    "volleyball_25": {
+      "32": {
+        "forward_seconds": 72.75240423518699,
+        "input_tokens": 350162,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.56901079113595,
+        "input_tokens": 317442,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "volleyball_26": {
+      "32": {
+        "forward_seconds": 71.92754590883851,
+        "input_tokens": 350284,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.55856269586366,
+        "input_tokens": 317524,
+        "max_input_tokens": 79422,
+        "requests": 4
+      }
+    },
+    "volleyball_27": {
+      "32": {
+        "forward_seconds": 77.94887590094004,
+        "input_tokens": 350164,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.43259953521192,
+        "input_tokens": 317444,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "volleyball_28": {
+      "32": {
+        "forward_seconds": 72.28823216992896,
+        "input_tokens": 350019,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 91.92252448096406,
+        "input_tokens": 317347,
+        "max_input_tokens": 79400,
+        "requests": 4
+      }
+    },
+    "volleyball_29": {
+      "32": {
+        "forward_seconds": 71.92020847206004,
+        "input_tokens": 350330,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.27128076797817,
+        "input_tokens": 317554,
+        "max_input_tokens": 79426,
+        "requests": 4
+      }
+    },
+    "volleyball_3": {
+      "32": {
+        "forward_seconds": 72.67545813205652,
+        "input_tokens": 350331,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.29862302809488,
+        "input_tokens": 317555,
+        "max_input_tokens": 79426,
+        "requests": 4
+      }
+    },
+    "volleyball_30": {
+      "32": {
+        "forward_seconds": 77.73974699806422,
+        "input_tokens": 350066,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.63052416592836,
+        "input_tokens": 317378,
+        "max_input_tokens": 79404,
+        "requests": 4
+      }
+    },
+    "volleyball_31": {
+      "32": {
+        "forward_seconds": 72.03820469893981,
+        "input_tokens": 350284,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.09405997686554,
+        "input_tokens": 317524,
+        "max_input_tokens": 79422,
+        "requests": 4
+      }
+    },
+    "volleyball_32": {
+      "32": {
+        "forward_seconds": 72.07794172386639,
+        "input_tokens": 350126,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.53440036496613,
+        "input_tokens": 317418,
+        "max_input_tokens": 79409,
+        "requests": 4
+      }
+    },
+    "volleyball_33": {
+      "32": {
+        "forward_seconds": 78.28314395190682,
+        "input_tokens": 350362,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.19259521493223,
+        "input_tokens": 317574,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "volleyball_34": {
+      "32": {
+        "forward_seconds": 71.97140618483536,
+        "input_tokens": 350161,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.81937075813767,
+        "input_tokens": 317441,
+        "max_input_tokens": 79412,
+        "requests": 4
+      }
+    },
+    "volleyball_35": {
+      "32": {
+        "forward_seconds": 77.51377160008997,
+        "input_tokens": 350366,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 94.76648234191816,
+        "input_tokens": 317578,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "volleyball_36": {
+      "32": {
+        "forward_seconds": 71.88899294822477,
+        "input_tokens": 350366,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.0622089789249,
+        "input_tokens": 317578,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "volleyball_37": {
+      "32": {
+        "forward_seconds": 71.47675809194334,
+        "input_tokens": 350366,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.8379410909256,
+        "input_tokens": 317578,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "volleyball_38": {
+      "32": {
+        "forward_seconds": 71.96170668688137,
+        "input_tokens": 350310,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 99.9230284569785,
+        "input_tokens": 317542,
+        "max_input_tokens": 79424,
+        "requests": 4
+      }
+    },
+    "volleyball_39": {
+      "32": {
+        "forward_seconds": 72.89717683487106,
+        "input_tokens": 350189,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.56699793890584,
+        "input_tokens": 317461,
+        "max_input_tokens": 79414,
+        "requests": 4
+      }
+    },
+    "volleyball_4": {
+      "32": {
+        "forward_seconds": 72.66954630904365,
+        "input_tokens": 350233,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.62582502909936,
+        "input_tokens": 317489,
+        "max_input_tokens": 79418,
+        "requests": 4
+      }
+    },
+    "volleyball_40": {
+      "32": {
+        "forward_seconds": 72.71203231590334,
+        "input_tokens": 350053,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.44069259788375,
+        "input_tokens": 317369,
+        "max_input_tokens": 79403,
+        "requests": 4
+      }
+    },
+    "volleyball_5": {
+      "32": {
+        "forward_seconds": 71.77327818004414,
+        "input_tokens": 350363,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.67015412496403,
+        "input_tokens": 317575,
+        "max_input_tokens": 79429,
+        "requests": 4
+      }
+    },
+    "volleyball_6": {
+      "32": {
+        "forward_seconds": 72.5701588219963,
+        "input_tokens": 350258,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.9355769349495,
+        "input_tokens": 317506,
+        "max_input_tokens": 79420,
+        "requests": 4
+      }
+    },
+    "volleyball_7": {
+      "32": {
+        "forward_seconds": 77.51663803402334,
+        "input_tokens": 350318,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 93.12516927998513,
+        "input_tokens": 317546,
+        "max_input_tokens": 79425,
+        "requests": 4
+      }
+    },
+    "volleyball_8": {
+      "32": {
+        "forward_seconds": 72.2929223200772,
+        "input_tokens": 350273,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.74332423496526,
+        "input_tokens": 317517,
+        "max_input_tokens": 79421,
+        "requests": 4
+      }
+    },
+    "volleyball_9": {
+      "32": {
+        "forward_seconds": 71.80265439511277,
+        "input_tokens": 350138,
+        "requests": 8
+      },
+      "64": {
+        "configured_arm_failed_attempts": 0,
+        "forward_seconds": 92.6365151819773,
+        "input_tokens": 317426,
+        "max_input_tokens": 79410,
+        "requests": 4
+      }
+    }
+  },
+  "provenance": {
+    "base": {
+      "prediction_seal_sha256": "0a7bce4e768a94206c0d40015b7b3acbc6a2c5eea72dc4c2dc8e5d0bb58ac7b6",
+      "protocol_sha256": "30281d13e0ec5156fa24ed736cef9eefb097193a39c2b680762af2394399349d"
+    },
+    "base_results_sha256": "06f2f58c6dcbe3cdfea49bd5599b2302d97bc95d7e3899124f11e0b6d96b6467",
+    "full": {
+      "prediction_seal_sha256": "6715a456731e8ca8d20bcea317fc68af5aa92c54abf719b8df4c33f3c04f89ff",
+      "protocol_sha256": "e5872f587dfa56697834fc21f68040caff14536d60a9e47351ba50f73773b905"
+    },
+    "pilot": {
+      "prediction_seal_sha256": "f9732062e59bda9e5bac7bbab2b455436c7fad9710e3bf5ff7dfced64d4505e8",
+      "protocol_sha256": "2354bc3f0618bfa5892256f8ff7d3c18a8e5f81d6b47c6f68f5f47d1c0888be3"
+    }
+  }
+}

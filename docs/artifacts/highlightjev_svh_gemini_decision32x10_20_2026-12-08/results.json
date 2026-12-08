@@ -1,0 +1,590 @@
+{
+  "protocol_sha256": "63e9025cba45c5d475d90060affdb0470e124c4851b02a7b701ed93b3a14e5a4",
+  "reused": "svh_race_6",
+  "usd_per_million_input_tokens": 0.1,
+  "all20": {
+    "games": 20,
+    "sources": 20,
+    "sports": {
+      "race": 3,
+      "american_football": 2,
+      "baseball": 2,
+      "basketball": 3,
+      "ice_hockey": 3,
+      "rugby": 2,
+      "soccer": 2,
+      "volleyball": 3
+    },
+    "arms": {
+      "m1": {
+        "HL-mAP": 21.741287303076785,
+        "Hit@1_pct": 35,
+        "hit_games": 7
+      },
+      "direct_audio": {
+        "HL-mAP": 25.333757732753096,
+        "Hit@1_pct": 60,
+        "hit_games": 12
+      },
+      "gemini32_review6": {
+        "HL-mAP": 22.553987111914573,
+        "Hit@1_pct": 55,
+        "hit_games": 11
+      },
+      "gemini32_review10": {
+        "HL-mAP": 23.510844714585208,
+        "Hit@1_pct": 55,
+        "hit_games": 11
+      },
+      "valen32_m1": {
+        "HL-mAP": 18.638613329151838,
+        "Hit@1_pct": 40,
+        "hit_games": 8
+      },
+      "valen32_audio": {
+        "HL-mAP": 20.729765636077712,
+        "Hit@1_pct": 55,
+        "hit_games": 11
+      },
+      "valen32_review6": {
+        "HL-mAP": 21.68635216765561,
+        "Hit@1_pct": 65,
+        "hit_games": 13
+      },
+      "valen1_review10": {
+        "HL-mAP": 19.94439850504805,
+        "Hit@1_pct": 35.0,
+        "hit_games": 7
+      }
+    },
+    "paired": {
+      "gemini_ten_minus_six": {
+        "HL-mAP": {
+          "mean_pp": 0.9568576026706349,
+          "bootstrap_95ci_pp": [
+            0.2177159129525804,
+            1.6868020473053364
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 14,
+          "worse": 6,
+          "unchanged": 0
+        },
+        "HL-Hit1": {
+          "mean_pp": 0.0,
+          "bootstrap_95ci_pp": [
+            0.0,
+            0.0
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 0,
+          "worse": 0,
+          "unchanged": 20
+        },
+        "hit_transitions": {
+          "miss_to_hit": [],
+          "hit_to_miss": [],
+          "kept_hit": [
+            "race_6",
+            "american_football_21",
+            "american_football_30",
+            "baseball_5",
+            "basketball_26",
+            "ice_hockey_21",
+            "rugby_6",
+            "rugby_2",
+            "soccer_33",
+            "volleyball_38",
+            "volleyball_39"
+          ],
+          "kept_miss": [
+            "baseball_7",
+            "basketball_21",
+            "basketball_4",
+            "ice_hockey_36",
+            "ice_hockey_22",
+            "race_22",
+            "race_24",
+            "soccer_27",
+            "volleyball_37"
+          ]
+        }
+      },
+      "gemini_minus_valen_32x6": {
+        "HL-mAP": {
+          "mean_pp": 0.8676349442589626,
+          "bootstrap_95ci_pp": [
+            -2.178210781225254,
+            4.109291404858446
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 12,
+          "worse": 8,
+          "unchanged": 0
+        },
+        "HL-Hit1": {
+          "mean_pp": -10.0,
+          "bootstrap_95ci_pp": [
+            -40.0,
+            20.0
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 4,
+          "worse": 6,
+          "unchanged": 10
+        },
+        "hit_transitions": {
+          "miss_to_hit": [
+            "american_football_21",
+            "baseball_5",
+            "rugby_6",
+            "volleyball_38"
+          ],
+          "hit_to_miss": [
+            "baseball_7",
+            "ice_hockey_36",
+            "ice_hockey_22",
+            "race_22",
+            "race_24",
+            "soccer_27"
+          ],
+          "kept_hit": [
+            "race_6",
+            "american_football_30",
+            "basketball_26",
+            "ice_hockey_21",
+            "rugby_2",
+            "soccer_33",
+            "volleyball_39"
+          ],
+          "kept_miss": [
+            "basketball_21",
+            "basketball_4",
+            "volleyball_37"
+          ]
+        }
+      },
+      "gemini_ten_minus_direct_audio": {
+        "HL-mAP": {
+          "mean_pp": -1.822913018167887,
+          "bootstrap_95ci_pp": [
+            -4.328994623635491,
+            0.939717553577545
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 8,
+          "worse": 12,
+          "unchanged": 0
+        },
+        "HL-Hit1": {
+          "mean_pp": -5.0,
+          "bootstrap_95ci_pp": [
+            -30.0,
+            20.0
+          ],
+          "n_cases": 20,
+          "n_source_videos": 20,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 3,
+          "worse": 4,
+          "unchanged": 13
+        },
+        "hit_transitions": {
+          "miss_to_hit": [
+            "american_football_21",
+            "rugby_2",
+            "volleyball_38"
+          ],
+          "hit_to_miss": [
+            "basketball_21",
+            "ice_hockey_36",
+            "ice_hockey_22",
+            "soccer_27"
+          ],
+          "kept_hit": [
+            "race_6",
+            "american_football_30",
+            "baseball_5",
+            "basketball_26",
+            "ice_hockey_21",
+            "rugby_6",
+            "soccer_33",
+            "volleyball_39"
+          ],
+          "kept_miss": [
+            "baseball_7",
+            "basketball_4",
+            "race_22",
+            "race_24",
+            "volleyball_37"
+          ]
+        }
+      }
+    },
+    "extra_events": 80,
+    "extra_pass": 68,
+    "token_usage": {
+      "M1": {
+        "requests": 160,
+        "input": 12789374,
+        "output": 0,
+        "total": 12789374,
+        "estimated_usd": 1.2789374000000002,
+        "input_modalities": {
+          "text": 1894014,
+          "image": 10485760,
+          "audio": 409600
+        }
+      },
+      "M3": {
+        "requests": 200,
+        "input": 8468640,
+        "output": 0,
+        "total": 8468640,
+        "estimated_usd": 0.846864,
+        "input_modalities": {
+          "text": 1495840,
+          "image": 6460800,
+          "audio": 512000
+        }
+      },
+      "M3_7_10": {
+        "requests": 80,
+        "input": 3387646,
+        "output": 0,
+        "total": 3387646,
+        "estimated_usd": 0.3387646,
+        "input_modalities": {
+          "text": 598526,
+          "image": 2584320,
+          "audio": 204800
+        }
+      },
+      "total": {
+        "requests": 360,
+        "input": 21258014,
+        "output": 0,
+        "total": 21258014,
+        "estimated_usd": 2.1258014,
+        "input_modalities": {
+          "text": 3389854,
+          "image": 16946560,
+          "audio": 921600
+        }
+      }
+    }
+  },
+  "new19": {
+    "games": 19,
+    "sources": 19,
+    "sports": {
+      "american_football": 2,
+      "baseball": 2,
+      "basketball": 3,
+      "ice_hockey": 3,
+      "race": 2,
+      "rugby": 2,
+      "soccer": 2,
+      "volleyball": 3
+    },
+    "arms": {
+      "m1": {
+        "HL-mAP": 20.606400431218447,
+        "Hit@1_pct": 31.57894736842105,
+        "hit_games": 6
+      },
+      "direct_audio": {
+        "HL-mAP": 24.34159879696133,
+        "Hit@1_pct": 57.89473684210526,
+        "hit_games": 11
+      },
+      "gemini32_review6": {
+        "HL-mAP": 20.76474317204477,
+        "Hit@1_pct": 52.63157894736842,
+        "hit_games": 10
+      },
+      "gemini32_review10": {
+        "HL-mAP": 21.627692889530632,
+        "Hit@1_pct": 52.63157894736842,
+        "hit_games": 10
+      },
+      "valen32_m1": {
+        "HL-mAP": 17.97078267656361,
+        "Hit@1_pct": 42.10526315789474,
+        "hit_games": 8
+      },
+      "valen32_audio": {
+        "HL-mAP": 20.182818882569702,
+        "Hit@1_pct": 57.89473684210526,
+        "hit_games": 11
+      },
+      "valen32_review6": {
+        "HL-mAP": 20.894669085082512,
+        "Hit@1_pct": 63.1578947368421,
+        "hit_games": 12
+      },
+      "valen1_review10": {
+        "HL-mAP": 19.321480205569046,
+        "Hit@1_pct": 36.8421052631579,
+        "hit_games": 7
+      }
+    },
+    "paired": {
+      "gemini_ten_minus_six": {
+        "HL-mAP": {
+          "mean_pp": 0.8629497174858608,
+          "bootstrap_95ci_pp": [
+            0.10645870844101116,
+            1.6102699517878236
+          ],
+          "n_cases": 19,
+          "n_source_videos": 19,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 13,
+          "worse": 6,
+          "unchanged": 0
+        },
+        "HL-Hit1": {
+          "mean_pp": 0.0,
+          "bootstrap_95ci_pp": [
+            0.0,
+            0.0
+          ],
+          "n_cases": 19,
+          "n_source_videos": 19,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 0,
+          "worse": 0,
+          "unchanged": 19
+        },
+        "hit_transitions": {
+          "miss_to_hit": [],
+          "hit_to_miss": [],
+          "kept_hit": [
+            "american_football_21",
+            "american_football_30",
+            "baseball_5",
+            "basketball_26",
+            "ice_hockey_21",
+            "rugby_6",
+            "rugby_2",
+            "soccer_33",
+            "volleyball_38",
+            "volleyball_39"
+          ],
+          "kept_miss": [
+            "baseball_7",
+            "basketball_21",
+            "basketball_4",
+            "ice_hockey_36",
+            "ice_hockey_22",
+            "race_22",
+            "race_24",
+            "soccer_27",
+            "volleyball_37"
+          ]
+        }
+      },
+      "gemini_minus_valen_32x6": {
+        "HL-mAP": {
+          "mean_pp": -0.12992591303773943,
+          "bootstrap_95ci_pp": [
+            -2.8357135245613305,
+            2.536447355357249
+          ],
+          "n_cases": 19,
+          "n_source_videos": 19,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 11,
+          "worse": 8,
+          "unchanged": 0
+        },
+        "HL-Hit1": {
+          "mean_pp": -10.526315789473685,
+          "bootstrap_95ci_pp": [
+            -42.10526315789474,
+            21.05263157894737
+          ],
+          "n_cases": 19,
+          "n_source_videos": 19,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 4,
+          "worse": 6,
+          "unchanged": 9
+        },
+        "hit_transitions": {
+          "miss_to_hit": [
+            "american_football_21",
+            "baseball_5",
+            "rugby_6",
+            "volleyball_38"
+          ],
+          "hit_to_miss": [
+            "baseball_7",
+            "ice_hockey_36",
+            "ice_hockey_22",
+            "race_22",
+            "race_24",
+            "soccer_27"
+          ],
+          "kept_hit": [
+            "american_football_30",
+            "basketball_26",
+            "ice_hockey_21",
+            "rugby_2",
+            "soccer_33",
+            "volleyball_39"
+          ],
+          "kept_miss": [
+            "basketball_21",
+            "basketball_4",
+            "volleyball_37"
+          ]
+        }
+      },
+      "gemini_ten_minus_direct_audio": {
+        "HL-mAP": {
+          "mean_pp": -2.7139059074306973,
+          "bootstrap_95ci_pp": [
+            -4.807250260952129,
+            -0.6481473041787821
+          ],
+          "n_cases": 19,
+          "n_source_videos": 19,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 7,
+          "worse": 12,
+          "unchanged": 0
+        },
+        "HL-Hit1": {
+          "mean_pp": -5.2631578947368425,
+          "bootstrap_95ci_pp": [
+            -31.57894736842105,
+            21.05263157894737
+          ],
+          "n_cases": 19,
+          "n_source_videos": 19,
+          "seed": 42,
+          "resamples": 10000,
+          "resampling_unit": "source_video",
+          "improved": 3,
+          "worse": 4,
+          "unchanged": 12
+        },
+        "hit_transitions": {
+          "miss_to_hit": [
+            "american_football_21",
+            "rugby_2",
+            "volleyball_38"
+          ],
+          "hit_to_miss": [
+            "basketball_21",
+            "ice_hockey_36",
+            "ice_hockey_22",
+            "soccer_27"
+          ],
+          "kept_hit": [
+            "american_football_30",
+            "baseball_5",
+            "basketball_26",
+            "ice_hockey_21",
+            "rugby_6",
+            "soccer_33",
+            "volleyball_39"
+          ],
+          "kept_miss": [
+            "baseball_7",
+            "basketball_4",
+            "race_22",
+            "race_24",
+            "volleyball_37"
+          ]
+        }
+      }
+    },
+    "extra_events": 76,
+    "extra_pass": 65,
+    "token_usage": {
+      "M1": {
+        "requests": 152,
+        "input": 12150698,
+        "output": 0,
+        "total": 12150698,
+        "estimated_usd": 1.2150698,
+        "input_modalities": {
+          "text": 1800106,
+          "image": 9961472,
+          "audio": 389120
+        }
+      },
+      "M3": {
+        "requests": 190,
+        "input": 8048644,
+        "output": 0,
+        "total": 8048644,
+        "estimated_usd": 0.8048644,
+        "input_modalities": {
+          "text": 1424484,
+          "image": 6137760,
+          "audio": 486400
+        }
+      },
+      "M3_7_10": {
+        "requests": 76,
+        "input": 3219664,
+        "output": 0,
+        "total": 3219664,
+        "estimated_usd": 0.32196640000000004,
+        "input_modalities": {
+          "text": 570000,
+          "image": 2455104,
+          "audio": 194560
+        }
+      },
+      "total": {
+        "requests": 342,
+        "input": 20199342,
+        "output": 0,
+        "total": 20199342,
+        "estimated_usd": 2.0199342000000002,
+        "input_modalities": {
+          "text": 3224590,
+          "image": 16099232,
+          "audio": 875520
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="360" viewBox="0 0 1350 360" role="img" aria-labelledby="title description">
+  <title id="title">M3 事件独立复评</title>
+  <desc id="description">Valen 读取全场概览、候选内六张 M1 帧和时间戳解说，一次回答事件贡献与证据充分性。充分性概率大于 0.5 时，将限幅后的事件偏移写回归属窗，其余情况保留 Direct 初分。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 1.5L11 6L2 10.5" fill="none" stroke="#55726C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1350" height="360" fill="#FFFFFF"/>
+  <g fill="none" stroke="#55726C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M299 181H327" marker-end="url(#arrow)"/>
+    <path d="M504 181H522V114H545" marker-end="url(#arrow)"/>
+    <path d="M522 181V248H545" marker-end="url(#arrow)"/>
+    <path d="M797 114H1051" marker-end="url(#arrow)"/>
+    <path d="M797 248H826" marker-end="url(#arrow)"/>
+    <path d="M924 203V173H1165V153" marker-end="url(#arrow)"/>
+    <path d="M1022 248H1051" marker-end="url(#arrow)"/>
+  </g>
+  <g font-family="Noto Sans CJK SC, sans-serif" fill="#183433">
+    <text x="33" y="45" font-weight="700" font-size="28">M3 事件独立复评</text>
+
+    <g aria-label="事件证据">
+      <rect x="33" y="111" width="260" height="140" rx="7" fill="#F5F8F7" stroke="#CCDCD8"/>
+      <text x="50" y="141" font-size="20" font-weight="700">五格候选的输入</text>
+      <g font-size="17" fill="#425B56">
+        <text x="50" y="171">全场概览</text>
+        <text x="50" y="199">从 10 张 M1 帧里选 6 张</text>
+        <text x="50" y="227">候选内带时间戳的解说</text>
+      </g>
+    </g>
+
+    <g aria-label="Valen 推理">
+      <rect x="333" y="138" width="166" height="86" rx="7" fill="#E8F3EF" stroke="#9EC7BA"/>
+      <text x="416" y="171" text-anchor="middle" font-size="23" font-weight="700" fill="#00796C">Valen</text>
+      <text x="416" y="199" text-anchor="middle" font-size="17" fill="#425B56">一次请求 · 两道题</text>
+    </g>
+
+    <g aria-label="两道题和两个读数">
+      <rect x="551" y="75" width="240" height="78" rx="7" fill="#F5F8F7" stroke="#CCDCD8"/>
+      <text x="566" y="107" font-size="19" font-weight="700">对本场集锦贡献多大？</text>
+      <text x="566" y="133" font-size="16" fill="#425B56">事件分 Sₑ · 档位期望 ÷ 4</text>
+      <rect x="551" y="209" width="240" height="78" rx="7" fill="#F5F8F7" stroke="#CCDCD8"/>
+      <text x="566" y="241" font-size="19" font-weight="700">证据足以判断吗？</text>
+      <text x="566" y="267" font-size="16" fill="#425B56">证据充分的概率 pₑ</text>
+    </g>
+
+    <g aria-label="门槛与写回">
+      <path d="M830 248L924 205L1018 248L924 291Z" fill="#E8F3EF" stroke="#9EC7BA"/>
+      <text x="924" y="254" text-anchor="middle" font-size="19" font-weight="700" fill="#00796C">pₑ &gt; 0.5？</text>
+      <text x="940" y="194" font-size="16" font-weight="600" fill="#00796C">是</text>
+      <text x="1037" y="233" text-anchor="middle" font-size="16" font-weight="600" fill="#425B56">否</text>
+
+      <rect x="1057" y="75" width="260" height="78" rx="7" fill="#E8F3EF" stroke="#9EC7BA"/>
+      <text x="1073" y="107" font-size="19" font-weight="700" fill="#00796C">给归属窗初分加 Δ</text>
+      <text x="1073" y="133" font-size="16" fill="#425B56">Δ = clip(Sₑ − D̄ₑ, −0.25, +0.25)</text>
+      <rect x="1057" y="217" width="260" height="62" rx="7" fill="#F5F8F7" stroke="#CCDCD8"/>
+      <text x="1073" y="254" font-size="19" font-weight="700">保留 Direct 初分</text>
+    </g>
+
+    <path d="M33 311H1317" stroke="#E2EAE7"/>
+    <text x="33" y="338" fill="#425B56" font-size="16">D̄ₑ 是五格 Direct 初分的时长加权均值。每个归属窗加上同一个 Δ，更新后的分数限制在 [0, 1]。</text>
+  </g>
+</svg>

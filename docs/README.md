@@ -1,5 +1,7 @@
 # 文档索引
 
+12 月 8 日的主线文档收录 M1–M3 总流程及 M3 复评框图，并标明十事件全量验证的范围。[HighlightJEV 实验主线](highlightjev_mainline.md)
+
 12 月 6 日技术报告记录了全片评分、赛事候选复评和两秒排序的实现，并用 40 场篮球解释额外提问何时改变首位。[HighlightJEV 技术报告](highlightjev_technical_report_2026-12-06.md)
 
 12 月 5–6 日的赛事研究补充了动作题对照、篮球首位错误归因和额外提问实验。[实验计划](highlightjev_svh_next_plan_2026-12-05.md) · [35 场与 116 场动作题对照](artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/report.md) · [篮球 40 场错误归因](artifacts/highlightjev_svh_basketball40_2026-12-05/report.md) · [篮球 40 场额外动作题](artifacts/highlightjev_svh_basketball_action_value_2026-12-06/report.md) · [12 月 3 日组会问答](meetings/2026-12-03_组会问答与待验证事项.md)
