@@ -1,0 +1,2003 @@
+{
+  "archive_sha256": "4ecb72d6d18ee87b50e257713be32565915c12d8f4eaccf8635d40782733df37",
+  "changed": "Absolute two-second score movement > 1e-9; direction is target minus reference.",
+  "examples": {
+    "coarse_largest_ap_loss": {
+      "comparison": "coarse_minus_event",
+      "detail": {
+        "comparisons": {
+          "both_minus_coarse": {
+            "bg_down": 1,
+            "bg_up": 1,
+            "changed": 2,
+            "changed_positive_vs_changed_background": 0.0,
+            "changed_positive_vs_unchanged_background": 0.0,
+            "delta_ap": 0.0,
+            "delta_positive_score_levels": 0,
+            "delta_standard_ap": 0.0,
+            "delta_top100_positive": 0,
+            "delta_top10_positive": 0,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": 0,
+            "delta_top50_positive": 0,
+            "delta_top5_positive": 0,
+            "delta_weighted_interpolated_ap": 0.0,
+            "event_broken": 0,
+            "event_fixed": 0,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 0.0,
+            "gt_down": 0,
+            "gt_up": 0,
+            "unchanged_positive_vs_changed_background": 0.0
+          },
+          "both_minus_event": {
+            "bg_down": 25,
+            "bg_up": 36,
+            "changed": 61,
+            "changed_positive_vs_changed_background": 0.0,
+            "changed_positive_vs_unchanged_background": 0.0,
+            "delta_ap": -5.504764750210679,
+            "delta_positive_score_levels": 0,
+            "delta_standard_ap": -5.91271520339032,
+            "delta_top100_positive": -1,
+            "delta_top10_positive": -7,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": -12,
+            "delta_top50_positive": -9,
+            "delta_top5_positive": -4,
+            "delta_weighted_interpolated_ap": -5.3316559187423564,
+            "event_broken": 0,
+            "event_fixed": 0,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 1349.0,
+            "gt_down": 0,
+            "gt_up": 0,
+            "unchanged_positive_vs_changed_background": 1349.0
+          },
+          "both_minus_fine": {
+            "bg_down": 25,
+            "bg_up": 36,
+            "changed": 61,
+            "changed_positive_vs_changed_background": 0.0,
+            "changed_positive_vs_unchanged_background": 0.0,
+            "delta_ap": -5.504764750210679,
+            "delta_positive_score_levels": 0,
+            "delta_standard_ap": -5.91271520339032,
+            "delta_top100_positive": -1,
+            "delta_top10_positive": -7,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": -12,
+            "delta_top50_positive": -9,
+            "delta_top5_positive": -4,
+            "delta_weighted_interpolated_ap": -5.3316559187423564,
+            "event_broken": 0,
+            "event_fixed": 0,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 1349.0,
+            "gt_down": 0,
+            "gt_up": 0,
+            "unchanged_positive_vs_changed_background": 1349.0
+          },
+          "coarse_minus_event": {
+            "bg_down": 25,
+            "bg_up": 36,
+            "changed": 61,
+            "changed_positive_vs_changed_background": 0.0,
+            "changed_positive_vs_unchanged_background": 0.0,
+            "delta_ap": -5.504764750210679,
+            "delta_positive_score_levels": 0,
+            "delta_standard_ap": -5.91271520339032,
+            "delta_top100_positive": -1,
+            "delta_top10_positive": -7,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": -12,
+            "delta_top50_positive": -9,
+            "delta_top5_positive": -4,
+            "delta_weighted_interpolated_ap": -5.3316559187423564,
+            "event_broken": 0,
+            "event_fixed": 0,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 1349.0,
+            "gt_down": 0,
+            "gt_up": 0,
+            "unchanged_positive_vs_changed_background": 1349.0
+          },
+          "fine_minus_event": {
+            "bg_down": 1,
+            "bg_up": 2,
+            "changed": 3,
+            "changed_positive_vs_changed_background": 0.0,
+            "changed_positive_vs_unchanged_background": 0.0,
+            "delta_ap": 0.0,
+            "delta_positive_score_levels": 0,
+            "delta_standard_ap": 0.0,
+            "delta_top100_positive": 0,
+            "delta_top10_positive": 0,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": 0,
+            "delta_top50_positive": 0,
+            "delta_top5_positive": 0,
+            "delta_weighted_interpolated_ap": 0.0,
+            "event_broken": 0,
+            "event_fixed": 0,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 0.0,
+            "gt_down": 0,
+            "gt_up": 0,
+            "unchanged_positive_vs_changed_background": 0.0
+          }
+        },
+        "end_second": 1712,
+        "enough": 0.9406023335014233,
+        "examples": {
+          "both_minus_coarse": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 776
+            },
+            {
+              "changed_rank": 2,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 29,
+              "source_score": 0.9919025601207725,
+              "start_second": 1606
+            },
+            {
+              "changed_rank": 3,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 2,
+              "source_score": 1.0,
+              "start_second": 1616
+            }
+          ],
+          "both_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 776
+            },
+            {
+              "changed_rank": 2,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 127,
+              "source_score": 0.90345321054179,
+              "start_second": 1606
+            },
+            {
+              "changed_rank": 3,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 89,
+              "source_score": 0.9351221927120692,
+              "start_second": 1616
+            },
+            {
+              "changed_rank": 30,
+              "changed_score": 0.9919025601207725,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 25,
+              "source_score": 0.9655513464992205,
+              "start_second": 1644
+            }
+          ],
+          "both_minus_fine": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 776
+            },
+            {
+              "changed_rank": 2,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 72,
+              "source_score": 0.9469609269047441,
+              "start_second": 1606
+            },
+            {
+              "changed_rank": 3,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 89,
+              "source_score": 0.9351221927120692,
+              "start_second": 1616
+            },
+            {
+              "changed_rank": 4,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 25,
+              "source_score": 0.9655513464992205,
+              "start_second": 1618
+            }
+          ],
+          "coarse_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 776
+            },
+            {
+              "changed_rank": 2,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 89,
+              "source_score": 0.9351221927120692,
+              "start_second": 1616
+            },
+            {
+              "changed_rank": 14,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 25,
+              "source_score": 0.9655513464992205,
+              "start_second": 1644
+            }
+          ],
+          "fine_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 776
+            },
+            {
+              "changed_rank": 25,
+              "changed_score": 0.9655513464992205,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 72,
+              "source_score": 0.9469609269047441,
+              "start_second": 1618
+            },
+            {
+              "changed_rank": 128,
+              "changed_score": 0.90345321054179,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 25,
+              "source_score": 0.9655513464992205,
+              "start_second": 1644
+            }
+          ]
+        },
+        "per_stage": {
+          "both": {
+            "ap": 16.110456814669252,
+            "event_hit": 0,
+            "event_top": 803,
+            "head_hits": {
+              "1": 1,
+              "10": 1,
+              "100": 24,
+              "20": 1,
+              "5": 1,
+              "50": 11
+            },
+            "positive_score_levels": 169,
+            "standard_ap": 14.82480239694268,
+            "top": 388,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 16.05980659960835
+          },
+          "coarse": {
+            "ap": 16.110456814669252,
+            "event_hit": 0,
+            "event_top": 808,
+            "head_hits": {
+              "1": 1,
+              "10": 1,
+              "100": 24,
+              "20": 1,
+              "5": 1,
+              "50": 11
+            },
+            "positive_score_levels": 169,
+            "standard_ap": 14.82480239694268,
+            "top": 388,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 16.05980659960835
+          },
+          "event": {
+            "ap": 21.61522156487993,
+            "event_hit": 0,
+            "event_top": 822,
+            "head_hits": {
+              "1": 1,
+              "10": 8,
+              "100": 25,
+              "20": 13,
+              "5": 5,
+              "50": 20
+            },
+            "positive_score_levels": 169,
+            "standard_ap": 20.737517600333,
+            "top": 388,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 21.391462518350707
+          },
+          "fine": {
+            "ap": 21.61522156487993,
+            "event_hit": 0,
+            "event_top": 809,
+            "head_hits": {
+              "1": 1,
+              "10": 8,
+              "100": 25,
+              "20": 13,
+              "5": 5,
+              "50": 20
+            },
+            "positive_score_levels": 169,
+            "standard_ap": 20.737517600333,
+            "top": 388,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 21.391462518350707
+          }
+        },
+        "seat_zero_based": 1,
+        "source": "8geizNPFqT4",
+        "sport": "rugby",
+        "start_second": 1590,
+        "targets": [
+          {
+            "cell": 66,
+            "coarse": 0.8183612986786434,
+            "fine": 0.6599254577275884,
+            "gt": false,
+            "start_second": 1606,
+            "writable": true
+          },
+          {
+            "cell": 67,
+            "coarse": 0.8593241213954075,
+            "fine": 0.7073912482511049,
+            "gt": false,
+            "start_second": 1618,
+            "writable": true
+          },
+          {
+            "cell": 68,
+            "coarse": 0.7795254873146176,
+            "fine": 0.6431970580702457,
+            "gt": false,
+            "start_second": 1644,
+            "writable": true
+          },
+          {
+            "cell": 69,
+            "coarse": 0.5129531215279302,
+            "fine": 0.3155526678592008,
+            "gt": false,
+            "start_second": 1672,
+            "writable": true
+          },
+          {
+            "cell": 70,
+            "coarse": 0.3710372906011593,
+            "fine": 0.2804578911222263,
+            "gt": false,
+            "start_second": 1696,
+            "writable": true
+          }
+        ],
+        "vid": "rugby_23"
+      },
+      "eligible_games": 153,
+      "vid": "rugby_23"
+    },
+    "event_fix_with_largest_ap_loss": {
+      "comparison": "both_minus_event",
+      "detail": {
+        "comparisons": {
+          "both_minus_coarse": {
+            "bg_down": 2,
+            "bg_up": 1,
+            "changed": 4,
+            "changed_positive_vs_changed_background": 1.0,
+            "changed_positive_vs_unchanged_background": 3.0,
+            "delta_ap": -0.18147612528965595,
+            "delta_positive_score_levels": -1,
+            "delta_standard_ap": 0.32819613125814584,
+            "delta_top100_positive": 0,
+            "delta_top10_positive": 1,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": 1,
+            "delta_top50_positive": 0,
+            "delta_top5_positive": 0,
+            "delta_weighted_interpolated_ap": -7.105427357601002e-15,
+            "event_broken": 0,
+            "event_fixed": 1,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 15.5,
+            "gt_down": 0,
+            "gt_up": 1,
+            "unchanged_positive_vs_changed_background": 11.5
+          },
+          "both_minus_event": {
+            "bg_down": 26,
+            "bg_up": 13,
+            "changed": 63,
+            "changed_positive_vs_changed_background": -28.5,
+            "changed_positive_vs_unchanged_background": 619.0,
+            "delta_ap": -1.8462146150669199,
+            "delta_positive_score_levels": -9,
+            "delta_standard_ap": -1.7303040344406995,
+            "delta_top100_positive": 6,
+            "delta_top10_positive": -1,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": -4,
+            "delta_top50_positive": -1,
+            "delta_top5_positive": 0,
+            "delta_weighted_interpolated_ap": -1.0729825170416802,
+            "event_broken": 0,
+            "event_fixed": 1,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 1713.5,
+            "gt_down": 0,
+            "gt_up": 24,
+            "unchanged_positive_vs_changed_background": 1123.0
+          },
+          "both_minus_fine": {
+            "bg_down": 26,
+            "bg_up": 13,
+            "changed": 63,
+            "changed_positive_vs_changed_background": -47.5,
+            "changed_positive_vs_unchanged_background": 593.0,
+            "delta_ap": -2.349820393525931,
+            "delta_positive_score_levels": -9,
+            "delta_standard_ap": -2.260837790431019,
+            "delta_top100_positive": 6,
+            "delta_top10_positive": -1,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": -5,
+            "delta_top50_positive": -2,
+            "delta_top5_positive": 0,
+            "delta_weighted_interpolated_ap": -1.5813431475415598,
+            "event_broken": 0,
+            "event_fixed": 0,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 1632.5,
+            "gt_down": 0,
+            "gt_up": 24,
+            "unchanged_positive_vs_changed_background": 1087.0
+          },
+          "coarse_minus_event": {
+            "bg_down": 26,
+            "bg_up": 13,
+            "changed": 63,
+            "changed_positive_vs_changed_background": -38.0,
+            "changed_positive_vs_unchanged_background": 619.0,
+            "delta_ap": -1.664738489777264,
+            "delta_positive_score_levels": -8,
+            "delta_standard_ap": -2.0585001656988453,
+            "delta_top100_positive": 6,
+            "delta_top10_positive": -2,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": -5,
+            "delta_top50_positive": -1,
+            "delta_top5_positive": 0,
+            "delta_weighted_interpolated_ap": -1.0729825170416731,
+            "event_broken": 0,
+            "event_fixed": 0,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 1698.0,
+            "gt_down": 0,
+            "gt_up": 24,
+            "unchanged_positive_vs_changed_background": 1117.0
+          },
+          "fine_minus_event": {
+            "bg_down": 2,
+            "bg_up": 0,
+            "changed": 3,
+            "changed_positive_vs_changed_background": 2.0,
+            "changed_positive_vs_unchanged_background": 30.0,
+            "delta_ap": 0.5036057784590113,
+            "delta_positive_score_levels": 0,
+            "delta_standard_ap": 0.5305337559903194,
+            "delta_top100_positive": 0,
+            "delta_top10_positive": 0,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": 1,
+            "delta_top50_positive": 1,
+            "delta_top5_positive": 0,
+            "delta_weighted_interpolated_ap": 0.5083606304998796,
+            "event_broken": 0,
+            "event_fixed": 1,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 81.0,
+            "gt_down": 0,
+            "gt_up": 1,
+            "unchanged_positive_vs_changed_background": 49.0
+          }
+        },
+        "end_second": 5104,
+        "enough": 0.901404251293437,
+        "examples": {
+          "both_minus_coarse": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 782
+            },
+            {
+              "changed_rank": 9,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 26,
+              "source_score": 0.9930933539533957,
+              "start_second": 5020
+            },
+            {
+              "changed_rank": 10,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 9,
+              "source_score": 1.0,
+              "start_second": 5032
+            },
+            {
+              "changed_rank": 711,
+              "changed_score": 0.5461821626370805,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 1055,
+              "source_score": 0.5013479735004549,
+              "start_second": 5092
+            }
+          ],
+          "both_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 782
+            },
+            {
+              "changed_rank": 9,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 100,
+              "source_score": 0.8854421532964757,
+              "start_second": 5020
+            },
+            {
+              "changed_rank": 10,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 29,
+              "source_score": 0.952539398353647,
+              "start_second": 5032
+            },
+            {
+              "changed_rank": 12,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 19,
+              "source_score": 0.967577639780979,
+              "start_second": 5036
+            }
+          ],
+          "both_minus_fine": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 782
+            },
+            {
+              "changed_rank": 9,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 19,
+              "source_score": 0.967577639780979,
+              "start_second": 5020
+            },
+            {
+              "changed_rank": 10,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 29,
+              "source_score": 0.952539398353647,
+              "start_second": 5032
+            }
+          ],
+          "coarse_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 782
+            },
+            {
+              "changed_rank": 9,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 29,
+              "source_score": 0.952539398353647,
+              "start_second": 5032
+            },
+            {
+              "changed_rank": 11,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 19,
+              "source_score": 0.967577639780979,
+              "start_second": 5036
+            }
+          ],
+          "fine_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 782
+            },
+            {
+              "changed_rank": 19,
+              "changed_score": 0.967577639780979,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 100,
+              "source_score": 0.8854421532964757,
+              "start_second": 5020
+            },
+            {
+              "changed_rank": 74,
+              "changed_score": 0.9069999051799458,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 19,
+              "source_score": 0.967577639780979,
+              "start_second": 5036
+            }
+          ]
+        },
+        "per_stage": {
+          "both": {
+            "ap": 41.96564450728784,
+            "event_hit": 1,
+            "event_top": 2510,
+            "head_hits": {
+              "1": 1,
+              "10": 9,
+              "100": 73,
+              "20": 14,
+              "5": 5,
+              "50": 39
+            },
+            "positive_score_levels": 199,
+            "standard_ap": 43.78185524834105,
+            "top": 391,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 44.668379230030816
+          },
+          "coarse": {
+            "ap": 42.1471206325775,
+            "event_hit": 0,
+            "event_top": 2516,
+            "head_hits": {
+              "1": 1,
+              "10": 8,
+              "100": 73,
+              "20": 13,
+              "5": 5,
+              "50": 39
+            },
+            "positive_score_levels": 200,
+            "standard_ap": 43.45365911708291,
+            "top": 391,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 44.66837923003082
+          },
+          "event": {
+            "ap": 43.81185912235476,
+            "event_hit": 0,
+            "event_top": 2518,
+            "head_hits": {
+              "1": 1,
+              "10": 10,
+              "100": 67,
+              "20": 18,
+              "5": 5,
+              "50": 40
+            },
+            "positive_score_levels": 208,
+            "standard_ap": 45.51215928278175,
+            "top": 391,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 45.741361747072496
+          },
+          "fine": {
+            "ap": 44.31546490081377,
+            "event_hit": 1,
+            "event_top": 2510,
+            "head_hits": {
+              "1": 1,
+              "10": 10,
+              "100": 67,
+              "20": 19,
+              "5": 5,
+              "50": 41
+            },
+            "positive_score_levels": 208,
+            "standard_ap": 46.04269303877207,
+            "top": 391,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 46.249722377572375
+          }
+        },
+        "seat_zero_based": 1,
+        "source": "bSr3ByFqzsY",
+        "sport": "ice_hockey",
+        "start_second": 4978,
+        "targets": [
+          {
+            "cell": 203,
+            "coarse": 0.48388069305116144,
+            "fine": 0.25522122578984346,
+            "gt": false,
+            "start_second": 4986,
+            "writable": true
+          },
+          {
+            "cell": 204,
+            "coarse": 0.7029587944112369,
+            "fine": 0.7616341497527204,
+            "gt": true,
+            "start_second": 5020,
+            "writable": true
+          },
+          {
+            "cell": 205,
+            "coarse": 0.7108337788487968,
+            "fine": 0.4492786476693452,
+            "gt": false,
+            "start_second": 5036,
+            "writable": true
+          },
+          {
+            "cell": 206,
+            "coarse": 0.7308590611189116,
+            "fine": 0.3356918059496939,
+            "gt": false,
+            "start_second": 5066,
+            "writable": true
+          },
+          {
+            "cell": 207,
+            "coarse": 0.3480056413414769,
+            "fine": 0.30701122132631653,
+            "gt": false,
+            "start_second": 5092,
+            "writable": true
+          }
+        ],
+        "vid": "ice_hockey_26"
+      },
+      "eligible_games": 17,
+      "vid": "ice_hockey_26"
+    },
+    "fine_event_and_global_break": {
+      "comparison": "fine_minus_event",
+      "detail": {
+        "comparisons": {
+          "both_minus_coarse": {
+            "bg_down": 0,
+            "bg_up": 0,
+            "changed": 3,
+            "changed_positive_vs_changed_background": 0.0,
+            "changed_positive_vs_unchanged_background": 0.0,
+            "delta_ap": 0.0,
+            "delta_positive_score_levels": 0,
+            "delta_standard_ap": 0.0,
+            "delta_top100_positive": 0,
+            "delta_top10_positive": -1,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": 0,
+            "delta_top50_positive": 0,
+            "delta_top5_positive": -1,
+            "delta_weighted_interpolated_ap": 0.0,
+            "event_broken": 0,
+            "event_fixed": 0,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 0.0,
+            "gt_down": 2,
+            "gt_up": 1,
+            "unchanged_positive_vs_changed_background": 0.0
+          },
+          "both_minus_event": {
+            "bg_down": 10,
+            "bg_up": 17,
+            "changed": 51,
+            "changed_positive_vs_changed_background": 14.0,
+            "changed_positive_vs_unchanged_background": -8672.0,
+            "delta_ap": -0.6374855266277919,
+            "delta_positive_score_levels": -1,
+            "delta_standard_ap": -0.5643118402499123,
+            "delta_top100_positive": -1,
+            "delta_top10_positive": 0,
+            "delta_top1_positive": -1,
+            "delta_top20_positive": -2,
+            "delta_top50_positive": 0,
+            "delta_top5_positive": 0,
+            "delta_weighted_interpolated_ap": -0.5302086296318791,
+            "event_broken": 1,
+            "event_fixed": 0,
+            "game_broken": 1,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": -7168.0,
+            "gt_down": 14,
+            "gt_up": 10,
+            "unchanged_positive_vs_changed_background": 1490.0
+          },
+          "both_minus_fine": {
+            "bg_down": 10,
+            "bg_up": 16,
+            "changed": 50,
+            "changed_positive_vs_changed_background": 17.0,
+            "changed_positive_vs_unchanged_background": -8668.0,
+            "delta_ap": -0.733695020283605,
+            "delta_positive_score_levels": -2,
+            "delta_standard_ap": -0.45464409554746865,
+            "delta_top100_positive": -1,
+            "delta_top10_positive": 1,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": -2,
+            "delta_top50_positive": 0,
+            "delta_top5_positive": 1,
+            "delta_weighted_interpolated_ap": -0.5302086296318809,
+            "event_broken": 0,
+            "event_fixed": 0,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": -7160.0,
+            "gt_down": 15,
+            "gt_up": 9,
+            "unchanged_positive_vs_changed_background": 1491.0
+          },
+          "coarse_minus_event": {
+            "bg_down": 10,
+            "bg_up": 17,
+            "changed": 50,
+            "changed_positive_vs_changed_background": 14.5,
+            "changed_positive_vs_unchanged_background": -8672.0,
+            "delta_ap": -0.6374855266277919,
+            "delta_positive_score_levels": -1,
+            "delta_standard_ap": -0.5643118402499123,
+            "delta_top100_positive": -1,
+            "delta_top10_positive": 1,
+            "delta_top1_positive": -1,
+            "delta_top20_positive": -2,
+            "delta_top50_positive": 0,
+            "delta_top5_positive": 1,
+            "delta_weighted_interpolated_ap": -0.5302086296318791,
+            "event_broken": 1,
+            "event_fixed": 0,
+            "game_broken": 1,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": -7168.0,
+            "gt_down": 14,
+            "gt_up": 9,
+            "unchanged_positive_vs_changed_background": 1489.5
+          },
+          "fine_minus_event": {
+            "bg_down": 0,
+            "bg_up": 1,
+            "changed": 5,
+            "changed_positive_vs_changed_background": -1.0,
+            "changed_positive_vs_unchanged_background": -5.0,
+            "delta_ap": 0.0962094936558131,
+            "delta_positive_score_levels": 1,
+            "delta_standard_ap": -0.10966774470244367,
+            "delta_top100_positive": 0,
+            "delta_top10_positive": -1,
+            "delta_top1_positive": -1,
+            "delta_top20_positive": 0,
+            "delta_top50_positive": 0,
+            "delta_top5_positive": -1,
+            "delta_weighted_interpolated_ap": 1.7763568394002505e-15,
+            "event_broken": 1,
+            "event_fixed": 0,
+            "game_broken": 1,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": -8.0,
+            "gt_down": 2,
+            "gt_up": 2,
+            "unchanged_positive_vs_changed_background": -2.0
+          }
+        },
+        "end_second": 1464,
+        "enough": 0.8974869444245144,
+        "examples": {
+          "both_minus_coarse": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 1376
+            },
+            {
+              "changed_rank": 79,
+              "changed_score": 0.8076756272715991,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 3,
+              "source_score": 1.0,
+              "start_second": 1394
+            }
+          ],
+          "both_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 13,
+              "source_score": 0.953385527534768,
+              "start_second": 1376
+            },
+            {
+              "changed_rank": 12,
+              "changed_score": 0.9997680296714491,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 15,
+              "source_score": 0.9519180991340774,
+              "start_second": 1380
+            },
+            {
+              "changed_rank": 79,
+              "changed_score": 0.8076756272715991,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 1394
+            },
+            {
+              "changed_rank": 2382,
+              "changed_score": 0.5276884311222217,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 79,
+              "source_score": 0.811914114273807,
+              "start_second": 1440
+            }
+          ],
+          "both_minus_fine": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 1376
+            },
+            {
+              "changed_rank": 12,
+              "changed_score": 0.9997680296714491,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 15,
+              "source_score": 0.9519180991340774,
+              "start_second": 1380
+            },
+            {
+              "changed_rank": 2382,
+              "changed_score": 0.5276884311222217,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 79,
+              "source_score": 0.811914114273807,
+              "start_second": 1440
+            }
+          ],
+          "coarse_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 13,
+              "source_score": 0.953385527534768,
+              "start_second": 1376
+            },
+            {
+              "changed_rank": 12,
+              "changed_score": 0.9997680296714491,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 15,
+              "source_score": 0.9519180991340774,
+              "start_second": 1380
+            },
+            {
+              "changed_rank": 3,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 1394
+            },
+            {
+              "changed_rank": 2382,
+              "changed_score": 0.5276884311222217,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 79,
+              "source_score": 0.811914114273807,
+              "start_second": 1440
+            }
+          ],
+          "fine_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 1.0,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 13,
+              "source_score": 0.953385527534768,
+              "start_second": 1376
+            },
+            {
+              "changed_rank": 75,
+              "changed_score": 0.8133815426744976,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 1.0,
+              "start_second": 1394
+            }
+          ]
+        },
+        "per_stage": {
+          "both": {
+            "ap": 15.073257232762167,
+            "event_hit": 0,
+            "event_top": 688,
+            "head_hits": {
+              "1": 0,
+              "10": 3,
+              "100": 28,
+              "20": 6,
+              "5": 3,
+              "50": 21
+            },
+            "positive_score_levels": 277,
+            "standard_ap": 14.791958056799887,
+            "top": 688,
+            "top_hit": 0,
+            "weighted_interpolated_ap": 15.367151989958078
+          },
+          "coarse": {
+            "ap": 15.073257232762167,
+            "event_hit": 0,
+            "event_top": 688,
+            "head_hits": {
+              "1": 0,
+              "10": 4,
+              "100": 28,
+              "20": 6,
+              "5": 4,
+              "50": 21
+            },
+            "positive_score_levels": 277,
+            "standard_ap": 14.791958056799887,
+            "top": 688,
+            "top_hit": 0,
+            "weighted_interpolated_ap": 15.367151989958078
+          },
+          "event": {
+            "ap": 15.710742759389959,
+            "event_hit": 1,
+            "event_top": 697,
+            "head_hits": {
+              "1": 1,
+              "10": 3,
+              "100": 29,
+              "20": 8,
+              "5": 3,
+              "50": 21
+            },
+            "positive_score_levels": 278,
+            "standard_ap": 15.356269897049799,
+            "top": 697,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 15.897360619589957
+          },
+          "fine": {
+            "ap": 15.806952253045772,
+            "event_hit": 0,
+            "event_top": 688,
+            "head_hits": {
+              "1": 0,
+              "10": 2,
+              "100": 29,
+              "20": 8,
+              "5": 2,
+              "50": 21
+            },
+            "positive_score_levels": 279,
+            "standard_ap": 15.246602152347355,
+            "top": 688,
+            "top_hit": 0,
+            "weighted_interpolated_ap": 15.897360619589959
+          }
+        },
+        "seat_zero_based": 1,
+        "source": "zn8nX6aVEaE",
+        "sport": "volleyball",
+        "start_second": 1346,
+        "targets": [
+          {
+            "cell": 59,
+            "coarse": 0.6775022229562615,
+            "fine": 0.5401174709783055,
+            "gt": true,
+            "start_second": 1366,
+            "writable": true
+          },
+          {
+            "cell": 60,
+            "coarse": 0.6717632153907047,
+            "fine": 0.6167772509832794,
+            "gt": false,
+            "start_second": 1376,
+            "writable": true
+          },
+          {
+            "cell": 61,
+            "coarse": 0.8022894714826561,
+            "fine": 0.5874132175747812,
+            "gt": true,
+            "start_second": 1394,
+            "writable": true
+          },
+          {
+            "cell": 62,
+            "coarse": 0.6047398557319246,
+            "fine": 0.6109315951593806,
+            "gt": true,
+            "start_second": 1420,
+            "writable": true
+          },
+          {
+            "cell": 63,
+            "coarse": 0.3337915874509052,
+            "fine": 0.3151472784114998,
+            "gt": true,
+            "start_second": 1446,
+            "writable": true
+          }
+        ],
+        "vid": "volleyball_39"
+      },
+      "eligible_games": 3,
+      "vid": "volleyball_39"
+    },
+    "fine_event_and_global_fix": {
+      "comparison": "fine_minus_event",
+      "detail": {
+        "comparisons": {
+          "both_minus_coarse": {
+            "bg_down": 1,
+            "bg_up": 0,
+            "changed": 3,
+            "changed_positive_vs_changed_background": 1.0,
+            "changed_positive_vs_unchanged_background": 38.0,
+            "delta_ap": 0.8813749142311238,
+            "delta_positive_score_levels": 1,
+            "delta_standard_ap": 0.6709887025257402,
+            "delta_top100_positive": 0,
+            "delta_top10_positive": 0,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": 1,
+            "delta_top50_positive": 1,
+            "delta_top5_positive": 0,
+            "delta_weighted_interpolated_ap": 0.6406279048387589,
+            "event_broken": 0,
+            "event_fixed": 1,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 51.5,
+            "gt_down": 1,
+            "gt_up": 1,
+            "unchanged_positive_vs_changed_background": 12.5
+          },
+          "both_minus_event": {
+            "bg_down": 33,
+            "bg_up": 10,
+            "changed": 55,
+            "changed_positive_vs_changed_background": 241.5,
+            "changed_positive_vs_unchanged_background": 251.0,
+            "delta_ap": 7.349044460658384,
+            "delta_positive_score_levels": 1,
+            "delta_standard_ap": 6.996978107153236,
+            "delta_top100_positive": 4,
+            "delta_top10_positive": 2,
+            "delta_top1_positive": 1,
+            "delta_top20_positive": 9,
+            "delta_top50_positive": 2,
+            "delta_top5_positive": 1,
+            "delta_weighted_interpolated_ap": 6.667003389222224,
+            "event_broken": 0,
+            "event_fixed": 1,
+            "game_broken": 0,
+            "game_fixed": 1,
+            "gt_changed_score_vs_background_net_pairs": 1390.5,
+            "gt_down": 1,
+            "gt_up": 11,
+            "unchanged_positive_vs_changed_background": 898.0
+          },
+          "both_minus_fine": {
+            "bg_down": 33,
+            "bg_up": 10,
+            "changed": 55,
+            "changed_positive_vs_changed_background": 196.0,
+            "changed_positive_vs_unchanged_background": 159.0,
+            "delta_ap": 5.739021125397549,
+            "delta_positive_score_levels": 0,
+            "delta_standard_ap": 5.207500684610984,
+            "delta_top100_positive": 3,
+            "delta_top10_positive": 1,
+            "delta_top1_positive": 0,
+            "delta_top20_positive": 8,
+            "delta_top50_positive": 1,
+            "delta_top5_positive": 0,
+            "delta_weighted_interpolated_ap": 5.161525087124989,
+            "event_broken": 0,
+            "event_fixed": 0,
+            "game_broken": 0,
+            "game_fixed": 0,
+            "gt_changed_score_vs_background_net_pairs": 1191.0,
+            "gt_down": 2,
+            "gt_up": 10,
+            "unchanged_positive_vs_changed_background": 836.0
+          },
+          "coarse_minus_event": {
+            "bg_down": 33,
+            "bg_up": 10,
+            "changed": 55,
+            "changed_positive_vs_changed_background": 231.0,
+            "changed_positive_vs_unchanged_background": 222.0,
+            "delta_ap": 6.46766954642726,
+            "delta_positive_score_levels": 0,
+            "delta_standard_ap": 6.325989404627496,
+            "delta_top100_positive": 4,
+            "delta_top10_positive": 2,
+            "delta_top1_positive": 1,
+            "delta_top20_positive": 8,
+            "delta_top50_positive": 1,
+            "delta_top5_positive": 1,
+            "delta_weighted_interpolated_ap": 6.026375484383465,
+            "event_broken": 0,
+            "event_fixed": 0,
+            "game_broken": 0,
+            "game_fixed": 1,
+            "gt_changed_score_vs_background_net_pairs": 1339.0,
+            "gt_down": 0,
+            "gt_up": 12,
+            "unchanged_positive_vs_changed_background": 886.0
+          },
+          "fine_minus_event": {
+            "bg_down": 3,
+            "bg_up": 0,
+            "changed": 5,
+            "changed_positive_vs_changed_background": 5.0,
+            "changed_positive_vs_unchanged_background": 129.0,
+            "delta_ap": 1.6100233352608342,
+            "delta_positive_score_levels": 1,
+            "delta_standard_ap": 1.7894774225422516,
+            "delta_top100_positive": 1,
+            "delta_top10_positive": 1,
+            "delta_top1_positive": 1,
+            "delta_top20_positive": 1,
+            "delta_top50_positive": 1,
+            "delta_top5_positive": 1,
+            "delta_weighted_interpolated_ap": 1.5054783020972344,
+            "event_broken": 0,
+            "event_fixed": 1,
+            "game_broken": 0,
+            "game_fixed": 1,
+            "gt_changed_score_vs_background_net_pairs": 199.5,
+            "gt_down": 0,
+            "gt_up": 2,
+            "unchanged_positive_vs_changed_background": 65.5
+          }
+        },
+        "end_second": 5270,
+        "enough": 0.7837613225536523,
+        "examples": {
+          "both_minus_coarse": [
+            {
+              "changed_rank": 1,
+              "changed_score": 0.9096295464956785,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 0.9096295464956785,
+              "start_second": 3276
+            },
+            {
+              "changed_rank": 13,
+              "changed_score": 0.8852491069613737,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 157,
+              "source_score": 0.7571154981822442,
+              "start_second": 5162
+            },
+            {
+              "changed_rank": 157,
+              "changed_score": 0.7571154981822442,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 64,
+              "source_score": 0.8438505396162196,
+              "start_second": 5188
+            },
+            {
+              "changed_rank": 65,
+              "changed_score": 0.8438505396162196,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 13,
+              "source_score": 0.8852491069613737,
+              "start_second": 5222
+            }
+          ],
+          "both_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 0.9096295464956785,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 2,
+              "source_score": 0.9096295464956785,
+              "start_second": 3276
+            },
+            {
+              "changed_rank": 13,
+              "changed_score": 0.8852491069613737,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 199,
+              "source_score": 0.7201955677981603,
+              "start_second": 5162
+            },
+            {
+              "changed_rank": 157,
+              "changed_score": 0.7571154981822442,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 107,
+              "source_score": 0.8069306092321358,
+              "start_second": 5188
+            },
+            {
+              "changed_rank": 67,
+              "changed_score": 0.8422392726889619,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 109,
+              "source_score": 0.8053193423048781,
+              "start_second": 5190
+            },
+            {
+              "changed_rank": 65,
+              "changed_score": 0.8438505396162196,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 1,
+              "source_score": 0.9107700553898251,
+              "start_second": 5222
+            }
+          ],
+          "both_minus_fine": [
+            {
+              "changed_rank": 1,
+              "changed_score": 0.9096295464956785,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 2,
+              "source_score": 0.9096295464956785,
+              "start_second": 3276
+            },
+            {
+              "changed_rank": 13,
+              "changed_score": 0.8852491069613737,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 1,
+              "source_score": 0.9107700553898251,
+              "start_second": 5162
+            },
+            {
+              "changed_rank": 67,
+              "changed_score": 0.8422392726889619,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 109,
+              "source_score": 0.8053193423048781,
+              "start_second": 5190
+            }
+          ],
+          "coarse_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 0.9096295464956785,
+              "designated_2s": false,
+              "gt": true,
+              "source_rank": 2,
+              "source_score": 0.9096295464956785,
+              "start_second": 3276
+            },
+            {
+              "changed_rank": 67,
+              "changed_score": 0.8422392726889619,
+              "designated_2s": false,
+              "gt": false,
+              "source_rank": 109,
+              "source_score": 0.8053193423048781,
+              "start_second": 5190
+            },
+            {
+              "changed_rank": 13,
+              "changed_score": 0.8852491069613737,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 1,
+              "source_score": 0.9107700553898251,
+              "start_second": 5222
+            }
+          ],
+          "fine_minus_event": [
+            {
+              "changed_rank": 1,
+              "changed_score": 0.9107700553898251,
+              "designated_2s": true,
+              "gt": true,
+              "source_rank": 199,
+              "source_score": 0.7201955677981603,
+              "start_second": 5162
+            },
+            {
+              "changed_rank": 16,
+              "changed_score": 0.9026347216262761,
+              "designated_2s": true,
+              "gt": false,
+              "source_rank": 1,
+              "source_score": 0.9107700553898251,
+              "start_second": 5222
+            }
+          ]
+        },
+        "per_stage": {
+          "both": {
+            "ap": 35.10525705286479,
+            "event_hit": 1,
+            "event_top": 2581,
+            "head_hits": {
+              "1": 1,
+              "10": 10,
+              "100": 37,
+              "20": 17,
+              "5": 5,
+              "50": 24
+            },
+            "positive_score_levels": 113,
+            "standard_ap": 34.17675758848637,
+            "top": 1638,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 35.05202346677462
+          },
+          "coarse": {
+            "ap": 34.22388213863367,
+            "event_hit": 0,
+            "event_top": 2611,
+            "head_hits": {
+              "1": 1,
+              "10": 10,
+              "100": 37,
+              "20": 16,
+              "5": 5,
+              "50": 23
+            },
+            "positive_score_levels": 112,
+            "standard_ap": 33.50576888596063,
+            "top": 1638,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 34.41139556193586
+          },
+          "event": {
+            "ap": 27.75621259220641,
+            "event_hit": 0,
+            "event_top": 2611,
+            "head_hits": {
+              "1": 0,
+              "10": 8,
+              "100": 33,
+              "20": 8,
+              "5": 4,
+              "50": 22
+            },
+            "positive_score_levels": 112,
+            "standard_ap": 27.17977948133313,
+            "top": 2611,
+            "top_hit": 0,
+            "weighted_interpolated_ap": 28.385020077552397
+          },
+          "fine": {
+            "ap": 29.366235927467244,
+            "event_hit": 1,
+            "event_top": 2581,
+            "head_hits": {
+              "1": 1,
+              "10": 9,
+              "100": 34,
+              "20": 9,
+              "5": 5,
+              "50": 23
+            },
+            "positive_score_levels": 113,
+            "standard_ap": 28.969256903875383,
+            "top": 2581,
+            "top_hit": 1,
+            "weighted_interpolated_ap": 29.89049837964963
+          }
+        },
+        "seat_zero_based": 2,
+        "source": "4d0bwaaUUvE",
+        "sport": "rugby",
+        "start_second": 5160,
+        "targets": [
+          {
+            "cell": 238,
+            "coarse": 0.6937702271222242,
+            "fine": 0.5322321208012777,
+            "gt": true,
+            "start_second": 5162,
+            "writable": true
+          },
+          {
+            "cell": 239,
+            "coarse": 0.7381710668200202,
+            "fine": 0.40659490300795886,
+            "gt": true,
+            "start_second": 5188,
+            "writable": true
+          },
+          {
+            "cell": 240,
+            "coarse": 0.5365554294969552,
+            "fine": 0.4148607910820098,
+            "gt": false,
+            "start_second": 5222,
+            "writable": true
+          },
+          {
+            "cell": 241,
+            "coarse": 0.39635460021593094,
+            "fine": 0.3444840897404759,
+            "gt": false,
+            "start_second": 5232,
+            "writable": true
+          },
+          {
+            "cell": 242,
+            "coarse": 0.44553056597190305,
+            "fine": 0.3075288880119466,
+            "gt": false,
+            "start_second": 5250,
+            "writable": true
+          }
+        ],
+        "vid": "rugby_10"
+      },
+      "eligible_games": 18,
+      "vid": "rugby_10"
+    }
+  },
+  "results": {
+    "all318": {
+      "both_minus_coarse": {
+        "mean_difference": {
+          "ap": 0.025086445705756258,
+          "positive_score_levels": -0.012578616352201259,
+          "standard_ap": 0.05319396296016874,
+          "weighted_interpolated_ap": 0.03431224694141232
+        },
+        "totals": {
+          "bg_down": 293,
+          "bg_up": 246,
+          "changed": 738,
+          "changed_positive_vs_changed_background": 75.0,
+          "changed_positive_vs_unchanged_background": 7126.5,
+          "delta_top100_positive": 17,
+          "delta_top10_positive": 26,
+          "delta_top1_positive": 26,
+          "delta_top20_positive": 28,
+          "delta_top50_positive": 18,
+          "delta_top5_positive": 26,
+          "event_broken": 8,
+          "event_fixed": 44,
+          "event_fixed_and_official_ap_down": 6,
+          "game_broken": 6,
+          "game_fixed": 32,
+          "game_fixed_and_official_ap_down": 5,
+          "games_with_score_change": 243,
+          "gt_changed_score_vs_background_net_pairs": 8525.0,
+          "gt_down": 70,
+          "gt_up": 129,
+          "unchanged_positive_vs_changed_background": 1323.5
+        }
+      },
+      "both_minus_event": {
+        "mean_difference": {
+          "ap": -0.23644480849236235,
+          "positive_score_levels": -1.5062893081761006,
+          "standard_ap": -0.01985320122472062,
+          "weighted_interpolated_ap": 0.0018775041126569754
+        },
+        "totals": {
+          "bg_down": 8876,
+          "bg_up": 6513,
+          "changed": 19036,
+          "changed_positive_vs_changed_background": 11674.5,
+          "changed_positive_vs_unchanged_background": -128441.5,
+          "delta_top100_positive": 220,
+          "delta_top10_positive": -8,
+          "delta_top1_positive": 11,
+          "delta_top20_positive": -62,
+          "delta_top50_positive": 48,
+          "delta_top5_positive": -12,
+          "event_broken": 26,
+          "event_fixed": 61,
+          "event_fixed_and_official_ap_down": 18,
+          "game_broken": 31,
+          "game_fixed": 42,
+          "game_fixed_and_official_ap_down": 13,
+          "games_with_score_change": 281,
+          "gt_changed_score_vs_background_net_pairs": 282391.0,
+          "gt_down": 992,
+          "gt_up": 2655,
+          "unchanged_positive_vs_changed_background": 399158.0
+        }
+      },
+      "both_minus_fine": {
+        "mean_difference": {
+          "ap": -0.295976395110283,
+          "positive_score_levels": -1.5754716981132075,
+          "standard_ap": -0.08766320477873428,
+          "weighted_interpolated_ap": -0.05211676713153555
+        },
+        "totals": {
+          "bg_down": 8884,
+          "bg_up": 6499,
+          "changed": 19015,
+          "changed_positive_vs_changed_background": 9534.5,
+          "changed_positive_vs_unchanged_background": -137995.0,
+          "delta_top100_positive": 182,
+          "delta_top10_positive": -25,
+          "delta_top1_positive": -5,
+          "delta_top20_positive": -86,
+          "delta_top50_positive": 11,
+          "delta_top5_positive": -30,
+          "event_broken": 20,
+          "event_fixed": 9,
+          "event_fixed_and_official_ap_down": 5,
+          "game_broken": 31,
+          "game_fixed": 26,
+          "game_fixed_and_official_ap_down": 8,
+          "games_with_score_change": 281,
+          "gt_changed_score_vs_background_net_pairs": 268638.0,
+          "gt_down": 1006,
+          "gt_up": 2626,
+          "unchanged_positive_vs_changed_background": 397098.5
+        }
+      },
+      "coarse_minus_event": {
+        "mean_difference": {
+          "ap": -0.2615312541981184,
+          "positive_score_levels": -1.4937106918238994,
+          "standard_ap": -0.07304716418488938,
+          "weighted_interpolated_ap": -0.03243474282875532
+        },
+        "totals": {
+          "bg_down": 8874,
+          "bg_up": 6503,
+          "changed": 19016,
+          "changed_positive_vs_changed_background": 10633.5,
+          "changed_positive_vs_unchanged_background": -134703.0,
+          "delta_top100_positive": 203,
+          "delta_top10_positive": -34,
+          "delta_top1_positive": -15,
+          "delta_top20_positive": -90,
+          "delta_top50_positive": 30,
+          "delta_top5_positive": -38,
+          "event_broken": 27,
+          "event_fixed": 26,
+          "event_fixed_and_official_ap_down": 8,
+          "game_broken": 37,
+          "game_fixed": 22,
+          "game_fixed_and_official_ap_down": 7,
+          "games_with_score_change": 281,
+          "gt_changed_score_vs_background_net_pairs": 273866.0,
+          "gt_down": 997,
+          "gt_up": 2642,
+          "unchanged_positive_vs_changed_background": 397935.5
+        }
+      },
+      "fine_minus_event": {
+        "mean_difference": {
+          "ap": 0.05953158661792094,
+          "positive_score_levels": 0.06918238993710692,
+          "standard_ap": 0.06781000355401373,
+          "weighted_interpolated_ap": 0.05399427124419254
+        },
+        "totals": {
+          "bg_down": 354,
+          "bg_up": 272,
+          "changed": 880,
+          "changed_positive_vs_changed_background": 145.0,
+          "changed_positive_vs_unchanged_background": 11297.0,
+          "delta_top100_positive": 38,
+          "delta_top10_positive": 17,
+          "delta_top1_positive": 16,
+          "delta_top20_positive": 24,
+          "delta_top50_positive": 37,
+          "delta_top5_positive": 18,
+          "event_broken": 17,
+          "event_fixed": 63,
+          "event_fixed_and_official_ap_down": 3,
+          "game_broken": 3,
+          "game_fixed": 19,
+          "game_fixed_and_official_ap_down": 2,
+          "games_with_score_change": 255,
+          "gt_changed_score_vs_background_net_pairs": 13753.0,
+          "gt_down": 78,
+          "gt_up": 176,
+          "unchanged_positive_vs_changed_background": 2311.0
+        }
+      }
+    },
+    "new278": {
+      "both_minus_coarse": {
+        "mean_difference": {
+          "ap": 0.03145323567846768,
+          "positive_score_levels": -0.017985611510791366,
+          "standard_ap": 0.06369702683651465,
+          "weighted_interpolated_ap": 0.04213211083797102
+        },
+        "totals": {
+          "bg_down": 268,
+          "bg_up": 217,
+          "changed": 672,
+          "changed_positive_vs_changed_background": 79.0,
+          "changed_positive_vs_unchanged_background": 9872.0,
+          "delta_top100_positive": 19,
+          "delta_top10_positive": 25,
+          "delta_top1_positive": 25,
+          "delta_top20_positive": 32,
+          "delta_top50_positive": 21,
+          "delta_top5_positive": 24,
+          "event_broken": 6,
+          "event_fixed": 41,
+          "event_fixed_and_official_ap_down": 6,
+          "game_broken": 5,
+          "game_fixed": 30,
+          "game_fixed_and_official_ap_down": 5,
+          "games_with_score_change": 220,
+          "gt_changed_score_vs_background_net_pairs": 11628.0,
+          "gt_down": 63,
+          "gt_up": 124,
+          "unchanged_positive_vs_changed_background": 1677.0
+        }
+      },
+      "both_minus_event": {
+        "mean_difference": {
+          "ap": -0.27828216444704656,
+          "positive_score_levels": -1.7266187050359711,
+          "standard_ap": -0.03240646141272149,
+          "weighted_interpolated_ap": -0.0057786577888843576
+        },
+        "totals": {
+          "bg_down": 8119,
+          "bg_up": 5873,
+          "changed": 17523,
+          "changed_positive_vs_changed_background": 11184.0,
+          "changed_positive_vs_unchanged_background": -124834.0,
+          "delta_top100_positive": 205,
+          "delta_top10_positive": -5,
+          "delta_top1_positive": 9,
+          "delta_top20_positive": -47,
+          "delta_top50_positive": 45,
+          "delta_top5_positive": -17,
+          "event_broken": 24,
+          "event_fixed": 56,
+          "event_fixed_and_official_ap_down": 17,
+          "game_broken": 29,
+          "game_fixed": 38,
+          "game_fixed_and_official_ap_down": 12,
+          "games_with_score_change": 256,
+          "gt_changed_score_vs_background_net_pairs": 252341.0,
+          "gt_down": 954,
+          "gt_up": 2577,
+          "unchanged_positive_vs_changed_background": 365991.0
+        }
+      },
+      "both_minus_fine": {
+        "mean_difference": {
+          "ap": -0.34929496454107534,
+          "positive_score_levels": -1.8021582733812949,
+          "standard_ap": -0.11164639010207922,
+          "weighted_interpolated_ap": -0.07037306547669007
+        },
+        "totals": {
+          "bg_down": 8124,
+          "bg_up": 5862,
+          "changed": 17503,
+          "changed_positive_vs_changed_background": 9044.0,
+          "changed_positive_vs_unchanged_background": -134510.0,
+          "delta_top100_positive": 167,
+          "delta_top10_positive": -23,
+          "delta_top1_positive": -6,
+          "delta_top20_positive": -72,
+          "delta_top50_positive": 8,
+          "delta_top5_positive": -36,
+          "event_broken": 20,
+          "event_fixed": 9,
+          "event_fixed_and_official_ap_down": 5,
+          "game_broken": 29,
+          "game_fixed": 23,
+          "game_fixed_and_official_ap_down": 8,
+          "games_with_score_change": 256,
+          "gt_changed_score_vs_background_net_pairs": 238462.5,
+          "gt_down": 968,
+          "gt_up": 2549,
+          "unchanged_positive_vs_changed_background": 363928.5
+        }
+      },
+      "coarse_minus_event": {
+        "mean_difference": {
+          "ap": -0.309735400125514,
+          "positive_score_levels": -1.70863309352518,
+          "standard_ap": -0.09610348824923616,
+          "weighted_interpolated_ap": -0.04791076862685535
+        },
+        "totals": {
+          "bg_down": 8111,
+          "bg_up": 5870,
+          "changed": 17504,
+          "changed_positive_vs_changed_background": 10047.5,
+          "changed_positive_vs_unchanged_background": -133782.0,
+          "delta_top100_positive": 186,
+          "delta_top10_positive": -30,
+          "delta_top1_positive": -16,
+          "delta_top20_positive": -79,
+          "delta_top50_positive": 24,
+          "delta_top5_positive": -41,
+          "event_broken": 27,
+          "event_fixed": 24,
+          "event_fixed_and_official_ap_down": 8,
+          "game_broken": 36,
+          "game_fixed": 20,
+          "game_fixed_and_official_ap_down": 7,
+          "games_with_score_change": 256,
+          "gt_changed_score_vs_background_net_pairs": 240713.0,
+          "gt_down": 963,
+          "gt_up": 2560,
+          "unchanged_positive_vs_changed_background": 364447.5
+        }
+      },
+      "fine_minus_event": {
+        "mean_difference": {
+          "ap": 0.07101280009402909,
+          "positive_score_levels": 0.07553956834532374,
+          "standard_ap": 0.07923992868935775,
+          "weighted_interpolated_ap": 0.0645944076878057
+        },
+        "totals": {
+          "bg_down": 328,
+          "bg_up": 242,
+          "changed": 809,
+          "changed_positive_vs_changed_background": 146.0,
+          "changed_positive_vs_unchanged_background": 11403.0,
+          "delta_top100_positive": 38,
+          "delta_top10_positive": 18,
+          "delta_top1_positive": 15,
+          "delta_top20_positive": 25,
+          "delta_top50_positive": 37,
+          "delta_top5_positive": 19,
+          "event_broken": 15,
+          "event_fixed": 58,
+          "event_fixed_and_official_ap_down": 3,
+          "game_broken": 3,
+          "game_fixed": 18,
+          "game_fixed_and_official_ap_down": 2,
+          "games_with_score_change": 232,
+          "gt_changed_score_vs_background_net_pairs": 13878.5,
+          "gt_down": 71,
+          "gt_up": 168,
+          "unchanged_positive_vs_changed_background": 2329.5
+        }
+      }
+    }
+  },
+  "tie_policy": "Official PR per distinct recall-changing threshold; rank traces and topK use stable time tie breaks. Pair concordance awards half for ties and is not the AP formula."
+}

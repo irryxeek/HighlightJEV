@@ -1,0 +1,103 @@
+{
+  "changed_bin_rule": "Unequal official two-second scores. Ties are resolved by earlier time.",
+  "comparisons": {
+    "single/coarse/both": {
+      "changed_bins": 773,
+      "changed_games": 249,
+      "event_max_lowered": 0,
+      "event_max_raised": 0,
+      "game_top_bin_changed": 78,
+      "game_top_entered_event": 0,
+      "game_top_left_event": 0,
+      "games": 318,
+      "new_game_top_in_event": 175,
+      "original_game_top_in_event": 175
+    },
+    "single/event/coarse": {
+      "changed_bins": 18932,
+      "changed_games": 285,
+      "event_max_lowered": 8,
+      "event_max_raised": 226,
+      "game_top_bin_changed": 139,
+      "game_top_entered_event": 100,
+      "game_top_left_event": 1,
+      "games": 318,
+      "new_game_top_in_event": 175,
+      "original_game_top_in_event": 76
+    },
+    "single/event/fine": {
+      "changed_bins": 883,
+      "changed_games": 263,
+      "event_max_lowered": 0,
+      "event_max_raised": 0,
+      "game_top_bin_changed": 38,
+      "game_top_entered_event": 0,
+      "game_top_left_event": 0,
+      "games": 318,
+      "new_game_top_in_event": 76,
+      "original_game_top_in_event": 76
+    },
+    "single/fine/both": {
+      "changed_bins": 18933,
+      "changed_games": 285,
+      "event_max_lowered": 8,
+      "event_max_raised": 226,
+      "game_top_bin_changed": 124,
+      "game_top_entered_event": 100,
+      "game_top_left_event": 1,
+      "games": 318,
+      "new_game_top_in_event": 175,
+      "original_game_top_in_event": 76
+    },
+    "split/coarse/both": {
+      "changed_bins": 738,
+      "changed_games": 243,
+      "event_max_lowered": 0,
+      "event_max_raised": 0,
+      "game_top_bin_changed": 68,
+      "game_top_entered_event": 0,
+      "game_top_left_event": 0,
+      "games": 318,
+      "new_game_top_in_event": 174,
+      "original_game_top_in_event": 174
+    },
+    "split/event/coarse": {
+      "changed_bins": 19016,
+      "changed_games": 281,
+      "event_max_lowered": 7,
+      "event_max_raised": 227,
+      "game_top_bin_changed": 142,
+      "game_top_entered_event": 103,
+      "game_top_left_event": 1,
+      "games": 318,
+      "new_game_top_in_event": 174,
+      "original_game_top_in_event": 72
+    },
+    "split/event/fine": {
+      "changed_bins": 880,
+      "changed_games": 255,
+      "event_max_lowered": 0,
+      "event_max_raised": 0,
+      "game_top_bin_changed": 36,
+      "game_top_entered_event": 0,
+      "game_top_left_event": 0,
+      "games": 318,
+      "new_game_top_in_event": 72,
+      "original_game_top_in_event": 72
+    },
+    "split/fine/both": {
+      "changed_bins": 19015,
+      "changed_games": 281,
+      "event_max_lowered": 7,
+      "event_max_raised": 227,
+      "game_top_bin_changed": 132,
+      "game_top_entered_event": 103,
+      "game_top_left_event": 1,
+      "games": 318,
+      "new_game_top_in_event": 174,
+      "original_game_top_in_event": 72
+    }
+  },
+  "games": 318,
+  "validation": "Both isolated two-second remapping contrasts preserve the full score multiset and event maximum in every match."
+}

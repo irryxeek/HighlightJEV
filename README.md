@@ -1,8 +1,8 @@
 # HighlightJEV：视频高光检测与预算选片
 
-体育高光的当前流程采用 32 窗初评、每场复评 10 个事件，已完成 SVHighlights 可评的 318 场。[实验主线与 M1–M3 框图](docs/highlightjev_mainline.md) · [全量对照](docs/artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/report.md)
+SVHighlights 默认采用 32 窗初评、每场复评 10 个事件。其中一个事件在单次请求中补帧，保留整段事件分，只重排五个指定两秒窗。[实验主线](docs/highlightjev_mainline.md)
 
-12 月 6 日技术报告介绍逐窗评分、候选复评和两秒排序，并附三库结果与篮球错例。[新版技术报告](docs/highlightjev_technical_report_2026-12-06.md) · [文档索引](docs/README.md)
+12 月 12 日更新的技术报告列出了同一批 318 场的对照。相对原 M3，全场首位多命中 20 场，事件内首位多命中 49 场，平均每场复评前向多用 0.70 秒。[新版技术报告与对照表](docs/highlightjev_technical_report_2026-12-06.md#默认单包与原-m3-的同场对照) · [文档索引](docs/README.md)
 
 **12 月 3 日技术说明**覆盖 M1–M6 的输入、模型判断和写回，以及三库结果和 SVHighlights 318 场配对实验。[技术说明与实验结果](docs/highlightjev_technical_report_2026-12-03.md)
 

@@ -1,0 +1,272 @@
+{
+  "evaluation_inputs": {
+    "evaluator_sha256": "fbf9191cae964fdc1461c0f6a47b6b854df7aff7bc89ed3210814be617f9ef0d",
+    "labels_path_for_separate_evaluation": "$LONGVT_ROOT/benchmark_data/SVHighlights/annotations/label.json",
+    "labels_sha256": "dea5697c5a736a9c7c2a926528ade204d6c75a56f1b9f8862808a76d763992f3",
+    "official_evaluator_revision": "a463fafbca8136bc6839bddc91216e494d970833",
+    "reze14_predictions": "$ZEROSHOT_ARTIFACT_ROOT/revalue_svhighlights_expand14_v1_2026-11-09/all14_baseline/predictions.json",
+    "reze14_sha256": "5d3a7311f69732914968ab0adf6593c8c04794da76cb39aa5d5c70042cd54472"
+  },
+  "evaluation_seal_sha256": "a1e96d8a138edfe704ff8dbaa9b87de23dbe641f8dc93c51ccbe88949f414a46",
+  "games": 40,
+  "gate": {
+    "dense_pass": 9,
+    "lost_pass": 0,
+    "newly_passed": 9,
+    "old_pass": 0
+  },
+  "methods": {
+    "JointHigh": {
+      "hit1_games": 12,
+      "metrics": {
+        "HL-Hit1": 30.0,
+        "HL-mAP": 13.16536050743532
+      }
+    },
+    "JointHighEqual": {
+      "hit1_games": 14,
+      "metrics": {
+        "HL-Hit1": 35.0,
+        "HL-mAP": 13.20511469589972
+      }
+    },
+    "Old10": {
+      "hit1_games": 12,
+      "metrics": {
+        "HL-Hit1": 30.0,
+        "HL-mAP": 13.130499499499162
+      }
+    },
+    "StageLow": {
+      "hit1_games": 12,
+      "metrics": {
+        "HL-Hit1": 30.0,
+        "HL-mAP": 13.176268064355009
+      }
+    },
+    "StageNative": {
+      "hit1_games": 12,
+      "metrics": {
+        "HL-Hit1": 30.0,
+        "HL-mAP": 13.117861570385376
+      }
+    },
+    "StageOldRule": {
+      "hit1_games": 12,
+      "metrics": {
+        "HL-Hit1": 30.0,
+        "HL-mAP": 13.132236218239191
+      }
+    }
+  },
+  "metrics_percent": true,
+  "new_native_forwards": {
+    "forward_seconds": 85.826932885102,
+    "forwards": 40,
+    "input_tokens": 583092,
+    "readouts": 80
+  },
+  "paired_pp": {
+    "JointHighEqual_minus_StageNative": {
+      "HL-Hit1": {
+        "bootstrap_95ci_pp": [
+          -7.5,
+          17.5
+        ],
+        "improved": 4,
+        "mean_pp": 5.0,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 34,
+        "worse": 2
+      },
+      "HL-mAP": {
+        "bootstrap_95ci_pp": [
+          -0.0543828000197839,
+          0.25034356634549537
+        ],
+        "improved": 13,
+        "mean_pp": 0.08725312551434547,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 16,
+        "worse": 11
+      }
+    },
+    "JointHigh_minus_StageNative": {
+      "HL-Hit1": {
+        "bootstrap_95ci_pp": [
+          -15.0,
+          15.0
+        ],
+        "improved": 4,
+        "mean_pp": 0.0,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 32,
+        "worse": 4
+      },
+      "HL-mAP": {
+        "bootstrap_95ci_pp": [
+          -0.12424669310298676,
+          0.2231665619771012
+        ],
+        "improved": 15,
+        "mean_pp": 0.047498937049944276,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 14,
+        "worse": 11
+      }
+    },
+    "Old10_minus_StageNative": {
+      "HL-Hit1": {
+        "bootstrap_95ci_pp": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "mean_pp": 0.0,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 40,
+        "worse": 0
+      },
+      "HL-mAP": {
+        "bootstrap_95ci_pp": [
+          -0.013093152632826406,
+          0.039829067846739834
+        ],
+        "improved": 6,
+        "mean_pp": 0.012637929113787649,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 32,
+        "worse": 2
+      }
+    },
+    "StageLow_minus_StageNative": {
+      "HL-Hit1": {
+        "bootstrap_95ci_pp": [
+          -10.0,
+          10.0
+        ],
+        "improved": 2,
+        "mean_pp": 0.0,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 36,
+        "worse": 2
+      },
+      "HL-mAP": {
+        "bootstrap_95ci_pp": [
+          -0.034716765818930434,
+          0.16439228823583094
+        ],
+        "improved": 9,
+        "mean_pp": 0.05840649396963504,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 28,
+        "worse": 3
+      }
+    },
+    "StageOldRule_minus_StageNative": {
+      "HL-Hit1": {
+        "bootstrap_95ci_pp": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "mean_pp": 0.0,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 40,
+        "worse": 0
+      },
+      "HL-mAP": {
+        "bootstrap_95ci_pp": [
+          -0.007834265834496737,
+          0.045120255809351646
+        ],
+        "improved": 4,
+        "mean_pp": 0.014374647853816347,
+        "n_cases": 40,
+        "n_source_videos": 40,
+        "resamples": 10000,
+        "resampling_unit": "source_video",
+        "seed": 42,
+        "unchanged": 29,
+        "worse": 7
+      }
+    }
+  },
+  "policy_totals": {
+    "JointHigh": {
+      "forward_seconds": 654.8730285355705,
+      "forwards": 400,
+      "input_tokens": 4681253,
+      "readouts": 1200
+    },
+    "JointHighEqual": {
+      "forward_seconds": 712.2112186794984,
+      "forwards": 440,
+      "input_tokens": 5131002,
+      "readouts": 1280
+    },
+    "Old10": {
+      "forward_seconds": 626.054098335444,
+      "forwards": 400,
+      "input_tokens": 4507069,
+      "readouts": 800
+    },
+    "StageLow": {
+      "forward_seconds": 717.5185729829827,
+      "forwards": 440,
+      "input_tokens": 5131929,
+      "readouts": 1280
+    },
+    "StageNative": {
+      "forward_seconds": 711.881031220546,
+      "forwards": 440,
+      "input_tokens": 5090161,
+      "readouts": 880
+    },
+    "StageOldRule": {
+      "forward_seconds": 717.5185729829827,
+      "forwards": 440,
+      "input_tokens": 5131929,
+      "readouts": 1280
+    }
+  },
+  "scope": "Five-cell, ten-seat, single low evidence event; the historical three-cell up-to-two-event M4 is a separate protocol.",
+  "supplementary": true,
+  "timing": "Sum of actual model forward seconds. Common M1/M2 cost excluded."
+}

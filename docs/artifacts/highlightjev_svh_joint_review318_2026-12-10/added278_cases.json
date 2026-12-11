@@ -1,0 +1,1998 @@
+{
+  "added": 278,
+  "comparisons": {
+    "JointHighEqual_vs_Old10": {
+      "example_rule": "Among changed global first hits, largest per-game mAP improvements/losses; recovered samples listed exhaustively.",
+      "fix_examples": [
+        {
+          "after_game_start_s": 4084,
+          "before_game_start_s": 1206,
+          "directly_scored_targets": [
+            {
+              "bin": 2042,
+              "cell": 188,
+              "fine": 0.7095469360339517
+            },
+            {
+              "bin": 2047,
+              "cell": 189,
+              "fine": 0.2947586851148205
+            },
+            {
+              "bin": 2060,
+              "cell": 190,
+              "fine": 0.39870382751055233
+            },
+            {
+              "bin": 2069,
+              "cell": 191,
+              "fine": 0.6947572607205842
+            },
+            {
+              "bin": 2080,
+              "cell": 192,
+              "fine": 0.3061288338837837
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 4.292797845464463,
+          "new_event_start_s": 4084,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 4120,
+          "original_event_top_hit": 0,
+          "p_after": 0.7504831017311371,
+          "p_before": 0.7640654281953285,
+          "seat": 3,
+          "sport": "volleyball",
+          "vid": "volleyball_15",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 1508,
+          "before_game_start_s": 1528,
+          "directly_scored_targets": [
+            {
+              "bin": 737,
+              "cell": 58,
+              "fine": 0.42033899608443176
+            },
+            {
+              "bin": 754,
+              "cell": 59,
+              "fine": 0.6658271397204831
+            },
+            {
+              "bin": 764,
+              "cell": 60,
+              "fine": 0.4273279830652168
+            },
+            {
+              "bin": 780,
+              "cell": 61,
+              "fine": 0.22679981600840818
+            },
+            {
+              "bin": 792,
+              "cell": 62,
+              "fine": 0.43630450910863716
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 2.089410095351381,
+          "new_event_start_s": 1508,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 1528,
+          "original_event_top_hit": 0,
+          "p_after": 0.8571586850763293,
+          "p_before": 0.8396866343260899,
+          "seat": 1,
+          "sport": "volleyball",
+          "vid": "volleyball_13",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 1722,
+          "before_game_start_s": 1808,
+          "directly_scored_targets": [
+            {
+              "bin": 861,
+              "cell": 39,
+              "fine": 0.8027069584682749
+            },
+            {
+              "bin": 871,
+              "cell": 40,
+              "fine": 0.31652604985332505
+            },
+            {
+              "bin": 904,
+              "cell": 41,
+              "fine": 0.7054691398066892
+            },
+            {
+              "bin": 931,
+              "cell": 42,
+              "fine": 0.36831656577975935
+            },
+            {
+              "bin": 934,
+              "cell": 43,
+              "fine": 0.4450206223788127
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 1.8111162513908816,
+          "new_event_start_s": 1722,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 1808,
+          "original_event_top_hit": 0,
+          "p_after": 0.9607750064853247,
+          "p_before": 0.9382148709397797,
+          "seat": 2,
+          "sport": "race",
+          "vid": "race_28",
+          "wrote_domains": true
+        }
+      ],
+      "hit_broken": 28,
+      "hit_fixed": 40,
+      "loss_examples": [
+        {
+          "after_game_start_s": 9228,
+          "before_game_start_s": 11644,
+          "directly_scored_targets": [
+            {
+              "bin": 4557,
+              "cell": 200,
+              "fine": 0.5519759025186123
+            },
+            {
+              "bin": 4588,
+              "cell": 201,
+              "fine": 0.42209691057841725
+            },
+            {
+              "bin": 4611,
+              "cell": 202,
+              "fine": 0.38810460638911837
+            },
+            {
+              "bin": 4634,
+              "cell": 203,
+              "fine": 0.6268399865043284
+            },
+            {
+              "bin": 4657,
+              "cell": 204,
+              "fine": 0.2550232995040598
+            }
+          ],
+          "hit_delta": -1.0,
+          "map_delta": -5.399071106526307,
+          "new_event_start_s": 9228,
+          "new_event_top_hit": 0,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 9222,
+          "original_event_top_hit": 0,
+          "p_after": 0.8397164188393167,
+          "p_before": 0.6919823620445029,
+          "seat": 1,
+          "sport": "race",
+          "vid": "race_38",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 5052,
+          "before_game_start_s": 4370,
+          "directly_scored_targets": [
+            {
+              "bin": 2483,
+              "cell": 198,
+              "fine": 0.32773948309293066
+            },
+            {
+              "bin": 2499,
+              "cell": 199,
+              "fine": 0.19653240876493272
+            },
+            {
+              "bin": 2509,
+              "cell": 200,
+              "fine": 0.4001038787693237
+            },
+            {
+              "bin": 2526,
+              "cell": 201,
+              "fine": 0.47324616626518884
+            },
+            {
+              "bin": 2530,
+              "cell": 202,
+              "fine": 0.42702478417954143
+            }
+          ],
+          "hit_delta": -1.0,
+          "map_delta": -5.353645565208151,
+          "new_event_start_s": 5052,
+          "new_event_top_hit": 0,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 5018,
+          "original_event_top_hit": 1,
+          "p_after": 0.8744523038635688,
+          "p_before": 0.8455784238812256,
+          "seat": 1,
+          "sport": "rugby",
+          "vid": "rugby_22",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 3248,
+          "before_game_start_s": 3520,
+          "directly_scored_targets": [
+            {
+              "bin": 1620,
+              "cell": 117,
+              "fine": 0.35618890455596597
+            },
+            {
+              "bin": 1629,
+              "cell": 118,
+              "fine": 0.43150597389874057
+            },
+            {
+              "bin": 1637,
+              "cell": 119,
+              "fine": 0.731249690043422
+            },
+            {
+              "bin": 1651,
+              "cell": 120,
+              "fine": 0.3775524028179459
+            },
+            {
+              "bin": 1664,
+              "cell": 121,
+              "fine": 0.20330592733942335
+            }
+          ],
+          "hit_delta": -1.0,
+          "map_delta": -3.816874602671401,
+          "new_event_start_s": 3248,
+          "new_event_top_hit": 0,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 3274,
+          "original_event_top_hit": 0,
+          "p_after": 0.8457104135712129,
+          "p_before": 0.7726675093500565,
+          "seat": 1,
+          "sport": "ice_hockey",
+          "vid": "ice_hockey_40",
+          "wrote_domains": true
+        }
+      ],
+      "new_global_examples": [
+        {
+          "after_game_start_s": 5914,
+          "before_game_start_s": 5332,
+          "directly_scored_targets": [
+            {
+              "bin": 2937,
+              "cell": 185,
+              "fine": 0.5082211947824695
+            },
+            {
+              "bin": 2957,
+              "cell": 186,
+              "fine": 0.8270248808396811
+            },
+            {
+              "bin": 2967,
+              "cell": 187,
+              "fine": 0.5271090531511147
+            },
+            {
+              "bin": 2984,
+              "cell": 188,
+              "fine": 0.45451148692418175
+            },
+            {
+              "bin": 2996,
+              "cell": 189,
+              "fine": 0.24303967556820058
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 0.134820368451674,
+          "new_event_start_s": 5914,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 5934,
+          "original_event_top_hit": 0,
+          "p_after": 0.8503083522175443,
+          "p_before": 0.823301867163065,
+          "seat": 1,
+          "sport": "american_football",
+          "vid": "american_football_1",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 5830,
+          "before_game_start_s": 6820,
+          "directly_scored_targets": [
+            {
+              "bin": 2915,
+              "cell": 175,
+              "fine": 0.5994501848021706
+            },
+            {
+              "bin": 2942,
+              "cell": 176,
+              "fine": 0.43515835182348156
+            },
+            {
+              "bin": 2952,
+              "cell": 177,
+              "fine": 0.34568765841415494
+            },
+            {
+              "bin": 2972,
+              "cell": 178,
+              "fine": 0.41774455043776304
+            },
+            {
+              "bin": 2988,
+              "cell": 179,
+              "fine": 0.4773802910765158
+            }
+          ],
+          "hit_delta": 0.0,
+          "map_delta": 1.5886246918428526,
+          "new_event_start_s": 5830,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 5904,
+          "original_event_top_hit": 0,
+          "p_after": 0.9477900981486462,
+          "p_before": 0.9290495698108213,
+          "seat": 3,
+          "sport": "american_football",
+          "vid": "american_football_19",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 2466,
+          "before_game_start_s": 6880,
+          "directly_scored_targets": [
+            {
+              "bin": 1208,
+              "cell": 67,
+              "fine": 0.34679670880040264
+            },
+            {
+              "bin": 1233,
+              "cell": 68,
+              "fine": 0.5400126682618676
+            },
+            {
+              "bin": 1242,
+              "cell": 69,
+              "fine": 0.42556116749473977
+            },
+            {
+              "bin": 1258,
+              "cell": 70,
+              "fine": 0.398980231087932
+            },
+            {
+              "bin": 1285,
+              "cell": 71,
+              "fine": 0.27118383037316995
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 0.4269157702190096,
+          "new_event_start_s": 2466,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 2484,
+          "original_event_top_hit": 0,
+          "p_after": 0.7815085524307508,
+          "p_before": 0.784927266295399,
+          "seat": 1,
+          "sport": "american_football",
+          "vid": "american_football_22",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 2742,
+          "before_game_start_s": 2828,
+          "directly_scored_targets": [
+            {
+              "bin": 1371,
+              "cell": 79,
+              "fine": 0.5454671732573415
+            },
+            {
+              "bin": 1391,
+              "cell": 80,
+              "fine": 0.2211875489686374
+            },
+            {
+              "bin": 1414,
+              "cell": 81,
+              "fine": 0.35982712798713257
+            },
+            {
+              "bin": 1421,
+              "cell": 82,
+              "fine": 0.37688556775982707
+            },
+            {
+              "bin": 1445,
+              "cell": 83,
+              "fine": 0.15346888404351006
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 0.4360513065668208,
+          "new_event_start_s": 2742,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 2828,
+          "original_event_top_hit": 0,
+          "p_after": 0.9091084696415299,
+          "p_before": 0.9159819047533848,
+          "seat": 3,
+          "sport": "american_football",
+          "vid": "american_football_5",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 2430,
+          "before_game_start_s": 1662,
+          "directly_scored_targets": [
+            {
+              "bin": 1197,
+              "cell": 92,
+              "fine": 0.44008200782146467
+            },
+            {
+              "bin": 1215,
+              "cell": 93,
+              "fine": 0.6278505544029083
+            },
+            {
+              "bin": 1221,
+              "cell": 94,
+              "fine": 0.266841355510296
+            },
+            {
+              "bin": 1241,
+              "cell": 95,
+              "fine": 0.3644106765781684
+            },
+            {
+              "bin": 1248,
+              "cell": 96,
+              "fine": 0.1848460190584819
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": -0.2455506887832435,
+          "new_event_start_s": 2430,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 2442,
+          "original_event_top_hit": 0,
+          "p_after": 0.826764705383102,
+          "p_before": 0.7684236631500203,
+          "seat": 3,
+          "sport": "baseball",
+          "vid": "baseball_26",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 8308,
+          "before_game_start_s": 8390,
+          "directly_scored_targets": [
+            {
+              "bin": 4154,
+              "cell": 233,
+              "fine": 0.6626525453121765
+            },
+            {
+              "bin": 4172,
+              "cell": 234,
+              "fine": 0.38260523015838116
+            },
+            {
+              "bin": 4195,
+              "cell": 235,
+              "fine": 0.2923195734148063
+            },
+            {
+              "bin": 4207,
+              "cell": 236,
+              "fine": 0.455274319283408
+            },
+            {
+              "bin": 4236,
+              "cell": 237,
+              "fine": 0.29927467791009477
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 0.438781330941179,
+          "new_event_start_s": 8308,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 8390,
+          "original_event_top_hit": 0,
+          "p_after": 0.8293234450963534,
+          "p_before": 0.8000345213849784,
+          "seat": 2,
+          "sport": "baseball",
+          "vid": "baseball_38",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 3276,
+          "before_game_start_s": 7772,
+          "directly_scored_targets": [
+            {
+              "bin": 1589,
+              "cell": 104,
+              "fine": 0.4698102025767586
+            },
+            {
+              "bin": 1593,
+              "cell": 105,
+              "fine": 0.2012634196701659
+            },
+            {
+              "bin": 1615,
+              "cell": 106,
+              "fine": 0.33031588978130133
+            },
+            {
+              "bin": 1627,
+              "cell": 107,
+              "fine": 0.5955432290197629
+            },
+            {
+              "bin": 1638,
+              "cell": 108,
+              "fine": 0.7145825215211012
+            }
+          ],
+          "hit_delta": 0.0,
+          "map_delta": -0.5084772903118715,
+          "new_event_start_s": 3276,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 3230,
+          "original_event_top_hit": 0,
+          "p_after": 0.7985765992717293,
+          "p_before": 0.7787319791200612,
+          "seat": 3,
+          "sport": "volleyball",
+          "vid": "volleyball_3",
+          "wrote_domains": true
+        }
+      ],
+      "newly_sampled": 40,
+      "newly_sampled_event_top": 14,
+      "newly_sampled_global_converted_miss_to_hit": 5,
+      "newly_sampled_global_top": 7,
+      "sports": {
+        "american_football": {
+          "games": 40,
+          "hit_broken": 4,
+          "hit_fixed": 4,
+          "map_delta_pp": -0.12266913577700986,
+          "trigger_pass": 38
+        },
+        "baseball": {
+          "games": 40,
+          "hit_broken": 5,
+          "hit_fixed": 7,
+          "map_delta_pp": -0.20589111942042865,
+          "trigger_pass": 34
+        },
+        "ice_hockey": {
+          "games": 40,
+          "hit_broken": 3,
+          "hit_fixed": 2,
+          "map_delta_pp": -0.9326228353425398,
+          "trigger_pass": 39
+        },
+        "race": {
+          "games": 40,
+          "hit_broken": 2,
+          "hit_fixed": 7,
+          "map_delta_pp": 0.02823736652636022,
+          "trigger_pass": 36
+        },
+        "rugby": {
+          "games": 40,
+          "hit_broken": 5,
+          "hit_fixed": 10,
+          "map_delta_pp": -0.23745227923244916,
+          "trigger_pass": 36
+        },
+        "soccer": {
+          "games": 38,
+          "hit_broken": 0,
+          "hit_fixed": 2,
+          "map_delta_pp": -0.3147439754623576,
+          "trigger_pass": 35
+        },
+        "volleyball": {
+          "games": 40,
+          "hit_broken": 9,
+          "hit_fixed": 8,
+          "map_delta_pp": -0.03417834311661001,
+          "trigger_pass": 38
+        }
+      }
+    },
+    "JointHighEqual_vs_StageLow": {
+      "example_rule": "Among changed global first hits, largest per-game mAP improvements/losses; recovered samples listed exhaustively.",
+      "fix_examples": [
+        {
+          "after_game_start_s": 740,
+          "before_game_start_s": 3824,
+          "directly_scored_targets": [
+            {
+              "bin": 337,
+              "cell": 30,
+              "fine": 0.2639583820418147
+            },
+            {
+              "bin": 356,
+              "cell": 31,
+              "fine": 0.3793763730852362
+            },
+            {
+              "bin": 360,
+              "cell": 32,
+              "fine": 0.42816093761707186
+            },
+            {
+              "bin": 370,
+              "cell": 33,
+              "fine": 0.46477090270918325
+            },
+            {
+              "bin": 381,
+              "cell": 34,
+              "fine": 0.3515505566396913
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 6.735144723279575,
+          "new_event_start_s": 740,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 720,
+          "original_event_top_hit": 0,
+          "p_after": 0.8562988410639598,
+          "p_before": 0.8573024626426807,
+          "seat": 2,
+          "sport": "soccer",
+          "vid": "soccer_4",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 3176,
+          "before_game_start_s": 3324,
+          "directly_scored_targets": [
+            {
+              "bin": 1560,
+              "cell": 119,
+              "fine": 0.314971231707941
+            },
+            {
+              "bin": 1580,
+              "cell": 120,
+              "fine": 0.2954495113986471
+            },
+            {
+              "bin": 1588,
+              "cell": 121,
+              "fine": 0.636914415603922
+            },
+            {
+              "bin": 1597,
+              "cell": 122,
+              "fine": 0.3972551622916089
+            },
+            {
+              "bin": 1616,
+              "cell": 123,
+              "fine": 0.3747959811777714
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 5.503269944218626,
+          "new_event_start_s": 3176,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 3176,
+          "original_event_top_hit": 1,
+          "p_after": 0.8963335392473197,
+          "p_before": 0.8697747039073354,
+          "seat": 3,
+          "sport": "ice_hockey",
+          "vid": "ice_hockey_20",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 4084,
+          "before_game_start_s": 1206,
+          "directly_scored_targets": [
+            {
+              "bin": 2042,
+              "cell": 188,
+              "fine": 0.7095469360339517
+            },
+            {
+              "bin": 2047,
+              "cell": 189,
+              "fine": 0.2947586851148205
+            },
+            {
+              "bin": 2060,
+              "cell": 190,
+              "fine": 0.39870382751055233
+            },
+            {
+              "bin": 2069,
+              "cell": 191,
+              "fine": 0.6947572607205842
+            },
+            {
+              "bin": 2080,
+              "cell": 192,
+              "fine": 0.3061288338837837
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 4.292797845464463,
+          "new_event_start_s": 4084,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 4120,
+          "original_event_top_hit": 0,
+          "p_after": 0.7504831017311371,
+          "p_before": 0.7640654281953285,
+          "seat": 3,
+          "sport": "volleyball",
+          "vid": "volleyball_15",
+          "wrote_domains": true
+        }
+      ],
+      "hit_broken": 29,
+      "hit_fixed": 42,
+      "loss_examples": [
+        {
+          "after_game_start_s": 9228,
+          "before_game_start_s": 11644,
+          "directly_scored_targets": [
+            {
+              "bin": 4557,
+              "cell": 200,
+              "fine": 0.5519759025186123
+            },
+            {
+              "bin": 4588,
+              "cell": 201,
+              "fine": 0.42209691057841725
+            },
+            {
+              "bin": 4611,
+              "cell": 202,
+              "fine": 0.38810460638911837
+            },
+            {
+              "bin": 4634,
+              "cell": 203,
+              "fine": 0.6268399865043284
+            },
+            {
+              "bin": 4657,
+              "cell": 204,
+              "fine": 0.2550232995040598
+            }
+          ],
+          "hit_delta": -1.0,
+          "map_delta": -5.399071106526307,
+          "new_event_start_s": 9228,
+          "new_event_top_hit": 0,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 9222,
+          "original_event_top_hit": 0,
+          "p_after": 0.8397164188393167,
+          "p_before": 0.6919823620445029,
+          "seat": 1,
+          "sport": "race",
+          "vid": "race_38",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 5052,
+          "before_game_start_s": 4370,
+          "directly_scored_targets": [
+            {
+              "bin": 2483,
+              "cell": 198,
+              "fine": 0.32773948309293066
+            },
+            {
+              "bin": 2499,
+              "cell": 199,
+              "fine": 0.19653240876493272
+            },
+            {
+              "bin": 2509,
+              "cell": 200,
+              "fine": 0.4001038787693237
+            },
+            {
+              "bin": 2526,
+              "cell": 201,
+              "fine": 0.47324616626518884
+            },
+            {
+              "bin": 2530,
+              "cell": 202,
+              "fine": 0.42702478417954143
+            }
+          ],
+          "hit_delta": -1.0,
+          "map_delta": -5.353645565208151,
+          "new_event_start_s": 5052,
+          "new_event_top_hit": 0,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 5018,
+          "original_event_top_hit": 1,
+          "p_after": 0.8744523038635688,
+          "p_before": 0.8455784238812256,
+          "seat": 1,
+          "sport": "rugby",
+          "vid": "rugby_22",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 3248,
+          "before_game_start_s": 3520,
+          "directly_scored_targets": [
+            {
+              "bin": 1620,
+              "cell": 117,
+              "fine": 0.35618890455596597
+            },
+            {
+              "bin": 1629,
+              "cell": 118,
+              "fine": 0.43150597389874057
+            },
+            {
+              "bin": 1637,
+              "cell": 119,
+              "fine": 0.731249690043422
+            },
+            {
+              "bin": 1651,
+              "cell": 120,
+              "fine": 0.3775524028179459
+            },
+            {
+              "bin": 1664,
+              "cell": 121,
+              "fine": 0.20330592733942335
+            }
+          ],
+          "hit_delta": -1.0,
+          "map_delta": -3.816874602671401,
+          "new_event_start_s": 3248,
+          "new_event_top_hit": 0,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 3274,
+          "original_event_top_hit": 0,
+          "p_after": 0.8457104135712129,
+          "p_before": 0.7726675093500565,
+          "seat": 1,
+          "sport": "ice_hockey",
+          "vid": "ice_hockey_40",
+          "wrote_domains": true
+        }
+      ],
+      "new_global_examples": [
+        {
+          "after_game_start_s": 5914,
+          "before_game_start_s": 5332,
+          "directly_scored_targets": [
+            {
+              "bin": 2937,
+              "cell": 185,
+              "fine": 0.5082211947824695
+            },
+            {
+              "bin": 2957,
+              "cell": 186,
+              "fine": 0.8270248808396811
+            },
+            {
+              "bin": 2967,
+              "cell": 187,
+              "fine": 0.5271090531511147
+            },
+            {
+              "bin": 2984,
+              "cell": 188,
+              "fine": 0.45451148692418175
+            },
+            {
+              "bin": 2996,
+              "cell": 189,
+              "fine": 0.24303967556820058
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 0.134820368451674,
+          "new_event_start_s": 5914,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 5934,
+          "original_event_top_hit": 0,
+          "p_after": 0.8503083522175443,
+          "p_before": 0.823301867163065,
+          "seat": 1,
+          "sport": "american_football",
+          "vid": "american_football_1",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 5830,
+          "before_game_start_s": 6820,
+          "directly_scored_targets": [
+            {
+              "bin": 2915,
+              "cell": 175,
+              "fine": 0.5994501848021706
+            },
+            {
+              "bin": 2942,
+              "cell": 176,
+              "fine": 0.43515835182348156
+            },
+            {
+              "bin": 2952,
+              "cell": 177,
+              "fine": 0.34568765841415494
+            },
+            {
+              "bin": 2972,
+              "cell": 178,
+              "fine": 0.41774455043776304
+            },
+            {
+              "bin": 2988,
+              "cell": 179,
+              "fine": 0.4773802910765158
+            }
+          ],
+          "hit_delta": 0.0,
+          "map_delta": 1.5886246918428526,
+          "new_event_start_s": 5830,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 5904,
+          "original_event_top_hit": 0,
+          "p_after": 0.9477900981486462,
+          "p_before": 0.9290495698108213,
+          "seat": 3,
+          "sport": "american_football",
+          "vid": "american_football_19",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 2466,
+          "before_game_start_s": 6880,
+          "directly_scored_targets": [
+            {
+              "bin": 1208,
+              "cell": 67,
+              "fine": 0.34679670880040264
+            },
+            {
+              "bin": 1233,
+              "cell": 68,
+              "fine": 0.5400126682618676
+            },
+            {
+              "bin": 1242,
+              "cell": 69,
+              "fine": 0.42556116749473977
+            },
+            {
+              "bin": 1258,
+              "cell": 70,
+              "fine": 0.398980231087932
+            },
+            {
+              "bin": 1285,
+              "cell": 71,
+              "fine": 0.27118383037316995
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 0.4269157702190096,
+          "new_event_start_s": 2466,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 2484,
+          "original_event_top_hit": 0,
+          "p_after": 0.7815085524307508,
+          "p_before": 0.784927266295399,
+          "seat": 1,
+          "sport": "american_football",
+          "vid": "american_football_22",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 2742,
+          "before_game_start_s": 2828,
+          "directly_scored_targets": [
+            {
+              "bin": 1371,
+              "cell": 79,
+              "fine": 0.5454671732573415
+            },
+            {
+              "bin": 1391,
+              "cell": 80,
+              "fine": 0.2211875489686374
+            },
+            {
+              "bin": 1414,
+              "cell": 81,
+              "fine": 0.35982712798713257
+            },
+            {
+              "bin": 1421,
+              "cell": 82,
+              "fine": 0.37688556775982707
+            },
+            {
+              "bin": 1445,
+              "cell": 83,
+              "fine": 0.15346888404351006
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 0.39700580792066553,
+          "new_event_start_s": 2742,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 2828,
+          "original_event_top_hit": 0,
+          "p_after": 0.9091084696415299,
+          "p_before": 0.9159819047533848,
+          "seat": 3,
+          "sport": "american_football",
+          "vid": "american_football_5",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 2430,
+          "before_game_start_s": 1662,
+          "directly_scored_targets": [
+            {
+              "bin": 1197,
+              "cell": 92,
+              "fine": 0.44008200782146467
+            },
+            {
+              "bin": 1215,
+              "cell": 93,
+              "fine": 0.6278505544029083
+            },
+            {
+              "bin": 1221,
+              "cell": 94,
+              "fine": 0.266841355510296
+            },
+            {
+              "bin": 1241,
+              "cell": 95,
+              "fine": 0.3644106765781684
+            },
+            {
+              "bin": 1248,
+              "cell": 96,
+              "fine": 0.1848460190584819
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": -0.2455506887832435,
+          "new_event_start_s": 2430,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 2442,
+          "original_event_top_hit": 0,
+          "p_after": 0.826764705383102,
+          "p_before": 0.7684236631500203,
+          "seat": 3,
+          "sport": "baseball",
+          "vid": "baseball_26",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 8308,
+          "before_game_start_s": 8390,
+          "directly_scored_targets": [
+            {
+              "bin": 4154,
+              "cell": 233,
+              "fine": 0.6626525453121765
+            },
+            {
+              "bin": 4172,
+              "cell": 234,
+              "fine": 0.38260523015838116
+            },
+            {
+              "bin": 4195,
+              "cell": 235,
+              "fine": 0.2923195734148063
+            },
+            {
+              "bin": 4207,
+              "cell": 236,
+              "fine": 0.455274319283408
+            },
+            {
+              "bin": 4236,
+              "cell": 237,
+              "fine": 0.29927467791009477
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 0.438781330941179,
+          "new_event_start_s": 8308,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 8390,
+          "original_event_top_hit": 0,
+          "p_after": 0.8293234450963534,
+          "p_before": 0.8000345213849784,
+          "seat": 2,
+          "sport": "baseball",
+          "vid": "baseball_38",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 3276,
+          "before_game_start_s": 7772,
+          "directly_scored_targets": [
+            {
+              "bin": 1589,
+              "cell": 104,
+              "fine": 0.4698102025767586
+            },
+            {
+              "bin": 1593,
+              "cell": 105,
+              "fine": 0.2012634196701659
+            },
+            {
+              "bin": 1615,
+              "cell": 106,
+              "fine": 0.33031588978130133
+            },
+            {
+              "bin": 1627,
+              "cell": 107,
+              "fine": 0.5955432290197629
+            },
+            {
+              "bin": 1638,
+              "cell": 108,
+              "fine": 0.7145825215211012
+            }
+          ],
+          "hit_delta": 0.0,
+          "map_delta": -0.5084772903118715,
+          "new_event_start_s": 3276,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 3230,
+          "original_event_top_hit": 0,
+          "p_after": 0.7985765992717293,
+          "p_before": 0.7787319791200612,
+          "seat": 3,
+          "sport": "volleyball",
+          "vid": "volleyball_3",
+          "wrote_domains": true
+        }
+      ],
+      "newly_sampled": 40,
+      "newly_sampled_event_top": 14,
+      "newly_sampled_global_converted_miss_to_hit": 5,
+      "newly_sampled_global_top": 7,
+      "sports": {
+        "american_football": {
+          "games": 40,
+          "hit_broken": 5,
+          "hit_fixed": 4,
+          "map_delta_pp": -0.15944432778381204,
+          "trigger_pass": 38
+        },
+        "baseball": {
+          "games": 40,
+          "hit_broken": 5,
+          "hit_fixed": 7,
+          "map_delta_pp": -0.24519284787028314,
+          "trigger_pass": 34
+        },
+        "ice_hockey": {
+          "games": 40,
+          "hit_broken": 3,
+          "hit_fixed": 3,
+          "map_delta_pp": -0.6279259736719645,
+          "trigger_pass": 39
+        },
+        "race": {
+          "games": 40,
+          "hit_broken": 1,
+          "hit_fixed": 7,
+          "map_delta_pp": -0.0010423021462307336,
+          "trigger_pass": 36
+        },
+        "rugby": {
+          "games": 40,
+          "hit_broken": 6,
+          "hit_fixed": 10,
+          "map_delta_pp": -0.08773320969422457,
+          "trigger_pass": 36
+        },
+        "soccer": {
+          "games": 38,
+          "hit_broken": 0,
+          "hit_fixed": 3,
+          "map_delta_pp": -0.26221273966026004,
+          "trigger_pass": 35
+        },
+        "volleyball": {
+          "games": 40,
+          "hit_broken": 9,
+          "hit_fixed": 8,
+          "map_delta_pp": -0.006624645201309054,
+          "trigger_pass": 38
+        }
+      }
+    },
+    "JointHigh_vs_StageLow": {
+      "example_rule": "Among changed global first hits, largest per-game mAP improvements/losses; recovered samples listed exhaustively.",
+      "fix_examples": [
+        {
+          "after_game_start_s": 3176,
+          "before_game_start_s": 3324,
+          "directly_scored_targets": [
+            {
+              "bin": 1560,
+              "cell": 119,
+              "fine": 0.3286434204211598
+            },
+            {
+              "bin": 1580,
+              "cell": 120,
+              "fine": 0.3110434441000324
+            },
+            {
+              "bin": 1588,
+              "cell": 121,
+              "fine": 0.6454027066024707
+            },
+            {
+              "bin": 1597,
+              "cell": 122,
+              "fine": 0.43682790284480005
+            },
+            {
+              "bin": 1616,
+              "cell": 123,
+              "fine": 0.3660511229802968
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 5.745183925573986,
+          "new_event_start_s": 3176,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 3176,
+          "original_event_top_hit": 1,
+          "p_after": 0.913752876643711,
+          "p_before": 0.8697747039073354,
+          "seat": 3,
+          "sport": "ice_hockey",
+          "vid": "ice_hockey_20",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 4084,
+          "before_game_start_s": 1206,
+          "directly_scored_targets": [
+            {
+              "bin": 2042,
+              "cell": 188,
+              "fine": 0.694264724643616
+            },
+            {
+              "bin": 2047,
+              "cell": 189,
+              "fine": 0.3732746698149043
+            },
+            {
+              "bin": 2060,
+              "cell": 190,
+              "fine": 0.447990474316208
+            },
+            {
+              "bin": 2069,
+              "cell": 191,
+              "fine": 0.6561581997074174
+            },
+            {
+              "bin": 2080,
+              "cell": 192,
+              "fine": 0.2936815827052815
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 4.245473876530085,
+          "new_event_start_s": 4084,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 4120,
+          "original_event_top_hit": 0,
+          "p_after": 0.7772763768661892,
+          "p_before": 0.7640654281953285,
+          "seat": 3,
+          "sport": "volleyball",
+          "vid": "volleyball_15",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 1508,
+          "before_game_start_s": 2434,
+          "directly_scored_targets": [
+            {
+              "bin": 737,
+              "cell": 58,
+              "fine": 0.4213810748730943
+            },
+            {
+              "bin": 754,
+              "cell": 59,
+              "fine": 0.7500631791720568
+            },
+            {
+              "bin": 764,
+              "cell": 60,
+              "fine": 0.48685524090053434
+            },
+            {
+              "bin": 780,
+              "cell": 61,
+              "fine": 0.2241959490642279
+            },
+            {
+              "bin": 792,
+              "cell": 62,
+              "fine": 0.4533129008394959
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 2.9506043022544706,
+          "new_event_start_s": 1508,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 1528,
+          "original_event_top_hit": 0,
+          "p_after": 0.879184582234361,
+          "p_before": 0.8396866343260899,
+          "seat": 1,
+          "sport": "volleyball",
+          "vid": "volleyball_13",
+          "wrote_domains": true
+        }
+      ],
+      "hit_broken": 34,
+      "hit_fixed": 38,
+      "loss_examples": [
+        {
+          "after_game_start_s": 9114,
+          "before_game_start_s": 11644,
+          "directly_scored_targets": [
+            {
+              "bin": 4557,
+              "cell": 200,
+              "fine": 0.6109128695349415
+            },
+            {
+              "bin": 4588,
+              "cell": 201,
+              "fine": 0.4777691961315341
+            },
+            {
+              "bin": 4611,
+              "cell": 202,
+              "fine": 0.33994937624327665
+            },
+            {
+              "bin": 4634,
+              "cell": 203,
+              "fine": 0.5143601886981779
+            },
+            {
+              "bin": 4657,
+              "cell": 204,
+              "fine": 0.30209029607300164
+            }
+          ],
+          "hit_delta": -1.0,
+          "map_delta": -6.39626658054587,
+          "new_event_start_s": 9114,
+          "new_event_top_hit": 0,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 9222,
+          "original_event_top_hit": 0,
+          "p_after": 0.8741583263098431,
+          "p_before": 0.6919823620445029,
+          "seat": 1,
+          "sport": "race",
+          "vid": "race_38",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 5052,
+          "before_game_start_s": 4370,
+          "directly_scored_targets": [
+            {
+              "bin": 2483,
+              "cell": 198,
+              "fine": 0.3565176658832903
+            },
+            {
+              "bin": 2499,
+              "cell": 199,
+              "fine": 0.21533320728382796
+            },
+            {
+              "bin": 2509,
+              "cell": 200,
+              "fine": 0.4331465379300632
+            },
+            {
+              "bin": 2526,
+              "cell": 201,
+              "fine": 0.5356499853560239
+            },
+            {
+              "bin": 2530,
+              "cell": 202,
+              "fine": 0.44719876751850074
+            }
+          ],
+          "hit_delta": -1.0,
+          "map_delta": -5.396516155873201,
+          "new_event_start_s": 5052,
+          "new_event_top_hit": 0,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 5018,
+          "original_event_top_hit": 1,
+          "p_after": 0.885567801549924,
+          "p_before": 0.8455784238812256,
+          "seat": 1,
+          "sport": "rugby",
+          "vid": "rugby_22",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 3240,
+          "before_game_start_s": 3520,
+          "directly_scored_targets": [
+            {
+              "bin": 1620,
+              "cell": 117,
+              "fine": 0.393314005504087
+            },
+            {
+              "bin": 1629,
+              "cell": 118,
+              "fine": 0.3657709052837259
+            },
+            {
+              "bin": 1637,
+              "cell": 119,
+              "fine": 0.7383053731451867
+            },
+            {
+              "bin": 1651,
+              "cell": 120,
+              "fine": 0.37690859571028135
+            },
+            {
+              "bin": 1664,
+              "cell": 121,
+              "fine": 0.22690184041935418
+            }
+          ],
+          "hit_delta": -1.0,
+          "map_delta": -3.8973335779529528,
+          "new_event_start_s": 3240,
+          "new_event_top_hit": 0,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 0,
+          "newly_sampled_at_event_top": 0,
+          "original_event_start_s": 3274,
+          "original_event_top_hit": 0,
+          "p_after": 0.8896525594492294,
+          "p_before": 0.7726675093500565,
+          "seat": 1,
+          "sport": "ice_hockey",
+          "vid": "ice_hockey_40",
+          "wrote_domains": true
+        }
+      ],
+      "new_global_examples": [
+        {
+          "after_game_start_s": 5830,
+          "before_game_start_s": 6820,
+          "directly_scored_targets": [
+            {
+              "bin": 2915,
+              "cell": 175,
+              "fine": 0.6052737650037513
+            },
+            {
+              "bin": 2942,
+              "cell": 176,
+              "fine": 0.46254958111118893
+            },
+            {
+              "bin": 2952,
+              "cell": 177,
+              "fine": 0.3322216069425393
+            },
+            {
+              "bin": 2972,
+              "cell": 178,
+              "fine": 0.4465778093778753
+            },
+            {
+              "bin": 2988,
+              "cell": 179,
+              "fine": 0.45895964987683335
+            }
+          ],
+          "hit_delta": 0.0,
+          "map_delta": 1.4718288593100457,
+          "new_event_start_s": 5830,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 5904,
+          "original_event_top_hit": 0,
+          "p_after": 0.9499364383621455,
+          "p_before": 0.9290495698108213,
+          "seat": 3,
+          "sport": "american_football",
+          "vid": "american_football_19",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 2466,
+          "before_game_start_s": 6880,
+          "directly_scored_targets": [
+            {
+              "bin": 1208,
+              "cell": 67,
+              "fine": 0.3290403793875249
+            },
+            {
+              "bin": 1233,
+              "cell": 68,
+              "fine": 0.5630571074641555
+            },
+            {
+              "bin": 1242,
+              "cell": 69,
+              "fine": 0.4678548554974917
+            },
+            {
+              "bin": 1258,
+              "cell": 70,
+              "fine": 0.3803863295559815
+            },
+            {
+              "bin": 1285,
+              "cell": 71,
+              "fine": 0.2793909118353407
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 0.40643394098801267,
+          "new_event_start_s": 2466,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 2484,
+          "original_event_top_hit": 0,
+          "p_after": 0.7891676729165803,
+          "p_before": 0.784927266295399,
+          "seat": 1,
+          "sport": "american_football",
+          "vid": "american_football_22",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 2742,
+          "before_game_start_s": 2828,
+          "directly_scored_targets": [
+            {
+              "bin": 1371,
+              "cell": 79,
+              "fine": 0.5423683126731439
+            },
+            {
+              "bin": 1391,
+              "cell": 80,
+              "fine": 0.269589934169619
+            },
+            {
+              "bin": 1414,
+              "cell": 81,
+              "fine": 0.3479764449337891
+            },
+            {
+              "bin": 1421,
+              "cell": 82,
+              "fine": 0.39632308427985713
+            },
+            {
+              "bin": 1445,
+              "cell": 83,
+              "fine": 0.16562225683028053
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 0.39683292359237754,
+          "new_event_start_s": 2742,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 2828,
+          "original_event_top_hit": 0,
+          "p_after": 0.9116202958735936,
+          "p_before": 0.9159819047533848,
+          "seat": 3,
+          "sport": "american_football",
+          "vid": "american_football_5",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 2430,
+          "before_game_start_s": 1662,
+          "directly_scored_targets": [
+            {
+              "bin": 1197,
+              "cell": 92,
+              "fine": 0.44816920702047724
+            },
+            {
+              "bin": 1215,
+              "cell": 93,
+              "fine": 0.6825616390402001
+            },
+            {
+              "bin": 1221,
+              "cell": 94,
+              "fine": 0.3124662920810628
+            },
+            {
+              "bin": 1241,
+              "cell": 95,
+              "fine": 0.3524570109590479
+            },
+            {
+              "bin": 1248,
+              "cell": 96,
+              "fine": 0.19996458590407704
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": -0.24230890981438158,
+          "new_event_start_s": 2430,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 2442,
+          "original_event_top_hit": 0,
+          "p_after": 0.8308562967759077,
+          "p_before": 0.7684236631500203,
+          "seat": 3,
+          "sport": "baseball",
+          "vid": "baseball_26",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 8308,
+          "before_game_start_s": 8390,
+          "directly_scored_targets": [
+            {
+              "bin": 4154,
+              "cell": 233,
+              "fine": 0.670306492472146
+            },
+            {
+              "bin": 4172,
+              "cell": 234,
+              "fine": 0.4782881156902034
+            },
+            {
+              "bin": 4195,
+              "cell": 235,
+              "fine": 0.3723854486386944
+            },
+            {
+              "bin": 4207,
+              "cell": 236,
+              "fine": 0.5145673501658075
+            },
+            {
+              "bin": 4236,
+              "cell": 237,
+              "fine": 0.29252394602134546
+            }
+          ],
+          "hit_delta": 1.0,
+          "map_delta": 0.4481564889723071,
+          "new_event_start_s": 8308,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 8390,
+          "original_event_top_hit": 0,
+          "p_after": 0.8309914837122361,
+          "p_before": 0.8000345213849784,
+          "seat": 2,
+          "sport": "baseball",
+          "vid": "baseball_38",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 4760,
+          "before_game_start_s": 4760,
+          "directly_scored_targets": [
+            {
+              "bin": 2365,
+              "cell": 202,
+              "fine": 0.27477637021281287
+            },
+            {
+              "bin": 2380,
+              "cell": 203,
+              "fine": 0.737732574970329
+            },
+            {
+              "bin": 2393,
+              "cell": 204,
+              "fine": 0.35677975485905744
+            },
+            {
+              "bin": 2402,
+              "cell": 205,
+              "fine": 0.4055074639516028
+            },
+            {
+              "bin": 2413,
+              "cell": 206,
+              "fine": 0.3291447944744449
+            }
+          ],
+          "hit_delta": 0.0,
+          "map_delta": 0.0,
+          "new_event_start_s": 4760,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 4786,
+          "original_event_top_hit": 0,
+          "p_after": 0.6337833181075373,
+          "p_before": 0.2655043491889511,
+          "seat": 1,
+          "sport": "rugby",
+          "vid": "rugby_28",
+          "wrote_domains": true
+        },
+        {
+          "after_game_start_s": 3276,
+          "before_game_start_s": 7772,
+          "directly_scored_targets": [
+            {
+              "bin": 1589,
+              "cell": 104,
+              "fine": 0.4947946358666912
+            },
+            {
+              "bin": 1593,
+              "cell": 105,
+              "fine": 0.23360003673169294
+            },
+            {
+              "bin": 1615,
+              "cell": 106,
+              "fine": 0.30295172486032934
+            },
+            {
+              "bin": 1627,
+              "cell": 107,
+              "fine": 0.49052219540904185
+            },
+            {
+              "bin": 1638,
+              "cell": 108,
+              "fine": 0.7142795281907116
+            }
+          ],
+          "hit_delta": 0.0,
+          "map_delta": -0.5268355804151383,
+          "new_event_start_s": 3276,
+          "new_event_top_hit": 1,
+          "new_global_is_deep_event_top": true,
+          "newly_sampled": 1,
+          "newly_sampled_at_event_top": 1,
+          "original_event_start_s": 3230,
+          "original_event_top_hit": 0,
+          "p_after": 0.8044104173030727,
+          "p_before": 0.7787319791200612,
+          "seat": 3,
+          "sport": "volleyball",
+          "vid": "volleyball_3",
+          "wrote_domains": true
+        }
+      ],
+      "newly_sampled": 40,
+      "newly_sampled_event_top": 13,
+      "newly_sampled_global_converted_miss_to_hit": 4,
+      "newly_sampled_global_top": 7,
+      "sports": {
+        "american_football": {
+          "games": 40,
+          "hit_broken": 5,
+          "hit_fixed": 3,
+          "map_delta_pp": -0.12334056306210728,
+          "trigger_pass": 38
+        },
+        "baseball": {
+          "games": 40,
+          "hit_broken": 5,
+          "hit_fixed": 5,
+          "map_delta_pp": -0.24422416443463257,
+          "trigger_pass": 34
+        },
+        "ice_hockey": {
+          "games": 40,
+          "hit_broken": 5,
+          "hit_fixed": 4,
+          "map_delta_pp": -0.5509945975812548,
+          "trigger_pass": 39
+        },
+        "race": {
+          "games": 40,
+          "hit_broken": 1,
+          "hit_fixed": 8,
+          "map_delta_pp": -0.035311190805099854,
+          "trigger_pass": 36
+        },
+        "rugby": {
+          "games": 40,
+          "hit_broken": 5,
+          "hit_fixed": 10,
+          "map_delta_pp": -0.12217909886600016,
+          "trigger_pass": 37
+        },
+        "soccer": {
+          "games": 38,
+          "hit_broken": 1,
+          "hit_fixed": 2,
+          "map_delta_pp": -0.2864604717448433,
+          "trigger_pass": 35
+        },
+        "volleyball": {
+          "games": 40,
+          "hit_broken": 12,
+          "hit_fixed": 6,
+          "map_delta_pp": -0.17234818526022488,
+          "trigger_pass": 39
+        }
+      }
+    }
+  },
+  "seal": "4ecb72d6d18ee87b50e257713be32565915c12d8f4eaccf8635d40782733df37"
+}
