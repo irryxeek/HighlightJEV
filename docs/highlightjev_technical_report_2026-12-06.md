@@ -8,6 +8,10 @@
 
 ## 一场比赛如何得到高光分数
 
+![M1–M3 总图。十个候选事件中，九个常规复评，一个从前三席中选出并补看十帧。](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.png)
+
+篮球第 21 场的前三席中，各事件最高两窗的提名分差依次为 0.057、0.068、0.027。第三席的分差最小，获得本场唯一的补帧名额。 [可编辑 SVG](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.svg) · [PDF](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.pdf) · [案例数值](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/basketball_21.json)
+
 ### M1 全场初评
 
 程序沿比赛时间均匀抽取 512 张原帧，每两张组成一个原生格，全场共 256 格。两小时比赛的一格约 28 秒。每道评分题都给 Valen 全场概览、运动类别和目标格画面，问“给这项运动剪集锦，这段有多值得保留？”程序读取 0 到 4 各档的概率，将档位期望除以 4，得到初分 $D$。例如，档位期望为 2.82，初分就是 0.705。[全场概览与局部帧对照](artifacts/highlightjev_svh_local_direct_2026-12-03/report.md)
@@ -23,6 +27,10 @@
 第 $t$ 个两秒窗的提名分为 $\operatorname{clip}(D_t+0.25\,\sigma_D A_t,0,1)$，其中 $\sigma_D$ 是本场两秒初分的标准差。程序将完整落入各原生格的两秒分数汇成均值，按均值从高到低选峰。每个峰及其左右邻格占三格，跳过三格范围重叠的后续峰。入选后再向两侧各扩两格，组成五格事件。两小时比赛的五格约为 141 秒。[六事件配置](artifacts/highlightjev_svh_mean6_factorial_2026-12-01/detection_freeze.json) · 十事件提名实现（研究存档 `$MERIT_ROOT/diagnostics/svh_budget10_inputs.py`）
 
 ### M3 判断事件贡献并写回分数
+
+![M3 单包详图。证据充分时先用整段分修正各归属格，再在融合响度后的曲线上重排目标两秒窗。](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.png)
+
+篮球第 21 场中，五个目标窗的最高分始终为 0.951。重排后，取得这个分数的窗从 5392–5394 秒换到 5374–5376 秒。 [可编辑 SVG](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.svg) · [PDF](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.pdf) · [重排前后逐窗分数](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/basketball_21.json)
 
 每个候选单独复评。Valen 读取全场概览，从候选五格的 10 张 M1 帧中均匀取 6 张作为带时间戳的局部图，并读取与候选重叠的解说。解说来自官方 WhisperX 转写。程序按词时间裁取重叠部分，以四秒为单位组织成文本行，保留比赛时间戳。遇到没有转写的候选，模型按画面判断。局部帧选取（研究存档 `$MERIT_ROOT/diagnostics/svh_qwen_semantic_partition.py`） · 解说输入实现（研究存档 `$MERIT_ROOT/diagnostics/svh_fixed5_asr_transcripts.py`）
 

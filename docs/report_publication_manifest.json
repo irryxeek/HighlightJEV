@@ -25525,8 +25525,8 @@
     {
       "source": "MERIT:docs/highlightjev_technical_report_2026-12-06.md",
       "destination": "docs/highlightjev_technical_report_2026-12-06.md",
-      "source_sha256": "68b424cca8b429b11da462c5bcbf0cb31a80cefcba936d6adc38cc4d0bc5b8cc",
-      "publication_sha256": "ad7b3516b8c63ac0a4c6869e278bc439c225782af19f3eba7def8ba88f70b2c4",
+      "source_sha256": "0789d63b21c911ffe9817826d83ac91fa198189eacbc72c753d639588b31412a",
+      "publication_sha256": "42eb7b85e645e20c2e0c949a706ec77e1a11f0340e4c306cd67c37403a7f119c",
       "basis": "research_workspace_markdown_with_local_provenance",
       "local_only_references": [
         "$MERIT_ROOT/diagnostics/svh_audio_micro_replay.py",
@@ -25816,8 +25816,8 @@
     {
       "source": "MERIT:docs/highlightjev_mainline.md",
       "destination": "docs/highlightjev_mainline.md",
-      "source_sha256": "26c62ad86e2d1efdcee3166dc31de24ed446d2659c8f3678590e4329c72b48bf",
-      "publication_sha256": "c7ddcc5e841a56488654c8734118b66bed6ca47e4bd66e59f977ed87cb44da99",
+      "source_sha256": "f89ba5c7b0e652025dc77853193538a445b3918fa4318637552352db3242d58b",
+      "publication_sha256": "36e3ebe209fa091d121e1183dc62bd496fa8eb53f768a576b65808914a54daaa",
       "basis": "research_workspace_markdown_with_local_provenance",
       "local_only_references": [
         "$MERIT_ROOT/diagnostics/svh_global_anchor_run.py",
@@ -25853,8 +25853,8 @@
       "source": "MERIT:docs/Technic report/HighlightJEV_技术报告.md",
       "destination": "docs/Technic report/HighlightJEV_技术报告.md",
       "source_sha256": "3263a362c4e399778c52b471153a9ecff2f6a5c0d16e23657023bc3a4583e529",
-      "publication_sha256": "af93d281fa9e2de7826c2d46470981b25c520f42919ed517afba7224706f5874",
-      "basis": "December 8 illustrated report with a version note linking to the current technical report"
+      "publication_sha256": "568dc952d91b9ab611a8b45e44d162c208dd63bb4242753cbfcb6af54a23cb68",
+      "basis": "Illustrated technical report with current single-packet diagrams, workflow and same-match M3 comparison"
     },
     {
       "source": "MERIT:docs/artifacts/highlightjev_svh_fine_single_split318_2026-12-12/anchor_per_game.csv",
@@ -26035,6 +26035,55 @@
       "source_sha256": "db0af96ea196d8a850971f92975c87d4a0ac0c2f4af74542ff0e805176538f76",
       "publication_sha256": "f15b8927978e3ffa9b77040e68dfb8f6c32e91f6377fcfdf555e969bd00f783f",
       "basis": "research_workspace_with_publication_paths_or_lf_endings"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.svg",
+      "destination": "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.svg",
+      "source_sha256": "e833cb4af6b3cab303e7ce821719c3122afd0abd9aff376e491351b374864868",
+      "publication_sha256": "e833cb4af6b3cab303e7ce821719c3122afd0abd9aff376e491351b374864868",
+      "basis": "research_workspace_identical_publication_copy"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.png",
+      "destination": "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.png",
+      "source_sha256": "4652731d48ca05e6e2e149c4cbd7e30ea60d863d9f4af1e9dd8cdbac5766b750",
+      "publication_sha256": "4652731d48ca05e6e2e149c4cbd7e30ea60d863d9f4af1e9dd8cdbac5766b750",
+      "basis": "research_workspace_identical_publication_copy"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.pdf",
+      "destination": "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.pdf",
+      "source_sha256": "47f87c5b59cd1683f94e952f2ea07052109c101d2135ae07229d3560fa373b4e",
+      "publication_sha256": "47f87c5b59cd1683f94e952f2ea07052109c101d2135ae07229d3560fa373b4e",
+      "basis": "research_workspace_identical_publication_copy"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.svg",
+      "destination": "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.svg",
+      "source_sha256": "304d2a1672e8e94eea94a5461672da826dd169703e8f05be5e48b1d646484c48",
+      "publication_sha256": "304d2a1672e8e94eea94a5461672da826dd169703e8f05be5e48b1d646484c48",
+      "basis": "research_workspace_identical_publication_copy"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.png",
+      "destination": "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.png",
+      "source_sha256": "b5ac00362e45353c8847389e57eafc36b74ecb31f778712ef4d436a2bff1877a",
+      "publication_sha256": "b5ac00362e45353c8847389e57eafc36b74ecb31f778712ef4d436a2bff1877a",
+      "basis": "research_workspace_identical_publication_copy"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.pdf",
+      "destination": "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.pdf",
+      "source_sha256": "f8cb67392e5b11041a310bbea3509e3a1323e22a6abf3114e3a06276f8cb20c6",
+      "publication_sha256": "f8cb67392e5b11041a310bbea3509e3a1323e22a6abf3114e3a06276f8cb20c6",
+      "basis": "research_workspace_identical_publication_copy"
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/basketball_21.json",
+      "destination": "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/basketball_21.json",
+      "source_sha256": "fcfe46785e3526ffed6d2b95b559e403ecf458f1b948d853b7862097e0f02464",
+      "publication_sha256": "fcfe46785e3526ffed6d2b95b559e403ecf458f1b948d853b7862097e0f02464",
+      "basis": "research_workspace_identical_publication_copy"
     }
   ],
   "indexes": [
@@ -26049,7 +26098,7 @@
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
       "source_sha256": "24ebafdaa471976c570876ecb6fd5b0137329eb69bda8d56611a7ddcc3905278",
-      "publication_sha256": "c421af278da7b6ddb533bf0d0576a54d65e60b044035b1b0aa3ada8b1b9a1a5f",
+      "publication_sha256": "93ab3545e92a56552953bc33f81b121c74927e251776943fef8621ac5923f0f6",
       "basis": "curated_index_with_current_single_packet_results"
     }
   ],
@@ -27898,5 +27947,22 @@
       "docs/artifacts/highlightjev_svh_local_writeback318_2026-12-11/summary.json"
     ],
     "basis": "Archived match-level scores and recorded inference timings, without new inference."
+  },
+  "svhighlights_single_packet_figures_2026_12_12": {
+    "reports": [
+      "docs/highlightjev_technical_report_2026-12-06.md",
+      "docs/highlightjev_mainline.md",
+      "docs/Technic report/HighlightJEV_技术报告.md"
+    ],
+    "assets": [
+      "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.svg",
+      "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.png",
+      "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.pdf",
+      "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.svg",
+      "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.png",
+      "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.pdf",
+      "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/basketball_21.json"
+    ],
+    "example": "Archived basketball_21 single-packet review, M2 nomination rank 3. Window scores replayed on CPU."
   }
 }

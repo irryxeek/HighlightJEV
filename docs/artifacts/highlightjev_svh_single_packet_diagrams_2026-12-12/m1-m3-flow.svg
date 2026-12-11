@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 700" width="1240" height="700" role="img" aria-labelledby="title desc">
+<title id="title">SVHighlights 单包默认方案的 M1–M3 总流程</title>
+<desc id="desc">每场从十个候选中选一席补帧。比较 M2 前三席各自五个两秒目标窗里最高两分的差，选分差最小的一席。十席分别复评整段；证据充分时先写回事件分、融合响度，最后只在补帧席归属的目标窗之间重排已有分值。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.7" markerHeight="5.4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#67838B"/></marker></defs>
+<style>text {font-family:"Noto Sans CJK SC","Source Han Sans SC",sans-serif;font-variant-numeric:tabular-nums} path {stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="1240" height="700" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<g id="figure-heading">
+<text x="32" y="53" fill="#183342" font-size="36" font-weight="700" text-anchor="start">从全场初评到关键两秒</text>
+<text x="1204" y="49" fill="#4B626B" font-size="21" font-weight="500" text-anchor="end">SVHighlights  ·  单包默认方案</text>
+<path d="M32 73 H1207" fill="none" stroke="#CBDBDC" stroke-width="1.5"/>
+</g>
+<g id="m1-global-scoring">
+<text x="34" y="118" fill="#087F78" font-size="24" font-weight="700" text-anchor="start">M1</text>
+<text x="33" y="152" fill="#183342" font-size="25" font-weight="700" text-anchor="start">全场初评</text>
+<text x="189" y="114" fill="#183342" font-size="23" font-weight="650" text-anchor="start">全场概览 512 帧</text>
+<rect x="190" y="132" width="13" height="21" rx="2" fill="#D9E9E7" stroke="none" stroke-width="1"/>
+<rect x="204" y="132" width="13" height="21" rx="2" fill="#BDDAD5" stroke="none" stroke-width="1"/>
+<rect x="225" y="132" width="13" height="21" rx="2" fill="#D9E9E7" stroke="none" stroke-width="1"/>
+<rect x="239" y="132" width="13" height="21" rx="2" fill="#BDDAD5" stroke="none" stroke-width="1"/>
+<rect x="260" y="132" width="13" height="21" rx="2" fill="#D9E9E7" stroke="none" stroke-width="1"/>
+<rect x="274" y="132" width="13" height="21" rx="2" fill="#BDDAD5" stroke="none" stroke-width="1"/>
+<rect x="295" y="132" width="13" height="21" rx="2" fill="#D9E9E7" stroke="none" stroke-width="1"/>
+<rect x="309" y="132" width="13" height="21" rx="2" fill="#BDDAD5" stroke="none" stroke-width="1"/>
+<rect x="330" y="132" width="13" height="21" rx="2" fill="#D9E9E7" stroke="none" stroke-width="1"/>
+<rect x="344" y="132" width="13" height="21" rx="2" fill="#BDDAD5" stroke="none" stroke-width="1"/>
+<text x="374" y="149" fill="#087F78" font-size="24" font-weight="550" text-anchor="start">…</text>
+<path d="M 412 130 L 467 130" fill="none" stroke="#67838B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="494" y="114" fill="#183342" font-size="23" font-weight="650" text-anchor="start">每两帧一格，32 窗合问</text>
+<text x="494" y="151" fill="#4B626B" font-size="18" font-weight="400" text-anchor="start">Valen 共处理 8 批，每窗独立打分</text>
+<path d="M 874 130 L 925 130" fill="none" stroke="#67838B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="948" y="114" fill="#087F78" font-size="23" font-weight="650" text-anchor="start">256 个 Direct 初分</text>
+<text x="948" y="151" fill="#4B626B" font-size="18" font-weight="400" text-anchor="start">保留全场时间轴</text>
+</g>
+<path d="M166 176 H1207" fill="none" stroke="#CBDBDC" stroke-width="1.5"/>
+<path d="M 49 162 L 49 187" fill="none" stroke="#67838B" stroke-width="2" marker-end="url(#arrow)"/>
+<g id="m2-select-events">
+<text x="34" y="219" fill="#087F78" font-size="24" font-weight="700" text-anchor="start">M2</text>
+<text x="33" y="253" fill="#183342" font-size="25" font-weight="700" text-anchor="start">事件提名</text>
+<text x="189" y="214" fill="#183342" font-size="23" font-weight="650" text-anchor="start">按初分与响度选十个五格事件</text>
+<text x="189" y="249" fill="#4B626B" font-size="17" font-weight="400" text-anchor="start">实测示例 · 篮球第 21 场的提名顺位</text>
+<rect x="190" y="264" width="37" height="34" rx="4" fill="#E6F3F0" stroke="none" stroke-width="1"/>
+<text x="208.5" y="288" fill="#087F78" font-size="19" font-weight="650" text-anchor="middle">1</text>
+<rect x="233" y="264" width="37" height="34" rx="4" fill="#E6F3F0" stroke="none" stroke-width="1"/>
+<text x="251.5" y="288" fill="#087F78" font-size="19" font-weight="650" text-anchor="middle">2</text>
+<rect x="276" y="264" width="37" height="34" rx="4" fill="#AD502F" stroke="none" stroke-width="1"/>
+<text x="294.5" y="288" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">3</text>
+<rect x="319" y="264" width="37" height="34" rx="4" fill="#F3F6F6" stroke="#DBE3E4" stroke-width="1"/>
+<text x="337.5" y="288" fill="#4B626B" font-size="19" font-weight="650" text-anchor="middle">4</text>
+<rect x="362" y="264" width="37" height="34" rx="4" fill="#F3F6F6" stroke="#DBE3E4" stroke-width="1"/>
+<text x="380.5" y="288" fill="#4B626B" font-size="19" font-weight="650" text-anchor="middle">5</text>
+<rect x="405" y="264" width="37" height="34" rx="4" fill="#F3F6F6" stroke="#DBE3E4" stroke-width="1"/>
+<text x="423.5" y="288" fill="#4B626B" font-size="19" font-weight="650" text-anchor="middle">6</text>
+<rect x="448" y="264" width="37" height="34" rx="4" fill="#F3F6F6" stroke="#DBE3E4" stroke-width="1"/>
+<text x="466.5" y="288" fill="#4B626B" font-size="19" font-weight="650" text-anchor="middle">7</text>
+<rect x="491" y="264" width="37" height="34" rx="4" fill="#F3F6F6" stroke="#DBE3E4" stroke-width="1"/>
+<text x="509.5" y="288" fill="#4B626B" font-size="19" font-weight="650" text-anchor="middle">8</text>
+<rect x="534" y="264" width="37" height="34" rx="4" fill="#F3F6F6" stroke="#DBE3E4" stroke-width="1"/>
+<text x="552.5" y="288" fill="#4B626B" font-size="19" font-weight="650" text-anchor="middle">9</text>
+<rect x="577" y="264" width="37" height="34" rx="4" fill="#F3F6F6" stroke="#DBE3E4" stroke-width="1"/>
+<text x="595.5" y="288" fill="#4B626B" font-size="19" font-weight="650" text-anchor="middle">10</text>
+<path d="M190 305 V312 H313 V305" fill="none" stroke="#AD502F" stroke-width="1.5"/>
+<text x="189" y="341" fill="#4B626B" font-size="17" font-weight="400" text-anchor="start">前三席分差依次为 0.057、0.068、0.027</text>
+<path d="M 639 279 L 683 279" fill="none" stroke="#67838B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="710" y="215" fill="#AD502F" font-size="23" font-weight="700" text-anchor="start">只在前三席中选一席补帧</text>
+<text x="710" y="252" fill="#4B626B" font-size="18" font-weight="400" text-anchor="start">每席五格各取提名分最高的完整两秒窗。</text>
+<text x="710" y="283" fill="#4B626B" font-size="18" font-weight="400" text-anchor="start">比较每席最高两窗的分差，取分差最小的一席。</text>
+<text x="710" y="327" fill="#AD502F" font-size="18" font-weight="550" text-anchor="start">同分取靠前席。本场选第 3 席。</text>
+</g>
+<path d="M166 363 H1207" fill="none" stroke="#CBDBDC" stroke-width="1.5"/>
+<path d="M 49 271 L 49 381" fill="none" stroke="#67838B" stroke-width="2" marker-end="url(#arrow)"/>
+<g id="m3-single-packet-review">
+<text x="34" y="410" fill="#087F78" font-size="24" font-weight="700" text-anchor="start">M3</text>
+<text x="33" y="444" fill="#183342" font-size="25" font-weight="700" text-anchor="start">事件复评</text>
+<text x="189" y="402" fill="#183342" font-size="22" font-weight="650" text-anchor="start">每席一次前向，共十次</text>
+<text x="1204" y="401" fill="#4B626B" font-size="18" font-weight="400" text-anchor="end">各席共用全场概览，读取各自的带时间戳解说</text>
+<rect x="189" y="423" width="1018" height="53" rx="5" fill="#F0F6F5" stroke="none" stroke-width="1"/>
+<rect x="189" y="488" width="1018" height="62" rx="5" fill="#FAEFE8" stroke="none" stroke-width="1"/>
+<rect x="189" y="423" width="5" height="53" rx="2" fill="#087F78" stroke="none" stroke-width="1"/>
+<rect x="189" y="488" width="5" height="62" rx="2" fill="#AD502F" stroke="none" stroke-width="1"/>
+<text x="208" y="457" fill="#087F78" font-size="22" font-weight="700" text-anchor="start">9 席  常规复评</text>
+<text x="403" y="457" fill="#183342" font-size="20" font-weight="400" text-anchor="start">每席原 6 帧</text>
+<path d="M 746 450 L 785 450" fill="none" stroke="#67838B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="814" y="457" fill="#183342" font-size="20" font-weight="550" text-anchor="start">整段事件分 S、证据概率 p</text>
+<text x="208" y="526" fill="#AD502F" font-size="22" font-weight="700" text-anchor="start">1 席  单包补帧</text>
+<text x="403" y="515" fill="#183342" font-size="20" font-weight="550" text-anchor="start">原 6 帧 + 10 张补帧</text>
+<text x="403" y="538" fill="#4B626B" font-size="16" font-weight="400" text-anchor="start">五个目标窗，每窗补 2 帧</text>
+<path d="M 746 519 L 785 519" fill="none" stroke="#67838B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="814" y="515" fill="#183342" font-size="20" font-weight="550" text-anchor="start">整段 S、p + 五个两秒窗价值分</text>
+<text x="814" y="538" fill="#4B626B" font-size="16" font-weight="400" text-anchor="start">整段和局部在同一包作答</text>
+</g>
+<path d="M166 569 H1207" fill="none" stroke="#CBDBDC" stroke-width="1.5"/>
+<path d="M 49 471 L 49 575" fill="none" stroke="#67838B" stroke-width="2" marker-end="url(#arrow)"/>
+<g id="event-writeback-and-local-reranking">
+<text x="33" y="609" fill="#087F78" font-size="21" font-weight="650" text-anchor="start">输出</text>
+<text x="33" y="644" fill="#183342" font-size="25" font-weight="700" text-anchor="start">两秒排序</text>
+<text x="189" y="614" fill="#183342" font-size="21" font-weight="700" text-anchor="start">整段事件分写回</text>
+<text x="189" y="643" fill="#4B626B" font-size="16.5" font-weight="400" text-anchor="start">p &gt; 0.5 时按整段分计算偏移</text>
+<text x="189" y="668" fill="#4B626B" font-size="17" font-weight="400" text-anchor="start">缺证时保留 Direct</text>
+<path d="M 424 623 L 449 623" fill="none" stroke="#67838B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="466" y="615" fill="#183342" font-size="21" font-weight="700" text-anchor="start">投影到两秒</text>
+<text x="466" y="645" fill="#4B626B" font-size="17" font-weight="400" text-anchor="start">融合全场响度</text>
+<path d="M 599 623 L 624 623" fill="none" stroke="#67838B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="641" y="614" fill="#AD502F" font-size="21" font-weight="700" text-anchor="start">补帧席通过门槛后</text>
+<text x="641" y="644" fill="#4B626B" font-size="17" font-weight="400" text-anchor="start">按窗价值交换已有分值</text>
+<text x="641" y="668" fill="#4B626B" font-size="17" font-weight="400" text-anchor="start">仅限归属该席的目标窗</text>
+<path d="M 860 623 L 888 623" fill="none" stroke="#67838B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="903" y="594" width="304" height="75" rx="5" fill="#E6F3F0" stroke="none" stroke-width="1"/>
+<text x="921" y="626" fill="#087F78" font-size="22" font-weight="700" text-anchor="start">全场两秒高光曲线</text>
+<text x="921" y="654" fill="#4B626B" font-size="17" font-weight="400" text-anchor="start">按分数排列所有两秒窗</text>
+</g>
+</svg>

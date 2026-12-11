@@ -4,7 +4,7 @@
 
 新版技术报告对照同一批 318 场的原 M3 和默认单包。HL-mAP 从 20.785 到 20.841，全场首位从 173 场增至 193 场，事件内首位从 113 场增至 162 场，平均每场复评前向耗时从 15.72 秒到 16.42 秒。[技术报告与同场对照表](highlightjev_technical_report_2026-12-06.md#默认单包与原-m3-的同场对照) · [原 M3 全量结果](artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/report.md)
 
-12 月 8 日的图文版保留了当时的 M1–M3 三张流程图、原 M3 结果及 Gemini 同场对照。[历史图文版](<Technic report/HighlightJEV_技术报告.md>)
+图文版用同一场篮球比赛说明十个候选中如何选一席补帧，以及如何重排该事件的五个两秒窗。[含单包总图和 M3 详图的技术报告](<Technic report/HighlightJEV_技术报告.md>)
 
 12 月 5–6 日的赛事研究补充了动作题对照、篮球首位错误归因和额外提问实验。[实验计划](highlightjev_svh_next_plan_2026-12-05.md) · [35 场与 116 场动作题对照](artifacts/highlightjev_svh_m3_sports_questions_2026-12-05/report.md) · [篮球 40 场错误归因](artifacts/highlightjev_svh_basketball40_2026-12-05/report.md) · [篮球 40 场额外动作题](artifacts/highlightjev_svh_basketball_action_value_2026-12-06/report.md) · [12 月 3 日组会问答](meetings/2026-12-03_组会问答与待验证事项.md)
 

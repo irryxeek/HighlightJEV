@@ -14,11 +14,9 @@
 
 ## 体育比赛的输入、判断与输出
 
-下图展示 12 月 8 日的原 M3。当前默认方案的九个事件继续用图中的六帧复评，另一席从 M2 的前三席中选出，补看十帧。
+![M1–M3 总图。十个候选事件中，九个常规复评，一个从前三席中选出并补看十帧。](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.png)
 
-![原 M3 的采样与复评流程，展示单窗两帧、五格十帧与事件复评六帧的对应关系](artifacts/highlightjev_svh_m1_m3_flow_2026-12-08/m1-m3-flow.png)
-
-[可编辑 SVG](artifacts/highlightjev_svh_m1_m3_flow_2026-12-08/m1-m3-flow.svg) · [PDF](artifacts/highlightjev_svh_m1_m3_flow_2026-12-08/m1-m3-flow.pdf)
+篮球第 21 场的前三席中，各事件最高两窗的提名分差依次为 0.057、0.068、0.027。第三席的分差最小，获得本场唯一的补帧名额。 [可编辑 SVG](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.svg) · [PDF](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m1-m3-flow.pdf) · [案例数值](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/basketball_21.json)
 
 1. **M1 全场初评。** 沿全场采 512 帧，每两帧对应一个原生时间窗，共 256 窗。一批合问连续 32 窗，每窗有一道高光保留价值题。每场 8 批，共得到 256 个 Direct 初分。原生窗的实际起止时间取自比赛时间轴，官方两秒网格用于后续融合和评价。
 2. **M2 提名 10 个不同事件。** 把 Direct 投影到官方两秒网格，与全场相对响度和响度突增线索融合。按格内融合均分从高到低取峰，跳过三格范围重叠的峰。以峰为中心取连续五格，靠近比赛首尾时向场内平移以保留五格。保留前六席，再按同一规则补足第 7 至 10 席。保留事件边界和各事件可写回的格，重叠格只归一个事件。[提名与预算协议](highlightjev_svh_budget10_protocol_2026-12-03.md)
@@ -44,11 +42,11 @@
 
 ### M3 事件复评与写回
 
-下图的两道题用于九个常规事件。补帧席的单包还读出五个成员格和五个两秒窗的价值，局部重排只使用后五个回答。本次复用已归档的完整请求。
+![M3 单包详图。证据充分时先用整段分修正各归属格，再在融合响度后的曲线上重排目标两秒窗。](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.png)
 
-![原 M3 的整段复评，展示同一请求的两道题、证据门槛与写回分支](artifacts/highlightjev_svh_m3_event_review_2026-12-08/m3-event-review.png)
+篮球第 21 场中，五个目标窗的最高分始终为 0.951。重排后，取得这个分数的窗从 5392–5394 秒换到 5374–5376 秒。 [可编辑 SVG](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.svg) · [PDF](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/m3-event-review.pdf) · [重排前后逐窗分数](artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/basketball_21.json)
 
-[可编辑 SVG](artifacts/highlightjev_svh_m3_event_review_2026-12-08/m3-event-review.svg) · [PDF](artifacts/highlightjev_svh_m3_event_review_2026-12-08/m3-event-review.pdf)
+补帧席的一次请求同时读出整段价值、证据概率、五个成员格评分和五个两秒窗评分。局部重排采用两秒窗评分，整段写回沿用同包的事件分。
 
 ## 默认配置与实测成绩
 
