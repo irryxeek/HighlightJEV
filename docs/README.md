@@ -1,5 +1,9 @@
 # 文档索引
 
+**HighlightJEV 如何把原片剪成短片**（12 月 19 日） · [技术说明](highlightjev_frontiercut_editing_2026-12-19.md) · [PDF 阅读版](highlightjev_frontiercut_editing_2026-12-19.pdf) · [三道开发题的试剪记录](artifacts/highlightjev_frontiercut_2026-12-19/pilot_results.md)
+
+篮球、访谈和电影各试剪一道英文题。文档逐项说明模型回答哪些问题，程序如何定剪点和安排顺序。三道题均未取得官方成绩。
+
 12 月 12 日起，SVHighlights 默认每场复评十个事件，其中一席单包补帧，保留整段事件分，只重排五个指定两秒窗。[HighlightJEV 实验主线](highlightjev_mainline.md)
 
 新版技术报告对照同一批 318 场的原 M3 和默认单包。HL-mAP 从 20.785 到 20.841，全场首位从 173 场增至 193 场，事件内首位从 113 场增至 162 场，平均每场复评前向耗时从 15.72 秒到 16.42 秒。[技术报告与同场对照表](highlightjev_technical_report_2026-12-06.md#默认单包与原-m3-的同场对照) · [原 M3 全量结果](artifacts/highlightjev_svh_valen32_broad10_318_2026-12-08/report.md)

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-20",
   "scope": "All active MERIT docs/*.md except the curated index, plus related QVHighlights-ZeroShot docs/*.md. Historical frozen plan publications retained. Raw experiment artifacts are not implicitly published.",
   "standing_user_instruction": "Whenever pushing project updates, include newly created or updated reports, analyses, research plans, and document indexes.",
   "path_aliases": {
@@ -26084,22 +26084,43 @@
       "source_sha256": "fcfe46785e3526ffed6d2b95b559e403ecf458f1b948d853b7862097e0f02464",
       "publication_sha256": "fcfe46785e3526ffed6d2b95b559e403ecf458f1b948d853b7862097e0f02464",
       "basis": "research_workspace_identical_publication_copy"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_frontiercut_editing_2026-12-19.md",
+      "destination": "docs/highlightjev_frontiercut_editing_2026-12-19.md",
+      "source_sha256": "115ebc0c8bf03632355bcdb4bccf525ef9c8f873c88fe41cc6d816cefa1e1f1d",
+      "publication_sha256": "ab0659ab7dfd70feddb5770bb0318b50ed6e5ed4621becf8799d5994d8641826",
+      "basis": "public_documentation_with_restricted_media_and_local_source_links_excluded"
+    },
+    {
+      "source": "MERIT:docs/highlightjev_frontiercut_editing_2026-12-19.pdf",
+      "destination": "docs/highlightjev_frontiercut_editing_2026-12-19.pdf",
+      "source_sha256": "7fee5af6f10231dc8f2f34277cb766fd6b2b4a00c756a30333628b9c434f6da7",
+      "publication_sha256": "7fee5af6f10231dc8f2f34277cb766fd6b2b4a00c756a30333628b9c434f6da7",
+      "basis": "research_workspace_identical_publication_copy"
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/pilot_results.md",
+      "destination": "docs/artifacts/highlightjev_frontiercut_2026-12-19/pilot_results.md",
+      "source_sha256": "756e6c04af9bedffb763d9be8dc130d135799fc40ca25cea4388b25004d92094",
+      "publication_sha256": "362c9d56cb752e56741bd2ac855e61954fb785611bbf2a14218b3c88f77d2040",
+      "basis": "public_pilot_results_excluding_private_paths_links_and_local_replay_commands"
     }
   ],
   "indexes": [
     {
       "source": "MERIT:README.md",
       "destination": "README.md",
-      "source_sha256": "bed9707d659b8df7aac24697dcc13c27c59420b00fbbee659a43acdc0188dfa5",
-      "publication_sha256": "0aafd90f5403258effc1c92ed074eebdcbe6e72d5aef14914eff6329a636556d",
-      "basis": "curated_index_with_current_single_packet_results"
+      "source_sha256": "8e2b9ace175b519ebfcb8ac8625c6c2cfdfd98e169123c444f8bee2736b1ef91",
+      "publication_sha256": "e36f155bd71f9b7bbc7d3a11b4f529e95fb2973a7fc42e10c97f11407fbd7766",
+      "basis": "curated_index_preserving_remote_entries_and_adding_frontiercut_editing_note"
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
-      "source_sha256": "24ebafdaa471976c570876ecb6fd5b0137329eb69bda8d56611a7ddcc3905278",
-      "publication_sha256": "93ab3545e92a56552953bc33f81b121c74927e251776943fef8621ac5923f0f6",
-      "basis": "curated_index_with_current_single_packet_results"
+      "source_sha256": "9cad5df4553998da3f4b01e42d351026dc2ea363ea8691c2b3da482af6516c0a",
+      "publication_sha256": "5f9d0684dcdb95b38503cf2983e1647d67dc604aa79c35c39eb8bf5e216d421b",
+      "basis": "curated_index_preserving_remote_entries_and_adding_frontiercut_editing_note"
     }
   ],
   "previous_validation": {
@@ -27964,5 +27985,13 @@
       "docs/artifacts/highlightjev_svh_single_packet_diagrams_2026-12-12/basketball_21.json"
     ],
     "example": "Archived basketball_21 single-packet review, M2 nomination rank 3. Window scores replayed on CPU."
+  },
+  "frontiercut_editing_note_2026_12_19": {
+    "reports": [
+      "docs/highlightjev_frontiercut_editing_2026-12-19.md",
+      "docs/highlightjev_frontiercut_editing_2026-12-19.pdf",
+      "docs/artifacts/highlightjev_frontiercut_2026-12-19/pilot_results.md"
+    ],
+    "scope": "Three development examples only. No official scores, source footage, transcripts, model outputs or rendered videos published."
   }
 }
