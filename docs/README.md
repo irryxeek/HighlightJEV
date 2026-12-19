@@ -1,5 +1,9 @@
 # 文档索引
 
+**从剪辑需求到成片**（12 月 20 日） · [整体设计与 17 个决策问题](HighlightJEV_design_2026-12-20.html) · [人工设问与自动设问对照、官方评分方式](artifacts/highlightjev_frontiercut_2026-12-20/brief_results.md)
+
+下载 HTML 后用浏览器打开。三道开发题的六支成片均通过本地解码检查，尚无官方分数。
+
 **HighlightJEV 如何把原片剪成短片**（12 月 19 日） · [技术说明](highlightjev_frontiercut_editing_2026-12-19.md) · [PDF 阅读版](highlightjev_frontiercut_editing_2026-12-19.pdf) · [三道开发题的试剪记录](artifacts/highlightjev_frontiercut_2026-12-19/pilot_results.md)
 
 篮球、访谈和电影各试剪一道英文题。文档逐项说明模型回答哪些问题，程序如何定剪点和安排顺序。三道题均未取得官方成绩。

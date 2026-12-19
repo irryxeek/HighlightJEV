@@ -1,5 +1,9 @@
 # HighlightJEV：视频高光检测与预算选片
 
+**从剪辑需求到成片**（12 月 20 日） · [整体设计与 17 个决策问题](docs/HighlightJEV_design_2026-12-20.html) · [人工设问与自动设问对照、官方评分方式](docs/artifacts/highlightjev_frontiercut_2026-12-20/brief_results.md)
+
+下载 HTML 后用浏览器打开。三道开发题的六支成片均通过本地解码检查，尚无官方分数。
+
 **HighlightJEV 如何把原片剪成短片**（12 月 19 日） · [技术说明](docs/highlightjev_frontiercut_editing_2026-12-19.md) · [PDF 阅读版](docs/highlightjev_frontiercut_editing_2026-12-19.pdf) · [三道开发题的试剪记录](docs/artifacts/highlightjev_frontiercut_2026-12-19/pilot_results.md)
 
 SVHighlights 默认采用 32 窗初评、每场复评 10 个事件。其中一个事件在单次请求中补帧，保留整段事件分，只重排五个指定两秒窗。[实验主线](docs/highlightjev_mainline.md)

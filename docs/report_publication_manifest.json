@@ -26105,6 +26105,34 @@
       "source_sha256": "756e6c04af9bedffb763d9be8dc130d135799fc40ca25cea4388b25004d92094",
       "publication_sha256": "362c9d56cb752e56741bd2ac855e61954fb785611bbf2a14218b3c88f77d2040",
       "basis": "public_pilot_results_excluding_private_paths_links_and_local_replay_commands"
+    },
+    {
+      "source": "MERIT:docs/HighlightJEV_整体设计_2026-12-20.html",
+      "destination": "docs/HighlightJEV_design_2026-12-20.html",
+      "source_sha256": "3cf58f45c9a89991090a583b5d160768ffd17384a91c8ceac4dff34b002af579",
+      "publication_sha256": "3cf58f45c9a89991090a583b5d160768ffd17384a91c8ceac4dff34b002af579",
+      "basis": "Self-contained offline design and interactive decision examples, unchanged."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_results.md",
+      "destination": "docs/artifacts/highlightjev_frontiercut_2026-12-20/brief_results.md",
+      "source_sha256": "3fa2585bcceea639c5b40c4dd0a2b9fd18448a1410472955c7be8972d7130b0a",
+      "publication_sha256": "d96082dce99fa423fd3851d1b044f7121886a36770cc05dbce58ec653d46624d",
+      "basis": "Public comparison with portable links. Private playback paths and machine-specific commands omitted."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_protocol.md",
+      "destination": "docs/artifacts/highlightjev_frontiercut_2026-12-20/brief_protocol.md",
+      "source_sha256": "9e323f43e79698b59d8b77f42fca7a4f14be7fa2b11f37c243bdad53e7f4f90f",
+      "publication_sha256": "9e323f43e79698b59d8b77f42fca7a4f14be7fa2b11f37c243bdad53e7f4f90f",
+      "basis": "Study protocol, unchanged."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_salience.md",
+      "destination": "docs/artifacts/highlightjev_frontiercut_2026-12-20/brief_salience.md",
+      "source_sha256": "a1c7c95c8bd39e1f4e656158198e178d09a84503d20e1cdb7c4607d2d237fece",
+      "publication_sha256": "a1c7c95c8bd39e1f4e656158198e178d09a84503d20e1cdb7c4607d2d237fece",
+      "basis": "Study protocol, unchanged."
     }
   ],
   "indexes": [
@@ -26112,15 +26140,15 @@
       "source": "MERIT:README.md",
       "destination": "README.md",
       "source_sha256": "8e2b9ace175b519ebfcb8ac8625c6c2cfdfd98e169123c444f8bee2736b1ef91",
-      "publication_sha256": "e36f155bd71f9b7bbc7d3a11b4f529e95fb2973a7fc42e10c97f11407fbd7766",
-      "basis": "curated_index_preserving_remote_entries_and_adding_frontiercut_editing_note"
+      "publication_sha256": "36245704035dc547072d4d0dc2f16a7c03f9e992bcb51ee6746b963cb0a4ea7c",
+      "basis": "Preserve historical entries and link the FrontierCutBench design and pilot comparison."
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
-      "source_sha256": "9cad5df4553998da3f4b01e42d351026dc2ea363ea8691c2b3da482af6516c0a",
-      "publication_sha256": "5f9d0684dcdb95b38503cf2983e1647d67dc604aa79c35c39eb8bf5e216d421b",
-      "basis": "curated_index_preserving_remote_entries_and_adding_frontiercut_editing_note"
+      "source_sha256": "701aa4cae8dd30ed7272b36f89b2c18dd0a1878570273d67fd6ca172dfc3cc3f",
+      "publication_sha256": "8d52708f79330a691fb6d3af1e87d4545637ecd2c5553e3c402ac1c98c402ee5",
+      "basis": "Preserve historical entries and link the FrontierCutBench design and pilot comparison."
     }
   ],
   "previous_validation": {
@@ -27993,5 +28021,14 @@
       "docs/artifacts/highlightjev_frontiercut_2026-12-19/pilot_results.md"
     ],
     "scope": "Three development examples only. No official scores, source footage, transcripts, model outputs or rendered videos published."
+  },
+  "frontiercut_brief_2026_12_20": {
+    "reports": [
+      "docs/HighlightJEV_design_2026-12-20.html",
+      "docs/artifacts/highlightjev_frontiercut_2026-12-20/brief_results.md",
+      "docs/artifacts/highlightjev_frontiercut_2026-12-20/brief_protocol.md",
+      "docs/artifacts/highlightjev_frontiercut_2026-12-20/brief_salience.md"
+    ],
+    "scope": "Interactive design and three development cases. Local file, duration and decode checks only. No official scores or private media, transcripts, cache or inference runtime included."
   }
 }
