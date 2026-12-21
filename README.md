@@ -1,5 +1,9 @@
 # HighlightJEV：视频高光检测与预算选片
 
+**从一记进球看懂 JEV 怎样剪片**（12 月 22 日） · [整体设计 HTML](docs/HighlightJEV_design_2026-12-20.html) · [三条访谈的对照与复算方法](docs/artifacts/highlightjev_frontiercut_2026-12-22/README.md)
+
+下载 HTML 后用浏览器打开。先看系统怎样从一场比赛里剪出 9.5 秒，再看篮球、访谈和电影各问了哪些问题。第六节集中展示各项对照和未解决的问题。实验均为本地检查，尚无官方成绩。
+
 **JEV 直接剪辑验证**（12 月 21 日） · [整体设计与决策流程](docs/HighlightJEV_design_2026-12-20.html) · [三道开发题的结论](experiments/jev_frontiercut/decisions_1221.md) · [实验、代码与复核入口](experiments/jev_frontiercut/README.md) · [运行环境](docs/frontiercutbench_for_highlightjev.md#运行与复核)
 
 [篮球审片遗漏的进球](experiments/jev_frontiercut/p01_remove_results_1221.md) · [访谈的播放顺序与选项偏差](experiments/jev_frontiercut/story_name_results_1221.md) · [电影摘要的片尾取舍](experiments/jev_frontiercut/story_keep_results_1221.md)。每类使用一条英文开发素材，尚无官方成绩。下载 HTML 后可在浏览器离线阅读。

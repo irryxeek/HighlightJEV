@@ -1,0 +1,564 @@
+{
+  "label": "Local transcript coverage only. Each consecutive pair of binary values represents two registered aspects in the same chapter. No human or official scores.",
+  "study": "P05",
+  "data": [
+    {
+      "task": "P05-0003",
+      "seconds": 330,
+      "pause_repair": false,
+      "fixed": {
+        "slots": [
+          7,
+          52,
+          20
+        ],
+        "combinations": 2959,
+        "arms": {
+          "initial": {
+            "retained": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "seconds": 330.0
+          },
+          "utility": {
+            "retained": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "seconds": 330.0
+          },
+          "whole": {
+            "retained": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "seconds": 329.815
+          },
+          "min": {
+            "retained": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "seconds": 330.375
+          },
+          "mean": {
+            "retained": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "seconds": 330.375
+          },
+          "min_forward": {
+            "retained": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "seconds": 330.355
+          },
+          "min_reverse": {
+            "retained": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "seconds": 330.375
+          }
+        },
+        "ceiling": 1
+      },
+      "flexible": {
+        "slots": [
+          7,
+          52,
+          20
+        ],
+        "combinations": 221,
+        "arms": {
+          "initial": {
+            "retained": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "seconds": 330.0
+          },
+          "utility": {
+            "retained": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "seconds": 330.02
+          },
+          "whole": {
+            "retained": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "seconds": 330.22
+          },
+          "min": {
+            "retained": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "seconds": 329.86
+          },
+          "mean": {
+            "retained": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "seconds": 329.86
+          },
+          "min_forward": {
+            "retained": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "seconds": 329.86
+          },
+          "min_reverse": {
+            "retained": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "seconds": 329.86
+          }
+        },
+        "ceiling": 2,
+        "replayed_slots": [
+          1,
+          5,
+          2
+        ]
+      }
+    },
+    {
+      "task": "P05-0004",
+      "seconds": 330,
+      "pause_repair": false,
+      "fixed": {
+        "slots": [
+          26,
+          34,
+          12
+        ],
+        "combinations": 3953,
+        "arms": {
+          "initial": {
+            "retained": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "seconds": 330.0
+          },
+          "utility": {
+            "retained": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "seconds": 330.0
+          },
+          "whole": {
+            "retained": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "seconds": 330.0
+          },
+          "min": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "seconds": 330.07
+          },
+          "mean": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "seconds": 330.07
+          },
+          "min_forward": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "seconds": 330.07
+          },
+          "min_reverse": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "seconds": 330.07
+          }
+        },
+        "ceiling": 1
+      },
+      "flexible": {
+        "slots": [
+          26,
+          34,
+          12
+        ],
+        "combinations": 229,
+        "arms": {
+          "initial": {
+            "retained": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "seconds": 330.0
+          },
+          "utility": {
+            "retained": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "seconds": 329.7
+          },
+          "whole": {
+            "retained": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "seconds": 329.92
+          },
+          "min": {
+            "retained": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "seconds": 329.8
+          },
+          "mean": {
+            "retained": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "seconds": 329.8
+          },
+          "min_forward": {
+            "retained": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "seconds": 329.8
+          },
+          "min_reverse": {
+            "retained": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "seconds": 329.8
+          }
+        },
+        "ceiling": 2,
+        "replayed_slots": [
+          1,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "task": "P05-0005",
+      "seconds": 420,
+      "pause_repair": true,
+      "fixed": {
+        "slots": [
+          2,
+          10,
+          5
+        ],
+        "combinations": 55,
+        "arms": {
+          "initial": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 420.0
+          },
+          "utility": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 420.0
+          },
+          "whole": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 419.65
+          },
+          "min": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 419.66
+          },
+          "mean": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "seconds": 419.6
+          },
+          "min_forward": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 419.66
+          },
+          "min_reverse": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 419.66
+          }
+        },
+        "ceiling": 1
+      },
+      "flexible": {
+        "slots": [
+          2,
+          10,
+          5
+        ],
+        "combinations": 27,
+        "arms": {
+          "initial": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 420.0
+          },
+          "utility": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 420.2
+          },
+          "whole": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 419.85
+          },
+          "min": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 419.85
+          },
+          "mean": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 419.85
+          },
+          "min_forward": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 419.85
+          },
+          "min_reverse": {
+            "retained": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "seconds": 419.85
+          }
+        },
+        "ceiling": 1,
+        "replayed_slots": [
+          2,
+          2,
+          1
+        ]
+      }
+    }
+  ]
+}

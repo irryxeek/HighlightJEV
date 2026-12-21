@@ -13,7 +13,7 @@ from . import story_quote as quote
 from . import story_scope_eval as scope
 from . import story_topic as topic
 
-DESIGN = Path(__file__).resolve().parents[2] / "docs" / "HighlightJEV_整体设计_2026-12-20.html"
+DESIGN = Path(__file__).resolve().parents[2] / "docs" / "HighlightJEV_design_2026-12-20.html"
 
 
 def columns(doc, key):

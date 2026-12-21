@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "scope": "All active MERIT docs/*.md except the curated index, plus related QVHighlights-ZeroShot docs/*.md. Historical frozen plan publications retained. Raw experiment artifacts are not implicitly published.",
   "standing_user_instruction": "Whenever pushing project updates, include newly created or updated reports, analyses, research plans, and document indexes.",
   "path_aliases": {
@@ -26109,9 +26109,9 @@
     {
       "source": "MERIT:docs/HighlightJEV_整体设计_2026-12-20.html",
       "destination": "docs/HighlightJEV_design_2026-12-20.html",
-      "source_sha256": "ab13d50020382e602be4de225d7c7720bcef45f58fa6f78d4acd0cada8fec1df",
-      "publication_sha256": "ab13d50020382e602be4de225d7c7720bcef45f58fa6f78d4acd0cada8fec1df",
-      "basis": "Updated standalone design with decision handoff, order checks and local development comparisons."
+      "source_sha256": "16a767ca597580112cd026feb8f92570c2b637ab782ec0fc13224b2b55385e6d",
+      "publication_sha256": "16a767ca597580112cd026feb8f92570c2b637ab782ec0fc13224b2b55385e6d",
+      "basis": "Follow one basketball play, then compare the editing decisions and local checks. Keep the established URL."
     },
     {
       "source": "MERIT:experiments/jev_frontiercut/brief_results.md",
@@ -27197,6 +27197,20 @@
       "source_sha256": "0d08871ed31effb9e958caab9dc2cd57f800f2af456be6f511b4256dbabdc121",
       "publication_sha256": "3c7f74af7cbef3347e678d7121ad7c4a8d1218b3940f7e1bb88c2de012c19ed2",
       "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_frontiercut_2026-12-22/README.md",
+      "destination": "docs/artifacts/highlightjev_frontiercut_2026-12-22/README.md",
+      "source_sha256": "58453b13d8bd8c301c690caaa92d4819a2af88ffb8b7d07797e0013dff42bba6",
+      "publication_sha256": "58453b13d8bd8c301c690caaa92d4819a2af88ffb8b7d07797e0013dff42bba6",
+      "basis": "P05 chapter counts and offline calculation. No media, transcripts or official ratings."
+    },
+    {
+      "source": "MERIT:docs/artifacts/highlightjev_frontiercut_2026-12-22/interview_coverage.json",
+      "destination": "docs/artifacts/highlightjev_frontiercut_2026-12-22/interview_coverage.json",
+      "source_sha256": "4816e2fca1a65e728cc97b600a8c4ec75a388c8c7e9d8807f52be477a794d481",
+      "publication_sha256": "4816e2fca1a65e728cc97b600a8c4ec75a388c8c7e9d8807f52be477a794d481",
+      "basis": "P05 chapter counts and offline calculation. No media, transcripts or official ratings."
     }
   ],
   "indexes": [
@@ -27204,15 +27218,15 @@
       "source": "MERIT:README.md",
       "destination": "README.md",
       "source_sha256": "8e2b9ace175b519ebfcb8ac8625c6c2cfdfd98e169123c444f8bee2736b1ef91",
-      "publication_sha256": "073d9230a9d1cafb3b6a994b9fbc3e1336bd0b3d56b13bf19021b185fa0df7d7",
-      "basis": "Preserve historical links and add the three local decision studies and execution guide."
+      "publication_sha256": "442b00c2b8478f5cc9c3242b40ed89e96b8c7a8804ca590033b03f47f3b1d9bc",
+      "basis": "Link the revised offline design and the three interview checks. Keep earlier entries."
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
-      "source_sha256": "e53496862745770afcdc54b46025beaf0fb170c7e45847a63cdbea79ad1254f1",
-      "publication_sha256": "1240dfecc0e211d8519f588d542dfe0851940826f159bcd2b7513f9045da4f79",
-      "basis": "Preserve historical links and add the three local decision studies and execution guide."
+      "source_sha256": "fa2681d157a98786824eb0d521748efaf84a3340042c37fd21ef2dcb7142678b",
+      "publication_sha256": "dd60559e1c2379601b7065d4a1d822dac1d204130f8da2a7eb806d82853fee3c",
+      "basis": "Link the revised offline design and the three interview checks. Keep earlier entries."
     }
   ],
   "previous_validation": {
