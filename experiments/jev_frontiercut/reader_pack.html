@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src file:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>成片观看记录</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5f0;color:#182d36;font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif}
+main{max-width:990px;margin:0 auto;padding:32px 26px 90px}
+header,.bar,nav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{font-size:14px;font-weight:650;letter-spacing:.02em;color:#15685a;border-bottom:2px solid currentColor;padding-bottom:12px}
+h1{font:700 clamp(26px,4vw,40px)/1.3 system-ui,sans-serif;letter-spacing:-.03em;margin:27px 0 10px}
+h2{font-size:21px;margin:12px 0}p{margin:8px 0 14px}
+nav{justify-content:flex-start;margin-top:22px}
+button,select,textarea{font:inherit;border:1px solid #becac7;border-radius:6px;padding:10px 14px;background:white;color:inherit;max-width:100%}
+button,summary,select{cursor:pointer}
+button:hover:not(:disabled),button[aria-current=true],button.primary{color:white;background:#086459;border-color:#086459}
+button.primary:hover{background:#06473e}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #ca8233;outline-offset:3px}
+.muted,details,footer{color:#4b616a;font-size:14px}
+details{padding:12px 0;border-top:1px solid #ced7d4}
+summary{font-size:16px;font-weight:630}
+#brief{white-space:pre-wrap;overflow-wrap:anywhere;max-width:85ch}
+.panel{background:white;border-radius:10px;padding:22px 24px;margin:20px 0;border:1px solid #dce3dd}
+video{display:block;width:100%;max-height:50vh;aspect-ratio:16 / 9;background:#101d21;margin:16px 0}
+label{display:block;font-weight:630;margin:16px 0 9px}
+textarea{width:100%;resize:vertical;display:block;min-height:98px;margin-top:6px;font-weight:400}
+input{accent-color:#06685c;width:18px;height:18px;vertical-align:middle;margin:0 8px 2px 0}
+select{font-weight:400;margin:5px 0}
+.row{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.row select{min-width:min(230px,100%)}
+a{color:#086459}#status{color:#9c410e;font-weight:600}footer{margin-top:20px}
+@media(max-width:580px){main{padding:18px 14px 52px}.panel{padding:14px}button{padding:8px 12px}nav{gap:5px}select{display:block;width:100%}.row{gap:0}}
+</style>
+</head>
+<body>
+<main>
+<header><span>成片观看记录</span><span>仅保存在本机</span></header>
+<nav aria-label="选择任务"></nav>
+<h1></h1>
+<div id="phase" class="muted"></div>
+<details id="task"><summary>英文剪辑需求</summary><p id="brief" lang="en"></p></details>
+<div id="stage"></div>
+<p role="status" id="status"></p>
+<footer>每题单独下载一份记录。页面不联网，刷新或关闭前请先保存。请勿查找或对照其他人的版本。</footer>
+</main>
+<script>
+"use strict";
+const deck=__REVIEW_DATA__;
+const q=s=>document.querySelector(s);
+const records=deck.map(()=>({step:0,views:[]}));
+const suit=[["yes","可以独立交付"],["no","还不能交付"],["unsure","判断不了"]];
+const pref=[["A","更倾向 A"],["B","更倾向 B"],["equal","两版相当"],["neither","两版都不合格"],["unsure","判断不了"]];
+const skip=[["familiar","之前看过素材或结果"],["language","无法听懂英文对白"],["media","无法播放或听清声音"],["other","其他原因"]];
+let index=0;
+function element(tag,text,parent,css){
+ const el=document.createElement(tag); if(text)el.textContent=text; if(css)el.className=css; parent.append(el);return el;
+}
+function select(parent,label,items,id) {
+ const row=element("label",label,parent,"row"),s=element("select",null,row);
+ s.id=id;s.required=true;s.append(new Option("请选择",""));
+ for (const [value,name] of items)s.append(new Option(name,value));
+ return s;
+}
+function area(parent,label,id) {
+ const a=element("textarea",null,element("label",label,parent));
+ a.id=id;a.maxLength=4000;a.required=true;a.spellcheck=false;return a;
+}
+function submit(parent,name) {const b=element("button",name,parent,"primary");b.type="submit";return b}
+function note(text){q("#status").textContent=text}
+function render(){
+ const data=deck[index],r=records[index],stage=q("#stage");
+ stage.replaceChildren();q("nav").replaceChildren();note("");
+ deck.forEach((t,i)=>{
+  const b=element("button",t.title+(records[i].done?" ✓":""),q("nav"));
+  b.setAttribute("aria-current",String(i===index));
+  b.disabled=i!==index&&r.step>0&&!r.done;
+  b.onclick=()=>{if(index!==i){index=i;render()}};
+ });
+ q("h1").textContent=data.title;
+ q("#phase").textContent=r.done?"本题已完成，请下载记录。":["先读这道题的要求","第 1 步　独立观看 A","第 2 步　独立观看 B","第 3 步　比较两版"][r.step];
+ q("#brief").textContent=data.brief;
+ q("#task").open=!r.done&&r.step===0;
+ if (r.done){
+  const box=element("div",null,stage,"panel");
+  element("h2",r.done.status==="skip"?"已记录本题不适用":"已完成两版观看记录",box);
+  element("p","保存后可切换到其他任务。下载文件只包含本题的匿名记录。",box);
+  element("button","下载本题记录",box,"primary").onclick=()=>{
+   const blob=new Blob([JSON.stringify(r.done,null,2)],{type:"application/json"});
+   const link=document.createElement("a");link.href=URL.createObjectURL(blob);
+   link.download=data.code+"_"+data.token+".json";link.click();
+   setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+  };
+  return;
+ }
+ function finish(x){r.done={code:data.code,token:data.token,...x};render()}
+ const form=element("form",null,stage,"panel");
+ if (r.step===0){
+  element("h2","每次只看一个版本",form);
+  element("p","请戴上耳机，用自己的话记录从片中看懂了什么。提交第一版的记录后才能打开第二版，提交后不能改写。两版都可以不合格。",form);
+  const lab=element("label",null,form);
+  const check=element("input",null,lab); check.type="checkbox";check.required=true;
+  lab.append("我没看过这道题的素材、成片或结果，能独立听懂英文。");
+  submit(form,"开始观看");
+  form.onsubmit=e=>{e.preventDefault();r.step=1;render()};
+ }else if(r.step<=2){
+  const side=r.step===1?"A":"B",url=data.code+"_"+side+".mp4";
+  const bar=element("div",null,form,"bar");element("h2","版本 "+side,bar);
+  const a=element("a","用本机播放器打开",bar);a.href=url;a.target="_blank";a.rel="noopener noreferrer";
+  const v=element("video",null,form);v.controls=true;v.playsInline=true;v.preload="metadata";
+  v.onerror=()=>note("本页未能播放视频。请在同目录中用本机播放器打开 "+url+"。");
+  v.src=url;
+  const recall=area(form,data.recall,"recall");
+  const ready=select(form,"按题目要求，这个版本能否单独交付？",suit,"suitable");
+  const lab=element("label",null,form); const watched=element("input",null,lab);
+  watched.type="checkbox";watched.required=true;lab.append("我已完整观看并听取这一版。");
+  submit(form,side==="A"?"锁定 A 的记录，观看 B":"锁定 B 的记录，开始比较");
+  form.onsubmit=e=>{
+   e.preventDefault();
+   if(!recall.value.trim()){note("请写下本次观看的记录。");return}
+   r.views.push({side,suitable:ready.value,recall:recall.value.trim(),watched:watched.checked});
+   v.pause();r.step++;render();
+  };
+ }else{
+  element("h2","回想刚才的两版成片",form);
+  for(const item of r.views){
+   const fold=element("details",null,form);element("summary","查看 "+item.side+" 的首次记录",fold);
+   element("p",item.recall,fold);
+  }
+  const votes=data.criteria.map((d,i)=>select(form,d,pref,"item"+i));
+  const reason=area(form,"哪处片段最影响你的判断？请说明原因，尽量附上版本和播放时间。","reason");
+  submit(form,"确认本题的观看记录");
+  form.onsubmit=e=>{
+   e.preventDefault();
+   if(!reason.value.trim()){note("请填写具体理由。");return}
+   finish({status:"complete",views:r.views,choices:votes.map(v=>v.value),reason:reason.value.trim()});
+  };
+ }
+ const abort=element("details",null,stage);
+ element("summary","无法独立评阅这道题",abort);
+ const form2=element("form",null,abort);
+ const reason=select(form2,"请选择原因",skip,"skip");
+ submit(form2,"放弃本题评分并记录原因");
+ form2.onsubmit=e=>{e.preventDefault();finish({status:"skip",reason:reason.value})};
+ window.scrollTo(0,0);
+}
+render();
+</script></body></html>

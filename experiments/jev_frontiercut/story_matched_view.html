@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'">
+<title>HighlightJEV · 同长初剪对照</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f5f6f2;color:#172a34;font:16px/1.65 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1160px,94%);margin:38px auto}h1,h2,h3,p{margin:.3em 0}h1{font-size:clamp(1.7rem,3.5vw,2.65rem);letter-spacing:-.035em}
+h2{font-size:1.28rem}h3{font-size:1.05rem}small,.supp{color:#54666f;font-size:.9rem}
+header,.line{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+a,summary,.teal{color:#006359}a{text-underline-offset:.2em}
+button,select{border:1px solid #8faaa4;color:inherit;border-radius:6px;padding:8px 14px;background:white;font:inherit;cursor:pointer;max-width:100%}
+button[aria-pressed=true]{background:#163e40;color:white}.tools{display:flex;gap:4px;flex-wrap:wrap}summary{cursor:pointer}
+#guide{max-width:78ch;margin-bottom:20px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+article,.note,details#matrix{background:white;padding:18px;border-radius:10px;min-width:0}article{border-top:4px solid #117669}
+.note{margin:18px 0;background:#e4eeea;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+b{color:#006756}.strip{position:relative;width:100%;height:20px;background:#e2e9e6;border-radius:3px;margin:8px 0 12px}
+.strip a{position:absolute;height:100%;background:#167566;box-shadow:inset 0 0 0 .5px white}
+.strip a:hover,.strip a:focus{background:#b8582f}
+.cut{border-top:1px solid #d3dfdb;padding:12px 0}.content{display:grid;grid-template-columns:38% 1fr;gap:12px;align-items:start}
+img{width:100%;display:block;border-radius:4px}figure{margin:4px 0}figcaption{font-size:.8rem;color:#6b716d}
+.bad{color:#a23f18}details{margin-top:8px}article details p{font:1rem/1.6 Georgia,serif;color:#304756}
+span{overflow-wrap:anywhere}select{padding-right:7px}.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:6px;text-align:center;white-space:nowrap}th:first-child,td:first-child{text-align:left}tr+tr{border-top:1px solid #e1e8e6}th{color:#46625d}td:nth-child(4){background:#e7f2ed;font-weight:650}#matrix{margin:18px 0}
+@media(max-width:800px){.pair{grid-template-columns:1fr}main{margin-top:18px}.content{grid-template-columns:32% 1fr}article,.note,details#matrix{padding:12px}}
+@media(max-width:440px){.content{grid-template-columns:1fr}figure{max-width:256px}}
+</style>
+<main>
+<header><b>HighlightJEV　/　本机剪辑台</b><div class="tools"><button id="p05">P05 访谈</button><button id="p08">P08 电影</button></div></header>
+<h1>同样长的成片，保留了哪些内容？</h1>
+<p id="guide"></p>
+<div class="note"><label>左侧　<select id="a"></select></label><button id="swap">互换两侧</button><label>右侧　<select id="b"></select></label></div>
+<div class="pair"><article id="first"></article><article id="second"></article></div>
+<details id="matrix" open><summary>总时长前后挪一两秒，结果还一样吗？</summary><p id="desc"></p><div class="wrap"><table id="bench"></table></div></details>
+<p class="supp">每题仅一条已知素材，参考供开发核对。图片是 Valen 输入帧，英文为自动转写。播放链接指向本机视频。请勿外传。</p>
+</main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id);
+let code="P05";
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const at=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const range=t=>t.map(at).join('–');
+const href=(url,t)=>url+'#t='+t.map(x=>x.toFixed(3)).join(',');
+function draw(id,tag){
+ const d=data[code],m=d.items[tag],cuts=m.cuts,film=code==='P08',end=d.duration;
+ const fact=film?'<b>剧情 '+m.complete+' / 9</b>　'+(m.ending?'保留结尾原话':'缺结尾原话'):'<b>同章信息 '+m.correct[1]+' / 24</b>　完整要点 '+m.correct[2]+' / 12';
+ const explain=film?'前后两句都完整的对照 '+m.linked+' / 9':'选中 '+m.totals[0]+' 处原话，放对章节 '+m.correct[0]+' 处';
+ $(id).innerHTML='<div class="line"><h2>'+m.name+'</h2><a href="'+m.movie+'" target="_blank" rel="noreferrer">整片 ↗</a></div><p>'+fact+'</p><p>'+explain+'</p><small>'+m.duration.toFixed(3)+' 秒 · '+cuts.length+' 段'+(m.name===m.owner?'':' · 同「'+m.owner+'」')+'</small>'+
+ '<div class="strip" aria-label="片段在原片中的位置">'+cuts.map((c,i)=>'<a title="跳到第 '+(i+1)+' 段" aria-label="跳到第 '+(i+1)+' 段" href="#'+id+i+'" style="left:'+100*c.source[0]/end+'%;width:'+100*(c.source[1]-c.source[0])/end+'%"></a>').join('')+'</div>'+
+ cuts.map((c,i)=>{
+ const marks=c.hit.map(s=>film||s[0]===c.section?'<b>'+esc(s)+'</b>':'<span class="bad">'+esc(s)+' 放错章</span>');
+ return '<section class="cut" id="'+id+i+'"><h3>'+(film?'第 '+(i+1)+' 段':c.section+' 章 · 第 '+(i%2+1)+' 段')+'　'+range(c.video)+'</h3><div class="content"><figure><img alt="实际输入帧" src="'+d.images[c.photo]+'"><figcaption>原片 '+c.time.toFixed(2)+' 秒</figcaption></figure><div><a target="_blank" rel="noreferrer" href="'+href(m.movie,c.video)+'">看成片片段 ↗</a><br><a target="_blank" rel="noreferrer" href="'+href(d.source,c.source)+'">原片 '+range(c.source)+' ↗</a><p>'+(marks.join('、')||'无完整参考原话')+'</p>'+(c.partial.length?'<small>只留一部分 · '+c.partial.map(esc).join('、')+'</small>':'')+'</div></div><details><summary>查看这段的转写</summary><p lang="en">'+(esc(c.read)||'这一段没有转写。')+'</p></details></section>';
+ }).join('');
+}
+function show(){draw("first",$("a").value);draw("second",$("b").value)}
+function init(c){
+ code=c;const d=data[c],film=c==='P08',target=film?240:330;
+ for(const id of ['p05','p08'])$(id).setAttribute('aria-pressed',String(id===c.toLowerCase()));
+ $('guide').textContent=film?'电影剪成 5 段，目标 240 秒。九处参考剧情来自之前的错例复查。没有命中原话也可能用别的镜头讲清剧情。':'访谈剪成 6 段，加上 3 张问题卡共 330 秒。A 章讲研究方向转变，B 章讲实验室的工作，C 章讲图谱构想。每个完整要点须在对应章交代两部分信息。';
+ for(const id of ['a','b'])$(id).innerHTML=Object.entries(d.items).map(([tag,x])=>'<option value="'+tag+'">'+x.name+'</option>').join('');
+ $('a').value='direct';$('b').value=film?'manual':'auto';
+ $('desc').textContent=(film?'完整保留的参考剧情数，最多 9 处。':'同章信息数，最多 24 项。')+'只有中间一档导出了成片，其余四档检查剪单。';
+ $('bench').innerHTML='<thead><tr><th>用什么来选</th>'+[-2,-1,0,1,2].map(n=>'<th>'+(target+n)+' 秒</th>').join('')+'</tr></thead><tbody>'+Object.values(d.items).map(m=>'<tr><td>'+m.name+'</td>'+m.series.map(n=>'<td>'+n+'</td>').join('')+'</tr>').join('')+'</tbody>';
+ show()
+}
+$('p05').onclick=()=>init('P05');$('p08').onclick=()=>init('P08');
+$('a').onchange=$('b').onchange=show;
+$('swap').onclick=()=>{const t=$('b').value;$('b').value=$('a').value;$('a').value=t;show()};
+init('P05')
+</script>
+</html>

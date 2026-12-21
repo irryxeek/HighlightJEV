@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>HighlightJEV · 上文和选片</title>
+<style>__THEME__
+:root{--paper:#fff;--sky:#e9f0f6;--blue:#245b85}
+main{max-width:1190px}
+h1{font:700 clamp(22px,3.4vw,36px)/1.3 system-ui,sans-serif}
+.bar{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.bar label{min-width:0;font-size:14px}
+.bar select{display:block;max-width:100%;margin-top:5px}
+#note{background:var(--tint);border-left:4px solid var(--teal);padding:10px 14px;line-height:1.68;margin:10px 0}
+#read .panel p{font:16px/1.56 Georgia,serif}
+#read .panel span{color:var(--muted);font-size:13px}
+#spoken{margin:9px 0 7px;max-width:100%;padding:11px 15px;background:var(--sky);border-left:4px solid var(--blue)}
+#spoken b{color:var(--blue)}
+#spoken p{font:16px/1.48 Georgia,serif}
+#score{font-variant-numeric:tabular-nums}
+#line{border-top:1px solid var(--rule);margin:10px 0}
+.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:10px 0}
+.three a{font-weight:700}
+.three span{display:block;padding:3px 0;font-size:13px}
+.three button{font-size:13px;min-height:28px}
+.bright{background:var(--tint);border-color:var(--teal)}
+em{font-style:normal;font-weight:700;color:var(--teal)}
+.hint{color:var(--clay)}
+p,section,div,summary{overflow-wrap:anywhere}
+#role{font-family:system-ui,sans-serif}
+.track strong{font-size:14px}
+.track small{display:block}
+.tiny{font-size:13px;line-height:1.58;color:var(--muted)}
+summary{padding:5px 0}
+#brief{white-space:pre-wrap}
+#outcome{margin:12px 0}
+#read .pair{gap:12px}
+#read .panel{border-top:3px solid var(--teal)}
+#brief,#stems{font:14px/1.56 system-ui,sans-serif}
+#options .speech,#fixed .speech{max-height:168px}
+#clips{grid-template-columns:repeat(3,minmax(0,1fr))}
+#next,#prev{align-self:flex-end}
+@media(max-width:720px){#clips{grid-template-columns:repeat(2,minmax(0,1fr))}.three{gap:6px}.track{grid-template-columns:28% 1fr 1fr}.track strong{font-size:12px}.track small{font-size:11px}.bar{margin:10px 0}.bar button{font-size:14px;padding:4px 8px}.track{gap:6px}.score{font-size:12px}#read .panel p,#spoken p{font-size:14px}#clips .panel{padding:8px}#clips a{font-size:14px}#clips span{font-size:12px}#clips button{padding:2px 6px}#clips{margin:6px 0}#next,#prev{min-width:42px}#place{max-width:230px}#note{font-size:14px}}
+</style></head>
+<body><main>
+<header><strong>HighlightJEV　/　剪辑决策复查</strong><small>Valen Decision 1.5 4B　·　本机开发素材</small></header>
+<div class="bar" id="tabs" role="group" aria-label="查看实验">
+<button data-tab="control">换上文检查</button>
+<button data-tab="P05">P05 访谈</button>
+<button data-tab="P08">P08 电影</button>
+</div>
+<h1 id="title"></h1>
+<div id="note"></div>
+<section id="read">
+<div class="bar"><label>候选组合<select id="pair"></select></label>
+<label>保留的上文<select id="side"><option value="0">先讲第一项</option><option value="1">先讲第二项</option></select></label></div>
+<p id="goal" class="tiny"></p>
+<div id="spoken"></div>
+<div class="pair" id="quotes"></div>
+<p id="target"></p>
+</section>
+<section id="production" hidden>
+<div class="bar"><label>初剪版本<select id="version"></select></label><label>可替换的片段<select id="place"></select></label><button id="prev" aria-label="上一处">上一处</button><button id="next" aria-label="下一处">下一处</button></div>
+<div id="clips" class="three"></div>
+<div id="outcome" class="panel"></div>
+<details><summary>查看任务原文、当前位置和保留片段</summary><div id="brief"></div><p id="role"></p><div id="fixed" class="pair"></div></details>
+<div class="pair" id="options"></div>
+</section>
+<div id="line"></div>
+<h2 id="subtitle"></h2>
+<div class="tiny" id="legend"></div>
+<section id="score"></section>
+<p id="comparison" class="tiny"></p>
+<details><summary>核对英文提问和判定方法</summary><div id="stems"></div><p class="tiny">在一次请求中向同一份转写提三道问题。每题轮换三种答案位置，取各候选与无法区分的平均概率。再把候选对调一次。两次都有明确且一致的选择才执行。重复题选择另一段，表内保留原始回答概率。词汇对照只计英文词和数字。所有参考标记均在事后核对，实际选片不使用标记。</p></details>
+<footer>本页仅供复核。控制题取自同一访谈的 4 个要点。每道实际任务只有一条开发原片，四版初剪共享素材。原话或剧情落在剪辑范围内，不能单独证明观众看懂了。本地回访数据不代表官方评分。画面供回看，只有转写参与本轮换片提问。</footer>
+</main><script>
+(()=>{
+'use strict';
+const DATA=__DATA__;
+__COMMON__
+const labels={standalone:'单看用途',gain:'补充信息',overlap:'指出重复',distinct:'词汇差异',longer:'词数更多'};
+const names={original:'保留原段',alternate:'选择备选',skip:'无法区分',conflict:'换序冲突',missing:'缺转写，保留'};
+const ix=['第一项','第二项'], range=r=>r.map(v=>v.toFixed(2)).join('–')+' 秒';
+const pct=v=>(v*100).toFixed(1), signed=x=>(x>0?'+':'')+x.toFixed(1);
+let tab,data;
+function menu(id,items){
+ const box=$(id);box.replaceChildren();
+ for (const [v,t] of items){const o=el('option',t);o.value=v;box.append(o)}
+}
+function probs(r,rev){
+ const p=rev?[r.B,r.A,r.skip]:[r.A,r.B,r.skip];
+ const s=el('div',null,'score'),line=el('div',null,'stripe');
+ p.forEach((x,i)=>{
+  const cls=['yes','no','unclear'][i];if(i)s.append(' / ');
+  s.append(el(x===Math.max(...p)?'b':'span',pct(x),cls));
+  const bar=el('i',null,cls);bar.style.width=(x*100)+'%';line.append(bar)
+ });
+ s.append(line);return s
+}
+function comparison(row,ctrl){
+ const a=ctrl?'第一项':'原段', b=ctrl?'第二项':'备选';
+ $('subtitle').textContent=ctrl?'两次展示都能选对吗？':'原段与备选换序后，选择是否一致？';
+ $('legend').textContent='每列按 '+a+' / '+b+' / 无法区分 显示概率百分比。重复题问该剔除哪段，左栏显示最终保留对象。';
+ const table=$('score'),hdr=el('div',null,'track');
+ for(const t of ['判断结果',a+'先展示',b+'先展示'])hdr.append(el('strong',t));
+ table.replaceChildren(hdr);
+ for(const [k,label] of Object.entries(DATA.questions)){
+  const obj=ctrl?row.strict[k]:row.decisions[k],v=ctrl?(ix[obj.pick]||names[obj.pick]):names[obj.decision];
+  const tr=el('div',null,'track'),nm=el('div');
+  nm.append(el('b',labels[k]),el('small',v));
+  if(ctrl)nm.append(el('small',obj.pick===row.answer?'符合参考':Number.isInteger(obj.pick)?'选错':'未确定',obj.pick===row.answer?'yes':'hint'));
+  else if(data.clips[row.base+'_'+k].change===$('place').value)nm.append(el('small','已换入成片','yes'));
+  else if(obj.decision==='alternate')nm.append(el('small','获准，名额给了别处'));
+  tr.append(nm,probs(row.probs[0][k],false),probs(row.probs[1][k],true));
+  table.append(tr);
+ }
+ $('comparison').textContent=['distinct','longer'].map(k=>labels[k]+'选择 '+(ctrl?(ix[row.strict[k].pick]||names[row.strict[k].pick]):names[row.decisions[k].decision])).join('　·　');
+}
+function quote(title,t,txt){
+ const node=el('div',null,'panel');node.append(el('h3',title),el('span',range(t)),el('p',txt));return node
+}
+function updateRead(){
+ const c=DATA.control.groups[$('pair').value],side=Number($('side').value),r=c.rows[side];
+ $('goal').textContent=c.goal;
+ $('spoken').replaceChildren(el('b','保留的上文　'+range(c.context[side])),el('p',r.retained[0]));
+ $('quotes').replaceChildren(...r.choices.map((t,i)=>quote(ix[i]+'候选',c.times[i],t)));
+ $('target').textContent='按本地登记，上文已涉及'+ix[side]+'。补齐要点应选'+ix[r.answer]+'。两段候选始终不变。';
+ comparison(r,true)
+}
+function describe(m){
+ if(tab==='P08')return m.count+' / 9 处剧情';
+ const [n,t,p]=m.chapter.counts;
+ return n+' 句 · '+t+' 项信息 · '+p+' 个完整要点'
+}
+function updatePlace(){
+ const key=$('place').value,x=data.slots[key],p=x.parts;
+ const films=$('clips');films.replaceChildren();
+ for(const k of ['',...Object.keys(labels)]){
+  const clip=data.clips[x.base+(k?'_'+k:'')],chosen=clip.change;
+  const node=el('div',null,'panel'+(chosen===key?' bright':''));
+  const l=el('a',k?labels[k]:'原成片');l.href=clip.uri;l.target='_blank';l.rel='noopener';
+  node.append(l,el('span',describe(clip.measured)),el('span',clip.seconds.toFixed(2)+' 秒','tiny'));
+  if(chosen){
+   const bt=el('button','换了第 '+(data.slots[chosen].index+1)+' 段');
+   bt.onclick=()=>{$('place').value=chosen;updatePlace()};node.append(bt)
+  }else node.append(el('span',k?'维持原剪法':'四份初剪之一','tiny'));
+  films.append(node)
+ }
+ const e=x.outcomes,d=e.difference;
+ $('outcome').replaceChildren(el('b','如果将唯一一次更换用在第 '+(x.index+1)+' 段'),
+ el('p',describe(e.before)+' → '+describe(e.after)+'　时长变化 '+signed(d.seconds)+' 秒'),
+ el('span','新增 '+(d.gained.join('、')||'无')+'　移出 '+(d.lost.join('、')||'无'),'note'));
+ $('role').textContent=x.goal;
+ $('fixed').replaceChildren(...['before','after'].filter(n=>p[n]).map(n=>block(n==='before'?'保留前段':'保留后段',p[n])));
+ $('options').replaceChildren(block('原段',p.original),block('备选',p.alternate));
+ $('next').disabled=$('place').selectedIndex===$('place').options.length-1;
+ $('prev').disabled=$('place').selectedIndex===0;
+ comparison(x,false);
+}
+function updateBase(){
+ menu('place',Object.entries(data.slots).filter(([k,v])=>v.base===$('version').value).sort((a,b)=>a[1].index-b[1].index).map(([k,v])=>[k,'第 '+(v.index+1)+' 段　'+range(data.blocks[v.parts.original].interval)]));
+ updatePlace()
+}
+function switchTab(id){
+ tab=id;const ctrl=tab==='control';
+ document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===tab)));
+ $('read').hidden=!ctrl;$('production').hidden=ctrl;
+ $('title').textContent=ctrl?'候选不变，前面讲过的内容变了，模型会改选吗？':tab==='P05'?'访谈换一句，能多讲清一个要点吗？':'电影换一段，能多交代一处剧情吗？';
+ if(ctrl){
+  $('note').textContent='8 组检查里，补缺题和重复题均未在两种上文下都选对。切换上文，看看概率如何变化。题目取自 4 个登记要点，换句话讲可能仍有新的细节。';
+  updateRead();return
+ }
+ data=DATA.films[tab];
+ $('note').textContent=(tab==='P05'?'访谈有 22 个可换位置。记录同章内的 49 条例句、24 项信息、12 个要点。':'电影有 31 个可换位置。3 处有片段缺转写，统一保留。')+' 原成片和五种方案都可点击打开。每版最多改一处，浅绿色标出换入当前位置的版本。图片来自初剪，换段问题只读转写。';
+ $('brief').textContent=data.brief;menu('version',data.starts.map(t=>[t,arms[t]]));updateBase();
+}
+for(const b of document.querySelectorAll('[data-tab]'))b.onclick=()=>switchTab(b.dataset.tab);
+for(const k of ['pair','side'])$(k).onchange=updateRead;
+$('version').onchange=updateBase;$('place').onchange=updatePlace;
+for(const [k,v] of [['prev',-1],['next',1]])$(k).onclick=()=>{$('place').selectedIndex+=v;updatePlace()};
+for(const [k,t] of Object.entries(DATA.questions))$('stems').append(el('strong',labels[k]),el('p',t));
+menu('pair',Object.keys(DATA.control.groups).map(k=>[k,k.slice(0,2)+' · 原话组 '+(Number(k.slice(-1))+1)]));
+$('pair').value='B2-1';switchTab('control');
+})();
+</script></body></html>

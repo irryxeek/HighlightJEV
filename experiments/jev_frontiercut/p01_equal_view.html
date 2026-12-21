@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>篮球初剪对照 · HighlightJEV</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f1f5f4;color:#173646;font:16px/1.65 system-ui,sans-serif;font-variant-numeric:tabular-nums}main,header{max-width:1110px;margin:auto;background:white;padding:28px 45px}header{background:#0e3545;color:white;border-bottom:4px solid #1aa897}header span{font-size:14px;color:#a9e5dc;letter-spacing:1.5px}h1{font-size:clamp(26px,4vw,37px);line-height:1.3;margin:8px 0}h2{font-size:21px;margin:1.25em 0 .35em}p{margin:.5em 0}h3{font-size:17px;margin:15px 0 6px}button,select{font:inherit;color:inherit;background:white;border:1px solid #adc3c4;border-radius:4px;cursor:pointer;padding:5px 9px}select{display:block;width:100%;min-width:0;height:42px}label,small,.note{font-size:14px;color:#405f68}label{display:block;min-width:0}label select{color:#183b4c;font-size:16px}a{color:#006e65;text-underline-offset:3px}button:hover{border-color:#007766}button[aria-pressed="true"]{background:#153c4c;color:white}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #dd8941;outline-offset:3px}.control,.pair,.cols{display:grid;gap:14px;grid-template-columns:1fr 1fr}.control{grid-template-columns:1fr 1fr 1.4fr 1.4fr}.pair{margin-top:18px}.pair article{padding:12px 18px;border-left:4px solid #2c6e87;background:#f1f6f9}.pair article+article{background:#e9f6f1;border-color:#008171}.pair b{font-size:25px;margin-right:8px}.pair p{margin:0}.gain{color:#006f5d}.loss{color:#aa4e21}.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px}.grid button{line-height:1.35;padding:7px 1px}.grid button small{display:block;font-size:12px;color:inherit}.grid button[aria-pressed="true"]{outline:2px solid #187965;outline-offset:1px}.frames{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}figure{margin:0;min-width:0}img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#152934}figcaption{font-size:13px;color:#486776;text-align:center}table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:right;padding:7px 6px;border-bottom:1px solid #d9e6e4}th{background:#ebf0f2}td:first-child,th:first-child{text-align:left}summary{color:#075e59;font-weight:600;cursor:pointer;margin-top:14px}.cliplist{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.cliplist button{font-size:14px}.cliplist span{align-self:center}.case{margin:15px 0 0;border-left:3px solid #008170;padding:10px 15px;background:#f4f7f6}.case p{margin:0}.scroll{overflow:auto}details[open] summary{margin-bottom:12px}.cols>div{min-width:0}.hint{padding-top:14px;border-top:1px solid #c8dada;margin:22px 0 0;font-size:14px;color:#476672}
+@media(max-width:800px){main,header{padding:19px 16px}.control{grid-template-columns:1fr 1fr}.pair,.cols{grid-template-columns:1fr}.grid{grid-template-columns:repeat(5,1fr)}.frames{grid-template-columns:repeat(2,1fr)}.control label:nth-child(n+3){grid-column:1/-1}table{font-size:14px}td,th{padding:6px 3px}.pair article{padding:9px}body{font-size:15px}}
+</style>
+<header><span>HIGHLIGHTJEV　/　P01-0001　·　本机复核</span>
+<h1>同样长的集锦，各自留下了哪几球？</h1>
+<p>一场篮球转播，每段固定 9.5 秒。点击进球编号核对两版剪辑，也可以查看某一窗的原始画面和回答。</p></header>
+<main>
+<div class="control">
+<label>问题来源<select id="kind"><option value="manual">手写题</option><option value="auto">自动题</option></select></label>
+<label>成片预算<select id="budget"><option value="8">8 段 · 76 秒</option><option value="17">17 段 · 161.5 秒</option></select></label>
+<label>版本甲<select id="a"></select></label><label>版本乙<select id="b"></select></label></div>
+<div id="pair" class="pair" aria-live="polite"></div>
+<h2>对照 20 次本地确认的进球</h2><p class="note">每球按公开评分程序核对原片和成片。每球的铺垫、出手、结果均需保留至少 80%。甲乙都达标显示“两版”，都未达标显示“均缺”。</p>
+<div id="events" class="grid"></div><div id="case" class="case"></div>
+<h2>看模型实际读过的五秒</h2>
+<div id="buttons"></div><p class="note">上面分别列出本球相关窗和其余入选窗。每个编号对应原片一个五秒窗，从 0 开始编号。</p>
+<label>查看其他被选中、补看过或含参考出手的窗<select id="index"></select></label><div class="cols"><div id="where"></div><div id="posterior"></div></div>
+<div id="visual"></div>
+<details><summary>这一档的全部方法与四组本地分</summary>
+<div class="scroll"><table><thead><tr><th>方法</th><th>达标球</th><th>主参考</th><th>含存疑</th><th>宽边界</th><th>窄边界</th></tr></thead><tbody id="all"></tbody></table></div></details>
+<p class="hint">主参考由本地 AI 辅助对照记分牌及画面整理。没有用官方隐藏答案，也没有独立观众评分。主参考 20 球，含存疑组 23 球。影片链接只在保留本机目录结构时有效。预览来自原始输入的缩略图，时间为原片秒数。</p>
+</main>
+<script>
+"use strict";
+const db=@@EQUAL@@;
+const el=id=>document.getElementById(id), M={generic:"通用高光分",single:"单问是否保留",last:"四问只读末问",three:"三项事实取最低",four:"四项都取最低",dense:"四项加段内补看",single_yes:"单问只看肯定概率",last_yes:"末问只看肯定概率"};
+const tags={single:"单问入选",rim:"篮下出手",made:"有效得分",live:"实况",edit:"同发入选",follow:"补看结果"};
+const names={core:"出手所在窗入选",margin:"靠前后延长带入",rank:"出手窗未排进预算",overlap:"出手窗与已选段重叠",edge:"原片边缘无法取足"};
+let event="E19",idx=518;
+el("index").innerHTML=opts(Object.fromEntries(Object.entries(db.clips).map(([k,c])=>[k,"第 "+k+" 窗　·　"+c.start+"–"+c.end+" 秒"])));
+el("index").onchange=()=>{idx=Number(el("index").value);draw()};
+function opts(s){return Object.entries(s).map(([k,t])=>'<option value="'+k+'">'+t+'</option>').join("")}
+el('a').innerHTML=el('b').innerHTML=opts(M);el('a').value='single';el('b').value='four';
+const prefix=m=>m==="generic"?m:el("kind").value+"_"+m;
+const key=m=>prefix(m)+"_"+el("budget").value, get=m=>db.rows[key(m)];
+const passed=(v,id)=>v.scores.strict.passed.includes(id);
+function selectEvent(id){event=id;idx=null;draw()}
+function draw(){
+ const cohort=el("kind").value, arms=[el("a").value,el("b").value], ab=arms.map(get), mark=["甲","乙"];
+ const ref=db.refs.find(e=>e.id===event);
+ const probes=[...new Set(ab.map(x=>x.positions[event].owner).concat([ab[0].positions[event].core]).filter(x=>x!==null))];
+ const picked=[...new Set(ab.flatMap(x=>x.plan.kept))].sort((x,y)=>x-y);
+ if(idx===null||!db.clips[idx])idx=probes[0];
+ el("index").value=idx;
+ el("pair").innerHTML=ab.map((v,i)=>{
+  const s=v.scores.strict;
+  return '<article><strong>'+mark[i]+'　'+M[arms[i]]+'</strong><p><b>'+s.passed.length+' / 20</b> 达标球　'+s.score.toFixed(2)+' 本地分</p><p>有效时长 '+s.metrics.useful_seconds.toFixed(3)+' 秒　<a href="'+v.uri+'">整片 ↗</a></p>'+(v.forced.length?'<small>为补满名额，有 '+v.forced.length+' 窗未获全部肯定。</small>':'')+'</article>'}).join("");
+ el("events").innerHTML=db.refs.map(e=>{
+   const [a,b]=ab.map(v=>passed(v,e.id));
+   return '<button data-id="'+e.id+'" class="'+(a===b?"":b?"gain":"loss")+'" aria-pressed="'+(event===e.id)+'">'+e.id+'<small>'+(a?b?"两版":"仅甲":b?"仅乙":"均缺")+'</small></button>'
+ }).join("");
+ el("case").innerHTML='<strong>'+ref.id+'　'+ref.start_s+'–'+ref.end_s+' 秒　·　参考出手 '+ref.action_s+' 秒</strong>'+ab.map((v,i)=>{
+    const p=v.positions[event],c=v.plan.kept.indexOf(p.owner),t=c>=0?ref.action_s-v.plan.cuts[c][0]+9.5*c:null;
+    const e=v.events[event];
+    const sub=e.missing?"没有匹配到这球":"铺垫、出手、结果各保留 "+e.phase_coverage.map(x=>(x*100).toFixed(0)+"%").join(" / ");
+    return '<p>'+mark[i]+'　'+names[p.status]+'，原窗排第 '+p.raw_rank+(c<0?"":"。第 "+(c+1)+' 段，<a href="'+v.uri+'#t='+(9.5*c).toFixed(2)+','+(9.5*(c+1)).toFixed(2)+'">成片 '+t.toFixed(2)+' 秒 ↗</a>')+'<br><small>'+sub+'</small></p>'
+ }).join("");
+ function buttons(title,ids){return '<div class="cliplist"><span>'+title+'</span>'+ids.map(k=>'<button data-idx="'+k+'" aria-pressed="'+(k===idx)+'">'+k+'</button>').join('')+'</div>'}
+ el('buttons').innerHTML=buttons("本球相关窗",probes)+buttons("甲乙入选窗",picked.filter(k=>!probes.includes(k)));
+ const r=db.clips[idx],votes=r.checks[cohort];
+ el("where").innerHTML='<h3>第 '+idx+' 窗　'+r.start+'–'+r.end+' 秒</h3>'+ab.map((v,i)=>{
+  const m=arms[i],rank=db.details[key(m)].priority.indexOf(idx),reason=db.details[key(m)].skipped[idx];
+  return '<p>'+mark[i]+'　'+M[m]+'　'+db.scores[prefix(m)][idx].toFixed(3)+'<br><small>'+(rank<0?(reason===undefined?"名额已满":reason==="edge"?"不够长":"与第 "+reason+" 窗重叠"):"第 "+(rank+1)+" 个入选")+'</small></p>'
+ }).join("")+'<p class="note" id="words"></p>';
+ el("words").textContent=r.inside?"窗内转写　"+r.inside:"窗内无转写";
+ el("posterior").innerHTML='<table><thead><tr><th>原始判断</th><th>是</th><th>否</th><th>不足</th></tr></thead><tbody>'+Object.keys(tags).filter(k=>votes[k]).map(k=>'<tr><td>'+tags[k]+'</td>'+["yes","no","unclear"].map(z=>'<td>'+votes[k][z].toFixed(3)+'</td>').join("")+'</tr>').join("")+'</tbody></table>';
+ function frames(f){return '<div class="frames">'+f.map(img=>'<figure><img alt="原片 '+img.t+' 秒" src="'+img.img+'"><figcaption>'+img.t.toFixed(2)+' 秒</figcaption></figure>').join("")+'</div>'}
+ el("visual").innerHTML='<h3>初剪用的十帧</h3>'+frames(r.frames)+(votes.follow?'<details><summary>进球存疑时，查看同窗的 20 帧</summary>'+frames(r.dense)+'</details>':'');
+ el("all").innerHTML=Object.keys(M).map(m=>'<tr><td>'+M[m]+'</td><td>'+get(m).scores.strict.passed.length+'</td>'+["strict","inclusive","wider","narrower"].map(s=>'<td>'+get(m).scores[s].score.toFixed(2)+'</td>').join("")+'</tr>').join("");
+}
+document.querySelectorAll('select').forEach(t=>t.onchange=()=>selectEvent(event));
+el("events").onclick=e=>{let b=e.target.closest("button");if(b){selectEvent(b.dataset.id);el('events').querySelector('[aria-pressed="true"]').focus({preventScroll:true})}};
+el("buttons").onclick=e=>{let b=e.target.closest("button");if(b){idx=Number(b.dataset.idx);draw();el('buttons').querySelector('[aria-pressed="true"]').focus({preventScroll:true})}};
+draw();
+</script></html>

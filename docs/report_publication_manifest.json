@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "scope": "All active MERIT docs/*.md except the curated index, plus related QVHighlights-ZeroShot docs/*.md. Historical frozen plan publications retained. Raw experiment artifacts are not implicitly published.",
   "standing_user_instruction": "Whenever pushing project updates, include newly created or updated reports, analyses, research plans, and document indexes.",
   "path_aliases": {
@@ -26109,9 +26109,9 @@
     {
       "source": "MERIT:docs/HighlightJEV_整体设计_2026-12-20.html",
       "destination": "docs/HighlightJEV_design_2026-12-20.html",
-      "source_sha256": "3cf58f45c9a89991090a583b5d160768ffd17384a91c8ceac4dff34b002af579",
-      "publication_sha256": "3cf58f45c9a89991090a583b5d160768ffd17384a91c8ceac4dff34b002af579",
-      "basis": "Self-contained offline design and interactive decision examples, unchanged."
+      "source_sha256": "ab13d50020382e602be4de225d7c7720bcef45f58fa6f78d4acd0cada8fec1df",
+      "publication_sha256": "ab13d50020382e602be4de225d7c7720bcef45f58fa6f78d4acd0cada8fec1df",
+      "basis": "Updated standalone design with decision handoff, order checks and local development comparisons."
     },
     {
       "source": "MERIT:experiments/jev_frontiercut/brief_results.md",
@@ -26133,6 +26133,1070 @@
       "source_sha256": "a1c7c95c8bd39e1f4e656158198e178d09a84503d20e1cdb7c4607d2d237fece",
       "publication_sha256": "a1c7c95c8bd39e1f4e656158198e178d09a84503d20e1cdb7c4607d2d237fece",
       "basis": "Study protocol, unchanged."
+    },
+    {
+      "source": "MERIT:docs/frontiercutbench_for_highlightjev.md",
+      "destination": "docs/frontiercutbench_for_highlightjev.md",
+      "source_sha256": "abb8c561e60e1e6ae2a3530249ec72a24c391dd2657a7215b3528a0814e05df0",
+      "publication_sha256": "a020b5c735b7176c28e2f9f8e706e1e602c105579d45c5e9f7fbaaa67a8db6c8",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/README.md",
+      "destination": "experiments/jev_frontiercut/README.md",
+      "source_sha256": "3b7d050b7080da4a17007c8d1f2d7098eddcd2a41d3b604f9718a5db175353f9",
+      "publication_sha256": "557c81955bb9267b2e5c2d61bd048db1a512fc5ffe8a760ae22a592bc777d66a",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_protocol.md",
+      "destination": "experiments/jev_frontiercut/brief_protocol.md",
+      "source_sha256": "9e323f43e79698b59d8b77f42fca7a4f14be7fa2b11f37c243bdad53e7f4f90f",
+      "publication_sha256": "9e323f43e79698b59d8b77f42fca7a4f14be7fa2b11f37c243bdad53e7f4f90f",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_results.md",
+      "destination": "experiments/jev_frontiercut/brief_results.md",
+      "source_sha256": "3fa2585bcceea639c5b40c4dd0a2b9fd18448a1410472955c7be8972d7130b0a",
+      "publication_sha256": "0848edd61d19f665a66bbee1f8bd58ce226ea119bbb775bca131b096fb0cd2a0",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_salience.md",
+      "destination": "experiments/jev_frontiercut/brief_salience.md",
+      "source_sha256": "a1c7c95c8bd39e1f4e656158198e178d09a84503d20e1cdb7c4607d2d237fece",
+      "publication_sha256": "a1c7c95c8bd39e1f4e656158198e178d09a84503d20e1cdb7c4607d2d237fece",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/decisions_1221.md",
+      "destination": "experiments/jev_frontiercut/decisions_1221.md",
+      "source_sha256": "d00c3150f8806339862c67dca43ac6e639830a126733a60348b86127e80c8c5b",
+      "publication_sha256": "711341a8443863f082a80c6dccbfe1c6fb7571c876c1d08f8ae8d0f4ba93cf18",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/edit_limits_1221.md",
+      "destination": "experiments/jev_frontiercut/edit_limits_1221.md",
+      "source_sha256": "e29d9d83d28b93c01e1c9ff9d48cc68c4e53aa223815afed081ba228b2b5a88a",
+      "publication_sha256": "e29d9d83d28b93c01e1c9ff9d48cc68c4e53aa223815afed081ba228b2b5a88a",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/edit_limits_results_1221.md",
+      "destination": "experiments/jev_frontiercut/edit_limits_results_1221.md",
+      "source_sha256": "79d3e2efc132db0fba99d1f17f8345236549033580fcb829fb0ab6c07b966f94",
+      "publication_sha256": "eb61c8361fa6591fc69984c9b7197fda5323d3a0e3d2c7119b6dd462b1e22ec5",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/join_protocol_1220.md",
+      "destination": "experiments/jev_frontiercut/join_protocol_1220.md",
+      "source_sha256": "d81ed058178937dfe905e5af1eed0cc1c9776d1f205b5dcfe5d02e73c5bd74b4",
+      "publication_sha256": "d81ed058178937dfe905e5af1eed0cc1c9776d1f205b5dcfe5d02e73c5bd74b4",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/local_p01_report.md",
+      "destination": "experiments/jev_frontiercut/local_p01_report.md",
+      "source_sha256": "24ed2c6e98bc48b2b13799829e329d0175b0fe835990146284b77167905189ea",
+      "publication_sha256": "234217f31749c241393b099a492a722c49570a4e9d53aa9556d380538c131a9d",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/local_p05.md",
+      "destination": "experiments/jev_frontiercut/local_p05.md",
+      "source_sha256": "3903ce1f9c59f87074785f194570466b1c738b95a41e23ce64f4eb74619e8210",
+      "publication_sha256": "d87f8907ab6c45e291ec449a881936c41542c4cad87e4ab026901642f07f09bd",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/local_p08.md",
+      "destination": "experiments/jev_frontiercut/local_p08.md",
+      "source_sha256": "d5fb813bf39a4d606d2b8612fb90d3e3fc08872659fee4f93377841195777281",
+      "publication_sha256": "0710e11c4cdac31d05470223d88f1eb333e30c0709fff64bd1840494a4a7a819",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/local_protocol.md",
+      "destination": "experiments/jev_frontiercut/local_protocol.md",
+      "source_sha256": "f4bc73c566ffe163b9c34d52840a2008de20599109613cd7792aafedc37a6420",
+      "publication_sha256": "f4bc73c566ffe163b9c34d52840a2008de20599109613cd7792aafedc37a6420",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/local_protocol_1220.md",
+      "destination": "experiments/jev_frontiercut/local_protocol_1220.md",
+      "source_sha256": "316f033d0815ab7630b54815e980934bef040f8dc75ab7f2de403c63ca360efc",
+      "publication_sha256": "316f033d0815ab7630b54815e980934bef040f8dc75ab7f2de403c63ca360efc",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/offline_p01.md",
+      "destination": "experiments/jev_frontiercut/offline_p01.md",
+      "source_sha256": "a45b1b9e4b4ef580f68d741f99ca903fd7ab5ce9ac2dc08e45c78fe18ebd1530",
+      "publication_sha256": "872be01c30408bda14cf1194077095481c4fb50625bafe0c2c1ad931bbf7fb0b",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/order_and_edges_1220.md",
+      "destination": "experiments/jev_frontiercut/order_and_edges_1220.md",
+      "source_sha256": "93cf9d4d2c1f7181e1acb1075a58bc1c60850120fa57501ac4e00de92dee8f77",
+      "publication_sha256": "81458ab89e3a324180bfb0de351684abfe5770036476fed079090faa34f6a40b",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_adaptive_protocol_1220.md",
+      "destination": "experiments/jev_frontiercut/p01_adaptive_protocol_1220.md",
+      "source_sha256": "5d5c229492a74364ae0e967b0ce074fa0a67ddb7dc43ee8a9d49eee6c416e19f",
+      "publication_sha256": "5d5c229492a74364ae0e967b0ce074fa0a67ddb7dc43ee8a9d49eee6c416e19f",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_aligned_1220.md",
+      "destination": "experiments/jev_frontiercut/p01_aligned_1220.md",
+      "source_sha256": "8d2c2d2420b74b917d67ccc6173b5b38be9603fc99cfc0afe14a2691d679b57b",
+      "publication_sha256": "8d2c2d2420b74b917d67ccc6173b5b38be9603fc99cfc0afe14a2691d679b57b",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_budget_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_budget_1221.md",
+      "source_sha256": "9925bacfd6209d86627e49c7f6d0f137b4d1fdd6e6149caf607be2921e646c5e",
+      "publication_sha256": "9925bacfd6209d86627e49c7f6d0f137b4d1fdd6e6149caf607be2921e646c5e",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_budget_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_budget_results_1221.md",
+      "source_sha256": "7d4d4ab0d8a2c7e6de6797d03a53ef1ee31fd0a99ac17a1121c3d4ecbe9178bc",
+      "publication_sha256": "b5c1a0fe95aacc41d59411d4f250bea376eaf6aa07a9848cfad9e75ba6fd9506",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_cut_protocol_1220.md",
+      "destination": "experiments/jev_frontiercut/p01_cut_protocol_1220.md",
+      "source_sha256": "2e210ee04990e8f93f5f9fd8b9020a37fd26dd5cc4e16aef674c94984fb77370",
+      "publication_sha256": "2e210ee04990e8f93f5f9fd8b9020a37fd26dd5cc4e16aef674c94984fb77370",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_cycle_1220.md",
+      "destination": "experiments/jev_frontiercut/p01_cycle_1220.md",
+      "source_sha256": "195c59f9a12c45c22a78dca407e4eb7de1669db2250fc1c9dfbbc772a7c9c19d",
+      "publication_sha256": "195c59f9a12c45c22a78dca407e4eb7de1669db2250fc1c9dfbbc772a7c9c19d",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_depth_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_depth_1221.md",
+      "source_sha256": "5690a90ae9c9800dd74ac9faac48cedb6da718034f61437e536c803a4786a6b7",
+      "publication_sha256": "5690a90ae9c9800dd74ac9faac48cedb6da718034f61437e536c803a4786a6b7",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_depth_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_depth_results_1221.md",
+      "source_sha256": "33bcd2996d2ec9bdf7c0425025fa35d47dd9621a06bc58b3362a5f5f0e192bcb",
+      "publication_sha256": "33bcd2996d2ec9bdf7c0425025fa35d47dd9621a06bc58b3362a5f5f0e192bcb",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_distance.md",
+      "destination": "experiments/jev_frontiercut/p01_distance.md",
+      "source_sha256": "ae52a8c2dad2b07154670e4f1a7f1b39a8edd3ef63b8755117d81caa3b1e9d67",
+      "publication_sha256": "ae52a8c2dad2b07154670e4f1a7f1b39a8edd3ef63b8755117d81caa3b1e9d67",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_equal_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_equal_1221.md",
+      "source_sha256": "46532ac4deb949a5313efc0017e084faaf760176f8888a864677b241e61af873",
+      "publication_sha256": "46532ac4deb949a5313efc0017e084faaf760176f8888a864677b241e61af873",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_equal_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_equal_results_1221.md",
+      "source_sha256": "308ee7d287ff6d840464b34d1d4efc9c7ab0cd34b17c2e8aa00d0701d9ebac1e",
+      "publication_sha256": "051fb0580502dfa2973b4c0fee511d8946369a3e21daa4911e715b8dc9405ca8",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_factor_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_factor_1221.md",
+      "source_sha256": "0205c2fa4991650beba355ad4b185fa24b28b852823d19be4c83dce9817f70ac",
+      "publication_sha256": "0205c2fa4991650beba355ad4b185fa24b28b852823d19be4c83dce9817f70ac",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_factor_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_factor_results_1221.md",
+      "source_sha256": "609f8814309efc0e9827538087efdbd46c38d99028872577d6053086600e7f60",
+      "publication_sha256": "609f8814309efc0e9827538087efdbd46c38d99028872577d6053086600e7f60",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_feasibility_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_feasibility_1221.md",
+      "source_sha256": "bcb989f5b49c8f2c7c165090138eae38ed75f3db87851d25f7614cd185a396f2",
+      "publication_sha256": "bcb989f5b49c8f2c7c165090138eae38ed75f3db87851d25f7614cd185a396f2",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_flanks_1220.md",
+      "destination": "experiments/jev_frontiercut/p01_flanks_1220.md",
+      "source_sha256": "047491650eecb7243b8ee0c1c8a5a3ac744cefc59c6ba3c33ee0ee5f2f196f99",
+      "publication_sha256": "047491650eecb7243b8ee0c1c8a5a3ac744cefc59c6ba3c33ee0ee5f2f196f99",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_handoff_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_handoff_1221.md",
+      "source_sha256": "97460ef9d55a2baa75704aadfaf9258d01d8c37cf0dfd808c7f5436b6e1dc0d8",
+      "publication_sha256": "97460ef9d55a2baa75704aadfaf9258d01d8c37cf0dfd808c7f5436b6e1dc0d8",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_handoff_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_handoff_results_1221.md",
+      "source_sha256": "18567edd25f802f394d309cf4467759125676b50ad9a800449a9cef7f988fd9b",
+      "publication_sha256": "18567edd25f802f394d309cf4467759125676b50ad9a800449a9cef7f988fd9b",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_keep_1220.md",
+      "destination": "experiments/jev_frontiercut/p01_keep_1220.md",
+      "source_sha256": "2de0b145d384576be11a10fa97804883156cb4ab87ce8f9cc98ead30bfe3fa6e",
+      "publication_sha256": "2de0b145d384576be11a10fa97804883156cb4ab87ce8f9cc98ead30bfe3fa6e",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_lead_1220.md",
+      "destination": "experiments/jev_frontiercut/p01_lead_1220.md",
+      "source_sha256": "6caadea04353c5813403ec8c2383cd5917d4e03d96fdef566d6bd23bab93a3cf",
+      "publication_sha256": "6caadea04353c5813403ec8c2383cd5917d4e03d96fdef566d6bd23bab93a3cf",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_order_1220.md",
+      "destination": "experiments/jev_frontiercut/p01_order_1220.md",
+      "source_sha256": "52c3eee4409b4276d8e86af522535c50b5cbc5ff2c13c4d6f489cf388b970694",
+      "publication_sha256": "52c3eee4409b4276d8e86af522535c50b5cbc5ff2c13c4d6f489cf388b970694",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_playback_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_playback_1221.md",
+      "source_sha256": "9b6e3578ccd722567c8c163a84c315c6535f65eb6e0fc638fcea26dcabb0c13f",
+      "publication_sha256": "9b6e3578ccd722567c8c163a84c315c6535f65eb6e0fc638fcea26dcabb0c13f",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_playback_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_playback_results_1221.md",
+      "source_sha256": "486adbd4c0d68589389fe751a29856842bdfe136665b87c6eb7e0c2f860b6f2b",
+      "publication_sha256": "486adbd4c0d68589389fe751a29856842bdfe136665b87c6eb7e0c2f860b6f2b",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_position_1220.md",
+      "destination": "experiments/jev_frontiercut/p01_position_1220.md",
+      "source_sha256": "3727505769fe6f2e504ebfc087c00e5bd9a0bdb2e53115962b110f0123bdb7eb",
+      "publication_sha256": "3727505769fe6f2e504ebfc087c00e5bd9a0bdb2e53115962b110f0123bdb7eb",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_release_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_release_1221.md",
+      "source_sha256": "8d71e70caed79aadad015c6b0a6e7ea81dddba5fddaf4b7c1adc6e03b172c828",
+      "publication_sha256": "8d71e70caed79aadad015c6b0a6e7ea81dddba5fddaf4b7c1adc6e03b172c828",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_release_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_release_results_1221.md",
+      "source_sha256": "85044f98c3cb631e01b45696e4c153deac011244c3c4d14309a6ffe02198a3fd",
+      "publication_sha256": "c98952d2994998bbe1354096c4285f7307b7cd79cf6e6b7e9df95ed572634348",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_remove_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_remove_1221.md",
+      "source_sha256": "c8e23325fdf0810fba4f8432c05a5894919f6d0d8f4676d3b06ef69845ffd04d",
+      "publication_sha256": "c8e23325fdf0810fba4f8432c05a5894919f6d0d8f4676d3b06ef69845ffd04d",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_remove_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_remove_results_1221.md",
+      "source_sha256": "0c48fb6aaaad0827c2b7fb4de561559d15a50b94ff628cd9d01ea570cfe79cc3",
+      "publication_sha256": "eb71db1f56d0de714b30c9bd81570fd79d4c3b3853c85cc6aae1f178109bb1cc",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_restart_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_restart_1221.md",
+      "source_sha256": "180098cfe8a405ff5fd3007877f15f1f815a3603f83c6970c106102bcccb56ce",
+      "publication_sha256": "180098cfe8a405ff5fd3007877f15f1f815a3603f83c6970c106102bcccb56ce",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_restart_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_restart_results_1221.md",
+      "source_sha256": "1c4542dbb90e7a27edf183a8a427a48651cff7a36ecd49d8b4ef8e083cbdce6b",
+      "publication_sha256": "b8743dafcabc9ef31108604235afd316d84ff0b20713ba139fc4563e5b938ca2",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_rim_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_rim_1221.md",
+      "source_sha256": "9bc345304834753bd2556be1e5a60456acdf4ff00ab4bbba871c0d7ed70f7f72",
+      "publication_sha256": "9bc345304834753bd2556be1e5a60456acdf4ff00ab4bbba871c0d7ed70f7f72",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_rim_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_rim_results_1221.md",
+      "source_sha256": "dc7909846f11f12f91ba0463523ee337815d44c85fd0c34873c6614908e8b938",
+      "publication_sha256": "cdd1d210b1e14d5a0375df47384e6bbce88f2daebeb5a17f09140d00cae49e14",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_shift_1220.md",
+      "destination": "experiments/jev_frontiercut/p01_shift_1220.md",
+      "source_sha256": "a7d39f7333fd0eebc8fb1d6e9d6147053dc38d6a0a22757ee4ad810e18042c82",
+      "publication_sha256": "a7d39f7333fd0eebc8fb1d6e9d6147053dc38d6a0a22757ee4ad810e18042c82",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_shortlist_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_shortlist_1221.md",
+      "source_sha256": "e1233a2975e55bfa5683eaa888a93e582cf49fb7c1399e582c72f439c4a64cdc",
+      "publication_sha256": "e1233a2975e55bfa5683eaa888a93e582cf49fb7c1399e582c72f439c4a64cdc",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_shortlist_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_shortlist_results_1221.md",
+      "source_sha256": "671cfb51c380b8ab1a6e2d08bbf99b3a309ab1128b036613f32610171faab7e7",
+      "publication_sha256": "671cfb51c380b8ab1a6e2d08bbf99b3a309ab1128b036613f32610171faab7e7",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_tail_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_tail_1221.md",
+      "source_sha256": "6d6178861e02bbe352a9b89e0baa3893b8cbd52512d2b5ac61dc9758d48e68c0",
+      "publication_sha256": "6d6178861e02bbe352a9b89e0baa3893b8cbd52512d2b5ac61dc9758d48e68c0",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_tail_results_1221.md",
+      "destination": "experiments/jev_frontiercut/p01_tail_results_1221.md",
+      "source_sha256": "d39fc9b46da8397760e3a7e54fbede20b7f4775c753d3079de23188c94e7e38d",
+      "publication_sha256": "d39fc9b46da8397760e3a7e54fbede20b7f4775c753d3079de23188c94e7e38d",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_veto_1220.md",
+      "destination": "experiments/jev_frontiercut/p01_veto_1220.md",
+      "source_sha256": "b7dd382935c4afba999b64079e6684a3a2f1f4a716e86e395049b7e6cd228449",
+      "publication_sha256": "b7dd382935c4afba999b64079e6684a3a2f1f4a716e86e395049b7e6cd228449",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/permute.md",
+      "destination": "experiments/jev_frontiercut/permute.md",
+      "source_sha256": "20b48aa45d5b0acf925fe0bc33a04df96215f6f5f21ef55c40fa30cf51f2eb70",
+      "publication_sha256": "20b48aa45d5b0acf925fe0bc33a04df96215f6f5f21ef55c40fa30cf51f2eb70",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/pilot.md",
+      "destination": "experiments/jev_frontiercut/pilot.md",
+      "source_sha256": "52a7ae10fcb064430393c965694cfedfdaeebf4e5fff77def1b530bac3e07303",
+      "publication_sha256": "52a7ae10fcb064430393c965694cfedfdaeebf4e5fff77def1b530bac3e07303",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/pilot_results.md",
+      "destination": "experiments/jev_frontiercut/pilot_results.md",
+      "source_sha256": "756e6c04af9bedffb763d9be8dc130d135799fc40ca25cea4388b25004d92094",
+      "publication_sha256": "0196e89ef7d1c0e5f1298344fcc1f56b4c4dfb496889ce77c7689f1e9ec05190",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/reader_protocol_1220.md",
+      "destination": "experiments/jev_frontiercut/reader_protocol_1220.md",
+      "source_sha256": "5968854746b48ed1d1f857b1c179ebe9f033e87ed79a8d279d32d430b26d85b5",
+      "publication_sha256": "5968854746b48ed1d1f857b1c179ebe9f033e87ed79a8d279d32d430b26d85b5",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/recheck_negative_1220.md",
+      "destination": "experiments/jev_frontiercut/recheck_negative_1220.md",
+      "source_sha256": "abbbb761f13cbb7a98f967a768de20511c55cb689e8a89dcf56a9430ab45689d",
+      "publication_sha256": "abbbb761f13cbb7a98f967a768de20511c55cb689e8a89dcf56a9430ab45689d",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/recheck_protocol_1220.md",
+      "destination": "experiments/jev_frontiercut/recheck_protocol_1220.md",
+      "source_sha256": "93dc7263ac5d7002bff6a4afeba9704db86d0de383723e4422548b1ee9b8a15c",
+      "publication_sha256": "93dc7263ac5d7002bff6a4afeba9704db86d0de383723e4422548b1ee9b8a15c",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/recheck_results_1220.md",
+      "destination": "experiments/jev_frontiercut/recheck_results_1220.md",
+      "source_sha256": "d719f11f6503969c4c7c9154d123fb8b58d27fe35f6c1cd390a8579d7285544f",
+      "publication_sha256": "118fd92a34faf04aa6f45212b2c925a0b3313fab90ef6a60e8ceac8a0e63e6ca",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/roles.md",
+      "destination": "experiments/jev_frontiercut/roles.md",
+      "source_sha256": "cbdfce42a4fba5bc87d406948982cf4c3d548225b76fe719ff4baceb28ea3ca3",
+      "publication_sha256": "cbdfce42a4fba5bc87d406948982cf4c3d548225b76fe719ff4baceb28ea3ca3",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_allocation_1220.md",
+      "destination": "experiments/jev_frontiercut/story_allocation_1220.md",
+      "source_sha256": "5b827f2d0604d59c8305b4f086b39d920775ff799ffc90a38f93d27ea19ab50a",
+      "publication_sha256": "5b827f2d0604d59c8305b4f086b39d920775ff799ffc90a38f93d27ea19ab50a",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_alone_1221.md",
+      "destination": "experiments/jev_frontiercut/story_alone_1221.md",
+      "source_sha256": "1d0fdb4ec288fe6a3dfd1876c35de1760782b9120d5d653d6d1062efe0d335e3",
+      "publication_sha256": "1d0fdb4ec288fe6a3dfd1876c35de1760782b9120d5d653d6d1062efe0d335e3",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_alone_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_alone_results_1221.md",
+      "source_sha256": "da6dd012891b417851d79f24a89b40da1b063dfaf7d928796e08bc83511ad3b7",
+      "publication_sha256": "305937b33692f86cd1b8db4c2d94bc27e84f6782c4688958b3c4947ce4aebc3b",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_axes_1221.md",
+      "destination": "experiments/jev_frontiercut/story_axes_1221.md",
+      "source_sha256": "0326bd07fc83210dcaa85263b68024ab7d1c491d0416261c1f6fcec65775865c",
+      "publication_sha256": "0326bd07fc83210dcaa85263b68024ab7d1c491d0416261c1f6fcec65775865c",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_axes_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_axes_results_1221.md",
+      "source_sha256": "9795a02f9ab5ed6d34e9308eeb8fc55bf963dfca3dd86fb7739e91756259702c",
+      "publication_sha256": "a2548d6eeb7d714664d10c4fa2e89a1733e8c49b8e81627ec9057859441e5b2e",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_beats_1220.md",
+      "destination": "experiments/jev_frontiercut/story_beats_1220.md",
+      "source_sha256": "b6f5633c5eca558672c2242c35f0965399eb1c2327594ce306f9441665259360",
+      "publication_sha256": "b6f5633c5eca558672c2242c35f0965399eb1c2327594ce306f9441665259360",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_blind_1220.md",
+      "destination": "experiments/jev_frontiercut/story_blind_1220.md",
+      "source_sha256": "eacf4f46cf637af6e965581ecae73eec6081dfafd28b055544bd916d7fb51d16",
+      "publication_sha256": "eacf4f46cf637af6e965581ecae73eec6081dfafd28b055544bd916d7fb51d16",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_blocks_1220.md",
+      "destination": "experiments/jev_frontiercut/story_blocks_1220.md",
+      "source_sha256": "755c27eab67a271aebe424f086eb69c2cdfef851ff57acdbfca3b45458d4ac88",
+      "publication_sha256": "146aae12dac3c55e67723b894ba6096d418384e74fb3bd4fd46a46549205769d",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_1221.md",
+      "destination": "experiments/jev_frontiercut/story_bridge_1221.md",
+      "source_sha256": "b816342ab4dde76bf6087fb21031bb333b04c1f2aeab2f1dcf8a3d98c2f6e6e4",
+      "publication_sha256": "b816342ab4dde76bf6087fb21031bb333b04c1f2aeab2f1dcf8a3d98c2f6e6e4",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_contrast_1221.md",
+      "destination": "experiments/jev_frontiercut/story_bridge_contrast_1221.md",
+      "source_sha256": "f01d89925eac2e4762509ef8ce7075588e37f8d98828a0f58fcc64a3d33e6a09",
+      "publication_sha256": "f01d89925eac2e4762509ef8ce7075588e37f8d98828a0f58fcc64a3d33e6a09",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_pairs_1221.md",
+      "destination": "experiments/jev_frontiercut/story_bridge_pairs_1221.md",
+      "source_sha256": "516b9e5fcbc814c97aeb64730e67dd8226421eac04a1d89912c43aff09d04976",
+      "publication_sha256": "516b9e5fcbc814c97aeb64730e67dd8226421eac04a1d89912c43aff09d04976",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_rank_1221.md",
+      "destination": "experiments/jev_frontiercut/story_bridge_rank_1221.md",
+      "source_sha256": "928e3bfd14765ab8f72ac7af3cfa6c5bf9e96cead23ea9d6099bb06401d2eed6",
+      "publication_sha256": "928e3bfd14765ab8f72ac7af3cfa6c5bf9e96cead23ea9d6099bb06401d2eed6",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_bridge_results_1221.md",
+      "source_sha256": "2747e53885dd6eac90c96f4ddfcfdd6bf02f10975b8efa8efbb753aff30670a1",
+      "publication_sha256": "79dbc730018b1013da140c492aeb25bb178fd09502099595509e4413ce6ef4a9",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_channels_1220.md",
+      "destination": "experiments/jev_frontiercut/story_channels_1220.md",
+      "source_sha256": "e82e4b688fde703a82e23d6b52b3f3f4c010d1ec676c656c0361a5c3f5cdf971",
+      "publication_sha256": "e82e4b688fde703a82e23d6b52b3f3f4c010d1ec676c656c0361a5c3f5cdf971",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_claims_1220.md",
+      "destination": "experiments/jev_frontiercut/story_claims_1220.md",
+      "source_sha256": "043fbe24204244d754eb2815fa12d246d2cb67e8cda1e165f7a440158702aef4",
+      "publication_sha256": "043fbe24204244d754eb2815fa12d246d2cb67e8cda1e165f7a440158702aef4",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_contest_1220.md",
+      "destination": "experiments/jev_frontiercut/story_contest_1220.md",
+      "source_sha256": "64e83a37095032a1930052ba5107ad9fc2541b5676d8cca7def94698dd2d878d",
+      "publication_sha256": "64e83a37095032a1930052ba5107ad9fc2541b5676d8cca7def94698dd2d878d",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_context_1221.md",
+      "destination": "experiments/jev_frontiercut/story_context_1221.md",
+      "source_sha256": "e7a780a4b08ea90cffd50830531d48c6bf163f59e6235b3c684cb59bb16bf00b",
+      "publication_sha256": "e7a780a4b08ea90cffd50830531d48c6bf163f59e6235b3c684cb59bb16bf00b",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_context_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_context_results_1221.md",
+      "source_sha256": "9ee6f3cc9ac0dad8123172a4f7b7af888a77d9f8f04f4043713b3509d49ec3eb",
+      "publication_sha256": "fb1ee7f77c89f41c33e14b3abe71c4cdab4405b91d8d354fd1add7810ccaf62b",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_context_trace_1221.md",
+      "destination": "experiments/jev_frontiercut/story_context_trace_1221.md",
+      "source_sha256": "14bb5e4a367a1e58fa40ae1a86856f22afd61546f58fa828c2953919d71644ea",
+      "publication_sha256": "14bb5e4a367a1e58fa40ae1a86856f22afd61546f58fa828c2953919d71644ea",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_copy_1221.md",
+      "destination": "experiments/jev_frontiercut/story_copy_1221.md",
+      "source_sha256": "c766d39034c69fa95b26d6d1532bae058f7382c68253377afcabf0971b0a075a",
+      "publication_sha256": "c766d39034c69fa95b26d6d1532bae058f7382c68253377afcabf0971b0a075a",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_copy_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_copy_results_1221.md",
+      "source_sha256": "0860d1831e7bf16b6682ec681ba7dd151f8e7954b07b09a31ad1cd252e9486b0",
+      "publication_sha256": "7e6f1086a6c0fe93a35c10ac3964970f2d69acbbab79a44fe6cc41ca8a136b8c",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_coupling_1220.md",
+      "destination": "experiments/jev_frontiercut/story_coupling_1220.md",
+      "source_sha256": "efd9a42aa94d2ee47c7b5013dd6df503a20a1ffde4ce0d30e0319b0e30c0915c",
+      "publication_sha256": "efd9a42aa94d2ee47c7b5013dd6df503a20a1ffde4ce0d30e0319b0e30c0915c",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_cues_1220.md",
+      "destination": "experiments/jev_frontiercut/story_cues_1220.md",
+      "source_sha256": "a7c22c4f83d2547e1b5242f0f00a16bd367d3a84a01c5bb0b07056115374845f",
+      "publication_sha256": "a7c22c4f83d2547e1b5242f0f00a16bd367d3a84a01c5bb0b07056115374845f",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_delta_1221.md",
+      "destination": "experiments/jev_frontiercut/story_delta_1221.md",
+      "source_sha256": "e92e0a608011cdf84c598e59ca4178e413d4194bd237a402942260b1ab795380",
+      "publication_sha256": "e92e0a608011cdf84c598e59ca4178e413d4194bd237a402942260b1ab795380",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_delta_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_delta_results_1221.md",
+      "source_sha256": "defcfd3d35768da710011ba5e1163a7651b6731c5883e627b3ef5d97cfc30a27",
+      "publication_sha256": "15f68c9b9cdcf008edb38e82d905aa3a8873b8be0753ec632c3f863e8aa0b389",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_duel_1221.md",
+      "destination": "experiments/jev_frontiercut/story_duel_1221.md",
+      "source_sha256": "b65852d0f602ac0fd41ad67fe5d5da770abad9c70dc9155117f776c205665189",
+      "publication_sha256": "b65852d0f602ac0fd41ad67fe5d5da770abad9c70dc9155117f776c205665189",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_duel_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_duel_results_1221.md",
+      "source_sha256": "ffcbb757c7def850d30e86de45faa311a51eac31edb90dcdfcba3e5b2d7b4e64",
+      "publication_sha256": "ffcbb757c7def850d30e86de45faa311a51eac31edb90dcdfcba3e5b2d7b4e64",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_ending_1221.md",
+      "destination": "experiments/jev_frontiercut/story_ending_1221.md",
+      "source_sha256": "d19ca6b4f89b6bbb63c05c7583b421420de5277416f06ae23c18e512c0ad0367",
+      "publication_sha256": "d19ca6b4f89b6bbb63c05c7583b421420de5277416f06ae23c18e512c0ad0367",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_ending_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_ending_results_1221.md",
+      "source_sha256": "b8b93c133856e3bcd5d8bc8f29f8064f0e1637c35ef8ffc8794bbbce1e66efef",
+      "publication_sha256": "b8b93c133856e3bcd5d8bc8f29f8064f0e1637c35ef8ffc8794bbbce1e66efef",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_equal_1220.md",
+      "destination": "experiments/jev_frontiercut/story_equal_1220.md",
+      "source_sha256": "b69892b4adfb6d24d5dfa631164e648e1d864eaf480fae7bc27c70d776cfc8bb",
+      "publication_sha256": "b69892b4adfb6d24d5dfa631164e648e1d864eaf480fae7bc27c70d776cfc8bb",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_factors_1220.md",
+      "destination": "experiments/jev_frontiercut/story_factors_1220.md",
+      "source_sha256": "42ea54103932a42873126724f402496c078590be2c2ea55f1ea560722c467f7b",
+      "publication_sha256": "42ea54103932a42873126724f402496c078590be2c2ea55f1ea560722c467f7b",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_followup_1220.md",
+      "destination": "experiments/jev_frontiercut/story_followup_1220.md",
+      "source_sha256": "42175d4ee573f511d57f6eca2ef3dc44230fbc5bc4749d3556e2aa896fe34434",
+      "publication_sha256": "42175d4ee573f511d57f6eca2ef3dc44230fbc5bc4749d3556e2aa896fe34434",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_headroom_1220.md",
+      "destination": "experiments/jev_frontiercut/story_headroom_1220.md",
+      "source_sha256": "209ceb577e927ba0d44f5aae185cca59291a8944182972e8a90c7ecff8b06ce8",
+      "publication_sha256": "209ceb577e927ba0d44f5aae185cca59291a8944182972e8a90c7ecff8b06ce8",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_isolation_1221.md",
+      "destination": "experiments/jev_frontiercut/story_isolation_1221.md",
+      "source_sha256": "d393efa23448a81228d38979c9676f60d81cc698da0d0ac226f2620b6ad91ebe",
+      "publication_sha256": "d393efa23448a81228d38979c9676f60d81cc698da0d0ac226f2620b6ad91ebe",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_isolation_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_isolation_results_1221.md",
+      "source_sha256": "e2b2a2c0ce248b2195bac628ca857142b296049fc6eac1d74cd2487752f807ca",
+      "publication_sha256": "b8dd2d60f6e611519de05ad656ea2e0896b64bc150ac9375db8c4273751a8084",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_keep_1221.md",
+      "destination": "experiments/jev_frontiercut/story_keep_1221.md",
+      "source_sha256": "697dd2163e6fea3cebb39c75b33ad4b708f972ca4473ff37c66f85cc758c6db4",
+      "publication_sha256": "697dd2163e6fea3cebb39c75b33ad4b708f972ca4473ff37c66f85cc758c6db4",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_keep_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_keep_results_1221.md",
+      "source_sha256": "852aa82894b857789151f95340a758b725880e495c90e8dbbfe765ff86e1ad2e",
+      "publication_sha256": "2bb30e3e80b2e8d214c657383aa0bc1f59ff005ede5a079f8caa48e47a0bd889",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_link_1220.md",
+      "destination": "experiments/jev_frontiercut/story_link_1220.md",
+      "source_sha256": "8b6e96856fc03b6e59531bc32308f7091faeefe1ee3cf7ade3150f7f6012be87",
+      "publication_sha256": "8b6e96856fc03b6e59531bc32308f7091faeefe1ee3cf7ade3150f7f6012be87",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_link_results_1220.md",
+      "destination": "experiments/jev_frontiercut/story_link_results_1220.md",
+      "source_sha256": "934182616032efeb86a14eefdaea318072e7d6fc00ce9e4b925e8794b5cc84ce",
+      "publication_sha256": "d226a6c2c4094e67a17b8fe756ce49645a2beccf3f9338be36f64f5c9e8f604a",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_mapping_1220.md",
+      "destination": "experiments/jev_frontiercut/story_mapping_1220.md",
+      "source_sha256": "8cb43f67770389f6f3aa59580dcdb23cdb381572a9322a7062c61e495a77b19a",
+      "publication_sha256": "8cb43f67770389f6f3aa59580dcdb23cdb381572a9322a7062c61e495a77b19a",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_marked_1221.md",
+      "destination": "experiments/jev_frontiercut/story_marked_1221.md",
+      "source_sha256": "4f0ebd69ff5e038efb701a97549fbef4da7b58e73e3819d0aa98e781ce5c0cd0",
+      "publication_sha256": "4f0ebd69ff5e038efb701a97549fbef4da7b58e73e3819d0aa98e781ce5c0cd0",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_matched_1221.md",
+      "destination": "experiments/jev_frontiercut/story_matched_1221.md",
+      "source_sha256": "5ebed251cb43a950ce77eb50e39fd08b51ef15b10da0aa9626d6a64bb72b82b1",
+      "publication_sha256": "5ebed251cb43a950ce77eb50e39fd08b51ef15b10da0aa9626d6a64bb72b82b1",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_matched_clock_1221.md",
+      "destination": "experiments/jev_frontiercut/story_matched_clock_1221.md",
+      "source_sha256": "12b1514637ffb7498971f07f30d85e24eb841a156518d47eaac2486a29689f35",
+      "publication_sha256": "12b1514637ffb7498971f07f30d85e24eb841a156518d47eaac2486a29689f35",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_matched_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_matched_results_1221.md",
+      "source_sha256": "c570625533de031125edc5ff773200112a7ab16aba86fbf6288034402b440bcd",
+      "publication_sha256": "ed10e7d4f90a386f5ab7420763b0f4c45698ea571ac4fb7e125302485d50b802",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_name_1221.md",
+      "destination": "experiments/jev_frontiercut/story_name_1221.md",
+      "source_sha256": "b7f6c9df04565f2b9c5ded75832afb14e9bfedbbcfa7e40fa9329142091dbb5d",
+      "publication_sha256": "b7f6c9df04565f2b9c5ded75832afb14e9bfedbbcfa7e40fa9329142091dbb5d",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_name_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_name_results_1221.md",
+      "source_sha256": "b1cbf8e0ceb86703755013f38e0df65d69462b80e9cac97da7ee4b445eb183ae",
+      "publication_sha256": "b1cbf8e0ceb86703755013f38e0df65d69462b80e9cac97da7ee4b445eb183ae",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_null_1220.md",
+      "destination": "experiments/jev_frontiercut/story_null_1220.md",
+      "source_sha256": "b11921b39581ffa0d097082dbabd2711f6bcad138165a4726bfe70a3f713098f",
+      "publication_sha256": "b11921b39581ffa0d097082dbabd2711f6bcad138165a4726bfe70a3f713098f",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_order_1220.md",
+      "destination": "experiments/jev_frontiercut/story_order_1220.md",
+      "source_sha256": "5155813fea84c94d3a2649e07f1afbab95ddd056a8809f1169b6196ea758635b",
+      "publication_sha256": "5155813fea84c94d3a2649e07f1afbab95ddd056a8809f1169b6196ea758635b",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_packet_1220.md",
+      "destination": "experiments/jev_frontiercut/story_packet_1220.md",
+      "source_sha256": "e84b311e18b07907ecec1bf9813024ac3eed883d1fdbafc8c4ec3aa4d243aae7",
+      "publication_sha256": "e84b311e18b07907ecec1bf9813024ac3eed883d1fdbafc8c4ec3aa4d243aae7",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_panel_1220.md",
+      "destination": "experiments/jev_frontiercut/story_panel_1220.md",
+      "source_sha256": "7eb52d4295d34d3fe20eff41939fdc1fe21c9624d382597f2f37aa31b40f493a",
+      "publication_sha256": "7eb52d4295d34d3fe20eff41939fdc1fe21c9624d382597f2f37aa31b40f493a",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_position_1220.md",
+      "destination": "experiments/jev_frontiercut/story_position_1220.md",
+      "source_sha256": "906c6df9deeb414498a450447707e9f631cfe82fc1c7fc86ddb9b1c7f0fa17bd",
+      "publication_sha256": "906c6df9deeb414498a450447707e9f631cfe82fc1c7fc86ddb9b1c7f0fa17bd",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_preview_1221.md",
+      "destination": "experiments/jev_frontiercut/story_preview_1221.md",
+      "source_sha256": "71366e1ed4a60e1d4763895f6f7db667d14157bb8756fc28af97c073ccefa739",
+      "publication_sha256": "71366e1ed4a60e1d4763895f6f7db667d14157bb8756fc28af97c073ccefa739",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_preview_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_preview_results_1221.md",
+      "source_sha256": "e87ebf666cd4fefca1a3066bb8cc294f224894a05d9c64d51f8b490f155ba460",
+      "publication_sha256": "d1caa962646e090d3528a6fa175a40a6f182b07baf7bc1a4dbdf7f496d97f8bb",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_priority_1221.md",
+      "destination": "experiments/jev_frontiercut/story_priority_1221.md",
+      "source_sha256": "d7d4801a88b0b613c5b5a4ccc09c709791d50f4c6385d02e14ae8fcad2277cee",
+      "publication_sha256": "d7d4801a88b0b613c5b5a4ccc09c709791d50f4c6385d02e14ae8fcad2277cee",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_priority_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_priority_results_1221.md",
+      "source_sha256": "04ded070fc257b9bb8e172b1cceb3930b8844f2bc1b975df559eb9814c4ac7d5",
+      "publication_sha256": "5a60e26416a07c83321819a2cd9159d510d61392e17e42c1457d790fdb516ecd",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_protocol_1220.md",
+      "destination": "experiments/jev_frontiercut/story_protocol_1220.md",
+      "source_sha256": "a8424df24e1aeeea91777f2ce5e2b8fdb75c9d85871580b83251aa5f15cc3178",
+      "publication_sha256": "a8424df24e1aeeea91777f2ce5e2b8fdb75c9d85871580b83251aa5f15cc3178",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_questions_1220.md",
+      "destination": "experiments/jev_frontiercut/story_questions_1220.md",
+      "source_sha256": "71e76097ffcbbb945cbe7cf86b51a7f2ee7ffec176eb7e0708c5294cb313c05e",
+      "publication_sha256": "a2f71790ebcec05183d0c250eaba95310b0c6069cfc0552a13fc93a918165860",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_quote_1221.md",
+      "destination": "experiments/jev_frontiercut/story_quote_1221.md",
+      "source_sha256": "95bbc3ad1d85576ef93742d739fb60f604c7713161914f7cae4ccbc849941936",
+      "publication_sha256": "95bbc3ad1d85576ef93742d739fb60f604c7713161914f7cae4ccbc849941936",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_quote_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_quote_results_1221.md",
+      "source_sha256": "a11b90aac1355a0c6806a0f616df928221712aeec130bc6e322a764af9af488f",
+      "publication_sha256": "f8d21fb1b77f55e6850e480040bbbca6ce314f02712494a4eb6f494fa2ac2f7c",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_recheck_1220.md",
+      "destination": "experiments/jev_frontiercut/story_recheck_1220.md",
+      "source_sha256": "e4569cc66211ab4634085cd65afbeadc6abbdf36c0637b5ca072b9c0a0157fa4",
+      "publication_sha256": "e4569cc66211ab4634085cd65afbeadc6abbdf36c0637b5ca072b9c0a0157fa4",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_replace_1220.md",
+      "destination": "experiments/jev_frontiercut/story_replace_1220.md",
+      "source_sha256": "3630efc108099e5ebaf1c6dcc6c76aa5dabcbe34f95b89c4a5fcaa91eb679e32",
+      "publication_sha256": "3630efc108099e5ebaf1c6dcc6c76aa5dabcbe34f95b89c4a5fcaa91eb679e32",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_replace_results_1220.md",
+      "destination": "experiments/jev_frontiercut/story_replace_results_1220.md",
+      "source_sha256": "2df7e623f27ae0943652c799cd7247a63a0065db51615ebb7ea404a8286fed82",
+      "publication_sha256": "9a36a62e95fc2ef379be06c65c2ab45723456050d5d3845551df69ce7235c9cb",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_restore_1221.md",
+      "destination": "experiments/jev_frontiercut/story_restore_1221.md",
+      "source_sha256": "c2ba4d16cebc4958e264881a41cffdcfc04208fdda973f5b2f6bffff842c6068",
+      "publication_sha256": "c2ba4d16cebc4958e264881a41cffdcfc04208fdda973f5b2f6bffff842c6068",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_restore_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_restore_results_1221.md",
+      "source_sha256": "88e15991fd76d86713e85ee3bfe1a14500db9b63e4fb220e88b6c3c62c686766",
+      "publication_sha256": "bd32f526cf673eabfb64f2bb65e4195ca7181afd22dc069805731675beb6d552",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_roles_1221.md",
+      "destination": "experiments/jev_frontiercut/story_roles_1221.md",
+      "source_sha256": "be65504a80176d20375677e95ead2d54514cdd6cfcca42d85dffef2fea157433",
+      "publication_sha256": "be65504a80176d20375677e95ead2d54514cdd6cfcca42d85dffef2fea157433",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_roles_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_roles_results_1221.md",
+      "source_sha256": "0b4a15ff1af103d87a220f38aa5791216ba4e8df30608803171191e00014e478",
+      "publication_sha256": "0b4a15ff1af103d87a220f38aa5791216ba4e8df30608803171191e00014e478",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_rotate_1220.md",
+      "destination": "experiments/jev_frontiercut/story_rotate_1220.md",
+      "source_sha256": "58b0bc96160fc422dc73757db7cdac907830961a39237dd6f0d7bfd56ab95128",
+      "publication_sha256": "58b0bc96160fc422dc73757db7cdac907830961a39237dd6f0d7bfd56ab95128",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_scope_1221.md",
+      "destination": "experiments/jev_frontiercut/story_scope_1221.md",
+      "source_sha256": "942ba76afb70197ca1f8dc405aaa4af5d4a11ace137849953c547511f41ed255",
+      "publication_sha256": "942ba76afb70197ca1f8dc405aaa4af5d4a11ace137849953c547511f41ed255",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_scope_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_scope_results_1221.md",
+      "source_sha256": "86a0815a93de4e331db2c179547a7cafc6a1c1e8515f33855f082fd75d33c367",
+      "publication_sha256": "de097ecf89fd33642f095b9d5430172cbdd8eb4ef1f18d726cd62e2195fc993b",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_second_1221.md",
+      "destination": "experiments/jev_frontiercut/story_second_1221.md",
+      "source_sha256": "da0e1cccaf4c162b0ea09a3a43e754ecfbfe58f90592e268d14668ecb4dc3626",
+      "publication_sha256": "da0e1cccaf4c162b0ea09a3a43e754ecfbfe58f90592e268d14668ecb4dc3626",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_second_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_second_results_1221.md",
+      "source_sha256": "aeb45b73969c61773276e270cbba7f254dc3ac13696cf023bf8c5fb11a160933",
+      "publication_sha256": "f989a47430911044dda589e7ab12ff9cc1ac3dcc3fa81f1d458bebc534b38202",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_1221.md",
+      "destination": "experiments/jev_frontiercut/story_sense_1221.md",
+      "source_sha256": "7d643168147ef418646ec615994e563496cfbed542452c16ace3ee2162926cc6",
+      "publication_sha256": "7d643168147ef418646ec615994e563496cfbed542452c16ace3ee2162926cc6",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_control_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_sense_control_results_1221.md",
+      "source_sha256": "5a8815efc56d28262cc3ca66106caa34e748060f852068379ec75b6e693ca046",
+      "publication_sha256": "3421fd73647d69c7e78d972907720f51258e20f712c105d32b6897bc9745fe1e",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_cut_1221.md",
+      "destination": "experiments/jev_frontiercut/story_sense_cut_1221.md",
+      "source_sha256": "1f0251aa8855127b9bf477e5297d5b7ecc9742ed7e06057b0bbe4d2dde55d6ce",
+      "publication_sha256": "1f0251aa8855127b9bf477e5297d5b7ecc9742ed7e06057b0bbe4d2dde55d6ce",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_pool_1221.md",
+      "destination": "experiments/jev_frontiercut/story_sense_pool_1221.md",
+      "source_sha256": "029b1cfa0074dd7fa3cc3c8ad462230cc1138f9c9104ec2293f8b40285793ad0",
+      "publication_sha256": "029b1cfa0074dd7fa3cc3c8ad462230cc1138f9c9104ec2293f8b40285793ad0",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_sense_results_1221.md",
+      "source_sha256": "a05bb5c324e8ecfdcd9ad374e54fcac8324e7457dec695c77dc3b595a84bf801",
+      "publication_sha256": "05fb8b2cb0111343f36a577d280c998bccd8ea1776aa95e89880f2849ec878b5",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_stability_1221.md",
+      "destination": "experiments/jev_frontiercut/story_sense_stability_1221.md",
+      "source_sha256": "cae643388f50556f5f35c7fdcdb090b9398c549a310290d903d9af7ce2683811",
+      "publication_sha256": "cae643388f50556f5f35c7fdcdb090b9398c549a310290d903d9af7ce2683811",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_slots_1221.md",
+      "destination": "experiments/jev_frontiercut/story_slots_1221.md",
+      "source_sha256": "b7bec2ad2f37a6b6725945878818c1eb4226858e13d23e3daf9e4f93771f5bfc",
+      "publication_sha256": "b7bec2ad2f37a6b6725945878818c1eb4226858e13d23e3daf9e4f93771f5bfc",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_slots_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_slots_results_1221.md",
+      "source_sha256": "69e7e3a471a800d3a63f3585d00354c6c57892e1fa144a3e691bde65217db6ba",
+      "publication_sha256": "6da50b1f1442407cae97c2a1e6dcd65880f920d5ba54e8c72bab11b1ca9f06f1",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_span_1221.md",
+      "destination": "experiments/jev_frontiercut/story_span_1221.md",
+      "source_sha256": "3ce9bf7a6f9ca3faf033c890a30f1f064aba33ec5b550a3c93ee5f62ef82f195",
+      "publication_sha256": "3ce9bf7a6f9ca3faf033c890a30f1f064aba33ec5b550a3c93ee5f62ef82f195",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_span_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_span_results_1221.md",
+      "source_sha256": "5260eb62c566df6e4bce3fb7c0a2f1f49d2abfee58e41b01d6cfdc8f04f65cb8",
+      "publication_sha256": "962c82a678b07c1052f15876c89d3c06483dc96f622db442634fbf848570f7c9",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_stability_1221.md",
+      "destination": "experiments/jev_frontiercut/story_stability_1221.md",
+      "source_sha256": "772e0fc09cef13f440f850a0409bfa8841286a8fe7b78f199d0e0b2ce3e44821",
+      "publication_sha256": "772e0fc09cef13f440f850a0409bfa8841286a8fe7b78f199d0e0b2ce3e44821",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_support_1220.md",
+      "destination": "experiments/jev_frontiercut/story_support_1220.md",
+      "source_sha256": "ad78fb50764260727331ef15302dc3d9271025004b6fb3648579d4ab1bd2f9ce",
+      "publication_sha256": "ad78fb50764260727331ef15302dc3d9271025004b6fb3648579d4ab1bd2f9ce",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_tolerance_1221.md",
+      "destination": "experiments/jev_frontiercut/story_tolerance_1221.md",
+      "source_sha256": "45fd6f24d41c78c939391ebb2048d06db3a8d353a7737d0a300f0263fa35b2a7",
+      "publication_sha256": "45fd6f24d41c78c939391ebb2048d06db3a8d353a7737d0a300f0263fa35b2a7",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_tolerance_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_tolerance_results_1221.md",
+      "source_sha256": "def7ce59fa9ecf8238d2860800d253c61b0b00e6f07d0718326b6c8b56275282",
+      "publication_sha256": "19d53dca41e3530a96b04f3d3d913da762ab402088df5d8f3d25e5e1cd0da785",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_topic_1221.md",
+      "destination": "experiments/jev_frontiercut/story_topic_1221.md",
+      "source_sha256": "078b4dd50eb1386b7a31f7ddaef68c294910217e27f17fc82567f28365db2818",
+      "publication_sha256": "078b4dd50eb1386b7a31f7ddaef68c294910217e27f17fc82567f28365db2818",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_topic_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_topic_results_1221.md",
+      "source_sha256": "edd003bb724d441b44e364e1f802eddc073fd623bd3f579d2a965de9f91204a9",
+      "publication_sha256": "07135b9623867d52c560bf04da61632f9f4445e884374c6328dfeaddceb942a4",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_trace_1220.md",
+      "destination": "experiments/jev_frontiercut/story_trace_1220.md",
+      "source_sha256": "8f70dca79928e103fc1366f425c69d379091195f03617cff00e7a7d2249d5959",
+      "publication_sha256": "8f70dca79928e103fc1366f425c69d379091195f03617cff00e7a7d2249d5959",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_tradeoff_1221.md",
+      "destination": "experiments/jev_frontiercut/story_tradeoff_1221.md",
+      "source_sha256": "4f5c00be306ae04de7e7a44c12608a5d1d01a7e3da8dc4c3cd6104998d350d8a",
+      "publication_sha256": "4f5c00be306ae04de7e7a44c12608a5d1d01a7e3da8dc4c3cd6104998d350d8a",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_tradeoff_results_1221.md",
+      "destination": "experiments/jev_frontiercut/story_tradeoff_results_1221.md",
+      "source_sha256": "49e5ea756818fb9739987a265c91424ff88dba70e46c69685d42cdf2cfe2459f",
+      "publication_sha256": "9c48060391906cde6a30527772f1309324f68e375f48064d129d9318207ddef0",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_visibility_1220.md",
+      "destination": "experiments/jev_frontiercut/story_visibility_1220.md",
+      "source_sha256": "0d08871ed31effb9e958caab9dc2cd57f800f2af456be6f511b4256dbabdc121",
+      "publication_sha256": "3c7f74af7cbef3347e678d7121ad7c4a8d1218b3940f7e1bb88c2de012c19ed2",
+      "basis": "Study protocol or development report. Media and private cache links stay local. Paths use portable aliases."
     }
   ],
   "indexes": [
@@ -26140,15 +27204,15 @@
       "source": "MERIT:README.md",
       "destination": "README.md",
       "source_sha256": "8e2b9ace175b519ebfcb8ac8625c6c2cfdfd98e169123c444f8bee2736b1ef91",
-      "publication_sha256": "36245704035dc547072d4d0dc2f16a7c03f9e992bcb51ee6746b963cb0a4ea7c",
-      "basis": "Preserve historical entries and link the FrontierCutBench design and pilot comparison."
+      "publication_sha256": "073d9230a9d1cafb3b6a994b9fbc3e1336bd0b3d56b13bf19021b185fa0df7d7",
+      "basis": "Preserve historical links and add the three local decision studies and execution guide."
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
-      "source_sha256": "701aa4cae8dd30ed7272b36f89b2c18dd0a1878570273d67fd6ca172dfc3cc3f",
-      "publication_sha256": "8d52708f79330a691fb6d3af1e87d4545637ecd2c5553e3c402ac1c98c402ee5",
-      "basis": "Preserve historical entries and link the FrontierCutBench design and pilot comparison."
+      "source_sha256": "e53496862745770afcdc54b46025beaf0fb170c7e45847a63cdbea79ad1254f1",
+      "publication_sha256": "1240dfecc0e211d8519f588d542dfe0851940826f159bcd2b7513f9045da4f79",
+      "basis": "Preserve historical links and add the three local decision studies and execution guide."
     }
   ],
   "previous_validation": {

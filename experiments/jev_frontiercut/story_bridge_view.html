@@ -1,0 +1,88 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>保留初剪，补回一句解释 · HighlightJEV</title>
+<style>
+:root{color-scheme:light;--ink:#132f38;--teal:#006553;--line:#cbd9d7;--faint:#e3f3ed;--gray:#4d656a;--paper:#f7f9f6}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1160px;margin:auto;padding:23px 24px 55px}nav{display:flex;justify-content:space-between;gap:8px;border-bottom:2px solid var(--ink);padding:0 0 10px;font-weight:700;color:var(--teal)}
+a{color:var(--teal);text-underline-offset:4px}h1{font-size:clamp(26px,3.1vw,38px);margin:17px 0 5px;line-height:1.36}h2{font-size:20px;margin:23px 0 9px}p{margin:2px 0 10px}small,.sub{font-size:14px;color:var(--gray)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.filters{margin:16px 0;display:grid;grid-template-columns:1fr 1.55fr 1.7fr;gap:12px}label{font-size:14px;display:block;min-width:0}select,button{font:inherit;border:1px solid #8ba5a2;color:var(--ink);background:white;padding:8px 10px;border-radius:4px;cursor:pointer}select{width:100%;margin-top:5px;font-size:15px}button:hover{border-color:var(--teal);background:#f0f8f3}button.on{color:#fff;background:var(--teal);border-color:var(--teal)}:focus-visible{outline:3px solid #b46912;outline-offset:3px}
+.ver{padding:13px 15px;background:white;border:1px solid var(--line);display:flex;flex-direction:column;gap:6px;align-items:start;min-width:0}.ver strong{font-size:25px}.ver button{margin-top:auto;font-size:14px;padding:5px 9px}.ver.main{background:var(--faint);border-color:#6da79a}
+#entries{display:grid;gap:9px}.opt{display:grid;grid-template-columns:175px 1fr 1fr 148px;gap:15px;padding:16px;background:white;border:1px solid var(--line);align-items:start}.opt.active{border:2px solid var(--teal);padding:15px}.opt img{width:100%;display:block;border-radius:3px}.pic{font-size:13px;color:var(--gray);min-width:0}.quote{font:17px/1.5 Georgia,serif;overflow-wrap:anywhere}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:16px 20px;background:#e8eeed;border-left:4px solid #496677}.pair b{display:block;margin-bottom:4px}.numbers{font-size:15px}.cue{background:var(--faint);padding:12px 15px;line-height:1.65}.cue b,.positive{color:var(--teal)}.negative{color:#994019}.metric{display:flex;justify-content:space-between;border-bottom:1px solid #e1ebe8;padding:4px 0;gap:6px}.metric b{white-space:nowrap}.mark{font-size:14px;color:var(--teal);font-weight:650}
+summary{cursor:pointer;font-weight:600}details{margin:8px 0}details div{margin-top:8px}pre{font:15px/1.5 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere}footer{margin-top:24px;border-top:1px solid var(--line);padding-top:12px;font-size:14px;color:var(--gray)}.legend{margin:7px 0 12px;color:var(--gray);font-size:14px}
+@media(max-width:990px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.opt{grid-template-columns:175px minmax(0,1fr)}.numbers{grid-column:2;grid-row:2}.legend{margin-top:10px}}
+@media(max-width:620px){main{padding:15px}.filters,.pair{grid-template-columns:1fr}.filters{gap:7px}.ver{padding:9px 10px}.ver strong{font-size:21px}.ver small{font-size:13px}nav{font-size:14px}.pair{padding:12px}.opt{display:flex;flex-direction:column;gap:9px}.numbers{width:100%}.pic{display:flex;align-items:center;gap:12px}.pic img{width:44%}.pic a{display:block}.quote{font-size:16px}.row{gap:9px}#cases{overflow-wrap:anywhere}}
+</style></head>
+<body><main>
+<nav><span>HighlightJEV　/　剪辑复查</span><a id="table">逐版剪单与计数 ↗</a></nav>
+<h1>补哪一段，能让观众看懂下一句？</h1>
+<p class="sub">保留初剪，只在一处跳切之间补回原声。点击成片可查看实际剪辑，点“看补入位置”可直接定位到那里。</p>
+<div class="filters">
+<label>开发素材<select id="task"><option value="P08">电影　P08</option><option value="P05">访谈　P05</option></select></label>
+<label>原初剪<select id="base"></select></label>
+<label>按播放顺序查看跳切<select id="gap"></select></label>
+</div>
+<div id="versions" class="grid"></div>
+<div id="unit" class="legend"></div>
+<div id="focus" class="cue"></div>
+<h2>跳切前后</h2>
+<div id="context" class="pair"></div>
+<h2 id="heading"></h2>
+<div class="legend">“解释分”是 Valen 的肯定概率减去较高的否定或不确定概率，按百分点显示。补入后要大于零且比直切更高，整片再取增量最大的一处。</div>
+<div id="entries"></div>
+<details><summary>查看所有程序候选，包括未交给模型的段落</summary><div id="all"></div></details>
+<details><summary>查看实际问题、原始剪辑要求与选项</summary><div id="brief"></div></details>
+<footer>本机开发核对。候选图片取自先前抽出的原帧，供人复查。本轮判断只使用转写和任务文字。剧情、原话与前后句计数均在剪单锁定后统计。该页不含官方评分或真人偏好。</footer>
+</main>
+<script>
+"use strict";
+const pack=__DATA__, data=pack.data, methods=pack.methods;
+const $=s=>document.getElementById(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const f=t=>Number(t).toFixed(2), pct=t=>(100*t).toFixed(1), sign=t=>(t>0?"+":"")+pct(t);
+const clk=t=>[Math.floor(t/3600),Math.floor(t/60)%60,Math.floor(t)%60].map(v=>String(v).padStart(2,"0")).join(":");
+const txt=t=>t?esc(t):"〈该段没有有效转写〉";
+function options(id,rows){$(id).replaceChildren(...rows.map(([a,b])=>new Option(b,a)))}
+function link(uri,label){return '<a target="_blank" rel="noreferrer" href="'+esc(uri)+'">'+esc(label)+' ↗</a>'}
+function prob(p){return ["yes","no","unclear"].map(v=>pct(p[v])).join(" / ")}
+function first(){const v=data[$("task").value]; options("base",Object.entries(v.rom).map(([k,b])=>[k,b.label]));second()}
+function second(){const v=data[$("task").value],b=$("base").value;
+ const gaps=Object.entries(v.gaps).filter(([k,g])=>g.base===b);
+ options("gap",gaps.map(([k,g])=>[k,"第 "+(g.i+1)+" → "+(g.i+2)+" 段　"+g.short.length+" 个备选"]));
+ const top=v.rom[b].arms.lift.pick;if(top)$("gap").value=v.scores[top].gap;
+ else $("gap").value=gaps.find(x=>x[1].short.length)[0]; show()}
+function jump(id){$("gap").value=id;show()}
+function explain(v,d){const a=[];
+ if(d.whole.length)a.push("多保留 "+d.whole.join("、"));
+ if(d.parts.length)a.push("补入信息 "+d.parts.join("、"));
+ for(const id of d.restored)a.push("补回前句「"+v.cases[id].cue+"」");
+ if(d.added_tail.length)a.push("补回后句 "+d.added_tail.map(id=>v.cases[id].result).join("、"));
+ if(d.new_pair.length)a.push("前后句一起补入");
+ return a.join("。")||"未多覆盖登记内容"}
+function show(){
+ const code=$("task").value,v=data[code],base=$("base").value,key=$("gap").value,g=v.gaps[key],selection=v.rom[base].arms;
+ const initial=selection.initial;
+ $("versions").innerHTML=["initial","lift","add","highlight"].map(k=>{
+  const arm=selection[k],s=arm.pick? v.scores[arm.pick]:null;
+  const loc=arm.mark ? link(arm.clip+"#t="+f(Math.max(0,arm.mark[0]-2)),"看补入位置"):"";
+  return '<div class="ver '+(k==="lift"?"main":"")+'"><b>'+link(arm.clip,methods[k])+'</b><strong>'+arm.counts.join(" / ")+'</strong><small>'+f(arm.seconds)+' 秒　'+(s?"+"+f(arm.seconds-initial.seconds)+" 秒":"保留原片段")+'</small>'+(s?'<button class="'+(s.gap===key?"on":"")+'" data-jump="'+esc(s.gap)+'">第 '+(v.gaps[s.gap].i+1)+' 段后补 #'+s.option+'</button><small>'+loc+'</small>':'')+'</div>'
+ }).join("");
+ document.querySelectorAll("[data-jump]").forEach(x=>x.onclick=()=>jump(x.dataset.jump));
+ $("unit").textContent=code==="P08"?"数字为完整保留的剧情处数，满 9 处。同一部电影的四份初剪。":"数字依次为同章原话 / 信息项 / 完整要点，满 49 / 24 / 12。同一条访谈的四份初剪。";
+ const p=g.short.length?v.answers[g.keys.none].why:null;
+ $("focus").innerHTML='<b>第 '+(g.i+1)+' 段后</b>　'+(g.chapter?esc(g.chapter)+"　":"")+(p?"直接跳到下一段的解释分为 <strong>"+sign(p.yes-Math.max(p.no,p.unclear))+'</strong>。肯定 / 否定 / 不确定概率为 '+prob(p)+"%。":g.spoken?"这处没有符合限制的原片段。":"前后文缺少有效台词，保留原剪点。");
+ $("context").innerHTML=[["前段末尾",g.previous,g.left],["下一段开头",g.next,g.right]].map(([t,s,x])=>'<div><b>'+t+'　'+link(v.source+"#t="+f(x[0])+","+f(x[1]),clk(x[0])+"–"+clk(x[1]))+'</b><div class="quote" lang="en">'+txt(s)+'</div></div>').join("");
+ $("heading").textContent="模型看过的备选 · "+g.short.length+" / "+Object.keys(g.pool).length;
+ $("entries").innerHTML=g.short.map(k=>{
+  const item=key+"@"+k,s=v.scores[item],m=v.media[k],q=v.answers[g.keys[k]],hit=Object.keys(selection).filter(n=>["lift","add","highlight"].includes(n)&&selection[n].pick===item);
+  const note=selection.lift.pick===item?"全片选中":!s.accept.lift?"未过准入条件":"通过，另一处增量更高";
+  const src=link(v.source+"#t="+f(m.interval[0])+","+f(m.interval[1]),"播放原片段");
+  const metric=(t,x)=>'<div class="metric"><span>'+t+'</span><b>'+x+'</b></div>';
+  return '<article class="opt '+(selection.lift.pick===item?"active":"")+'"><div class="pic"><img alt="原片抽帧" src="'+m.picture+'"><div>#'+k+" · "+clk(m.interval[0])+"<br>"+f(s.score.seconds)+" 秒　"+src+'</div></div><div><div class="mark">'+(hit.length?hit.map(x=>methods[x]).join("、")+"入选":"未被这三种方法选入")+'</div><div class="quote" lang="en">'+txt(m.text)+'</div></div><div class="numbers">'+metric("补后解释分",sign(s.after))+metric("相对直切",'<span class="'+(s.score.lift>0?"positive":"negative")+'">'+sign(s.score.lift)+'</span>')+metric("直接问补不补",sign(s.score.add))+metric("通用精彩度",s.score.highlight.toFixed(3))+'<details><summary>三道题的概率</summary><small>肯定 / 否定 / 不确定，单位 %<br>'+["why","add","value"].map((x,i)=>["解释","直问","本身"][i]+"　"+prob(q[x])).join("<br>")+'</small></details></div><div><b>'+note+'</b><p class="sub">若单独补在这里，'+esc(explain(v,v.impact[item].diff))+'。</p></div></article>';
+ }).join("");
+ $("all").innerHTML=Object.keys(g.pool).map(k=>{const a=v.media[k];return '<p>'+link(v.source+"#t="+f(a.interval[0])+","+f(a.interval[1]),"#"+k+"　"+clk(a.interval[0]))+" "+(g.short.includes(k)?"已提问":"未提问")+" · "+esc(explain(v,v.impact[key+"@"+k].diff))+'<br><span class="quote">'+txt(a.text)+'</span></p>'}).join("")||"这处没有合法备选。";
+ $("brief").innerHTML='<pre>'+esc(v.brief+"\n\n"+Object.values(pack.questions).join("\n\n"))+'</pre>选项为有明确依据、否、信息不足。每题轮换三种选项顺序。'
+}
+$("table").href=pack.table;$("task").onchange=first;$("base").onchange=second;$("gap").onchange=show;first()
+</script></body></html>

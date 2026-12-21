@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>保留画面变了，判断跟着变吗 · HighlightJEV</title>
+<style>
+__THEME__
+main{max-width:1220px}
+.group{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#brief{border-left:4px solid var(--teal);background:var(--tint);padding:10px 14px;margin:14px 0}
+#brief small{display:block;font-size:14px}
+#column,.result{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:12px;align-items:center;border-bottom:1px solid var(--rule);padding:10px 12px}
+#column{background:#142c36;color:white;font-weight:600}
+#column small{color:#c6dcd7;display:block}
+.result{background:white}.result .answer{font-size:15px;font-weight:bold}.result small{display:block;line-height:1.65}
+.bad{color:#a53a1f}.good{color:var(--teal)}
+.strip{display:flex;width:94%;height:7px;background:#cad0cf;margin:6px 0}
+.strip i{display:block}.strip .yes{background:var(--teal)}.strip .no{background:#bd6035}
+#context .changed{border:2px solid #ba6136}
+#context:has(>:only-child){grid-template-columns:1fr}
+#context:has(>:only-child) .frames{grid-template-columns:repeat(8,minmax(0,1fr))}
+#orders{margin:10px 0}.hint{font-size:13px;color:var(--muted)}
+#goal{font-size:14px}details{margin-top:12px}
+@media(max-width:760px){
+main{padding:13px}
+.result,#column{grid-template-columns:1fr 1fr;gap:8px;padding:10px}
+#column{margin-top:12px}#column>span:first-child,#column>span:last-child{display:none}
+.result>section:first-child,.result>section:last-child{grid-column:1/-1}
+.result>section:last-child small{display:inline;margin-left:10px;font-size:12px}
+.group button{font-size:13px;padding:2px 8px}
+#context:has(>:only-child) .frames{grid-template-columns:repeat(4,minmax(0,1fr))}
+#goal{font-size:12px}.result small{font-size:12px}
+}
+</style></head>
+<body><main>
+<header><strong>HighlightJEV　/　保留内容检查</strong><small>本地 Valen　·　CPU 单精度　·　开发用</small></header>
+<div class="head">
+<h1>这一段，前后已经播过了吗？</h1>
+<select id="which" aria-label="检查位置">
+<option value="P05-before">访谈 · 改前段</option>
+<option value="P05-after">访谈 · 改后段</option>
+<option value="P08-before">电影 · 改前段</option>
+<option value="P08-after">电影 · 改后段</option>
+</select></div>
+<p>两段候选保持不变。切换保留内容，观察同一候选被原样播放过后，模型能否识别重复，是否更倾向另一段。</p>
+<div id="brief"><b id="title"></b><small id="goal"></small></div>
+<div class="flex" id="orders">
+<div id="versions" class="group" role="group" aria-label="邻段设置">
+<button data-version="actual">保持原样</button><button data-version="original">重复原段</button><button data-version="alternate">重复备选</button>
+</div>
+<div id="order" class="group" role="group" aria-label="展示顺序">
+<button data-order="0">原段在前</button><button data-order="1">备选在前</button>
+</div></div>
+<div id="column"><span>实际提问</span><span id="first"></span><span id="second"></span><span>两次展示都同意</span></div>
+<div id="answers"></div>
+<p class="hint"><b class="good">绿色为是</b>　<b class="bad">橙色为否</b>　灰色为不确定。最后一列只比较肯定概率减否定概率。重复题取较低的一边，损失题取较高的一边。</p>
+<div class="head"><h2 id="what">保留的邻段</h2><span class="note">橙框标出替换过的邻段。点缩略图可查原帧。</span></div>
+<div id="context" class="pair"></div>
+<h2>当前空位只能放一段</h2>
+<div id="choices" class="pair"></div>
+<details><summary>原始问题和判读限制</summary><div id="questions"></div><p>重复状态由原帧与转写共同校验。重复内容不会提供独有信息，未重复的一方是否必要仍需另行判断。同一组中两个问题一起提交，每一侧都轮换三种答案位置。</p></details>
+<footer>四个位置来自两条开发原片。这里检验控制输入下的判断，不把刻意构造的重复内容用于出片或官方打分。</footer>
+</main><script>
+(()=>{
+"use strict";
+const DATA=__DATA__;
+__COMMON__
+let data,version='original',order=0;
+const sides=['original','alternate'],kindNames={copy:'前后已原样播过？',unique:'删掉会丢独有信息？'};
+const titles={original:'原段',alternate:'备选'},resultNames={yes:'是',no:'否',unclear:'不确定',tie:'并列'};
+function highestAnswer(p){
+ const sorted=Object.keys(p).sort((a,b)=>p[b]-p[a]);
+ return p[sorted[0]]===p[sorted[1]]?'tie':sorted[0]
+}
+function buttonState(group,key,value){
+ for(const b of $(group).querySelectorAll('button')) b.setAttribute('aria-pressed',String(b.dataset[key]===String(value)));
+}
+function score(values,truth){
+ const s=el('section'),y=highestAnswer(values),right=truth!==null&&y===truth;
+ s.append(el('span',resultNames[y]+(truth===null?'':'　应为'+resultNames[truth]),'answer '+(truth===null?'':right?'good':'bad')));
+ const bar=el('div',null,'strip');
+ for(const k of ['yes','no']){const seg=el('i',null,k);seg.style.width=(values[k]*100)+'%';bar.append(seg)}
+ const pct=k=>(values[k]*100).toFixed(1);
+ s.append(bar,el('small','是 '+pct('yes')+'%　否 '+pct('no')+'%'),el('small','不确定 '+pct('unclear')+'%'));
+ return s
+}
+function draw(){
+ const [code,side]=$('which').value.split('-');
+ data=DATA[code];
+ const slot=data.slots[side],test=slot.versions[version],namesInOrder=order?[...sides].reverse():sides;
+ const part=side==='before'?'前段':'后段';
+ $('title').textContent=arms[slot.base]+' · 第 '+slot.number+' 处　'+(version==='actual'?'保留原有前后文':part+'改为完整重复'+titles[version]);
+ $('goal').textContent=slot.goal;
+ buttonState('versions','version',version);buttonState('order','order',order);
+ $('first').textContent='A · '+titles[namesInOrder[0]];
+ $('second').textContent='B · '+titles[namesInOrder[1]];
+ $('answers').replaceChildren();
+ for(const k of ['copy','unique']){
+   const row=el('div',null,'result'),name=el('section');
+   name.append(el('b',kindNames[k]),el('small',k==='copy'?'检查画面与对白是否重复':'未重复的一方没有标准答案'));row.append(name);
+   for(const [i,who] of namesInOrder.entries()){
+     const expected=k==='copy'?(version===who?'yes':'no'):(version===who?'no':null);
+     row.append(score(test.responses[order][k+(i?'B':'A')],expected))
+   }
+   const v=test.preference[k],last=el('section');
+   last.append(el('b',names[v.prefer]),el('small','按净分相对比较'));
+   row.append(last);$('answers').append(row)
+ }
+ const shown=[];
+ for(const k of ['before','after']){
+   if(!(k in test.parts))continue;
+   const changed=k===side&&version!=='actual';
+   const node=block((k==='before'?'前段':'后段')+(changed?' · 重复'+titles[version]:''),test.parts[k]);
+   if(changed)node.classList.add('changed');shown.push(node)
+ }
+ $('context').replaceChildren(...shown);
+ $('choices').replaceChildren(...namesInOrder.map((k,i)=>block((i?'B':'A')+' · '+titles[k],test.parts[k])));
+}
+for (const b of $('versions').querySelectorAll('button')) b.onclick=()=>{version=b.dataset.version;draw()};
+for (const b of $('order').querySelectorAll('button')) b.onclick=()=>{order=Number(b.dataset.order);draw()};
+$('which').onchange=draw;
+for(const prompt of Object.values(DATA.questions))$('questions').append(el('p',prompt));
+draw();
+})();
+</script></body></html>

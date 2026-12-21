@@ -1,0 +1,1443 @@
+{
+  "api": "https://huggingface.co/api/datasets/Einsia/FrontierCutBench?blobs=true",
+  "revision": "39af0c3e51255699e267a65708d19b1ac5c4f7d8",
+  "package_bytes": {
+    "en": {
+      "P01": 22390543744,
+      "P05": 5656150231,
+      "P08": 15256050456
+    },
+    "zh": {
+      "P01": 22390535316,
+      "P05": 5656140620,
+      "P08": 15256048348
+    }
+  },
+  "tasks": {
+    "P01-0001": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 911438592,
+        "sha256": "24f6b956b80e823d416709b7f976b644fe09f4ffda19539af0fe601b027245f4"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 761,
+          "git_blob": "5f3b909781dac22ce21a4a18dfa5aef51f41567f"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 564,
+          "git_blob": "8c99f91fad1ea69b562eab95a2e2da1c00461fb9"
+        }
+      }
+    },
+    "P01-0002": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 1363905896,
+        "sha256": "688b65bbdbf91fbdea7e228b5f65645a0f566f5100a72b559ea2434564ab4f8a"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 796,
+          "git_blob": "5222bfc1cc93c06326d2a6f1115e82dbaceee242"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 491,
+          "git_blob": "080a53cebda194c8ef9062a6bc8890d80d687aac"
+        }
+      }
+    },
+    "P01-0003": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 971442913,
+        "sha256": "1fc617f67170e53a5540b8aad9d5be888bdbfbb05e721fc401caec42f329bebd"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 938,
+          "git_blob": "f65d66ae45b6a12871dcb07253f9224375f25d19"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 600,
+          "git_blob": "6c6b114f19acf31b30a444739991797cb62c99a4"
+        }
+      }
+    },
+    "P01-0004": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 1227938013,
+        "sha256": "ac52a2661255f4ec39443fc1e32e0d0a2bbb1273370b2b681d2cfeac6fc62b51"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 793,
+          "git_blob": "c87924bf4ee9bd960f0ba56ce1407155d57f35f9"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 530,
+          "git_blob": "238d19f75fe66568094bd1f820937094ea7829ec"
+        }
+      }
+    },
+    "P01-0005": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 786843935,
+        "sha256": "46062e8feba6fe29fe3d9ad8733ccc5e8bee588da76a32513bf0994759b3baa1"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 692,
+          "git_blob": "e4e64c10d2672e36cd4c5e901a15fa7d282a978c"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 473,
+          "git_blob": "c45b1c19581fb42eca294f103cf89051c443ad27"
+        }
+      }
+    },
+    "P01-0006": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 948153357,
+        "sha256": "3533fd5e851f44c721ccc1ccaa720f0d6b6159bb8638eb04ae70b91cb99a2e81"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 765,
+          "git_blob": "852998e450a97cb6b04788a3cd1c17ebae1b4117"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 568,
+          "git_blob": "ce0d04dd75b6069a34a48afa3679e445271068b3"
+        }
+      }
+    },
+    "P01-0007": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 385235032,
+        "sha256": "5d69e4eaac89bdbcee39aaf03e439543e097e4999f9777bb786ee4f004e70741"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 833,
+          "git_blob": "4e4daa4b0366767dfd0c2869cec3a892fb08fe01"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 588,
+          "git_blob": "c868094cf0193fefe0b567ca3f76c2172b393f34"
+        }
+      }
+    },
+    "P01-0008": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 563059499,
+        "sha256": "285ed9ee01d65b662e7c572e5405977f180a07a5e259ca2bf4f9a2197d70c63a"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 949,
+          "git_blob": "c402e94b55b26a17fdd99f51c4abe8c8cd61d812"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 627,
+          "git_blob": "66c94f14f560d9fc5ba09c68bb3750396f9272b6"
+        }
+      }
+    },
+    "P01-0009": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 394106587,
+        "sha256": "fff4e71f0e7b708d8de1b4fc8b2f2df7024637fd1f91d3d8ffbe5a61146d470e"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 785,
+          "git_blob": "c9fbe942be1a03bc329600e0ead6fee4ff332b8f"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 552,
+          "git_blob": "d145a0a53c3e150c640e15b0e7aa897ece8907fd"
+        }
+      }
+    },
+    "P01-0010": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 160575241,
+        "sha256": "f08f60565cb726d736deb64e5d1d87e7915c09c012276694f3fae438baeb0a3b"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 890,
+          "git_blob": "3453dd1fb32e8993415a239d0704102380483649"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 600,
+          "git_blob": "e8ed8815025c66ccf806ed7ec01562d9ddc059c4"
+        }
+      }
+    },
+    "P01-0011": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 585831322,
+        "sha256": "4faab0b79f7e360b56f1e8ca00015543bc536c26293d599418f4a077b5527ff2"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 837,
+          "git_blob": "2a5c9ff08a5a4c1a74b3496ea220aa8aedaf6c9a"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 567,
+          "git_blob": "c2515223ca1ba42d800d4963715907cf1dc07171"
+        }
+      }
+    },
+    "P01-0012": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 467559732,
+        "sha256": "81a32afeccc91aff9e0db6647429b37c7efe3f157295fff44c47beb8181af235"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 855,
+          "git_blob": "35d6ed3cd0d25c8207767093d19cdbaa83f27bb8"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 603,
+          "git_blob": "85a759a80f8e6e6ba604ea57755f9a99ad24f9e3"
+        }
+      }
+    },
+    "P01-0013": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 440687034,
+        "sha256": "28a795d64a7e358a1c7ed97a50e72978160fedd5e76a593ab04049b08128ff94"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 778,
+          "git_blob": "05a2c05d9a8b2648a238c919346d9b2d4e827dcb"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 512,
+          "git_blob": "8bcdef02009a43073816cf90cae5ff2cd34e85ca"
+        }
+      }
+    },
+    "P01-0014": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 337285304,
+        "sha256": "a666f4bdbf924636e024530f74d960b43d32232543e4d511c0ce7567514e2a48"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 915,
+          "git_blob": "b1c9a0ab6e4315391bd737e83f27769aad97a003"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 599,
+          "git_blob": "239f421122695e180dc072b6236bb479704ec027"
+        }
+      }
+    },
+    "P01-0015": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 224719778,
+        "sha256": "73fcf67190e7306a2776a89cdc539657b2238db4b5973809122d8882e361c2ec"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 920,
+          "git_blob": "65ed127c8a49aeba70a0b55e362dd5c2ac2eb07d"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 582,
+          "git_blob": "deef5c6e407e0dfb2b8dbc31937804e31e5f5210"
+        }
+      }
+    },
+    "P01-0016": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 175538777,
+        "sha256": "5a2659a66a4f5150902f063dbb3cf732d4c4b1b3bb581a592c5b5d11421b1077"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1031,
+          "git_blob": "d5c1b5ec2a1606ab3a55ce4d6fcf3b37340f0783"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 656,
+          "git_blob": "6c7c1d0344202855d926300920fca817ba680b92"
+        }
+      }
+    },
+    "P01-0017": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 233237441,
+        "sha256": "f11c79ba09e70732d5a21edfb4328e6c213bfd8071f4a376e217eefeb524c63a"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 796,
+          "git_blob": "91c9412a1ccb291ea1b26957924aa503deb3c6fa"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 527,
+          "git_blob": "8039c3e81e794e7fd06d79d82bcba9e3133056a1"
+        }
+      }
+    },
+    "P01-0018": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 125424624,
+        "sha256": "08cebb9e7db9d3e6bb9bcd8701e4b45f453637b54a88233106d6796b779f77e2"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 834,
+          "git_blob": "2971893c2a56d46be0de6e5ca10d6a803f60fba0"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 564,
+          "git_blob": "7832fdde753daa3852361154ad4fd88cff019589"
+        }
+      }
+    },
+    "P01-0019": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 1336114147,
+        "sha256": "84f6634c3d9e93ec75d5f48e45fd3dc90c3eff784d1e961b513f6e568b5ece30"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 702,
+          "git_blob": "76ce66164cc799564f0a55f286abbfe5c57b52ca"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 494,
+          "git_blob": "c2fa250fe653967f4f66a425126fec67b425c430"
+        }
+      }
+    },
+    "P01-0020": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 1866151959,
+        "sha256": "23136a3938d3a8f64429daad8884e817bac95a513d1d7f4e1121b82b9f25ba38"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 776,
+          "git_blob": "6ec4a44636cd05080d34de9f94b21c148d9fcf83"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 533,
+          "git_blob": "b8db12b29b28a94a6df40a98ada9c947acdf463c"
+        }
+      }
+    },
+    "P01-0021": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 192560002,
+        "sha256": "49d418c697e9d185d291bb873ecfb43196837112977039a158076ea86f911b8b"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 725,
+          "git_blob": "ded20cf2fac59708e9e8d4fbd78daa1743a63202"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 494,
+          "git_blob": "df312f95f22efaee46a8cbe352cd7ea3296ae41d"
+        }
+      }
+    },
+    "P01-0022": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 1271858073,
+        "sha256": "23a326141b27ab20fda5235fdca02dc5ec3ac3dfb606b120ac571d8fd4d534e2"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 685,
+          "git_blob": "21d190c56db906c54b95c9157dfd7149c0a4e785"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 485,
+          "git_blob": "ae7e1184322077f1dad91663e00d457344b15921"
+        }
+      }
+    },
+    "P01-0023": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 175720372,
+        "sha256": "a5da3ae945d414b2e3d7641fa52251c7b800b0bac9dc63f793a45b8daec244ab"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 857,
+          "git_blob": "73cd77b2b4a5ee62a4da5542f7cbaaf33f4b5350"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 557,
+          "git_blob": "0f17d436b22d13e0defc430019ff945f670af646"
+        }
+      }
+    },
+    "P01-0024": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 621271180,
+        "sha256": "7c1791e2a5cf6b8d6d445a4bd310034ead5ccda5c406212cabd4512003d85240"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 742,
+          "git_blob": "78e3cf31b97f29f9a98acb5dad15809b2d66195b"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 500,
+          "git_blob": "21430f5d7270c559f2ca44b7b61bad4317137c17"
+        }
+      }
+    },
+    "P01-0025": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 1302018948,
+        "sha256": "b7b8021173fabc6353f7da8581658bfc5aa04bf1fb8ae1dd4b8a76a6327a5612"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 919,
+          "git_blob": "9c4779ad899734d4548f838a56fd22c73e0b7ad2"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 567,
+          "git_blob": "a60b2794906deed467dd525c1b6ac7a29c6f36f1"
+        }
+      }
+    },
+    "P01-0026": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 1472697471,
+        "sha256": "b06262febcb926ba46bfd590452521b10a0e297a597f70b571cedb021a5662a1"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 786,
+          "git_blob": "48b20ef06f22df05395450eea2bd2b7adc77a960"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 515,
+          "git_blob": "7a6cc6add98964f3dd79e7e4a9022f123567e147"
+        }
+      }
+    },
+    "P01-0027": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 450358969,
+        "sha256": "7cfd75441e7ccb66a77a62814b6e31f88b0e9f751238af5f160c2ae565fc1329"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 852,
+          "git_blob": "9685931c54969d8d734f68117fcf776b02e49e16"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 585,
+          "git_blob": "b9fba48245123a22a52f8e3d3f2848013f4e28e6"
+        }
+      }
+    },
+    "P01-0028": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 801008000,
+        "sha256": "39a92c0dd56612bcec19e4f582f64929fc33c98fc9dcc969925db8d6403c370b"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 766,
+          "git_blob": "d2cfdadd4da5ff8b98da11f697fd51dc73777d8e"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 536,
+          "git_blob": "a422d79a6de1c8b58075efa1cbc1e38657fd0bdd"
+        }
+      }
+    },
+    "P01-0029": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 1784777025,
+        "sha256": "96397a7037922a21d632a3d20c4a8c7283e2b5b86f8766e96d25a68a04008124"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 800,
+          "git_blob": "7eabe9812158e194ab576fefc4e121c58dfd85f7"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 558,
+          "git_blob": "30a70d2689504cc614d6d8991d058e2c14cf7e0e"
+        }
+      }
+    },
+    "P01-0030": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 812932699,
+        "sha256": "87766151da1326ba13ca6c4c267f0963ab198b528134fe21cef7dd7614954d0b"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 840,
+          "git_blob": "3a8c89a585fe57e3dd57a71e16b2c759897836d2"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 536,
+          "git_blob": "5f7c4fc074533d2d5beeba30ede70b67ada63566"
+        }
+      }
+    },
+    "P05-0001": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 210315471,
+        "sha256": "77c35ad4788d6ba97d91dc2f2589189c50cfa93925d21953533c4d191cecb901"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1114,
+          "git_blob": "e5866fc048167a1e34d7c28ac3b386e860d34950"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 858,
+          "git_blob": "8f265155950a3e2675f6b06ee0549adaf2980841"
+        }
+      }
+    },
+    "P05-0002": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 223692824,
+        "sha256": "c910550e7dce0b06fcf84eeaea746006b9616eb218d4bcdba88a516bd6159254"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1171,
+          "git_blob": "22c58cdb0c06c81fac099614547ab07e23e9a4b7"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 834,
+          "git_blob": "556ed8ca6b40d82a9933068588b358b80590156a"
+        }
+      }
+    },
+    "P05-0003": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 163680926,
+        "sha256": "57d468a48f2492f0a48c5d7d4f183d36e15ab3c6efaec4cacccc2b01204edfe3"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1116,
+          "git_blob": "8ba0452e571110e1232ec9d62e9bfd664f90d50c"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 830,
+          "git_blob": "7804e4a7fbd773d9c2bf165bb33265eb6d8afa88"
+        }
+      }
+    },
+    "P05-0004": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 134463222,
+        "sha256": "59b91f73507895b01c03a54bf1812fa6b6b9208fa056aa7db204bdf7af324783"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1190,
+          "git_blob": "3e8787a86d4542689031665eafb0f54d9b676cc8"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 892,
+          "git_blob": "54685c086fd923d3e275d5e1a228765d05be3767"
+        }
+      }
+    },
+    "P05-0005": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 268667290,
+        "sha256": "4b756546e3b461e553d92809111e771344cb0afa4cdcb5241f396c2f802ba83a"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1227,
+          "git_blob": "d8f18ea3640379d2c45484d9b302ef5a05d92318"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 861,
+          "git_blob": "1b7f7aabf359f6d9a88d5afe3ca9be25f634e420"
+        }
+      }
+    },
+    "P05-0006": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 249848074,
+        "sha256": "b4fda70cf37f56ab10cb2eedc8ce37f9312d4e3ac9aa9b62f14a0155957d964b"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1122,
+          "git_blob": "955dadc613c6565fe77db156677718e245824579"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 825,
+          "git_blob": "b45701fb3b064a419ced750cb98b360c2ade01af"
+        }
+      }
+    },
+    "P05-0007": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 224515086,
+        "sha256": "25fbf9a30d14b0c51c58928ce9965971cc1b3e75deb98899a1d88b9b3b57f59c"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1057,
+          "git_blob": "0fb8ae70506e93a404d30726e783c72a83a5774e"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 787,
+          "git_blob": "f8809ab27e617ecafbd31d11b34387b7503cbed4"
+        }
+      }
+    },
+    "P05-0008": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 218163080,
+        "sha256": "68a8399f9fb7c71f32028f366ab5e4fb2e47584ec8742e870b485983c142bd12"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1156,
+          "git_blob": "caa0b69cfe803c43dc715be783c6cf1ada2403de"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 848,
+          "git_blob": "b1a4cfaf6f32ba6d08eeccc2c7fe56aeeb6eba3c"
+        }
+      }
+    },
+    "P05-0009": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 143152658,
+        "sha256": "07a49eccc8785918eb982ea52ce3b5423d77d1c991edaddb1642dc837503d653"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1168,
+          "git_blob": "184ccea90c5fd737ecf9695baa0ddfc34be145c2"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 846,
+          "git_blob": "f255d93c5afaf48913b0874eef56f243b02b25a8"
+        }
+      }
+    },
+    "P05-0010": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 140491527,
+        "sha256": "a2f7358745e2f7161fe1e9946c21db35b2e684ba8d722964d5c3f54ae0c28706"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1124,
+          "git_blob": "cd625ca1768f1ab2edc02aab49b059b78b66774a"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 803,
+          "git_blob": "337022dbefc1a48faa2f8e53512bebd154b34b78"
+        }
+      }
+    },
+    "P05-0011": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 305268097,
+        "sha256": "ee85fd9a4e4856e5ac149229821fe95075ccf711b5f5b3224c7c59fbc142f3c8"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1165,
+          "git_blob": "3bf3f58c0648c2917062f76c4e778408988e8b70"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 873,
+          "git_blob": "f9003d0eb6905376ef3c65b1fcb59ef5b22a78d3"
+        }
+      }
+    },
+    "P05-0012": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 155869577,
+        "sha256": "84f80e11380f5d02ee5bb1f16936d18483f74ab5d48ca4277f1c774bd59a654d"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1111,
+          "git_blob": "d6a8b5c5aab55474251473e1531caa4c5dc0f507"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 841,
+          "git_blob": "7de73e957f46a161dbe93692a0669963a7e52691"
+        }
+      }
+    },
+    "P05-0013": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 196964117,
+        "sha256": "90a893a6e78714d96a9386c3e5f731fe1a28f86b44608deacc6d435bf2d0fdec"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1177,
+          "git_blob": "1abab13fa16bf58e2aa035316e443928dbdb5d70"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 895,
+          "git_blob": "b41d15e0653145b38307a9cfe6b39cf29a3a8e5f"
+        }
+      }
+    },
+    "P05-0014": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 172609119,
+        "sha256": "a742d24c968db1934e2723758f51f7bde9d11700f56b2ee59df6fe6a8585762b"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1136,
+          "git_blob": "467b14cfaac37fdf67c99272684f7e6bdab969a1"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 885,
+          "git_blob": "3707f47479f4320fac67137146af493d6e2e4332"
+        }
+      }
+    },
+    "P05-0015": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 199455286,
+        "sha256": "3ad5e83e735ff6825e438b26529c95e9f80124b25d59799dbd9ae7ce2b0aa139"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1140,
+          "git_blob": "08f9e20827d8add92d768024d0bdc6defdebad64"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 842,
+          "git_blob": "049c80ac947248f3498bb377a04803d059044f0b"
+        }
+      }
+    },
+    "P05-0016": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 120463778,
+        "sha256": "f0172081c016fc3847ec47b121029eb5d6c3d83a1012e58e3bae95dbe0885d4f"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1265,
+          "git_blob": "158c40e6bdde7481db11a09f4b3e0f5d276169fc"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 921,
+          "git_blob": "83c063809f8949b1ac3dcec04cb48484b9d19e9d"
+        }
+      }
+    },
+    "P05-0017": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 158036832,
+        "sha256": "04dcd0bd88e818e088042b374ae36ceb00245c158ffd689600eec6287df020ba"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1158,
+          "git_blob": "237cc78dd1caf80a7344d99a4e7f15e4aa73928c"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 830,
+          "git_blob": "d8fe024723645a15d2391f2659cc6b4b78af3582"
+        }
+      }
+    },
+    "P05-0018": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 174765734,
+        "sha256": "5614f7787fe6578154ae929243d7762321a938bc12fa337e64f51c835c57c788"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1238,
+          "git_blob": "93532b3d32e72d7243484fc27f9bcec67e71297d"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 888,
+          "git_blob": "1fab491144dceefbe61f08c96c764c6fda2a55a7"
+        }
+      }
+    },
+    "P05-0019": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 165512943,
+        "sha256": "70e998e8cf94b1535b6499510c647a42251177fb18ed4d4cc16e875df4e697e7"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1211,
+          "git_blob": "e8620c727f738a4a97d3f32c45a53cf1e201dc71"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 847,
+          "git_blob": "b9452990e02e1bce1a7911cee75ebc2072cc5afa"
+        }
+      }
+    },
+    "P05-0020": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 86400454,
+        "sha256": "5de4e7d49086af06789607cf85fecdb72ce0d61fbd12dfef313f30b48d7f15e5"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1134,
+          "git_blob": "6d158739dbba66c80428e0481aa79c5c8345a8f5"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 829,
+          "git_blob": "81f2b4832895d048a879b4624122af79f1fce60a"
+        }
+      }
+    },
+    "P05-0021": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 153006579,
+        "sha256": "58c469b4e083d3d7a873d800c32439ee8d4ab98d65bc770b7c2c941004baa259"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1283,
+          "git_blob": "05ec103aee1b697c2868fa81bb4c678e8a364025"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 961,
+          "git_blob": "012170d07a74f18f5b166f8329bbc5b8ed21d90d"
+        }
+      }
+    },
+    "P05-0022": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 122993739,
+        "sha256": "5a07678ca1a278712293560894a18c84997058dba661e34184a38c8f95e39839"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1328,
+          "git_blob": "5e1409b5379e7897d03ebff9ecc714598ba6e841"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 982,
+          "git_blob": "7bfd0844ccc7b269a016bf66f607aa949c61e400"
+        }
+      }
+    },
+    "P05-0023": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 180851870,
+        "sha256": "166c8072c1126b65d265df9353ccf7c74ec142ad817b0456d3d773eabf26cc13"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1214,
+          "git_blob": "3b772bd517a0166b61a1102a4815f2fae5adf9bd"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 870,
+          "git_blob": "e03b22c04ddbc9649b3e6a1a9057a7f9e653150c"
+        }
+      }
+    },
+    "P05-0024": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 158300573,
+        "sha256": "58fe86d838e2c2e28c3ee098a4994315f642b1c89be13b5b293eacfce9f300c5"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1239,
+          "git_blob": "066aa0994bb1dca0ca0e4124b70b2d005e1ff801"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 884,
+          "git_blob": "07c6cfc9843a7f9044a0d216521c95ecc7753e76"
+        }
+      }
+    },
+    "P05-0025": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 275621848,
+        "sha256": "cd9174943eaea15e3b3ee094fbf73c61870e0e5d17efcc5a279c66b18c1dc5ff"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1231,
+          "git_blob": "2975c64578173792a3c0a9d8cb86ec31680756db"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 903,
+          "git_blob": "9d65a75a83990282bd05e6b27ca1764248ded7aa"
+        }
+      }
+    },
+    "P05-0026": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 287123684,
+        "sha256": "6f96179ea7d000a204ef2adf5f8daba7b9717634e1bd6ee4d4cbd1155001af16"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1193,
+          "git_blob": "a2bd270258c72d1b2e762e494a23af8f169fa3f5"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 879,
+          "git_blob": "7eb170c619e1225a62f806820deccc6e3f04ee85"
+        }
+      }
+    },
+    "P05-0027": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 321896637,
+        "sha256": "b2471a4287a13f07d4be461956dc27104ca88f5908f02dd2a1ef90ea771937b0"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1181,
+          "git_blob": "569c10cc2f6ea17d79e5d8b9f7f7b01b401e5e7f"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 828,
+          "git_blob": "e9e8263864bc28a3d7cf4c38db153e8bb5562202"
+        }
+      }
+    },
+    "P05-0028": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 142192587,
+        "sha256": "f004c1c859a867b1a34cab13c68bbc634e36868e0566461a85b8557e6a79e279"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1138,
+          "git_blob": "298dab0bbb4bae64512e43667fbbd09e35fafa33"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 804,
+          "git_blob": "9470b4dfb1ff9330a244486e883e009b1e6974bf"
+        }
+      }
+    },
+    "P05-0029": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 119492047,
+        "sha256": "e12fdadf3f8068f990bee067ae96a1dc61c6403b3a5ec14b702557f99f1c0b61"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1156,
+          "git_blob": "13eeed8b673b87bc8d186800dc493fdb755c53ec"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 868,
+          "git_blob": "7366401706dcb08f726c16fe0f52d578cabc20c2"
+        }
+      }
+    },
+    "P05-0030": {
+      "media": {
+        "path": "environment/Input/interview.mp4",
+        "size": 182231606,
+        "sha256": "b4592c393cee00eae957b3663513862c6e80cc8929b315a6f035b2bef7cecfc2"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 1145,
+          "git_blob": "e64bfd501d7fa040a2c7694bd06b1ae3d80a185a"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 814,
+          "git_blob": "2252f99c07aec84ad40f90c2ef13422cac079013"
+        }
+      }
+    },
+    "P08-0001": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 269955377,
+        "sha256": "1933ffd24cdb2775e7078a02ba0dc2e2bdfd2f2fd5a79c786fedb0f00bdbefe4"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 533,
+          "git_blob": "a147f3081350c428bddd65274f7daa6f898f3ffa"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 410,
+          "git_blob": "69e7e723cb2dc64c00406c687e2203588b72de4b"
+        }
+      }
+    },
+    "P08-0002": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 523422989,
+        "sha256": "6cd00e959f0e817cae8ac7ce4b2f4af4d47a58f58875da7c23abc792e585723d"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 561,
+          "git_blob": "44df8db035999aa3a272a6b2eb7bfd7b65b5e89c"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 413,
+          "git_blob": "c95d8bb23a936ce0d9b9252ac61da31dff4aeb6f"
+        }
+      }
+    },
+    "P08-0003": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 388044657,
+        "sha256": "4e8a779502c6f722e7b4b7eb5b946242a75da39ba1de62b355b226464bcefb6b"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 530,
+          "git_blob": "249e884fcb39b63f78657425dfc8ec5db4a0d523"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 428,
+          "git_blob": "5f04950be0615f2d6ea56fccd2a7dbbef9e52d60"
+        }
+      }
+    },
+    "P08-0004": {
+      "media": {
+        "path": "environment/Input/source.mkv",
+        "size": 1015623382,
+        "sha256": "381724a0e9e8c7368be2d69e9787efa670c945574791ad38073e8f6b019cb463"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 559,
+          "git_blob": "2469c448735bc4b3239fac25777460b7539e3e06"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 409,
+          "git_blob": "770904380bdb5ca1c9480e33c6a2ceaabbbf53bc"
+        }
+      }
+    },
+    "P08-0005": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 408162020,
+        "sha256": "f5276563363bb65b737493a606180f7a4e8908a844e893ac446444f2428f83d2"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 659,
+          "git_blob": "fc3a01ea522c26e0fc65971f35dd81298bbcbf75"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 476,
+          "git_blob": "5efd0f2ab4e459c5f66c56ca83424bc2f405ad3f"
+        }
+      }
+    },
+    "P08-0006": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 1626773353,
+        "sha256": "b4af213b46bc679a8484876666a6d815edfc3cf4706d33598dc791ab5678ed2d"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 523,
+          "git_blob": "0bb62ace895812569c4cbe698d487b8acff8a243"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 400,
+          "git_blob": "892fdf28ce3fa5e27d6823a6d5bc9a60fcd8ff97"
+        }
+      }
+    },
+    "P08-0007": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 3888170753,
+        "sha256": "c35697a8424f42fd4120314888f0eb9c52b93de99b332730a6459ab7419a5401"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 672,
+          "git_blob": "2f36109f0e9e1abcae0c3e5683817685496289f2"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 476,
+          "git_blob": "0963b5e50d9dee7a516ea241592a250963ddab72"
+        }
+      }
+    },
+    "P08-0008": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 3244646962,
+        "sha256": "3b0a3ff8425196511b7035d15bdc2359eabe5e96d5bd5c0398540c79a5c24662"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 565,
+          "git_blob": "93b34d2c89f872b454e70fa02495a2ab12b58b31"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 413,
+          "git_blob": "b913b06d25e8adfceb7c30f55450b64b6cc2f83c"
+        }
+      }
+    },
+    "P08-0009": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 309815001,
+        "sha256": "a392518673d6a6fb2fc9bf81cbd2025629694fe285586f0f4d8b476d0c68a50f"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 558,
+          "git_blob": "7a6883be59cc202f844ba8b5e7b5b317df978545"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 430,
+          "git_blob": "63d77c0fbd2e8c1f1aed59e8c783f1ab52871adc"
+        }
+      }
+    },
+    "P08-0010": {
+      "media": {
+        "path": "environment/Input/source.webm",
+        "size": 543957661,
+        "sha256": "b4d6aae24d7bedb92d78b715e7fa96d6fa5a77aab0f3cf25f35f68d5b7f05e68"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 587,
+          "git_blob": "0bb0eeba82e8667b340f805941ba30487d5b7a53"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 491,
+          "git_blob": "a37059bac1b3aeb555bbcb61a7ac8e94e7bfd223"
+        }
+      }
+    },
+    "P08-0011": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 763454201,
+        "sha256": "c9ed814975e6043548ee4d932ad3e49428b31bc174f61eb1af4637bd7e14d2ac"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 536,
+          "git_blob": "59a1f649a718a437a9befc5bb7fafa2b6c895a9b"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 430,
+          "git_blob": "57fec92f1d0783698de40c84678b7eafc30dbce3"
+        }
+      }
+    },
+    "P08-0012": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 1004072580,
+        "sha256": "36688d0256c8c316fd718af2b1726457f040cd65e45b32a42cbcb7c3e52b25ae"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 538,
+          "git_blob": "57b14c07b08884b2864b2d795aec1d0caec60a99"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 436,
+          "git_blob": "0c94b03b0e3bc69da243b3b51955affd5f20c557"
+        }
+      }
+    },
+    "P08-0013": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 871976561,
+        "sha256": "31ad4a66f2eae569a28e36b355f8797a33db8640873887bba9214014634a3e78"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 566,
+          "git_blob": "42a572ff30d256ba056f52f7b62a247f40cdc3cc"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 413,
+          "git_blob": "c7a88fcf784d3a170f5841fb4c020fdcbffa4798"
+        }
+      }
+    },
+    "P08-0014": {
+      "media": {
+        "path": "environment/Input/source.webm",
+        "size": 268977298,
+        "sha256": "76b061d40fbbbbcb6fe6c2201f9f0e69536d863825b2275dc412154e82877c7a"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 610,
+          "git_blob": "aa5bfe5c4d6f78f5186cbec39c669c05e853b06c"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 452,
+          "git_blob": "c6f30f2c3b507a39a2d6a8685c920f3b0c5c515e"
+        }
+      }
+    },
+    "P08-0015": {
+      "media": {
+        "path": "environment/Input/source.mp4",
+        "size": 128955501,
+        "sha256": "a12b0b1956b20974f0996fe7333975d75a0d6ae9b371982ce7da596fd5a61c6e"
+      },
+      "instructions": {
+        "en": {
+          "path": "instruction.md",
+          "size": 616,
+          "git_blob": "6dd768890725826d96ecb79414c731f15e773c20"
+        },
+        "zh": {
+          "path": "instruction.md",
+          "size": 457,
+          "git_blob": "ff26406306194427b9b36917016b40bdcda1cbee"
+        }
+      }
+    }
+  }
+}

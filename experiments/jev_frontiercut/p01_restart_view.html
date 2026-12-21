@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一球为什么进剪单 · HighlightJEV</title>
+<style>
+:root{--ink:#112d30;--dim:#4d656a;--green:#006e5c;--rust:#963c20;--line:#cbdad5;--paper:#f8f9f4;--mint:#d7efe5}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:28px 32px 70px;max-width:1240px;background:var(--paper);color:var(--ink);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+header,footer{border-top:1px solid var(--ink);padding-top:15px}
+header div,.row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.eyebrow,small{font-weight:650;font-size:13px;letter-spacing:.055em;color:var(--green)}
+h1{font-size:clamp(27px,4vw,46px);margin:13px 0 6px;letter-spacing:-.025em;line-height:1.28}
+h2{font-size:22px;margin:0;line-height:1.4}
+p{color:var(--dim);margin:.55em 0 1em}
+a{color:var(--green);text-underline-offset:4px}
+button,select{cursor:pointer;color:inherit;font:inherit;line-height:1.4;border:1px solid #99b3ab;background:white;padding:7px 13px;border-radius:5px}
+button:hover,select:hover{border-color:var(--green);background:#e3f1ea}
+:focus-visible{outline:3px solid #bd5326;outline-offset:3px}
+label{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+section{padding:22px 0 24px;border-top:1px solid var(--line)}
+.flow{display:flex;gap:16px;flex-wrap:wrap}
+#summary{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:18px 0 10px}
+#summary article{background:white;padding:13px 18px;display:grid;gap:4px}
+#summary article:nth-child(2){background:var(--mint)}
+strong{color:var(--green)}.num{font-size:28px;font-weight:720}
+.tiny{font-size:14px;color:var(--dim)}
+#cases{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin:10px 0}
+#cases button{padding:7px 0}.both{background:#e8efeb}.up{color:var(--green);background:var(--mint)}.down{color:var(--rust);background:#f8e5da}
+#cases button[aria-pressed=true],.on{background:var(--ink);color:white;border-color:var(--ink)}
+#cases span{display:block;font-size:12px}
+#strip{margin-top:6px}
+.photos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+figure{margin:0;min-width:0}img{width:100%;display:block;background:#152d30}
+figcaption{font:13px/1.65 system-ui;color:var(--dim);text-align:center}
+h3{font-size:16px;margin:12px 0 5px}
+#focus{margin:12px 0;border-left:4px solid var(--green);background:#e4f1ea;color:var(--ink);padding:11px 16px}
+table{width:100%;border-collapse:collapse;font-size:15px;text-align:right}
+td,th{padding:7px 9px;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+thead{color:var(--dim);background:#edf1ee}
+td b{color:var(--green)}tr.selected{background:var(--mint)}
+#bars{display:grid;grid-template-columns:repeat(17,1fr);gap:6px;margin:20px 0 10px}
+#bars div{display:flex;align-items:flex-end;justify-content:center;flex-wrap:wrap;min-width:0;gap:3px;border-bottom:1px solid var(--line)}
+#bars i{width:36%;background:#798f8c}
+#bars i+i{background:#00806b}
+#bars span{width:100%;display:block;text-align:center;font:12px system-ui}
+#clips{display:flex;gap:6px;flex-wrap:wrap}
+#clips button{font-size:14px}
+#cases button,#clips button,.num{font-variant-numeric:tabular-nums}
+@media(max-width:720px){
+body{padding:18px 14px 35px;font-size:15px}
+#cases{grid-template-columns:repeat(5,1fr)}
+#summary{grid-template-columns:1fr}
+#summary article{display:flex;align-items:center;gap:8px;justify-content:space-between;padding:8px;flex-wrap:wrap}
+#summary .num{font-size:21px}
+h2{font-size:19px}
+td,th{padding:6px 4px;font-size:13px}
+.photos{grid-template-columns:repeat(2,1fr)}
+#bars{gap:2px}
+#bars div{gap:1px}
+.flow{gap:8px}
+select{max-width:100%}
+}
+@media(max-width:395px){td,th{font-size:12px;padding:5px 2px}body{padding:16px 9px}.tiny{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="eyebrow"><span>HighlightJEV　/　篮球剪辑</span><span>P01-0001　·　本地开发核对</span></div>
+<h1>补看后续，哪一球进了剪单？</h1>
+<p>每个候选五秒，剪入时留足 9.5 秒。比较同一场比赛里的三种决定。先看保住了几球，再点具体回合核对模型实际看到的画面。</p></header>
+<main>
+<section><div class="flow"><label>初评问题<select id="group"><option value="manual">手写问题</option><option value="auto">自动填题</option></select></label><label>成片长度<select id="count"><option value="17">17 段 · 161.5 秒</option><option value="8">8 段 · 76 秒</option></select></label></div>
+<div id="summary"></div>
+<div class="tiny">前一个数为达标球数，括号内分开计入直接选中的目标和剪辑扩边带入的进球。总分还受无关时长和动作完整度等因素影响。</div></section>
+<section><div class="row"><h2>20 个本地核对时刻</h2><small>以原三项为起点，对比真实后续的结果题</small></div>
+<div id="cases"></div>
+<div class="row"><h2 id="headline"></h2><a id="seek" href="#" target="_blank" rel="noreferrer">从原片核对</a></div>
+<div id="focus"></div>
+<div id="strip"></div>
+<details><summary>查看目标里的转写</summary><p id="words"></p></details>
+</section>
+<section><h2>这次出手算进了吗？</h2><p>结果题直接问球进没进。球权题还要追踪接下来谁拿到球。数字是三个选项的平均概率，选片时还要同时看实战和近筐两项。</p>
+<table><thead><tr><th>问题与画面</th><th>算进</th><th>没进</th><th>缺证</th><th>原排名</th><th>目标窗</th></tr></thead><tbody id="choices"></tbody></table>
+<p class="tiny">原排名按 726 窗的综合分降序。扩边后的片段若重叠，程序跳过后遇到的窗。高排名并不保证入选。</p>
+<div class="flow"><label>核对剪单<select id="method"></select></label><a id="play" target="_blank" rel="noreferrer">打开成片</a></div>
+<p id="notice"></p><div id="clips"></div><p class="tiny">按播放顺序列出原片起点，点击查看对应五秒目标。没有标记的目标也可能含有未列入本地参考的有效画面。</p>
+</section>
+<section><h2>从只留一段，到留十七段</h2>
+<p class="tiny">横向是片段名额，柱高为直接选中的目标窗内有几个参考动作。灰色为原三项，绿色为真实后续的结果题。这里只查位置，未估算其他长度的成片分。</p>
+<div id="bars"></div><div id="difference"></div></section>
+</main><footer class="tiny">本机只读证据页 · 仅供开发核查 · 物理成片核验使用同一套本地参考。错配组借用别的回合测试判断，成片仍播放原始素材。参考表没有穷尽本场所有进球。此页不提供官方成绩。</footer>
+<script>
+const data=/*DATA*/;
+const $=i=>document.getElementById(i), methods={three:'原三项',result_core:'结果 · 仅本段',result_trail:'结果 · 真实后续',result_away:'结果 · 换后续',restart_core:'球权 · 仅本段',restart_trail:'球权 · 真实后续',restart_away:'球权 · 换后续'};
+const icons={core:'直接入选',margin:'扩边带入',overlap:'重叠让位',rank:'未选中',edge:'片头片尾'};
+const keys=Object.keys(methods);
+const reel=k=>data.output[$('group').value+'_'+k+'_'+$('count').value];
+const points=Object.keys(data.targets);
+const time=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+(t%60).toFixed(2).padStart(5,'0');
+const btn=(s,f,c='')=>{const a=document.createElement('button');a.type='button';a.innerHTML=s;a.onclick=f;a.className=c;return a};
+let id='E18',idx=data.targets[id].index;
+keys.forEach(k=>$('method').add(new Option(methods[k],k)));$('method').value='result_trail';
+function choose(k){id=k;idx=data.targets[k].index;show()}
+function selectSlot(i){idx=i;id=points.find(k=>data.targets[k].index===i)||'';show()}
+function show(){
+ const group=$('group').value,n=$('count').value;
+ const x=reel('three'),y=reel('result_trail'),z=reel('restart_trail'),key=$('method').value,chosen=reel(key);
+ $('summary').innerHTML=['three','result_trail','restart_trail'].map(k=>{
+  const a=reel(k),p=data.curves[group][k].passed[n];
+  return '<article><strong>'+methods[k]+'</strong><div class="num">'+a.passed.length+' / 20</div><div class="tiny">直接 '+p.core.length+' · 扩边 '+p.margin.length+'　总分 '+a.score.toFixed(2)+'</div></article>'
+ }).join('');
+ $('cases').replaceChildren(...points.map(k=>{
+  const a=x.passed.includes(k),b=y.passed.includes(k),bc=btn(k+'<span>'+(a?(b?'保留':'漏掉'):(b?'找回':'未达标'))+'</span>',()=>choose(k),a?(b?'both':'down'):(b?'up':''));
+  bc.setAttribute('aria-pressed',String(k===id));return bc
+ }));
+ const s=data.segments[idx],valid=s.active.includes(group),t=id?data.targets[id].timestamp:s.start;
+ $('headline').textContent=(id?id+'　':'')+'第 '+idx+' 窗 · '+time(s.start)+' 至 '+time(s.end);
+ $('seek').href=data.source+'#t='+Math.max(0,t-4).toFixed(2)+','+(s.end+3).toFixed(2);
+ $('focus').textContent=id?'动作在 '+time(t)+'。原三项'+icons[x.positions[id].status]+'，真实后续结果题'+icons[y.positions[id].status]+'，球权题'+icons[z.positions[id].status]+'。':'此窗来自当前剪单。20 处参考动作中没有一处落在这五秒内。';
+ if(!valid)$('focus').textContent+=' 此窗没有进入当前这组的补问名单，保留原三项。';
+ $('words').textContent=s.words||'本段无可用转写';
+ const captions={core:'目标画面 · 同一组十帧',trail:'真实后续 · 下一窗的前五帧',away:'错配后续 · 取自第 '+(s.donor+1)+' 窗'};
+ $('strip').innerHTML=Object.entries(s.ids).filter(([a])=>valid||a==='core').map(([k,ids])=>'<h3>'+captions[k]+'</h3><div class="photos">'+ids.map(a=>{const im=data.pictures[a]; return '<figure><img alt="原片 '+im.t+' 秒" src="'+im.img+'"><figcaption>'+im.t.toFixed(2)+' 秒</figcaption></figure>'}).join('')+'</div>').join('');
+ $('choices').innerHTML=keys.map(k=>{
+  const p=k==='three'?s.old[group].made:valid?s.later[k]:null;
+  const nums=['yes','no','unclear'].map(a=>'<td>'+(p?(p[a]===Math.max(...Object.values(p))?'<b>'+p[a].toFixed(3)+'</b>':p[a].toFixed(3)):'—')+'</td>').join('');
+  const c=reel(k),r=c.priority[idx];
+  return '<tr class="'+(k===key?'selected':'')+'"><td>'+methods[k]+'</td>'+nums+'<td>'+(id?c.positions[id].raw_rank:'—')+'</td><td>'+(r?'第 '+r+' 席':'未选')+'</td></tr>'
+ }).join('');
+ $('play').href=chosen.uri;
+ $('notice').textContent='本地达标 '+chosen.passed.length+' 球，原声画面中有效时长占 '+(100*chosen.precision).toFixed(1)+'%。';
+ $('clips').replaceChildren(...chosen.kept.map((i,m)=>btn(time(chosen.cuts[m][0]),()=>selectSlot(i),i===idx?'on':'')));
+ const bins=data.curves[group],old=bins.three.prefix.map(t=>t.core.length),next=bins.result_trail.prefix.map(t=>t.core.length);
+ $('bars').innerHTML=old.map((a,i)=>'<div title="'+(i+1)+' 段 · 原三项 '+a+'，结果题 '+next[i]+'"><i style="height:'+a*10+'px"></i><i style="height:'+next[i]*10+'px"></i><span>'+(i+1)+'</span></div>').join('');
+ const m=old.filter((a,i)=>next[i]>a).length,l=old.filter((a,i)=>next[i]<a).length;
+ $('difference').textContent='这场比赛的 17 档名额中，真实后续的结果题在 '+m+' 档多选中，'+(17-m-l)+' 档相同，'+l+' 档少选中。';
+}
+for(const i of ['group','count','method'])$(i).onchange=show;
+show()
+</script></body></html>

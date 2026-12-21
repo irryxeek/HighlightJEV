@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>P01 同等时长，逐球核对剪点 · HighlightJEV</title>
+<style>__THEME__
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:9px 0;font-size:14px}
+#prob p{margin:4px 0}
+#prob .item{padding:7px 0;border-bottom:1px solid var(--line)}
+#method{font-size:14px}
+#rows h3 a{font-size:16px}
+</style></head>
+<body><main>
+<header><div><div class="brand">HighlightJEV　/　篮球剪点 · P01 开发题</div>
+<h1>总时长一样，哪些球保住了起因和结果？</h1></div>
+<label>初选　<select id="bank"></select></label></header>
+<nav><div class="actions"><button id="prev" aria-label="上一球">←</button><select id="event" aria-label="选回合"></select><button id="next" aria-label="下一球">→</button></div>
+<div class="quick"><button data-event="E14">E14</button><button data-event="E15">E15</button><button data-event="E17">E17</button><label>对照组　<select id="method"><option value="main">按原回合分配</option><option value="shift">将整对剪点错开</option><option value="equal">均匀剪与概率分配</option></select></label></div></nav>
+<div id="lead" aria-live="polite"></div>
+<div class="grid labels"><span>剪法与全片指标</span><span>起因附近</span><span>出手附近</span><span>结果附近</span><span>连续画面覆盖率</span></div>
+<section id="rows" aria-label="原片与成片"></section>
+<details id="more"><summary>检查模型允许剪去的范围和程序实际分配的时长</summary>
+<p class="small">每端第一块紧贴边缘，第二块在其内侧，每块 1.5 秒。百分比为模型判断必要动作在拟剪范围之外的概率和。整条剪单按此值从高到低分配。排名越靠前，越先被剪掉。动作位置不明或起止矛盾的片段整段保留。这里只列原回合的分配。</p>
+<div id="prob"></div></details>
+<div class="links" id="links"></div>
+<footer><p>每版的达标球数和分数按整条成片计算。每球起因、出手和结果都至少覆盖 80% 才达标。使用公开评分程序和本地冻结参考，仅作单场诊断。</p>
+<p>缩略图取实际文件，标注各自的播放秒数。图片只能说明该瞬间在不在片中，连续覆盖率由评分程序计算。点击剪法看整片，点击区间跳到相应段。仅限本机研究。</p></footer>
+</main><script type="application/json" id="input">__REPORT__</script><script>
+__HELPERS__
+const choose=id('event'),bank=id('bank'),mode=id('method');
+for(const [key,v] of Object.entries(data.banks))bank.add(new Option(v.label+' · '+v.edits.uncut.cuts.length+' 段',key))
+for(const e of data.events)choose.add(new Option(e.key+'　'+e.side+'　'+num(e.center)+' 秒',e.key));
+choose.value='E15';
+function evidence(b,e){
+ const rows=b.edits.uncut.cuts.map((c,i)=>({c,i})).filter(v=>v.c[0]<e.b&&v.c[1]>e.a);
+ if(!rows.length)return '<p>未进入初选，无法通过裁短找回。</p>';
+ return rows.map(({c,i})=>{
+   const row=which=>{
+    const q=b.allocation[which],rs=q.ranking.map((x,j)=>({...x,rank:j+1})).filter(x=>x.index===i);
+    const desc=rs.map(x=>(x.edge?'尾':'头')+x.depth+'　'+pct(x.safe)+' · 第 '+x.rank+' 位'+(x.rank<=q.required?'　剪掉':'　保留'));
+    return '<section><h4>'+b.edits[which].label+'　共剪 '+q.required+' 块</h4><p>保留 '+range(b.edits[which].cuts[i])+'</p><div class="side">'+(desc.map(z=>'<span>'+z+'</span>').join('')||'起止存疑，全段保留')+'</div></section>'
+   };
+   return '<div class="item"><b>第 '+(i+1)+' 段　'+range(c)+'</b>　原定位保留 '+range(b.edits.locator.cuts[i])+row('one')+row('two')+'</div>'
+ }).join('')
+}
+function show(){
+ const e=data.events.find(y=>y.key===choose.value),b=data.banks[bank.value],book=b.edits;
+ const methods={main:['uncut','locator','one','two'],shift:['uniform','locator_shift','one_shift','two_shift'],equal:['uniform','locator','one','two']};
+ const list=methods[mode.value].map(k=>book[k]);
+ document.querySelectorAll('[data-event]').forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.event===e.key)));
+ const good=list.filter(v=>v.info[e.key].ok).map(v=>v.label);
+ id('lead').innerHTML='<div class="headline"><strong>'+e.key+'　'+(good.length?good.join('、')+' 达标':'所列成片均未达标')+'</strong>'+seek(data.source,Math.max(0,e.a-1.5),e.b+1.5,'查看原片')+'</div><div class="summary">原片 '+range([e.a,e.b])+'　·　出手 '+num(e.center)+' 秒　·　裁短版均为 '+num(book.locator.seconds)+' 秒</div>';
+ const origin='<div class="grid data source"><div class="cell"><h3>原片</h3><p>'+e.side+'</p></div>'+e.frames.map((p,i)=>thumb(p,i,true)).join('')+'<div class="extra"><b>本地参考范围</b>　'+range([e.a,e.b])+'</div></div>';
+ id('rows').innerHTML=origin+list.map((r,i)=>{
+  const m=r.info[e.key],text=m.ok?'达标':!m.spans.length?'未剪入':'未达标';
+  const links=m.spans.map(s=>seek(r.file,...s.out,range(s.src))).join(' / ')||'未覆盖参考范围';
+  return '<div class="grid data '+(i===3?'new':'')+'"><div class="cell"><div class="shot"><h3><a href="'+r.file+'" target="_blank" rel="noopener">'+r.label+'</a></h3><b class="'+(m.ok?'yes':'no')+'">'+text+'</b></div><p>'+links+'</p><p>全片 '+num(r.seconds)+' 秒 · '+r.passed+' 球</p><p>本地分 '+r.score.toFixed(2)+'</p></div>'+m.frames.map((p,j)=>thumb(p,j,false)).join('')+'<div class="extra">'+bars(m.coverage)+'<small>'+(m.match?'匹配 '+range(m.match):'未匹配到连续画面')+'</small></div></div>';
+ }).join('');
+ id('prob').innerHTML=evidence(b,e);
+ id('links').innerHTML=Object.values(book).map(r=>'<a href="'+r.file+'" target="_blank" rel="noopener">'+r.label+' ↗</a>').join('');
+}
+function step(delta){choose.selectedIndex=(choose.selectedIndex+delta+choose.length)%choose.length;show()}
+id('prev').onclick=()=>step(-1);id('next').onclick=()=>step(1);choose.onchange=show;bank.onchange=show;mode.onchange=show;
+for(const t of document.querySelectorAll('[data-event]'))t.onclick=()=>{choose.value=t.dataset.event;show()};
+show();
+</script></body></html>

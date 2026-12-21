@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>HighlightJEV · 三類剪輯試片</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f6f2;margin:0 auto;max-width:1080px;padding:32px 4vw 70px;font:16px/1.55 system-ui,sans-serif;color:#152f37}
+h1{font-size:clamp(26px,4vw,40px);margin:5px 0}h2{font-size:clamp(17px,3vw,23px);margin:0}p,footer{color:#4b646a}article{background:white;border-radius:12px;padding:clamp(14px,2vw,26px);margin-top:26px;border:1px solid #dce5e4}header{display:flex;align-items:center;gap:14px}span{font-weight:bold;color:#006654;background:#e0f5ec;border-radius:4px;padding:2px 9px}strong{margin-left:auto;font-variant-numeric:tabular-nums}.cols{display:grid;grid-template-columns:1.9fr 1fr;gap:16px}video{width:100%;display:block;background:#172629;aspect-ratio:16/9;border-radius:6px}.cuts{overflow:auto;max-height:330px}button{display:block;text-align:left;border:none;border-bottom:1px solid #e1eae9;background:white;color:#234044;font:14px/1.7 system-ui;width:100%;padding:8px;cursor:pointer}time{margin-right:12px;color:#177868;font-variant-numeric:tabular-nums;font-weight:700}button:hover,button.active{background:#e4f5ee}footer{font-size:13px;margin-top:14px}a{color:#09664b}small{font-weight:700;color:#09664b;letter-spacing:.08em}@media(max-width:780px){.cols{display:block}.cuts{max-height:175px;margin-top:10px}header{gap:7px}article{margin-top:16px}}
+</style>
+<small>HIGHLIGHTJEV 　 FRONTIERCUTBENCH</small>
+<h1>三類任務的首題試剪</h1>
+<p>點選剪輯點跳至成片對應位置。時間以分、秒顯示。首題用於開發和查錯，尚無官方得分。限授權帳號本地學術研究。</p>
+<!--ITEMS-->
+<script>
+for (let a of document.querySelectorAll('article')){
+  const v=a.querySelector('video'), rows=Array.from(a.querySelectorAll('button'));
+  for (let b of rows) b.onclick=()=>{
+    for (let el of document.querySelectorAll('video')) if (el!==v) el.pause();
+    v.currentTime=Number(b.dataset.t);v.play().catch(()=>{});
+  };
+  v.addEventListener('timeupdate',()=>rows.forEach((b,i)=>b.classList.toggle('active',
+    v.currentTime>=Number(b.dataset.t)&&(!rows[i+1]||v.currentTime<Number(rows[i+1].dataset.t)))));
+}
+</script>
+</html>

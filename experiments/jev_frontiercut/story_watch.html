@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<title>逐段看 JEV 怎样选片 · HighlightJEV</title>
+<style>
+:root{--ink:#122f39;--teal:#00695d;--dim:#4b636d;--faint:#eef4f1;--rule:#cfddd8;--red:#aa4126;--grey:#77878c;--gold:#a06a1a}
+*{box-sizing:border-box}
+body{font:15px/1.5 system-ui,"Noto Sans CJK SC",sans-serif;color:var(--ink);background:#f8faf8;margin:0;font-variant-numeric:tabular-nums}
+main{width:min(1150px,94%);margin:0 auto;padding:20px 0 45px}
+header,.flex,nav,#key,.controls,.line,figure div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+header,.line{justify-content:space-between}
+header{border-bottom:1px solid var(--rule);padding-bottom:13px}
+.brand{font-size:13px;letter-spacing:.45px;font-weight:700;color:var(--teal)}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(23px,3vw,31px);letter-spacing:-.4px}h2{font-size:19px}
+label,.small,footer,figcaption{font-size:13px;color:var(--dim)}
+label{display:grid;gap:4px}
+button,select{font:inherit;font-size:14px;background:white;min-height:37px;border:1px solid #aabfba;border-radius:5px;color:var(--ink);padding:5px 10px;cursor:pointer;max-width:100%}
+button:hover,button:focus-visible,button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+a,summary{color:var(--teal);font-weight:650}
+a{ text-underline-offset:4px}
+button,select,a,summary{touch-action:manipulation}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d49b47;outline-offset:2px}
+#summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--rule);background:white;border-radius:8px;margin-top:16px}
+.mode{padding:11px 16px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 8px}
+.mode+.mode{border-left:1px solid var(--rule)}.mode b{font-size:16px}.mode strong{font-size:22px;color:var(--teal)}
+.mode .small{grid-column:1/-1}
+.status{color:var(--teal);font-weight:650}.absent{color:#647982}.review{color:var(--red)}
+#desc{margin:7px 0 12px}
+#timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(9px,1fr));gap:2px;margin:6px 0 9px}
+#timeline button{padding:0;min-height:20px;border-radius:2px;background:#dae5e1;border:none}
+#timeline button.partial{background:#b76827}
+#timeline button.all{background:var(--teal)}
+#timeline button[aria-current=true]{outline:2px solid #0e283c;outline-offset:1px;position:relative;z-index:1}
+#timeline button:hover{background:var(--ink)}
+#legend{display:flex;gap:7px 14px;flex-wrap:wrap;align-items:center}
+.dot{display:inline-block;width:9px;height:9px;border-radius:2px;background:#dae5e1;margin-right:5px}
+.dot.partial{background:#b76827}.dot.all{background:var(--teal)}
+nav{gap:6px}#current{font-weight:600}
+#framebox{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:11px 0}
+#framebox img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#112831;border-radius:3px}
+figcaption{text-align:center}
+#spoken{font-size:14px;line-height:1.5;margin:0 0 13px;background:var(--faint);border-left:3px solid var(--teal);padding:8px 12px;max-height:102px;overflow:auto;overflow-wrap:anywhere}
+#table{display:grid;grid-template-columns:1.05fr repeat(3,1.5fr);align-items:stretch;gap:0;background:white;margin:7px 0;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.cell{padding:6px 13px;border-top:1px solid #e1e9e6;min-width:0}
+.head{color:#fff;background:var(--ink);border:0;font-weight:600;font-size:14px}
+.where{font-size:14px;background:var(--faint);font-weight:650}
+.qrow{display:flex;align-items:center}
+.qrow button{font-weight:600;background:none;min-height:28px;border:none;border-radius:2px;text-align:left;font-size:14px;color:var(--teal);padding:1px 2px;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px}
+.qrow button[aria-pressed=true],.qrow button:hover{background:var(--teal);color:#fff}
+.values{display:flex;align-items:center;font-size:13px;gap:12px}
+.bar{display:flex;height:7px;flex:1;background:#e4ebe8;border-radius:2px;overflow:hidden}
+.bar span:nth-child(1),.dot.yes{background:var(--teal)}.bar span:nth-child(2),.dot.no{background:var(--red)}.bar span:nth-child(3),.dot.na{background:var(--grey)}
+.numbers{display:flex;gap:7px;white-space:nowrap;color:#546870}
+.numbers b{color:var(--ink)}
+#question{border:1px solid var(--rule);padding:13px;background:white;border-radius:6px;margin:12px 0;overflow-wrap:anywhere}
+#question p{margin-top:6px;font-size:14px}
+summary{cursor:pointer}details{margin:10px 0}details p{margin-top:5px;color:var(--dim)}
+footer{border-top:1px solid var(--rule);padding-top:10px;line-height:1.7}
+[hidden]{display:none!important}
+@media(max-width:860px){#framebox{grid-template-columns:repeat(4,minmax(0,1fr))}.mode{padding:8px;grid-template-columns:1fr}.values{display:grid;gap:3px}.numbers{justify-content:space-between;gap:2px}.cell{padding:6px}.controls{gap:8px}.mode b{font-size:14px}}
+@media(max-width:560px){body{font-size:14px}main{width:95%;padding-top:10px}#table{grid-template-columns:1fr repeat(3,1.16fr)}.cell{padding:5px 4px}.head,.qrow button,.where{font-size:12px}.numbers{font-size:11px;gap:1px}.small,.mode .small,figcaption,footer{font-size:12px}.mode strong{font-size:18px}.mode{padding:6px}.mode b{font-size:13px}.controls select{font-size:13px;padding:5px}#timeline button{min-height:16px}.flex,nav{gap:5px}h2{font-size:17px}#lead{font-size:14px}#feature{flex-wrap:wrap}#current{max-width:160px}#legend{gap:4px 9px}.line{gap:6px}}
+</style>
+</head>
+<body><main>
+<header><div><div class="brand">HighlightJEV　/　FrontierCutBench　·　本机开发核对</div><h1>同一段素材，分开问会换片吗？</h1></div>
+<div class="controls">
+<label>原片<select id="film"><option value="P08">P08 电影</option><option value="P05">P05 访谈</option></select></label>
+<label>问题来源<select id="source"><option value="aaa">自动填题</option><option value="mmm">手写题目</option></select></label>
+<label id="ruleLabel" hidden>选片规则<select id="rule"><option value="original">保留关键词</option><option value="none">移除关键词</option></select></label>
+</div></header>
+<section id="summary" aria-label="完整剪单对比"></section>
+<div class="small" id="desc"></div>
+<div class="line"><h2>按原片顺序查看候选</h2>
+<div class="small" id="legend"><span><i class="dot all"></i>都选且用途相同</span><span><i class="dot partial"></i>选片或用途有差异</span><span><i class="dot"></i>都没选</span></div></div>
+<div id="timeline" aria-label="候选片段"></div>
+<div class="line" id="feature"><nav>
+<button id="prev" aria-label="上一个候选">‹</button><select id="current" aria-label="当前候选"></select><button id="next" aria-label="下一个候选">›</button>
+<button id="diff">下一处分歧</button></nav>
+<div class="flex"><span id="lead"></span><a id="video" target="_blank" rel="noopener noreferrer">播放原片区间 ↗</a></div></div>
+<div id="framebox"></div>
+<div id="spoken" tabindex="0"></div>
+<div class="line"><h2>Valen 给出的判断</h2><div id="key" class="small"><span><i class="dot yes"></i>是</span><span><i class="dot no"></i>否</span><span><i class="dot na"></i>不确定</span><span>各项为百分比，粗体为最高项</span></div></div>
+<div id="table"></div>
+<div class="small">点问题名称查看完整题干。每题轮换三次选项后取平均，显示值四舍五入。选片程序读取未舍入的概率。</div>
+<div id="question"></div>
+<details><summary>候选附近还给了哪些话</summary><p id="before"></p><p id="after"></p></details>
+<details><summary>三种设置与选片规则</summary><p id="why"></p><p id="how"></p><p id="goal"></p></details>
+<footer>每格表示一个候选，宽度不代表时长。仅限本机核对，不供盲评者使用。开发回访点仅用于检查已生成的时间区间，不能代替观众判断或官方评价。表中前向时间为本机归档累计前向耗时，不含初始化和渲染。</footer>
+</main>
+<script type="application/json" id="archive">__REPORT__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id),db=JSON.parse(el("archive").textContent);
+const styles=["joint","masked","split"],names=["一起问","限制题间读取","分两次问"];
+let code,film,trial,rule,ix=0,selected,groups,roles,active;
+function add(parent,tag,cl,text){
+ const item=document.createElement(tag);
+ if(cl)item.className=cl;
+ if(text!==undefined)item.textContent=text;
+ parent.appendChild(item);return item;
+}
+function time(s){return new Date(Math.round(s*1000)).toISOString().slice(11,19)}
+function stamp(i){return String(i+1).padStart(3,"0")+" · "+time(film.media[i].start)}
+function supports(style,i,role){
+ const [yes,no,unknown]=trial.variants[style].scores[i][roles.indexOf(role)];
+ return yes>Math.max(no,unknown);
+}
+function query(role){
+ active=role;
+ for(let b of el("table").querySelectorAll("button"))b.setAttribute("aria-pressed",String(b.dataset.role===role));
+ const box=el("question"),entry=trial.questions[role];
+ box.replaceChildren();
+ add(box,"b","status",film.roles[role]+"　/　原始问题");
+ add(box,"p","",entry.instructions);
+ for(const [k,t] of [["yes","是"],["no","否"],["unclear","不确定"]])add(box,"p","small",t+"　"+entry.criteria[k])
+}
+function render(i,focus){
+ ix=i;el("current").value=String(i);
+ let media=film.media[ix],who=selected[ix],box=el("framebox");
+ for(const [j,b] of Array.from(el("timeline").children).entries())b.setAttribute("aria-current",String(j===ix));
+ box.replaceChildren();
+ for(const [url,sec,preview] of media.images){
+   const f=add(box,"figure"),a=add(f,"a");a.href=url;a.target="_blank";a.rel="noopener noreferrer";
+   const im=add(a,"img");im.src=preview;im.alt="模型输入　"+sec.toFixed(2)+" 秒";im.decoding="async";
+   add(f,"figcaption","",sec.toFixed(2)+" s")
+ }
+ el("video").href=film.source+"#t="+media.start.toFixed(3)+","+media.end.toFixed(3);
+ el("lead").textContent=media.start.toFixed(2)+"–"+media.end.toFixed(2)+" 秒";
+ el("spoken").textContent="段内转写　"+(media.asr.inside||"无");el("spoken").scrollTop=0;
+ el("before").textContent="前文　"+(media.asr.before||"无");
+ el("after").textContent="后文　"+(media.asr.after||"无");
+ const t=el("table"); t.replaceChildren();
+ for(let v of ["问题",...names])add(t,"div","cell head",v);
+ add(t,"div","cell where","入选用途");
+ for(let [idx,v] of who.entries()){
+    let review=code==="P08"&&v&&!supports(styles[idx],ix,v);
+    add(t,"div","cell where "+(review?"review":v?"status":"absent"),v?film.roles[v]+(review?" · 待核":""):"未入选");
+ }
+ for(const [n,r] of roles.entries()){
+   const btn=add(add(t,"div","cell qrow"),"button","",film.roles[r]);
+   btn.dataset.role=r;btn.onclick=()=>query(r);
+   for(let style of styles){
+     const p=trial.variants[style].scores[ix][n],cell=add(t,"div","cell values"),bar=add(cell,"div","bar"),digits=add(cell,"div","numbers");
+     cell.title=p.map((x,j)=>["是","否","不确定"][j]+" "+(100*x).toFixed(3)+"%").join("　");
+     for(let x of p){
+       add(bar,"span").style.width=(100*x)+"%";
+       add(digits,x===Math.max(...p)?"b":"span","",String(Math.round(100*x)))
+     }
+   }
+ }
+ query(focus&&roles.includes(active)?active:who.find(x=>x)||roles[0]);
+}
+function load(reset){
+ const i0=ix;
+ code=el("film").value;film=db[code];trial=film.inputs[el("source").value];roles=Object.keys(film.roles);
+ el("ruleLabel").hidden=code!=="P05";rule=code==="P05"?el("rule").value:"original";
+ const summary=el("summary");summary.replaceChildren();
+ for(const [n,style] of styles.entries()){
+   const v=trial.variants[style],s=v.stats[rule],cost=v.cost,div=add(summary,"section","mode");
+   add(div,"b","",names[n]);add(div,"strong","",s.valid?s.whole+(code==="P08"?" / 9":" / 49"):"无可行剪单");
+   add(div,"div","small",(s.valid?s.seconds.toFixed(1)+" 秒　":"")+cost.calls+" 次请求　前向 "+cost.forward_s.toFixed(1)+" 秒");
+   if(code==="P08"&&s.valid){
+     const taken=v.chosen[rule],agreed=taken.filter((k,i)=>k&&supports(style,i,k)).length;
+     add(div,"div","small","用途获肯定 "+agreed+" / "+taken.filter(Boolean).length+" 段");
+   }
+ }
+ let menu=el("current"),timeline=el("timeline");menu.replaceChildren();timeline.replaceChildren();
+ selected=film.media.map((_,i)=>styles.map(s=>trial.variants[s].chosen[rule][i]));
+ groups=selected.map(arr=>new Set(arr).size>1?"partial":arr[0]?"all":"");
+ let count=0;
+ for(const [j,g] of groups.entries()){
+   const label=stamp(j)+(g==="partial"?"　有差异":g?"　都选":"");
+   const b=add(timeline,"button",g);b.title=label;b.setAttribute("aria-label",label);b.onclick=()=>render(j,true);
+   add(menu,"option","",stamp(j)).value=String(j);
+   if(g==="partial")count++
+ }
+ const term=code==="P08"?"完整保留的剧情回访点":"正确章节中完整保留的原声例句";
+ el("desc").textContent="上表统计"+term+"。共 "+film.media.length+" 段候选，"+count+" 段的入选或用途有差异。每段提供相同的 8 张原帧和转写。"+(code==="P08"?"标记“待核”表示程序选入这段，但对应问题的“是”没有单独排第一。":"");
+ el("why").textContent="一起问时，所有选择题共用画面和转写，彼此可读。限制题间读取只隔开完整注意力层，仍可能互相影响。分两次问时，"+(code==="P08"?"六道剧情题和两道辅助题":"三道章节题和两道辅助题")+"分别提交，每次都重新读取同一组输入。";
+ el("how").textContent=code==="P08"?"程序对每个剧情用途计算「是」减去「否」和「不确定」中较高的一项，再结合可懂性、素材资格、次序、相邻奖励和总时长选片。一个回答不能单独决定入选。":"程序检查嘉宾身份和语句边界，按章节相关性、必要性、连续性和时长选择原声。"+(rule==="original"?"本组也要求命中关键词，并把命中数量计入得分。":"本组移除了关键词的入选限制和加分。");
+ el("goal").textContent="原始任务说明　"+trial.goal;
+ el("diff").disabled=!count;
+ let i=groups.indexOf("partial");if(i<0)i=groups.indexOf("all");if(i<0)i=0;
+ render(reset?i:i0,!reset);
+}
+el("film").onchange=()=>load(true);el("source").onchange=el("rule").onchange=()=>load(false);
+el("prev").onclick=()=>render((ix+groups.length-1)%groups.length,true);
+el("next").onclick=()=>render((ix+1)%groups.length,true);
+el("current").onchange=e=>render(Number(e.target.value),true);
+el("diff").onclick=()=>{for(let j=1;j<=groups.length;j++){let k=(ix+j)%groups.length;if(groups[k]==="partial"){render(k,false);break}}};
+load(true);
+</script></body></html>

@@ -1,0 +1,47 @@
+{
+  "benchmark_score": null,
+  "dataset": "TVSum local exercise only",
+  "role": "part0",
+  "max_position_difference": 0.19040984091403523,
+  "seal": "af2a639f29197e8b259d451763f1ab942159cc87f8819a8fb0db120b7aa907b3",
+  "control": "fdafc8795f71d2680bdf36661c1f5d14d20e1ad868ab76421e788079b313f9ce",
+  "protocol": "cbdfce42a4fba5bc87d406948982cf4c3d548225b76fe719ff4baceb28ea3ca3",
+  "code": "eca1cd53aa4df194bec20da6cd603e5e28ec28be6726883fa070d386892ab756",
+  "plan": {
+    "assignments": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        6
+      ]
+    ],
+    "cuts": [
+      [
+        34.21,
+        51.07
+      ],
+      [
+        84.84,
+        122.59
+      ]
+    ],
+    "seconds": 54.61,
+    "duration_ok": true
+  },
+  "cost": {
+    "calls": 11,
+    "questions": 44,
+    "preprocess_s": 0.7002909232396632,
+    "forward_s": 2.1133349682204425,
+    "elapsed_s": 2.8516372174490243,
+    "logical_tokens": 9821,
+    "visual_tokens": 1848
+  }
+}

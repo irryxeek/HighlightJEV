@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>哪一段能交代结局？ · HighlightJEV</title>
+<style>
+:root{color-scheme:light;--ink:#152b39;--green:#036c64;--mid:#4a6472;--orange:#9d481c;--line:#d2ddde;--paper:#f6f6f3;--pale:#ddf1eb}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.64 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}main,header{width:min(1180px,92%);margin:auto}header{padding:34px 0 20px}h1,h2,h3,p{margin:0}h1{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.04em;line-height:1.35;margin:8px 0 6px}h2{font-size:1.27rem}h3{font-size:1rem}small,.fine{font-size:.87rem;line-height:1.6;color:var(--mid)}
+.kicker{color:var(--green);font-weight:700;font-size:.82rem;letter-spacing:.06em}select,button,a{font:inherit;color:inherit}button,select{cursor:pointer}a{color:var(--green);text-underline-offset:3px}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #1472c0;outline-offset:2px}
+.tools{display:grid;grid-template-columns:1fr 1.15fr;gap:16px;padding-bottom:18px}label{display:grid;gap:6px;font-weight:600;font-size:.9rem;min-width:0}select{width:100%;min-width:0;padding:10px 12px;border:1px solid #a9bcbc;background:white;border-radius:5px;font-size:1rem;font-weight:500}
+.report{background:#153b43;color:white;border-radius:9px;padding:18px 24px;display:grid;grid-template-columns:1.22fr 1fr 1fr 1fr;gap:22px} .report b{display:block;font-size:1.8rem;letter-spacing:-.02em}.report span{color:#c8e6e5;font-size:.88rem}.report>div+div{border-left:1px solid #456269;padding-left:20px}.lead{margin:15px 0 27px}
+.films{display:grid;grid-template-columns:1fr 1fr;gap:18px}.film,section,details{min-width:0;padding:18px;border:1px solid var(--line);border-radius:7px;background:white}section,details{margin-top:18px}.film .still{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin:14px 0 8px} img{display:block;aspect-ratio:16/9;object-fit:contain;width:100%;background:#101820}figure{min-width:0;margin:0}figcaption{font-size:.79rem;color:var(--mid);margin-top:3px}.film p{font-size:.93rem;margin:6px 0}.film .links{margin-top:14px}.links{display:flex;flex-wrap:wrap;gap:12px;font-size:.91rem} .sources{margin:8px 0 10px;display:flex;gap:5px;flex-wrap:wrap}.tag{padding:3px 8px;border-radius:4px;background:var(--pale);color:#03564c;font-size:.85rem}.muted{background:#edf1f2;color:var(--mid)}.pick{background:#e6f2f1;color:var(--green)}.cut{color:var(--orange);background:#f8ede7}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}.track{position:relative;height:18px;border-radius:3px;background:#e9eeee;margin:9px 0}.track i{position:absolute;height:100%;background:var(--green)}.track i:last-child{background:#b75628}.track-top{margin-top:21px}.marks{display:flex;gap:3px;justify-content:space-between;font-size:.8rem;color:var(--mid)}
+.beats{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:5px;margin:8px 0 17px}.beats button{display:grid;gap:2px;align-content:start;min-width:0;font-size:.84rem;padding:4px;border-radius:4px;border:2px solid transparent;background:#eef2f2}.beats button[aria-pressed=true],.beats button:hover{border-color:var(--green);color:var(--green);background:var(--pale)}.beats button.new{border-bottom-color:#ad4a1d}.beats span{text-align:left}.detail-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 5px;margin:12px 0}.transcript{font:1.04rem/1.6 Georgia,"Noto Serif CJK SC",serif;background:var(--paper);padding:13px;overflow-wrap:anywhere;margin:12px 0}summary{font-weight:650;cursor:pointer}.opts{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin-top:12px}.opts button{background:#f6f8f8;text-align:left;padding:9px 6px;border:1px solid var(--line);border-radius:4px;min-width:0}.opts button[aria-pressed=true],.opts button:hover{background:var(--pale);border-color:#32867b}.opts small{display:block;font-size:.76rem}.low{color:var(--orange)}footer{margin:24px 0 56px}#focus{scroll-margin:12px}
+@media(max-width:960px){.beats{grid-template-columns:repeat(6,minmax(0,1fr))}.opts{grid-template-columns:repeat(5,minmax(0,1fr))}.report{padding:15px 14px;gap:10px}.report>div+div{padding-left:12px}.report b{font-size:1.4rem}}
+@media(max-width:680px){header{padding-top:22px}body{font-size:15px}.tools,.films{grid-template-columns:1fr}.report{grid-template-columns:repeat(2,minmax(0,1fr))}.report>div:nth-child(3){border-left:0;padding:0}select{font-size:.88rem}.beats{grid-template-columns:repeat(4,minmax(0,1fr))}.film,section,details{padding:13px}.opts{grid-template-columns:repeat(3,minmax(0,1fr))}.detail-grid{grid-template-columns:1fr 1fr}.opts small{font-size:.69rem}.marks{font-size:.68rem}.report b{font-size:1.24rem}.report span{font-size:.78rem}}
+@media(max-width:430px){.marks span:nth-child(2),.marks span:nth-child(4){display:none}.tools{grid-template-columns:minmax(0,1fr)}.opts button small{overflow-wrap:anywhere}.report{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head>
+<body>
+<header>
+<div class="kicker">HighlightJEV　/　P08　·　电影摘要　/　本机复核</div>
+<h1>谁决定电影的最后一段？</h1>
+<p>同一部电影，186 个候选，11 个叙事位置，合成 5 个连续播放块。对照两版剪辑，看看保住结尾时换掉了哪些镜头。</p>
+</header>
+<main>
+<div class="tools">
+<label>输入给 Valen 的转写<select id="mode"></select></label>
+<label>与原联合选择比较<select id="policy"></select></label>
+</div>
+<div class="report" id="report"></div>
+<p class="lead" id="lead" aria-live="polite"></p>
+<div class="films" id="films"></div>
+<section>
+<div class="head"><h2>在原片上保留了哪些段落？</h2><small>深绿为前四块，橙色为最后一块</small></div>
+<div id="tracks"></div>
+</section>
+<section>
+<h2>逐项看剪辑依据</h2>
+<p class="fine">按成片顺序排列。点击任一帧查看该候选的八张输入图和实际转写。橙色下边线标出另一版没有使用的候选。</p>
+<div id="beats"></div>
+<div id="focus"></div>
+</section>
+<details id="drawer">
+<summary>检查 46 个可行结尾和它们的分数</summary>
+<p class="fine">按片尾题的排序分排列。每格显示候选编号、肯定概率、以此收尾时 11 项的最大效用。效用合计考虑时间位置，衡量程序的取舍。点击回看候选。</p>
+<div id="opts" class="opts"></div>
+</details>
+<footer class="fine">仅限本机科研核对。九处对白是同一部开发电影的检查点，不能代表完整剧情或官方得分。位置按原片时间标注，编号从 0 开始。原片、转写和导出视频保留在本机。浏览器对本机视频链接的支持取决于文件权限与解码能力。</footer>
+</main>
+<script>
+"use strict";
+const store=/*DATA*/;
+const $=id=>document.getElementById(id);
+const modeNames={brief:"分块标记 · 前后各 5 秒",short:"原格式 · 前后各 5 秒",long:"原格式 · 前后各 60 秒",marked:"分块标记 · 前后各 60 秒",only:"分块标记 · 只给本段"};
+const baseNames={joint:"11 项联合选",unpenalized:"联合选，去掉末项时间扣分",jev:"JEV 先定结尾",latest:"程序用最晚结尾"};
+const variants={guard:"优先保留旧镜头",slack:"允许相差 0.4 秒",both:"容差内保护旧镜头"};
+const methods={...baseNames};
+for(const name of ["jev","latest"])for(const choice in variants)methods[name+"_"+choice]=baseNames[name]+" · "+variants[choice];
+const roles={identity:"人物",goal:"目标",conflict:"冲突",choice:"选择",consequence:"后果",ending:"结局"};
+const number=(x,p=2)=>Number(x).toFixed(p), pct=x=>number(100*x,1)+"%";
+const clock=x=>[Math.floor(x/3600),Math.floor(x/60)%60,Math.floor(x)%60].map(s=>String(s).padStart(2,"0")).join("∶");
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const buttonGroup=(el,dict,cond)=>{el.replaceChildren();for(const key in dict)if(cond(key))el.add(new Option(dict[key],key))};
+const phrase=name=>esc(name==="已故的答复"?"琴师已故的答复":name);
+const picture=(id,num)=>'<img alt="候选 '+id+' 的第 '+(num+1)+' 张输入帧" src="'+store.sources[id].pictures[num][1]+'">';
+const frame=(id,num)=>'<figure>'+picture(id,num)+'<figcaption>'+clock(store.sources[id].pictures[num][0])+' · 第 '+(num+1)+' 张</figcaption></figure>';
+const video=(url,at,text)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'#t='+number(Math.max(0,at),3)+'">'+text+' ↗</a>';
+const tags=names=>names.map(n=>'<span class="tag">'+phrase(n)+'</span>').join('')||'<span class="tag muted">未保住核对对白</span>';
+const attr=k=>store.records[$("mode").value][k];
+function film(k,name){
+ const a=attr("films")[k], p=a.probability;
+ return '<div class="film"><div class="kicker">'+name+' · 末项 '+a.last+'</div><h2>'+methods[k]+'</h2><div class="still">'+frame(a.last,1)+frame(a.last,6)+'</div>'+
+ '<p>片尾题回答　能 '+pct(p.yes)+'　不能 '+pct(p.no)+'　不确定 '+pct(p.unclear)+'</p>'+
+ '<div class="sources">'+tags(a.seen)+'</div><div class="links">'+video(a.movie,0,'看全片 '+number(a.duration,3)+' 秒')+video(a.movie,a.position,'跳到收尾块')+'</div></div>';
+}
+function track(movie,label){
+ const a=movie.cuts.map(([s,e])=>'<i style="left:'+pct(s/store.length)+';width:'+(100*(e-s)/store.length).toFixed(5)+'%" title="'+clock(s)+' 至 '+clock(e)+'"></i>');
+ return '<p class="fine track-top">'+label+'</p><div class="track">'+a.join("")+'</div>';
+}
+function beats(movie,other,name){
+ return '<h3 style="margin-top:12px">'+name+'</h3><div class="beats">'+movie.beats.map((id,i)=>
+ '<button type="button" data-id="'+id+'" class="'+(other.beats.includes(id)?'':'new')+'" aria-pressed="false">'+picture(id,3)+'<span>'+id+' '+roles[store.roles[i][0]]+'</span></button>').join('')+'</div>';
+}
+function focusOn(id,move=true){
+ const item=store.sources[id],q=attr("options")[id],quote=esc(item.quote);
+ const status=q?'若固定此结尾，前十项的最大效用为 '+number(q.before,3)+'，结尾贡献 '+number(q.final,3)+'，合计 '+number(q.total,3)+'。片尾题肯定概率为 '+pct(q.yes)+'。':'这一候选不能在原来的严格时长下担任最后一项。';
+ document.querySelectorAll('[data-id]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.id===+id)));
+ $("focus").innerHTML='<div class="head"><h2>候选 '+id+'　'+clock(item.begin)+' – '+clock(item.end)+'</h2>'+video(store.source,item.begin,'从原片看这段')+'</div>'+
+ '<p class="fine">'+status+'</p><div class="detail-grid">'+item.pictures.map((_,i)=>frame(id,i)).join('')+'</div><h3>本段转写</h3><div class="transcript">'+(quote||'本段没有转写记录')+'</div>';
+ if(move){$("focus").tabIndex=-1;$("focus").focus({preventScroll:true});$("focus").scrollIntoView({block:'start'})}
+}
+function render(){
+ const key=$("policy").value,a=attr("films").joint,b=attr("films")[key],opt=attr("options");
+ const intersection=a.seen.filter(x=>b.seen.includes(x)), lost=a.seen.filter(x=>!b.seen.includes(x)), gain=b.seen.filter(x=>!a.seen.includes(x));
+ const changes=(label,items)=>items.length?label+items.map(x=>'「'+phrase(x)+'」').join('、')+'。':'';
+ const summary=[['末项候选编号',a.last+' → '+b.last],['与原剪相同',number(b.shared,1)+' 秒'],['核对对白数，共 9 句',a.seen.length+' → '+b.seen.length],['成片时长',number(b.duration)+' 秒']];
+ $("report").innerHTML=summary.map(([k,v])=>'<div><span>'+k+'</span><b>'+v+'</b></div>').join('');
+ $("lead").innerHTML=changes('新增',gain)+changes('未能保留',lost)+changes('两版都有',intersection)+(!a.seen.length&&!b.seen.length?'两版都没有保留九处核对对白。':'');
+ $("films").innerHTML=film("joint","原剪")+film(key,"对照");
+ $("tracks").innerHTML=track(a,"原联合剪法")+track(b,methods[key])+'<div class="marks">'+[0,.25,.5,.75,1].map(x=>'<span>'+clock(x*store.length)+'</span>').join('')+'</div>';
+ $("beats").innerHTML=beats(a,b,"原剪")+beats(b,a,"对照");
+ const order=Object.keys(opt).sort((i,j)=>opt[j].rank-opt[i].rank||opt[j].total-opt[i].total||i-j);
+ $("opts").innerHTML=order.map(i=>'<button data-id="'+i+'" aria-pressed="false"><b>'+i+'</b><small>'+pct(opt[i].yes)+' · '+number(opt[i].total,2)+'</small></button>').join('');
+ focusOn(b.last,false);
+}
+buttonGroup($("mode"),modeNames,k=>store.modes.includes(k));
+buttonGroup($("policy"),methods,k=>k!=='joint'&&k in attr("films"));
+$("policy").value="jev";
+for(const id of ["mode","policy"])$(id).addEventListener("change",render);
+document.addEventListener("click",e=>{const b=e.target.closest('[data-id]');if(b)focusOn(b.dataset.id)});
+render();
+</script></body></html>

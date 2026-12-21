@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>换掉这段会损失什么 · HighlightJEV</title>
+<style>
+__THEME__
+.filters{display:flex;align-items:end;flex-wrap:wrap;gap:10px;padding:10px 0}
+.filters label{color:var(--muted);font-size:13px;max-width:100%}
+.filters select{margin-top:4px;display:block;font-size:15px}
+#clips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:6px 0 15px}
+#clips a{font-weight:bold}#clips .note{display:block;margin:3px 0}
+#clips button{border:0;background:none;min-height:22px;text-align:left;padding:0;font-size:13px;text-decoration:underline;color:var(--teal)}
+#clips .selected{background:var(--tint);border-color:var(--teal)}
+#fixed.single{grid-template-columns:1fr}
+#fixed.single .frames{grid-template-columns:repeat(8,minmax(0,1fr))}
+#case{border-left:4px solid #b86538;background:#f9eee5;padding:9px;margin:12px 0}
+#scores .track{padding:6px 0}
+#options{margin-top:6px}
+details{margin-top:14px}
+@media(max-width:780px){#clips{grid-template-columns:1fr 1fr;gap:5px}#clips a{font-size:14px}
+#fixed.single .frames{grid-template-columns:repeat(4,minmax(0,1fr))}#clips .note{font-size:12px}
+.track{grid-template-columns:28% 1fr 1fr}.score{font-size:11px}.track .note{font-size:11px}
+.filters{gap:7px}.filters select{font-size:14px}.head button{font-size:13px}}
+</style></head>
+<body><main>
+<header><strong>HighlightJEV　/　原位换段</strong><small>本机开发题　·　Valen Decision 1.5 4B</small></header>
+<h1>换掉这一段，观众会少知道什么？</h1>
+<p>对照两个问题。先看每段能否提供有用信息，再看删掉它会不会损失独有信息。交换两段的展示顺序，只有备选两次都领先才能换入。每版初剪最多换一处。</p>
+<div class="filters">
+<label>素材<select id="film"><option value="P05">P05　访谈</option><option value="P08">P08　电影</option></select></label>
+<label>初剪<select id="base"></select></label><label>检查位置<select id="slot"></select></label><button id="next">下一个实际改动</button>
+</div>
+<section id="clips"></section>
+<div id="focus"></div><div id="case"></div>
+<div class="head"><h2>逐段判断</h2><div><button id="forward">先看原段</button> <button id="reverse">先看备选</button></div></div>
+<div class="pair" id="options"></div>
+<div id="scores"></div>
+<p class="note">各行显示肯定、否定、证据不足的概率（%）。两次展示都按原段与备选对齐。净分为肯定概率减去否定概率。严格版另要求两次都明确肯定备选、否定原段。</p>
+<details open><summary>同一段放两次，模型能看出替换没有损失吗？</summary>
+<p id="counts"></p><div id="single"></div><p class="note">两列对应完全相同的素材。问是否有独有信息，任一侧回答肯定都算误报。这组结果不参与剪辑。</p></details>
+<details open><summary>实际输入中保留的前后文</summary><div class="pair" id="fixed"></div></details>
+<details><summary>本处任务与问题原文</summary><p id="job"></p><div id="paper"></div></details>
+<footer>各段展示模型实际看到的八帧和对白。点击图片可在本机查看原帧。上方链接指向实际成片。回访例句或剧情只统计完整保留，不能代替独立观众判断或官方评分。</footer>
+</main><script>
+const DATA=__DATA__;
+const $=id=>document.getElementById(id),el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+const names={original:'保留原段',alternate:'备选胜出',disputed:'换序分歧',abstain:'未满足替换条件'};
+const labels={joint:'上轮合问',support:'本身有用',unique:'独有信息',supportSafe:'有用 · 严格',uniqueSafe:'独有 · 严格'};
+let data,arm,code,slot,item,flip=false;
+__COMMON__
+function probability(p){
+ const values=[p.yes,p.no,p.unclear],node=el('div',null,'score'),g=el('div',null,'stripe');
+ values.forEach((x,i)=>{const c=['yes','no','unclear'][i];if(i)node.append(' / ');
+  node.append(el(x===Math.max(...values)?'b':'span',(x*100).toFixed(1),c));
+  const bar=el('i',null,c);bar.style.width=(x*100)+'%';g.append(bar)
+ });node.append(g);return node
+}
+function table(target,head){
+ const t=$(target),row=el('div',null,'track');for(const title of head)row.append(el('strong',title));t.replaceChildren(row);return t
+}
+function add(t,title,p,q,color){
+ const c=el('div',null,'track');c.append(el('strong',title,color),probability(p),probability(q));t.append(c)
+}
+function display(){
+ slot=$('slot').value;item=data.slots[slot];$('clips').replaceChildren();
+ for(const k of ['','joint','support','unique','supportSafe','uniqueSafe']){
+  const r=data.clips[k?arm+'_'+k:arm],panel=el('div',null,'panel'+(slot===r.change?' selected':''));
+  const link=el('a',k?labels[k]:'初剪');link.href=r.uri;link.target='_blank';link.rel='noopener';
+  panel.append(link,el('span',r.whole+(code==='P08'?' 处剧情':' 条例句')+' · '+r.seconds.toFixed(1)+' 秒','note'));
+  if(r.change){const btn=el('button','换了第 '+(data.slots[r.change].index+1)+' 处');btn.onclick=()=>{$('slot').value=r.change;display()};panel.append(btn)}
+  else if(k)panel.append(el('span','沿用初剪','note'));
+  $('clips').append(panel)
+ }
+ $('focus').textContent='第 '+(item.index+1)+' 处　'+['support','unique'].map(k=>labels[k]+'题'+names[item.decisions[k]]).join('，')+'。';
+ const x=item.evidence.difference;
+ $('case').textContent='如果只换这一处，'+(code==='P08'?'完整剧情':'同章例句')+(x.delta===0?'数量持平':(x.delta>0?'增加 ':'减少 ')+Math.abs(x.delta))+'。新增 '+(x.gained.join('、')||'无')+'，失去 '+(x.lost.join('、')||'无')+'。仅供事后核对。';
+ const t=table('scores',['问题与对象','先原段，后备选','先备选，后原段']);
+ for(const k of ['support','unique']){
+  const [x,y]=item.raw.real[k].map(it=>it.scores);
+  add(t,labels[k]+' · 原段',x.A,y.B);add(t,labels[k]+' · 备选',x.B,y.A)
+ }
+ const counter=data.checks.unique,n=counter.counts;
+ $('counts').textContent='当前素材共 '+counter.total+' 组去重检查，'+((n.one_yes||0)+(n.both_yes||0))+' 组至少一个误报。';
+ const ctl=table('single',['重复内容','左侧回答','右侧回答']);
+ item.raw.duplicate.unique.forEach((r,i)=>add(ctl,i?'备选对备选':'原段对原段',r.scores.A,r.scores.B));
+ $('job').textContent=item.goal;showOrder();
+ const keep=Object.entries({before:'固定前段',after:'固定后段'}).filter(([k])=>item.parts[k]);
+ $('fixed').className='pair'+(keep.length===1?' single':'');$('fixed').replaceChildren(...keep.map(([k,title])=>block(title,item.parts[k])));
+}
+function change(key){
+ arm=$('base').value;const list=Object.entries(data.slots).filter(([k,v])=>v.base===arm);
+ $('slot').replaceChildren(...list.map(([k,v])=>new Option('位置 '+(v.index+1)+' · '+Math.round(data.blocks[v.parts.original].interval[0])+' 秒'+(data.changes.includes(k)?'　有改动':''),k)));
+ $('slot').value=key||list.find(([k])=>data.changes.includes(k))?.[0]||list[0][0];display();
+}
+function init(){
+ code=$('film').value;data=DATA[code];$('base').replaceChildren(...data.starts.map(k=>new Option(arms[k],k)));$('next').disabled=!data.changes.length;change();
+}
+$('next').onclick=()=>{const d=data.changes,k=d[(d.indexOf(slot)+1)%d.length];$('base').value=data.slots[k].base;change(k)};
+$('film').onchange=init;$('base').onchange=()=>change();$('slot').onchange=display;
+$('forward').onclick=()=>{flip=false;showOrder()};$('reverse').onclick=()=>{flip=true;showOrder()};
+for(const [k,t] of Object.entries(DATA.questions))$('paper').append(el('strong',labels[k]),el('p',t));
+init()
+</script></body></html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta name="description" content="HighlightJEV 如何把剪辑需求拆成选择题，让 Valen 判断片段，再由程序生成剪辑单。含三道试剪、真实概率和通用高光预筛实验。">
+<meta name="description" content="HighlightJEV 的剪辑流程与本地试验。先按需求逐段初剪，再分别测试定位剪点、换段和补对白。含真实问题、模型概率与成片核对结果。">
 <title>HighlightJEV · 从剪辑需求到成片</title>
 <style>
 *{box-sizing:border-box}
@@ -26,7 +26,8 @@ main{padding-bottom:30px}
 section{padding:34px 0 35px;border-top:1px solid var(--line)}
 section:first-child{border:0}
 h2{display:flex;gap:15px;margin:0 0 13px;font-size:clamp(21px,2.5vw,26px);line-height:1.5;color:#0b364a;align-items:baseline}
-h2 span{color:var(--green);font-size:.82em;letter-spacing:.03em}
+h2 span{color:var(--green);font-size:.82em;letter-spacing:.03em;white-space:nowrap;flex-shrink:0}
+h2,h3{text-wrap:balance}
 h3{color:#143e4c;font-size:19px;margin:24px 0 8px;line-height:1.55}
 p{margin:10px 0 14px}strong{color:#103949}
 small,.note,figcaption{font-size:14px;color:var(--gray);line-height:1.72}
@@ -87,6 +88,41 @@ ul.findings{list-style:none;padding:0;margin:20px 0 0}ul.findings li{border-left
 footer{padding-bottom:29px;color:#506b75;font-size:13px}
 footer div{padding-top:19px;border-top:1px solid var(--line)}
 footer a{float:right}
+.route-head{display:flex;align-items:center;gap:12px;margin:14px 0 10px;color:var(--gray);font-size:14px}
+.route-head b{font-size:14px;color:var(--green);white-space:nowrap}
+.route-head:after{content:"";flex:1;border-top:1px solid var(--line)}
+.route-head.lab b{color:var(--warm)}.route-head.lab:after{border-top:1px dashed #c39881}
+.split{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.split a{display:block;background:#fbf6ef;border-top:3px solid #cc8d5e;color:var(--ink);padding:12px 16px;line-height:1.6;text-decoration:none}
+.split a:hover,.split a:focus-visible{background:#ffeedc}
+.split strong,.split small{display:block}.split small{color:#864019;font-weight:650;margin-bottom:2px}
+.split span{display:block;font-size:14px;margin-top:4px;color:#475e66}
+.lane{display:flex;align-items:center;gap:10px;margin:12px 0 6px;padding:10px 16px;background:#edf6f5;line-height:1.55;font-size:14px}
+.lane b{color:#00695e}.lane span{flex:1}.lane a{font-weight:650}
+.editbox{border:1px solid var(--line);padding:14px 19px;margin:14px 0 20px}
+.editbox h3{margin-top:0}.editbox p:last-child{margin-bottom:0}
+.strip{display:grid;grid-template-columns:1fr 1fr 1.9fr 1fr 1fr;gap:3px;margin:14px 0 10px;text-align:center}
+.strip>div{background:#0d4654;color:#fff;padding:12px 4px;font-size:15px;line-height:1.45}
+.strip .trim{background:#e6eded;color:#506773}
+.strip small{display:block;color:inherit;font-size:13px}
+.storyline{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:9px;margin:14px 0}
+.storyline>div{background:#eff4f4;color:var(--ink);padding:11px 15px;font-size:15px;line-height:1.6}
+.storyline b,.storyline small{display:block}
+.storyline b{font-size:13px;color:var(--gray);margin-bottom:6px}
+.storyline .insert{background:#dcf3eb;border-inline:2px solid var(--green)}.storyline .insert b{color:#006159}
+.call{color:#374e57;font-size:15px;margin:14px 0 10px;padding:12px 15px;border-left:3px solid #ad6643;background:#fbf6ef}
+.call strong{color:#874321}
+.measure{color:#183e50;font-size:14px;line-height:1.6;margin:9px 0}
+.measure b{color:#006657}
+.demo{margin:16px 0 12px;border:0;padding:0;min-width:0}
+.demo legend{padding:0;font-size:15px;color:var(--gray);margin-bottom:7px}
+.demo input{position:absolute;inline-size:1px;block-size:1px;clip-path:inset(50%)}
+.demo label{cursor:pointer;display:inline-block;padding:6px 15px;background:#edf3f3;color:#224957;font-weight:650;font-size:14px}
+.demo input:checked+label{background:#00766c;color:white}.demo input:focus-visible+label{outline:3px solid #e19748;outline-offset:3px}
+.demo input[id=direct]:checked~.storyline .with,.demo input[id=direct]:checked~.with,
+.demo input[id=plus]:checked~.storyline .without,.demo input[id=plus]:checked~.without{display:none}
+.storyline .without{background:#f9ede4;border-inline:2px dashed #bc794d}.storyline .without b{color:#8e4020}
+.editbox .tab:last-child{margin-bottom:0}
 @media(max-width:790px){.flow{grid-template-columns:1fr}.arrow{height:32px;transform:rotate(90deg);line-height:1}
  .sources,.outputs{grid-template-columns:1fr 1fr}.flow article{padding:13px}.flow .mainnode hr{margin:10px 0 2px}
  .compare{grid-template-columns:1fr;gap:0}.bound{gap:12px}.qs{grid-template-columns:1fr}
@@ -102,7 +138,15 @@ footer a{float:right}
  .wide tr{border:1px solid var(--line);margin:9px 0 14px}.wide td{border:0;padding:7px 10px;text-align:left!important;white-space:normal!important}
  .wide td:first-child{background:#164958;color:#fff}.wide td+td:before{content:attr(data-label);display:block;font-size:12px;color:var(--green);font-weight:700}
  .wide tr:nth-child(odd){background:#fafcfc}.compare td,.compare th{font-size:13px;padding:8px 5px}}
+@media(max-width:690px){
+ .split,.storyline{grid-template-columns:1fr;gap:7px}.split a{border-top:none;border-left:3px solid #cc8d5e;padding:10px 13px}
+ .split small{display:inline;margin-right:10px}.split strong{display:inline}.lane{display:block}.lane span{display:block;margin:5px 0}
+ .strip>div{font-size:13px;padding:8px 2px}.strip small{font-size:12px}.editbox{padding:13px}
+ .route-head{gap:8px;font-size:13px}.route-head b{font-size:13px}
+ .storyline .insert{border-inline:none;border-left:3px solid var(--green)}}
 @media print{body{background:#fff;font-size:10pt}main,header,footer{padding-inline:0}header,header p,.over{background:#fff;color:#103949}
+ .strip,.storyline,.split,.lane,.editbox{break-inside:avoid}.lane a{display:none}
+ .demo legend,.demo label,.demo .without{display:none!important}.demo .with{display:block!important}
  nav,.switch,.js .switch,footer a,details{display:none} .qs{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1.1fr 25px 1fr 25px 1.05fr}.arrow{transform:none;height:auto}.sources,.outputs{grid-template-columns:1fr}section{padding-block:13px}h2,h3{break-after:avoid}
  [role=tabpanel][hidden]{display:block!important}table{font-size:9pt}.task,blockquote,.flow,.tab,.bound,tr{break-inside:avoid}.tab{overflow:visible}
  .js .task{margin-top:12px;border-top:1px solid var(--line)}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
@@ -110,36 +154,114 @@ footer a{float:right}
 </head>
 <body id="top">
 <header>
- <div class="over"><span>HIGHLIGHTJEV　/　研究设计</span><time datetime="2026-12-20">2026.12.20</time></div>
+ <div class="over"><span>HIGHLIGHTJEV　/　整体设计</span><time datetime="2026-12-21">更新于 2026.12.21</time></div>
  <h1>从剪辑需求到成片</h1>
- <p>把“该剪哪段”拆成一组可以看画面、查原话的选择题。Qwen 负责读需求，Valen 逐段作答，程序按答案和时长限制拼出成片。</p>
+ <p>初剪时，Valen 逐段判断素材是否符合要求。剪出第一版后，我们再试着让它判断在哪里切、换哪段、补哪句。下面用一场篮球赛、一段访谈和一部电影说明每一步。</p>
 </header>
-<nav aria-label="页内目录"><a href="#flow">01 整体框架</a><a href="#questions">02 决策问题</a><a href="#example">03 一次取舍</a><a href="#comparison">04 试剪结果</a><a href="#score">05 高光评分</a><a href="#check">06 怎样评测</a></nav>
+<nav aria-label="页内目录"><a href="#flow">01 整体框架</a><a href="#revise">02 二次剪辑</a><a href="#questions">03 初剪设问</a><a href="#example">04 一次取舍</a><a href="#comparison">05 初剪对照</a><a href="#score">06 高光预筛</a><a href="#check">07 本地评测</a></nav>
 <main>
 <section id="flow">
-<h2><span>01</span>谁读需求，谁决定留哪段</h2>
-<p>假如用户要找全篮下进球，一记压哨远投再精彩也要排除。剪访谈时，一句平静的解释可能恰好说清了转行原因。我们让决策模型 JEV 先判断每段素材能满足哪条要求，再据此取舍。</p>
+<h2><span>01</span>先选片，再检查初剪缺了什么</h2>
+<p>在 FrontierCutBench 的三道开发题上，默认初剪保持不变。我们分开验证两件事。初剪时，能否让 JEV 直接决定一个关键位置？初剪后，能否让它再裁剪、替换或补回缺少的内容？</p>
 <figure aria-label="明确剪辑需求下的处理流程">
+<div class="route-head"><b>默认流程</b>从原片生成初剪单</div>
 <div class="flow">
  <div class="sources">
-  <article><em>输入一　剪辑需求</em><b>Qwen3.5-9B</b><p>只读题面，按固定模板写出目标、排除条件和待核对的内容。</p></article>
-  <article><em>输入二　原片与原声</em><b>转写与分段</b><p>Whisper 转写。程序记录每段起止时间、画面和原话，保留前后各 5 秒的转写。</p></article>
+  <article><em>输入一　剪辑要求</em><b>手写题或 Qwen3.5-9B 填题</b><p>自动版只读原始要求，填写目标、排除条件和待核对的内容。</p></article>
+  <article><em>输入二　原片与原声</em><b>Whisper 转写，程序分段</b><p>每段保留起止秒数、画面和原话，附前后各 5 秒的转写。</p></article>
  </div>
  <div class="arrow" aria-hidden="true">→</div>
- <article class="mainnode"><em>JEV　/　逐段判断</em><b>Valen 看证据</b><p>每次只看一个候选。多道题共用画面和转写，前后原话只帮助理解。模型不直接听原声。</p><hr><p class="out">是　否　证据不足</p><p>每问保留三项概率，供选片程序使用。</p></article>
+ <article class="mainnode"><em>JEV　/　逐段判断</em><b>Valen 核对每段内容</b><p>一次看一个候选。多道题共用画面和转写。相邻原话只帮助理解，模型不直接听原声。</p><hr><p class="out">是　否　证据不足</p><p>每道题保留三项概率。</p></article>
  <div class="arrow" aria-hidden="true">→</div>
  <div class="outputs">
-  <article><em>剪辑单　/　程序</em><b>决定取舍和剪点</b><p>按任务合并相邻片段、检查顺序和时长，列出起止秒数。</p></article>
-  <article class="result"><em>成片　/　FFmpeg</em><b>按单剪回原片</b><p>截取对应画面和同步原声，按顺序拼接并核对导出文件。</p></article>
+  <article><em>程序　/　执行规则</em><b>按任务取舍</b><p>篮球核对每次进球，访谈分章选原话，电影按剧情顺序选段。</p></article>
+  <article class="result"><em>输出　/　初剪单</em><b>哪些片段，按什么顺序播</b><p>合并相邻区间，检查时长，记录每段在原片中的起止时间。</p></article>
  </div>
 </div>
-<figcaption>图中是 FrontierCutBench 的自动设问试验。两路输入在 Valen 汇合。右侧先生成剪辑单，再导出视频。体育集锦的候选另有来源，见<a href="#score">第 5 节</a>。</figcaption>
+<div class="route-head lab"><b>初剪实验</b>给模型哪些证据，哪些决定直接照它的答案执行</div>
+<div class="split">
+ <a href="#aftershot"><small>P01　篮球</small><strong>补看同一回合 ↘</strong><span>这次出手到底算进了吗？把结果写回这一球，再选片。</span></a>
+ <a href="#speech"><small>P05 / P08　访谈与电影</small><strong>标出实际播放的原话 ↘</strong><span>前后文只帮理解。只播本段，观众能听到什么？</span></a>
+ <a href="#ending"><small>P08　电影</small><strong>让 JEV 先定结尾 ↘</strong><span>程序列出能剪的结尾，按片尾题选一个，再排前面的片段。</span></a>
+</div>
+<div class="route-head lab"><b>二次剪辑实验</b>从已有剪辑单出发，每次改变一项</div>
+<div class="split">
+ <a href="#trim"><small>P01　篮球</small><strong>裁短头尾 ↘</strong><span>第一次必须看见的动作在哪里？什么时候能确认得分？</span></a>
+ <a href="#swap"><small>P05 / P08　访谈与电影</small><strong>原位换段 ↘</strong><span>换入能补什么？拿掉原段会丢掉哪条独有信息？</span></a>
+ <a href="#insert"><small>P05 / P08　访谈与电影</small><strong>保留原段，补一句解释 ↘</strong><span>按初剪顺序读前后对白。插入一段后，下一句更容易理解吗？</span></a>
+</div>
+<div class="lane"><b>初剪单或实验剪单 → FFmpeg</b><span>按原片时间截取画面和同步原声，拼成视频，核对剪点与内容。</span><a href="#check">看评测方法 ↓</a></div>
+<figcaption>默认流程从初剪单直接导出视频。橙色是单独测试的改法。换段和补段时，模型读初剪里相邻的内容，两段在原片中可能相隔十几分钟。<a href="#score">体育集锦的候选来源见第 6 节</a>。</figcaption>
 </figure>
-<blockquote><strong>JEV 对剪辑有多大决定权？</strong> 它判断哪段符合要求、能交代什么。分段方法、可选剪点、篇章顺序和时长限制仍由程序控制。这三题里，模型看不到整条初剪，也不知道还剩多少秒。</blockquote>
+<blockquote><strong>谁决定最后一剪？</strong> JEV 给出内容判断或可用的起止位置。程序限定候选、检查顺序和时长，再把回答转成剪辑单。没有足够证据时，实验允许保留原剪法。</blockquote>
+</section>
+<section id="revise">
+<h2><span>02</span>二次剪辑能解决什么问题</h2>
+<p>初剪时，Valen 只知道一个候选里有什么。到了二次剪辑，程序把已经选好的片段和允许的改法交给它。篮球看动作是否完整，访谈和电影看删换一句会怎样影响后文。</p>
+<article class="editbox" id="trim">
+ <h3>P01　保留同一批进球，只改剪点</h3>
+ <p>固定手写四问选出的 15 段。程序把每段分成 5 块，每秒取 2 帧，附上转写。Valen 在同一次判断里选两个位置。哪里第一次出现必要的进攻动作？看到哪里就能确认进球？还可以回答看不清。</p>
+ <div class="strip" role="img" aria-label="裁剪示意。假设起点为 B，终点为 D，去掉开头 A 和结尾 E，保留中间三块。">
+ <div class="trim">A<small>1.5 秒</small></div><div>B<small>起因</small></div><div>C<small>出手</small></div><div>D<small>结果</small></div><div class="trim">E<small>1.5 秒</small></div>
+ </div>
+ <p class="note">示意图中，模型选择 B 和 D，程序剪掉 A 和 E。原定位法每端最多裁掉最外面的 1.5 秒。看不清、最高概率并列或起止矛盾时，保留原段。</p>
+ <div class="tab"><table class="wide num"><thead><tr><th>同一份初选</th><th>片长</th><th>达标球 / 20</th><th>本地分 / 100</th></tr></thead>
+ <tbody>
+ <tr><td>原初剪</td><td data-label="片长">152.5 秒</td><td data-label="达标球 / 20">8</td><td data-label="本地分 / 100">5.72</td></tr>
+ <tr><td>均匀裁短</td><td data-label="片长">113.5 秒</td><td data-label="达标球 / 20">6</td><td data-label="本地分 / 100">5.99</td></tr>
+ <tr><td>按 JEV 定位裁短</td><td data-label="片长">113.5 秒</td><td class="good" data-label="达标球 / 20">7</td><td class="good" data-label="本地分 / 100">7.37</td></tr>
+ </tbody></table></div>
+ <p><strong>同样剪到 113.5 秒，定位版比均匀裁剪多保住 1 球。</strong>它仍比未裁短的版本少 1 球。有效画面占比从 28.43% 升至 35.68%，所以本地总分上升。放宽到每端最多剪 3 秒并重新分配时长，只剩 5 球达标。新丢的两球都缺进攻起因。</p>
+ <details><summary>补看画面和裁剪头尾有什么区别</summary><div class="details">补看发生在决定是否入选时。手写四问中，另三问都通过、只有进球结果存疑的 16 个窗，原先每 5 秒看 10 帧。改看 20 帧后，达标球从 8 个变成 10 个，成片也从 152.5 秒增至 224 秒。上表的裁剪实验固定原来的 15 段，没有先加入这两球。</div></details>
+</article>
+<article class="editbox" id="swap">
+ <h3>P05 与 P08　换一段，先看原段能不能删</h3>
+ <p>程序固定前后要播的片段，按章节或剧情位置、顺序和时长找备选。这轮换段题只读转写。Valen 比较原段和备选能补什么、有没有重复。交换展示顺序后，两次都支持换入同一备选，才允许换。每份初剪最多换一处。</p>
+ <p><strong>访谈里，同一句可能既有重复，也有新信息。</strong>嘉宾再次提到化学背景时，第一次说清了转行的原因。按去重题换片的两份初剪各损失了 1 个完整要点。电影给到第二个备选后，4 份初剪都没有实际换段。</p>
+</article>
+<article class="editbox" id="insert">
+ <h3>P05 与 P08　不删原段，在跳切处补一句解释</h3>
+ <p>如果片长还有余量，程序从两段之间找出最多 4 个备选。访谈只在同一章里补。Valen 读原始要求、章标题和转写。它分别判断直切版和每个补段版。前段取末尾 80 词，后段取开头 80 词，不足时取全部。</p>
+ <details><summary>这 4 个备选怎么找，模型看到了哪些信息</summary><div class="details">程序只保留能完整插入、添加后仍符合时长限制的原片段。分别取最早、最晚、通用高光分最高、与后段用词重合度最高的候选。重复只取一次。模型读不到候选排序、时间戳、高光分或参考答案。本轮判断只用文字，导出时会同时补回原画面和原声。</div></details>
+ <p>主问题是“第一次看的人，能从前面听懂下一段第一个动作、回答或结论的来由吗？”另两问分别判断“应该插入这段吗”和“单看这段，值得作为高光保留吗”。后两问用于对照，各自出剪单。</p>
+ <fieldset class="demo">
+ <legend>P08 自动题初剪 · 切换两种剪法，看同一处对白的判断</legend>
+ <input type="radio" name="splice" id="direct"><label for="direct">直接接下一段</label>
+ <input type="radio" name="splice" id="plus" checked><label for="plus">补回 20.20 秒</label>
+ <div class="storyline">
+  <div><b>前段结尾</b>对方提议去农场，和朋友一起露营。</div>
+  <div class="without"><b>直接切到后段</b>跳过了 16 分多钟的原片。缺少了对方提议用琴付工钱的对白。</div>
+  <div class="insert with"><b>补回的原声 · 原片 65:38.74 起</b>对方说还欠着工钱，问青年愿不愿意拿这把班卓琴抵钱。</div>
+  <div><b>后段开头</b>对方鼓励青年用它演奏、挣钱，走自己的路。</div>
+ </div>
+ <div class="measure without">解释得通的概率 9.6%　·　解释不通 61.9%　·　不确定 28.5%<br>解释分 <strong>−0.523</strong>　原初剪覆盖 1 / 9 处登记剧情。</div>
+ <div class="measure with">解释得通的概率 61.2%　·　解释不通 24.6%　·　不确定 14.2%<br>解释分 <b>−0.523 → +0.366</b>　补段后覆盖 2 / 9 处登记剧情。</div>
+ </fieldset>
+ <p class="note">对白为中文大意。原片 3938.74 至 3958.94 秒的对白出现在新剪单 189.36 至 209.56 秒。解释分等于肯定概率减去否定和不确定中较高的一项。补后分为正、且比直切高，才有资格插入。程序只补提升最大的一处。</p>
+ <details><summary>看 Valen 收到的三道英文问题</summary><div class="details" lang="en"><ol>
+  <li>As a first-time viewer, does the speech played BEFORE the next excerpt establish a specific reason, premise or referent that explains the first action, answer or conclusion in NEXT? Merely discussing the same subject is not sufficient.</li>
+  <li>Should an editor insert the proposed excerpt between PREVIOUS and NEXT for this task? Consider what would be lost if the edit went directly from PREVIOUS to NEXT.</li>
+  <li>Judged on its own, is the proposed excerpt worth keeping as an engaging and informative highlight for this task? Ignore the neighboring excerpts.</li>
+ </ol></div></details>
+</article>
+<h3>哪种方法补回了剧情</h3>
+<p>同一部电影有 4 份初剪。每列固定一份，逐行换补段方法。下表统计完整保留了几处剧情，每列最多 9 处。行为版把抽象的剧情作用改成对人物行为的判断。</p>
+<div class="tab"><table class="num wide" id="scene-counts">
+<thead><tr><th>电影补段方法</th><th>手写题</th><th>自动题</th><th>手写行为题</th><th>自动行为题</th></tr></thead><tbody>
+<tr><td>不补</td><td data-label="手写题">4</td><td data-label="自动题">1</td><td data-label="手写行为题">4</td><td data-label="自动行为题">5</td></tr>
+<tr><td>按通用高光分补</td><td data-label="手写题">4</td><td data-label="自动题">1</td><td data-label="手写行为题">4</td><td data-label="自动行为题">5</td></tr>
+<tr><td>直接问是否补段</td><td data-label="手写题">4</td><td class="good" data-label="自动题">2</td><td data-label="手写行为题">4</td><td data-label="自动行为题">5</td></tr>
+<tr><td>问后文能否得到解释</td><td data-label="手写题">4</td><td class="good" data-label="自动题">2</td><td class="good" data-label="手写行为题">5</td><td data-label="自动行为题">5</td></tr>
+<tr><td>每处只取最近一段，再按高光分选¹</td><td class="good" data-label="手写题">5</td><td class="good" data-label="自动题">2</td><td class="good" data-label="手写行为题">5</td><td data-label="自动行为题">5</td></tr>
+</tbody></table></div>
+<p class="note">¹ 最后一行是看过结果后追加的剪辑单回放。程序在每个跳切里只留最靠近后段的合法片段，再用已有高光分选一处。各版最多补一段，时长不完全相同。增加的计数都来自“以琴抵工钱”这一处对白。</p>
+<details><summary>模型主要帮忙找剪点，还是选对白</summary><div class="details">在这部电影里，固定 Valen 选的 4 个剪点，直接接上最靠近后段的候选，有 3 份剪法完全一样。第 4 份多交代了“他们”指当地的班卓琴手。这个细节在补充检查里单列，不属于表内的 9 处剧情。如果每处只交给模型最近一段，按补后的解释分选，4 份初剪都选到原来的剪点。复用已存判断，只需其中 18 次请求，原来是 80 次。这个差异按已存请求统计，尚未实测整套流程的加速。</div></details>
+<p><strong>访谈的 4 份初剪都没有补全新要点。</strong>有两次机会能凑齐要点的两项信息，所需原话都没进每处最多 4 段的备选。同一处机会在不同初剪里可能重复出现。</p>
+<p class="call"><strong>暂时保留原初剪。</strong>模型能认出一句话和下文有关。实际要把哪一句放进成片，还取决于程序提名了什么、哪些位置能改、每次允许补几段。现有结果还没有证明复杂的补段判断优于简单规则。</p>
 </section>
 <section id="questions">
-<h2><span>02</span>同一套答题方式，三类剪辑问题</h2>
-<p>研究者先定义事件、主题和叙事三类模板。Qwen 读英文原题，选择合适的一类，再填入具体动作、人物和主题。Valen 判断“这段画面或原话支持下列说法吗？”下面可切换任务，查看这次实际生成的 17 个问题。</p>
+<h2><span>03</span>初剪时，三类任务分别问什么</h2>
+<p>研究者先定义事件、主题和叙事三类模板。Qwen 读英文原题，选择合适的一类，再填入具体动作、人物和主题。Valen 判断“这段画面或原话支持下列说法吗？”下面可切换任务，查看自动生成的 17 个初剪问题。第 2 节的二次剪辑问题由研究者另写。</p>
 <div class="switch" role="tablist" aria-label="切换剪辑任务">
 <button type="button" role="tab" id="b01" aria-controls="p01">P01 篮球</button><button type="button" role="tab" id="b05" aria-controls="p05">P05 访谈</button><button type="button" role="tab" id="b08" aria-controls="p08">P08 电影</button>
 </div>
@@ -161,16 +283,16 @@ footer a{float:right}
 <p class="note">每个任务下都可以展开英文原文。程序把“是、否、证据不足”轮流放到首位，按含义平均三次概率。同一候选只调用一次 Valen，篮球、访谈、电影分别读出 12、15、24 组答案。轮换只控制答案的排列，仍可能有题序偏差。</p>
 </section>
 <section id="example">
-<h2><span>03</span>同一记投篮，为什么一版留、一版删</h2>
+<h2><span>04</span>同一记投篮，为什么一版留、一版删</h2>
 <p>看篮球原片 <strong>07:05 至 07:10</strong>。球员在罚球线外起跳。这一球不符合“篮下出手”的要求。两版都看同样的 10 帧和转写，表里标出了每一问概率最高的选项。</p>
 <div class="compare"><div><h3>人工题版保留</h3><div class="tab"><table class="num"><thead><tr><th>核对内容</th><th>是</th><th>否</th><th>不足</th></tr></thead><tbody><tr><td>近篮动作</td><td class="win">0.446</td><td class="">0.338</td><td class="">0.215</td></tr><tr><td>进球结果</td><td class="win">0.543</td><td class="">0.085</td><td class="">0.371</td></tr><tr><td>实况资格</td><td class="win">0.733</td><td class="">0.068</td><td class="">0.199</td></tr><tr><td>建议保留</td><td class="win">0.460</td><td class="">0.307</td><td class="">0.232</td></tr></tbody></table></div></div>
 <div><h3>自动题版跳过</h3><div class="tab"><table class="num"><thead><tr><th>核对内容</th><th>是</th><th>否</th><th>不足</th></tr></thead><tbody><tr><td>近篮动作</td><td class="win">0.434</td><td class="">0.150</td><td class="">0.416</td></tr><tr><td>进球结果</td><td class="">0.272</td><td class="">0.113</td><td class="unsure">0.614</td></tr><tr><td>实况资格</td><td class="win">0.463</td><td class="">0.130</td><td class="">0.407</td></tr><tr><td>建议保留</td><td class="">0.384</td><td class="">0.179</td><td class="unsure">0.436</td></tr></tbody></table></div></div></div>
 <p class="note">显示三次轮换后的均值，四舍五入后每行相加可能略有偏差。四问都选“是”才保留，每问只要求“是”排第一。</p>
 <blockquote><strong>自动版恰好删对了，理由却不够可靠。</strong> 人工版第一问核对出手位置，自动版把动作和进球写在了一起。两版都倾向于肯定。自动版在“球是否进筐”和“是否保留”上选择了证据不足。原片 55:05 附近的外围跳投，两版都留了。</blockquote>
-<p>再看 05:30 至 05:35。画面里有篮下起跳，随后对方在底线发球，解说也报了进球。人工题允许参考得分后的发球和解说，给进球选项 82.8%。自动题直接问球是否穿筐，该选项降到 28.3%。自动版删掉了这段。抽帧没有清楚拍到穿网瞬间，仍需核对原片。</p>
+<p>再看 05:30 至 05:35。画面里有篮下起跳，随后对方在底线发球，解说也报了进球。人工题允许参考发球和解说，给进球选项 82.8%。自动题直接问球是否穿筐，该选项降到 28.3%。后续核对的本地参考收录了 331.50 秒这球，自动题初剪漏掉了它。</p>
 </section>
 <section id="comparison">
-<h2><span>04</span>换成自动提问，剪出了什么</h2>
+<h2><span>05</span>换成自动提问，初剪有什么变化</h2>
 <p>从 FrontierCutBench 的三个任务各取英文首题。人工版由研究者写目标、问题和选项，自动版由 Qwen 填写目标和判断内容，再配统一选项。两版都由同一个 Valen 判断。候选、画面、转写、选片程序和渲染设置相同。</p>
 <div class="tab"><table class="wide">
 <thead><tr><th>任务</th><th>人工题初剪</th><th>自动题初剪</th><th class="segment">原片时间重合率</th></tr></thead>
@@ -180,10 +302,143 @@ footer a{float:right}
 <div class="legend"><span><i class="shared"></i>两版共用</span><span><i class="lost"></i>仅人工题版</span><span><i class="added"></i>仅自动题版</span></div>
 <p class="note">重合率等于两版共用的原片秒数除以至少一版选用的原片秒数。访谈时长含 12 秒题卡，重合率不计题卡。重合率衡量剪法差别，不能用来判断谁更好。</p>
 <ul class="findings">
-<li><strong>篮球｜选得更少。</strong> 两版分别通过 17 个和 8 个候选窗，只有 5 个相同。自动题让更多窗口落到“证据不足”，既排除了已知远投，也丢掉了可能有效的篮下进球。少剪一半不能直接算作提高准确率。</li>
+<li><strong>篮球｜选得更少。</strong> 两版分别通过 17 个和 8 个候选窗，只有 5 个相同。按同一套本地参考，手写题保住 8 个达标进球，自动题保住 3 个。</li>
 <li><strong>访谈｜时长合格，换掉了关键解释。</strong> 两版各用 13 个候选，共用 12 个。自动版多留了选择化学的背景，却从第三章删去 22.57 秒，少讲了 Ron Davis 对复制起点研究的贡献。两版在 27:53.65 附近都疑似截断了一个年代。</li>
 <li><strong>电影｜补回收尾，开头少了动机。</strong> 两版各用 11 个候选，共用 5 个。人工版把开头借琴遭拒和后面获赠班卓琴联系起来。自动版改从求职讲起，保留片尾约 24 秒，但主角为什么要独立谋生就更难看懂。</li>
 </ul>
+<div id="equal">
+<h3>篮球剪成一样长，多问几题有帮助吗？</h3>
+<p>只看这场比赛，手写题剪 8 段时，四问比直接问多保住 1 球。剪 17 段时，两种问法都保住 8 球，直接问的本地总分更高。如果只读三项事实，能保住 9 球。最后一问有时会否决前三问都认可的投篮。</p>
+<details><summary>查看同一场比赛的 8 段和 17 段对照</summary><div class="details">
+<p>每个五秒窗往前留 3 秒、往后留 1.5 秒，8 段共 76 秒，17 段共 161.5 秒。每格列出 20 球中达标的球数和本地总分。评分依据是本地参考，满分 100。通用高光在同一档复用同一版成片。</p>
+<div class="tab"><table class="num wide"><thead><tr><th>设问与段数</th><th>通用高光</th><th>直接问</th><th>只用三项事实</th><th>四问</th><th>四问加补看</th></tr></thead><tbody>
+<tr><td data-label="设问与段数">手写题 · 8 段</td><td data-label="通用高光">3 球 · 1.59</td><td data-label="直接问">5 球 · 5.60</td><td data-label="只用三项事实">6 球 · 8.65</td><td data-label="四问">6 球 · 8.65</td><td data-label="四问加补看">5 球 · 5.50</td></tr>
+<tr><td data-label="设问与段数">自动题 · 8 段</td><td data-label="通用高光">3 球 · 1.59</td><td data-label="直接问">2 球 · 0.59</td><td data-label="只用三项事实">3 球 · 1.60</td><td data-label="四问">3 球 · 1.60</td><td data-label="四问加补看">4 球 · 3.43</td></tr>
+<tr><td data-label="设问与段数">手写题 · 17 段</td><td data-label="通用高光">5 球 · 1.52</td><td data-label="直接问">8 球 · 5.96</td><td data-label="只用三项事实">9 球 · 7.07</td><td data-label="四问">8 球 · 5.29</td><td data-label="四问加补看">7 球 · 3.67</td></tr>
+<tr><td data-label="设问与段数">自动题 · 17 段</td><td data-label="通用高光">5 球 · 1.52</td><td data-label="直接问">8 球 · 6.23</td><td data-label="只用三项事实">5 球 · 1.84</td><td data-label="四问">5 球 · 1.85</td><td data-label="四问加补看">6 球 · 3.02</td></tr>
+</tbody></table></div>
+<p><strong>模型回答什么？</strong> 直接问只问“要把这段剪进去吗”。四问同时核对篮下出手、进球有效、实况和是否保留。只用三项事实时，读的是同一批回答，略去最后一项。补看只复核进球存疑的窗。</p>
+<p><strong>程序怎样选？</strong> 每题用“是”的概率减去另两项中较大的概率，多题取最低值。按分数从高到低取不重叠的片段。为了凑足 17 段，手写四问要多取 2 段未全通过的候选，自动四问要多取 9 段。这组固定片数的规则只用于对照。默认初剪要求四项都通过，允许只选出少量片段。</p>
+<p><strong>一段误选的代价。</strong> 手写题剪 8 段时，补看后选入原片 20 至 25 秒的投篮。模型判断得分的概率从 36.7% 升到 67.1%，前后比分却没有变。这一段挤掉了 43 分 10 秒附近的进球。</p>
+<p><strong>一记被否决的进球。</strong> 原片 24 分 56 秒附近，手写题对篮下、有效得分、实况的肯定概率分别是 58.4%、57.4%、59.5%。但问要不要留，肯定只有 30.7%，否定为 43.5%。在 17 段对照中，把最后一问也算进去，这一球就被换掉了。</p>
+</div></details>
+</div>
+<div id="matched">
+<h3>访谈和电影也剪成一样长，会怎样？</h3>
+<p>访谈最明显的差别是把话放在哪一章。直接问要不要留，找到了 8 处原话，只有 1 处放对章。自动拆题找到 7 处，7 处都放对了。电影里，硬给每个位置指定叙事用途，反而漏掉了结尾。</p>
+<details><summary>看同一套程序如何使用不同的回答</summary><div class="details">
+<p>这是另做的对照。访谈固定 6 段和 3 张题卡，共 330 秒。电影固定 11 个候选拼成 5 段，共约 240 秒。取消原先借用的手写辅助判断，保留同样的选片程序。两题各一条开发原片，分开核对。</p>
+<div class="tab"><table class="num wide"><thead><tr><th>选片依据</th><th>访谈选中原话</th><th>其中放对章</th><th>访谈完整要点</th><th>电影完整剧情线索</th></tr></thead><tbody>
+<tr><td data-label="选片依据">通用高光</td><td data-label="访谈选中原话">4</td><td data-label="其中放对章">3</td><td data-label="访谈完整要点">0 / 12</td><td data-label="电影完整剧情线索">1 / 9</td></tr>
+<tr><td data-label="选片依据">直接问要不要留</td><td data-label="访谈选中原话">8</td><td data-label="其中放对章">1</td><td data-label="访谈完整要点">0 / 12</td><td data-label="电影完整剧情线索">2 / 9</td></tr>
+<tr><td data-label="选片依据">手写拆题，按位置用</td><td data-label="访谈选中原话">3</td><td data-label="其中放对章">3</td><td data-label="访谈完整要点">0 / 12</td><td data-label="电影完整剧情线索">0 / 9</td></tr>
+<tr><td data-label="选片依据">自动拆题，按位置用</td><td data-label="访谈选中原话">7</td><td data-label="其中放对章">7</td><td data-label="访谈完整要点">2 / 12</td><td data-label="电影完整剧情线索">0 / 9</td></tr>
+<tr><td data-label="选片依据">手写题取平均</td><td data-label="访谈选中原话">8</td><td data-label="其中放对章">6</td><td data-label="访谈完整要点">2 / 12</td><td data-label="电影完整剧情线索">3 / 9</td></tr>
+</tbody></table></div>
+<p><strong>访谈看章节。</strong> 要点的两部分须在同章讲齐。直接问把研究方向的转变放到介绍实验室工作的题卡后，观众看到的问题与回答对不上。</p>
+<p><strong>电影看剧情。</strong> 同一批手写题，取平均后保住了以琴代款和劝人拿琴去弹的原话。逐位置用分的版本漏了这两处。这里只查事先列出的九处原话，别的镜头也可能交代清楚。</p>
+<p><strong>时长会影响结果。</strong> 前后各挪一两秒，电影里取平均的版本五档都保住了更多参考剧情，但只有一档留下指定结尾。一次剪出结尾还不能证明方法稳定。</p>
+</div></details>
+</div>
+<div id="handoff">
+<h3>模型说要留，成片里能看到吗？</h3>
+<p>每项只用一条开发原片，分别检查补看、台词范围、分章和片尾。各项单独比较，默认初剪保持原样。</p>
+<article class="editbox" id="aftershot">
+<h3>P01　看见出手，还要看这一球怎么结束</h3>
+<p>在 111 个可能发生近筐投篮的实战窗里，固定十张目标画面，单独问“这一球是否算进”。给下一窗最前面的五帧，约多看 2.5 秒。把这五帧换成其他回合，就能检查真正的后续画面有没有用。</p>
+<div class="tab" id="aftershot-data"><table class="wide"><thead><tr><th>手写题版</th><th>8 段 · 76 秒</th><th>17 段 · 161.5 秒</th></tr></thead>
+<tbody>
+<tr><td data-label="手写题版">原三项，不补问</td><td data-label="8 段 · 76 秒">6 球</td><td data-label="17 段 · 161.5 秒">9 球</td></tr>
+<tr><td data-label="手写题版">单问结果，只看目标</td><td data-label="8 段 · 76 秒">5 球</td><td data-label="17 段 · 161.5 秒">7 球</td></tr>
+<tr><td data-label="手写题版">单问结果，补真实后续</td><td data-label="8 段 · 76 秒">5 球</td><td data-label="17 段 · 161.5 秒">10 球</td></tr>
+<tr><td data-label="手写题版">单问结果，换其他回合</td><td data-label="8 段 · 76 秒">4 球</td><td data-label="17 段 · 161.5 秒">7 球</td></tr>
+<tr><td data-label="手写题版">改问后续球权，补真实后续</td><td data-label="8 段 · 76 秒">5 球</td><td data-label="17 段 · 161.5 秒">9 球</td></tr>
+</tbody></table></div>
+<p class="note">按 20 个本地参考动作计。剪 8 段时，原三项和补真实后续的结果题都直接选中了 5 球。原三项选中的下一段往前多留了 3 秒，带入第 6 球。</p>
+<details id="shortlist"><summary>如果只问“这球进了吗”，还要先筛选吗？</summary><div class="details">
+<p>这回把最后的选片权交给进球题。Valen 看同一个五秒目标的十帧和紧随的五帧。每版都剪 17 段，共 161.5 秒。初选只决定哪些窗能进入这次比较。</p>
+<div class="tab" id="shortlist-data"><table class="wide"><thead><tr><th>进球题在哪些窗里选</th><th>连续保住</th><th>匹配器达标</th><th>本地总分</th></tr></thead>
+<tbody>
+<tr><td data-label="进球题在哪些窗里选">全部 724 窗</td><td data-label="连续保住">6 球</td><td data-label="匹配器达标">6 球</td><td data-label="本地总分">3.50</td></tr>
+<tr><td data-label="进球题在哪些窗里选">通用精彩度前 111 窗</td><td data-label="连续保住">8 球</td><td data-label="匹配器达标">8 球</td><td data-label="本地总分">6.01</td></tr>
+<tr><td data-label="进球题在哪些窗里选">自动单问前 111 窗</td><td data-label="连续保住">8 球</td><td data-label="匹配器达标">9 球</td><td data-label="本地总分">7.08</td></tr>
+<tr><td data-label="进球题在哪些窗里选">自动实战与近筐前 111 窗</td><td data-label="连续保住">9 球</td><td data-label="匹配器达标">10 球</td><td data-label="本地总分">9.30</td></tr>
+</tbody></table></div>
+<p class="note">连续保住要求同一段覆盖起因、出手、结果各至少 80%。第 19 球中间少播 0.50 秒，本机匹配器仍连接了跳切前后的画面。名单扩大到 222 窗，两种初选都保住 8 球，扩大到 444 窗都保住 6 球。</p>
+</div></details>
+<details id="release"><summary>需求没有指定片长，JEV 自己会留多少？</summary><div class="details">
+<p>原任务要找全近筐运动战进球。先向手写题确认哪些是实战、哪些是近筐，再对同一批 111 窗分别补问。模型答“是”就剪，程序按原片顺序合并重叠区间。</p>
+<div class="tab" id="release-data"><table class="wide"><thead><tr><th>手写初选后问什么</th><th>成片时长</th><th>连续保住</th><th>有效占比</th><th>本地总分</th></tr></thead>
+<tbody>
+<tr><td data-label="手写初选后问什么">只问这次出手是否得分</td><td data-label="成片时长">234 秒</td><td data-label="连续保住">11 球</td><td data-label="有效占比">25.86%</td><td data-label="本地总分">6.94</td></tr>
+<tr><td data-label="手写初选后问什么">再问全部入片要求</td><td data-label="成片时长">615 秒</td><td data-label="连续保住">17 球</td><td data-label="有效占比">15.33%</td><td data-label="本地总分">4.91</td></tr>
+</tbody></table></div>
+<p class="note">有效占比按本机评分程序认可的有效秒数计算。多留 6 球的同时，成片长了 381 秒。两行来自同一场比赛，不代表其他素材的收益。</p>
+</div></details>
+</article>
+<article class="editbox" id="speech">
+<h3>P05 与 P08　明确标出“这一段会播放”</h3>
+<p>原输入用三个字段给出之前、本段和之后的台词。分块版给每段加一个标题，写明只有本段播放。顺序、八张画面、转写内容和问题都不变。把“原话在哪儿”和“剪进去多少”分开核对。</p>
+<div class="tab" id="speech-data"><table class="wide"><thead><tr><th>检查内容</th><th>原格式</th><th>分块标明</th></tr></thead>
+<tbody>
+<tr><td data-label="检查内容">访谈 · 把前后文错当本段</td><td data-label="原格式">72 / 95</td><td data-label="分块标明">5 / 95</td></tr>
+<tr><td data-label="检查内容">电影 · 把前后文错当本段</td><td data-label="原格式">22 / 120</td><td data-label="分块标明">4 / 120</td></tr>
+<tr><td data-label="检查内容">访谈 · 放对章节的信息</td><td data-label="原格式">3 / 24</td><td data-label="分块标明">6 / 24</td></tr>
+<tr><td data-label="检查内容">电影 · 保留的核对对白</td><td data-label="原格式">0 / 9</td><td data-label="分块标明">1 / 9</td></tr>
+</tbody></table></div>
+<p class="note">前两行用前后各 60 秒，单独核对原话位置，越少越好。后两行回到前后各 5 秒，按章节或剧情位置选片，越多越好。位置题的原话和答案都没有输入剪辑流程。</p>
+<details><summary>如果给更多上下文呢？</summary><div class="details">分块后只给本段、前后各 5 秒、前后各 60 秒，按章节选的 330 秒访谈分别放对 4、6、5 项。按剧情位置选的 240 秒电影分别保留 1、1、0 句。只在访谈另一种取平均的选法里看到加长的好处。默认仍给前后各 5 秒。</div></details>
+</article>
+<article class="editbox" id="chapters">
+<h3>P05　讲了相关的话，能把一件事讲清楚吗？</h3>
+<p>访谈要求依次讲转专业、实验室工作和图谱项目。以每个要点的两部分为一对，分别统计放对章节的细项和两部分都讲到的要点。例如嘉宾先谈如何进入化学系工作，再解释为什么转向分子生物学。只播前一句，能算一项，不能算一个完整要点。</p>
+<div class="tab" id="chapters-data"><table class="wide"><thead><tr><th>330 秒访谈的选法</th><th>细项，共 24 项</th><th>完整要点，共 12 个</th></tr></thead>
+<tbody>
+<tr><td data-label="330 秒访谈的选法">按需求单问是否保留</td><td data-label="细项，共 24 项">2</td><td data-label="完整要点，共 12 个">1</td></tr>
+<tr><td data-label="330 秒访谈的选法">只按词语相似度选</td><td data-label="细项，共 24 项">3</td><td data-label="完整要点，共 12 个">0</td></tr>
+<tr><td data-label="330 秒访谈的选法">手写题，判断待播整段</td><td data-label="细项，共 24 项">8</td><td data-label="完整要点，共 12 个">2</td></tr>
+<tr><td data-label="330 秒访谈的选法">自动题，先判短段再取平均</td><td data-label="细项，共 24 项">10</td><td data-label="完整要点，共 12 个">4</td></tr>
+<tr><td data-label="330 秒访谈的选法">自动题，判断待播整段</td><td data-label="细项，共 24 项">9</td><td data-label="完整要点，共 12 个">3</td></tr>
+<tr><td data-label="330 秒访谈的选法">自动题，整段改用逆序提问</td><td data-label="细项，共 24 项">7</td><td data-label="完整要点，共 12 个">3</td></tr>
+</tbody></table></div>
+<p class="note">95 个短段组成 228 个待播候选。每章剪两段原声，加三张共 12 秒的题卡。短段版先评每个小段，整段版直接评准备播放的发言。问题次序只影响模型看题的先后，成片仍按原时间播放。</p>
+<details><summary>为什么正逆序都选到同一段也可能出错？</summary><div class="details"><p>自动题倒序后，两版同章共用 165.61 秒原声，第二章少了一项。在模型的完整注意力层隔开各题后，两版选片相同，共用全部 318 秒，但两版的第二章都没讲到核对项。手写题隔开后各章各有两项，却各缺另一半，完整要点为零。</p></div></details>
+<details id="duel"><summary>同一章有几种剪法，让 JEV 选哪一版播出？</summary><div class="details">
+<p>固定 12 版已经能播放的 330 秒访谈。可以把每段分开问、每章两段连起来问，也可以把两版摆在一起问“给新观众放哪一版更能讲清这件事”。后者还交换展示顺序和 A、B 名称。</p>
+<div class="tab" id="duel-data"><table class="wide"><thead><tr><th>怎样选择</th><th>99 对中选对</th><th>成片细项</th><th>完整要点</th></tr></thead>
+<tbody>
+<tr><td data-label="怎样选择">每段分别问，再按章平均</td><td data-label="99 对中选对">82</td><td data-label="成片细项">10</td><td data-label="完整要点">4</td></tr>
+<tr><td data-label="怎样选择">每章两段合看，一版一问</td><td data-label="99 对中选对">74</td><td data-label="成片细项">9</td><td data-label="完整要点">3</td></tr>
+<tr><td data-label="怎样选择">两版直接比，交换顺序</td><td data-label="99 对中选对">71</td><td data-label="成片细项">7</td><td data-label="完整要点">3</td></tr>
+<tr><td data-label="怎样选择">交换顺序，再交换字母</td><td data-label="99 对中选对">72</td><td data-label="成片细项">7</td><td data-label="完整要点">3</td></tr>
+</tbody></table></div>
+<p>187 对同章剪法里，108 对在四种排列下始终选后播的版本，只有 1 对始终选 B。互换字母后，多选对 1 对，最终播放的六段没变。</p>
+<p class="note">其中 99 对的本机完整要点数不同，选对指选择完整点更多的一版。其余 88 对双方点数相同。这里的片段反复参与比较，数字不能当作观众盲评。</p>
+</div></details>
+</article>
+<article class="editbox" id="ending">
+<h3>P08　先让 JEV 选结尾，程序再补前文</h3>
+<p>电影有 46 个结尾都能满足 240 秒、5 个连续播放段的条件。用分块的 5 秒上下文时，JEV 把“把琴拿去弹”所在的第 166 段排在片尾题第一。原程序把 11 个位置的分数相加，选了第 171 段收尾。</p>
+<div class="tab" id="ending-data"><table class="wide"><thead><tr><th>谁决定结尾</th><th>最后一个候选</th><th>完整保留的核对对白</th></tr></thead>
+<tbody>
+<tr><td data-label="谁决定结尾">程序按全片总分选</td><td data-label="最后一个候选">171</td><td data-label="完整保留的核对对白">琴师已故的答复</td></tr>
+<tr><td data-label="谁决定结尾">去掉最后一位的时间扣分</td><td data-label="最后一个候选">171</td><td data-label="完整保留的核对对白">琴师已故的答复</td></tr>
+<tr><td data-label="谁决定结尾">JEV 先定可行结尾</td><td data-label="最后一个候选">166</td><td data-label="完整保留的核对对白">把琴拿去弹</td></tr>
+<tr><td data-label="谁决定结尾">程序直接取最晚一段</td><td data-label="最后一个候选">185</td><td data-label="完整保留的核对对白">未保留核对对白</td></tr>
+</tbody></table></div>
+<p><strong>两版各保住了一句。</strong> 先定结尾找回了收尾台词，也失去了前面的解释。两版只有 41 秒原声相同。观众更喜欢哪版，还需要独立盲评。</p>
+<details><summary>保留片尾，还能把前因剪回来吗？</summary><div class="details">
+<p>固定最后一个候选为 166，改变程序挑选前面十个位置的方式。允许总长偏离 240 秒最多 0.4 秒，同时优先保留旧镜头，在这组输入中找回了两句相关对白。</p>
+<div class="tab" id="keep-data"><table class="wide"><thead><tr><th>固定同一片尾</th><th>与原剪法共用原声</th><th>保留的核对对白</th></tr></thead><tbody>
+<tr><td data-label="固定同一片尾">优先等长</td><td data-label="与原剪法共用原声">41.05 秒</td><td data-label="保留的核对对白">把琴拿去弹</td></tr>
+<tr><td data-label="固定同一片尾">等长，优先留旧镜头</td><td data-label="与原剪法共用原声">130.94 秒</td><td data-label="保留的核对对白">琴师已故的答复、把琴拿去弹</td></tr>
+<tr><td data-label="固定同一片尾">放宽时长</td><td data-label="与原剪法共用原声">122.16 秒</td><td data-label="保留的核对对白">把琴拿去弹</td></tr>
+<tr><td data-label="固定同一片尾">放宽时长，优先留旧镜头</td><td data-label="与原剪法共用原声">167.97 秒</td><td data-label="保留的核对对白">琴师已故的答复、以琴代款、把琴拿去弹</td></tr>
+</tbody></table></div>
+<p class="note">只在这组标出播放区、前后各给 5 秒的输入中同时留住了三句。换用原来的台词格式，同样的两项调整把保留的对白从两句减到一句。暂未变更默认剪辑规则。</p>
+</div></details>
+</article>
+</div>
 <details><summary>为什么自动版剪出了结尾，还要复查结尾题？</summary>
 <div class="details"><p>自动版在 186 个电影候选上，没有一次把“呈现全片结局”判为首选肯定。程序仍要在片尾区域安排结局，最后选了一个相对合适的片段。11 个情节位置里，人工版有 6 个位置缺少明确支持，自动版有 8 个。选片规则可以补全结构，却无法证明模型认出了结局。</p></div>
 </details>
@@ -193,7 +448,7 @@ footer a{float:right}
 </details>
 </section>
 <section id="score">
-<h2><span>05</span>还需要先给全片打高光分吗</h2>
+<h2><span>06</span>还需要先给全片打高光分吗</h2>
 <div class="bound">
 <article><h3>体育集锦要从全场找亮点</h3><p>在 SVHighlights 上，先用整段价值和两秒声响选区间。VideoJev-4B 在入选段找决定性动作，Valen 核对解说。各项合起来给全场两秒窗排序。剪 30 秒集锦时，从曲线提名 6 个回合，取 3 段，每段 10 秒。</p></article>
 <article><h3>有明确要求时要先核对条件</h3><p>FrontierCutBench 三道开发题都直接检查候选。篮球要找全指定进球，访谈要讲全三个主题，电影要接好行动和后果。通用高光分没有参与上面两版的选片。我们另外测了先筛一半的影响。</p></article>
@@ -210,26 +465,29 @@ footer a{float:right}
 <li><strong>访谈丢了回答问题的关键句。</strong> 讲到“需要新的研究课题”和“转向分子生物学”的两段在 95 段里排第 79 和第 73。筛完仍能拼够 5 分钟，回答却缺了转行的直接原因。</li>
 <li><strong>电影保住邀请，删掉答复。</strong> 主角邀请对方同行的片段排第 13，对方表示无法同行的下一段排第 103。只留前 93 段，程序可以换进另一场戏，却丢了这次选择的结果。</li>
 </ol>
-<blockquote><strong>当前建议</strong>　开放式体育集锦保留高光提名。明确要求找全事件时，先检查目标动作和结果。访谈与电影优先保护主题和因果。通用分能否在满足要求的片段间帮助取舍，还要单独验证。</blockquote>
+<blockquote><strong>全片预筛与补段选优是两个决定。</strong> 篮球同样取 17 个窗，通用高光分保住 4 球，直接问是否符合要求和手写四问都保住 8 球。到了电影补段时，先限定能接上后文的候选，再用高光分比较，结果见<a href="#scene-counts">第 2 节</a>。现有证据不支持给三道题统一加一道高光预筛。</blockquote>
 <details><summary>通过预筛后，为什么不一定能留在成片里？</summary><div class="details"><p>访谈自动版的 13 个原候选中，4 个仍可用。程序重排三章时，还要找能连成完整回答的相邻片段，实际只复用 3 个。电影自动版的 9 个可用候选都入选了。篮球自动版仍选原来的 8 个。预筛试验只复算剪辑单，没有额外导出预筛版视频。</p></div></details>
 <details><summary>体育检测和成片各自有哪些证据？</summary><div class="details">
 <p>在 SVHighlights 历史研究组的 318 场比赛中，局部动作只看约一半，读全场关键播报并校正分差，HL-mAP 为 37.697，首位命中 284 场。画面和播报全读时，分别为 38.158 和 282 场。这里的预算指局部帧数。</p>
 <p>另一次剪辑试验固定半量动作和全场播报的检测曲线。在 56 场上，检测分规则剪出的片段共覆盖 1,254 秒人工高光。改为模型一次选三段并决定剪点，覆盖降至 1,072 秒，其中换回合损失 170 秒。这支持在体育集锦中保留检测分。两次试验都不能代替本页三道题的成片评测。</p></div></details>
 </section>
 <section id="check">
-<h2><span>06</span>怎样判断剪得好</h2>
-<p>本地使用 Valen Decision 1.5-4B 和 Whisper large-v3。两版复用同一批 1,007 个候选，没有训练新参数。两版共 6 份文件都能完整解码，画面和音轨都在。篮球核对了两版入选窗的抽帧，访谈核对了转写，电影结合画面和转写检查。这里只能指出具体得失。每类仅试了 1 题，尚无官方成绩或独立观众评分。</p>
-<div class="tab"><table class="wide"><thead><tr><th>任务</th><th>内容要查什么</th><th>成片要查什么</th></tr></thead><tbody>
-<tr><td data-label="任务">P01 事件提取</td><td data-label="内容要查什么">漏了几次有效进球，混入几次远投或回放。</td><td data-label="成片要查什么">进攻铺垫、出手和得分结果是否都在，同一进球是否重复。</td></tr>
-<tr><td data-label="任务">P05 主题访谈</td><td data-label="内容要查什么">三问是否答全，嘉宾的例子和限定条件是否保留。</td><td data-label="成片要查什么">有无混入采访者的声音，指代是否明确，句尾是否剪断。</td></tr>
-<tr><td data-label="任务">P08 电影摘要</td><td data-label="内容要查什么">人物、目标、冲突、选择和结局能否连起来。</td><td data-label="成片要查什么">让没看过原片的人复述主角做了什么、为什么、后果如何。</td></tr>
+<h2><span>07</span>哪些结果已经核实</h2>
+<p>每类任务各有一条开发原片。初剪用 Valen Decision 1.5-4B 和 Whisper large-v3。手写题与自动题共用 1,007 个候选，没有训练新参数。多份剪单来自同一条原片，不能把它们当成多条独立样本。</p>
+<div class="tab"><table class="wide"><thead><tr><th>任务</th><th>本地怎么核对</th><th>还不能说明什么</th></tr></thead><tbody>
+<tr><td data-label="任务">P01 篮球</td><td data-label="本地怎么核对">运行公开评分程序，换入本地核对的 20 球。起因、出手和结果须在同一段内各保留至少 80%，才算达标。</td><td data-label="还不能说明什么">本地参考与官方答案可能不同。本地分不能与榜单比较。</td></tr>
+<tr><td data-label="任务">P05 访谈</td><td data-label="本地怎么核对">按章检查 49 处可用原话，对应 24 项信息。每个要点有两项信息，共 12 个要点。</td><td data-label="还不能说明什么">有对应原话，不保证观众听懂指代或认为回答完整。</td></tr>
+<tr><td data-label="任务">P08 电影</td><td data-label="本地怎么核对">数一数 9 处事先登记的剧情中，有几处在成片里完整保留。</td><td data-label="还不能说明什么">保留一段对白，不保证初次观看的人能说清人物动机和后果。</td></tr>
 </tbody></table></div>
-<h3>下一轮先检验两件事</h3>
-<p>保留自动生成的问题，单独换回每道题专用的答案选项，检查哪些遗漏来自通用选项。再让 JEV 看两个都符合要求的版本，判断删掉哪一个损失更小。用同长度成片做匿名对照，在新题上核验。</p>
+<details><summary>为什么保住 7 球，本地分只有 7.37</summary><div class="details"><p>达标数按 80% 的门槛计。评分程序另算每球三部分中最低的覆盖率，先平方再对 20 球取平均，没找到的记零。最后乘以有效画面占比的 1.5 次方、原声匹配率和 100。定位版这三项分别为 0.34591、35.68% 和 100%。</p></div></details>
+<h3>模型能认出承接关系，成片里一定能补对吗</h3>
+<p>另取访谈 6 组、电影 9 组对白，固定后句，分别接原配前句和错配前句。15 组中，原配的解释分全部更高。加上补段门槛后，只有 9 组接受原配、拒绝错配，另外 6 组两句都没通过。这是单独的问答检查。AI 助手按原片转写登记了这 15 组对白，选片程序没有读这些答案。</p>
+<p>三题最初的 6 份视频都能完整解码。这次访谈和电影的补段实验另核对了 24 个导出设置。去重后共 21 份成片，438 个原声抽查点都能在原片中匹配。没有剪点落在已登记的单词内部。</p>
+<p class="call"><strong>仍缺独立评价。</strong>此前冻结的三对成片已备好双人盲评材料，尚未收到 6 份独立反馈。新补段版未参加这组盲评。下一步需要在新原片上比较同长剪法，并请未看过原片的人复述关键内容。</p>
 </section>
 </main>
-<footer><div><a href="#top">回到顶部 ↑</a>HighlightJEV　·　技术设计与开发验证　·　2026.12.20</div>
-<p>试剪记录来自 FrontierCutBench 英文 P01-0001、P05-0001 和 P08-0001。体育数据来自项目 12 月 16 日的检测对照和 12 月 19 日的剪辑实验。页面内含问题和结果，可离线阅读，不含比赛、访谈或电影原片。</p></footer>
+<footer><div><a href="#top">回到顶部 ↑</a>HighlightJEV　·　2026.12.20 初版　·　2026.12.21 更新</div>
+<p>依据 FrontierCutBench 英文 P01-0001、P05-0001 和 P08-0001 的初剪记录，以及 12 月 20 至 21 日的等时长选片、剪点、换段与补段对照。体育数据来自项目 12 月 16 日的检测对照和 12 月 19 日的剪辑实验。页面可离线阅读，不含原片。所有结果均为开发记录，无官方得分。</p></footer>
 <script>
 const tabs=[...document.querySelectorAll('[role="tab"]')];
 function activate(tab,focus){

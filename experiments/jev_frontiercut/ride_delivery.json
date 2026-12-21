@@ -1,0 +1,249 @@
+{
+  "benchmark_score": null,
+  "dataset": "TVSum local exercise only",
+  "source": "EYqVtI9YWJA",
+  "model": "74ef5ead978af0b6148771b13f500cc80123b9119d81a5c42e93744f8c714688",
+  "protocol": "f4bc73c566ffe163b9c34d52840a2008de20599109613cd7792aafedc37a6420",
+  "policy": "bb88da030d8fb1d33e5f49e52b4b0458f94d8d7d4d0f21f1c1a1b7d53db1d177",
+  "code": "2c2c2bd6b171af96daab9dce471c36d68f56296a00089361037115df6c060a92",
+  "inputs": {
+    "sha256": "6ffcc966ab00a6096d7b256cffd09408efa7db376df7732644f875b8ff27f390",
+    "text": "5effeb1b60dfc87f142d2262d23ea7d375d45f9c3e81d2dca3049c92bdf92c1e",
+    "windows": "625b18c6a0bec5dba778c914bb399fbf18bc24523ec3c156722f8d53383d2639",
+    "brief": "48837a9b2143351fee2e6274aa9416ad494e1d164d6448a249bcba13655b9587"
+  },
+  "decisions": "c000446dc3152ab263c84153d68523c60c436f3747ea76a72bc9a7baef8d3c10",
+  "candidates": 66,
+  "arms": {
+    "direct": {
+      "assignments": [
+        6,
+        7,
+        11,
+        32,
+        33,
+        35,
+        37,
+        44,
+        45,
+        46,
+        47,
+        48,
+        53,
+        54,
+        55,
+        56,
+        59,
+        60
+      ],
+      "cuts": [
+        [
+          17.0,
+          25.0
+        ],
+        [
+          32.0,
+          37.0
+        ],
+        [
+          95.0,
+          103.0
+        ],
+        [
+          104.0,
+          109.0
+        ],
+        [
+          110.0,
+          115.0
+        ],
+        [
+          131.0,
+          148.0
+        ],
+        [
+          158.0,
+          172.0
+        ],
+        [
+          176.0,
+          184.0
+        ]
+      ],
+      "seconds": 70.0,
+      "duration_ok": true,
+      "delivery": {
+        "version": 1,
+        "source_sha256": "6ffcc966ab00a6096d7b256cffd09408efa7db376df7732644f875b8ff27f390",
+        "cuts": [
+          [
+            17.0,
+            25.0
+          ],
+          [
+            32.0,
+            37.0
+          ],
+          [
+            95.0,
+            103.0
+          ],
+          [
+            104.0,
+            109.0
+          ],
+          [
+            110.0,
+            115.0
+          ],
+          [
+            131.0,
+            148.0
+          ],
+          [
+            158.0,
+            172.0
+          ],
+          [
+            176.0,
+            184.0
+          ]
+        ],
+        "expected_seconds": 70.0,
+        "output_sha256": "150489fc9b7ed317a9f41cccb257cfa1ac7c3f08f20dd0795d8923cd97076a61",
+        "duration": 70.0,
+        "video_seconds": 70.0,
+        "audio_seconds": 70.0,
+        "has_audio": true,
+        "decoded": true,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      }
+    },
+    "structured": {
+      "assignments": [
+        6,
+        7,
+        10,
+        11,
+        14,
+        32,
+        33,
+        35,
+        36,
+        37,
+        44,
+        45,
+        46,
+        47,
+        48,
+        52,
+        53,
+        54,
+        55,
+        56,
+        59,
+        60,
+        61,
+        62
+      ],
+      "cuts": [
+        [
+          17.0,
+          25.0
+        ],
+        [
+          29.0,
+          37.0
+        ],
+        [
+          41.0,
+          46.0
+        ],
+        [
+          95.0,
+          103.0
+        ],
+        [
+          104.0,
+          115.0
+        ],
+        [
+          131.0,
+          148.0
+        ],
+        [
+          155.0,
+          172.0
+        ],
+        [
+          176.0,
+          190.0
+        ]
+      ],
+      "seconds": 88.0,
+      "duration_ok": true,
+      "delivery": {
+        "version": 1,
+        "source_sha256": "6ffcc966ab00a6096d7b256cffd09408efa7db376df7732644f875b8ff27f390",
+        "cuts": [
+          [
+            17.0,
+            25.0
+          ],
+          [
+            29.0,
+            37.0
+          ],
+          [
+            41.0,
+            46.0
+          ],
+          [
+            95.0,
+            103.0
+          ],
+          [
+            104.0,
+            115.0
+          ],
+          [
+            131.0,
+            148.0
+          ],
+          [
+            155.0,
+            172.0
+          ],
+          [
+            176.0,
+            190.0
+          ]
+        ],
+        "expected_seconds": 88.0,
+        "output_sha256": "721eec5f8c4c6a2c128b823bec9fbeed1d5cfb5721a03c393ef11a7bf45bcae8",
+        "duration": 88.0,
+        "video_seconds": 88.0,
+        "audio_seconds": 88.0,
+        "has_audio": true,
+        "decoded": true,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      }
+    }
+  },
+  "conflicts": {
+    "part0": 0,
+    "general": 2,
+    "original": 0
+  },
+  "cost": {
+    "calls": 66,
+    "questions": 396,
+    "preprocess_s": 3.5135294613428414,
+    "forward_s": 7.729873759439215,
+    "elapsed_s": 11.361579901305959,
+    "logical_tokens": 50220,
+    "visual_tokens": 9504
+  }
+}

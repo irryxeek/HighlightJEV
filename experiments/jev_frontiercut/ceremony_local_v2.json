@@ -1,0 +1,103 @@
+{
+  "benchmark_score": null,
+  "dataset": "TVSum local exercise only",
+  "source": "RBCABdttQmI",
+  "model": "74ef5ead978af0b6148771b13f500cc80123b9119d81a5c42e93744f8c714688",
+  "protocol": "f4bc73c566ffe163b9c34d52840a2008de20599109613cd7792aafedc37a6420",
+  "policy": "bb88da030d8fb1d33e5f49e52b4b0458f94d8d7d4d0f21f1c1a1b7d53db1d177",
+  "code": "2c2c2bd6b171af96daab9dce471c36d68f56296a00089361037115df6c060a92",
+  "inputs": {
+    "sha256": "2411ac74f1e8a049072063bd579b4aa034e5c01a388c67cdcc7959763562b36b",
+    "text": "e1a561fad053a77fce411a73a1525942ba85fd7d0e2215b0341ba2c0f07f693b",
+    "windows": "a7cf6058615baf6086d36b71965a9501a281c673b1782de2d9b33690bf2e0aaa",
+    "brief": "613876afd2dd21e39acc67940be0153ac694f4bcccde2442d80222d46b94706a"
+  },
+  "decisions": "b911dc35c76057e59bc6d320c08594705445a97940fae8f617a14379248632f7",
+  "candidates": 15,
+  "arms": {
+    "direct": {
+      "assignments": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "cuts": [
+        [
+          0.0,
+          89.255
+        ],
+        [
+          302.09,
+          325.75
+        ]
+      ],
+      "seconds": 112.915,
+      "duration_ok": true
+    },
+    "structured": {
+      "assignments": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      "cuts": [
+        [
+          0.0,
+          27.33
+        ],
+        [
+          89.255,
+          136.74
+        ],
+        [
+          208.51,
+          235.64
+        ]
+      ],
+      "seconds": 101.945,
+      "duration_ok": true
+    }
+  },
+  "conflicts": {
+    "part0": 4,
+    "part1": 1,
+    "part2": 3,
+    "part3": 4,
+    "general": 4
+  },
+  "cost": {
+    "calls": 15,
+    "questions": 150,
+    "preprocess_s": 1.0563968948554248,
+    "forward_s": 2.867313204566017,
+    "elapsed_s": 3.981954891467467,
+    "logical_tokens": 18954,
+    "visual_tokens": 2520
+  }
+}

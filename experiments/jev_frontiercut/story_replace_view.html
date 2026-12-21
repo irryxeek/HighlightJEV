@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>JEV 原位换段实验</title>
+<style>__THEME__
+#controls{display:flex;flex-wrap:wrap;gap:6px;margin:15px 0}
+#controls label{font-size:13px;color:var(--muted)}
+#controls select{display:block;font-size:15px;max-width:100%;margin-top:3px}
+#clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:8px 0 15px}
+#clips a{font-size:16px;font-weight:bold}
+#clips span{display:block;margin-top:5px}
+#select,.explain{padding:9px 0}
+#context{margin-top:12px}
+#context .pair.single{grid-template-columns:minmax(0,1fr)}
+#context .single .frames{grid-template-columns:repeat(8,minmax(0,1fr))}
+#context .speech{max-height:75px}
+#case{background:#f1ece3;border-left:4px solid #a9612f;padding:10px}
+.selected{border-color:var(--teal);background:var(--tint)}
+#clips button{margin-top:6px;min-height:25px;border:0;background:none;padding:0;font-size:13px;color:var(--teal);text-decoration:underline}
+h1{text-wrap:balance}
+@media(max-width:720px){#clips{grid-template-columns:1fr;gap:5px}#clips .panel{padding:7px 10px}
+#clips a{font-size:14px}#clips span{display:inline-block;margin-left:5px}#clips button{margin:0 3px}
+#context .single .frames{grid-template-columns:repeat(4,minmax(0,1fr))}#controls label{max-width:100%}
+#controls #base{max-width:96vw}h1{font-size:22px}
+}
+</style></head>
+<body><main>
+<header><strong>HighlightJEV　/　原位换段</strong><small>开发素材 · 仅本机复查</small></header>
+<h1>选最精彩的，还是选能接上前后的？</h1>
+<p>上下文和备选固定，两种提问各交换一次展示顺序。只有两次都选备选，才有资格替换。每版最多换一处。</p>
+<div id="controls">
+<label>素材<select id="film"><option value="P08">P08　电影</option><option value="P05">P05　访谈</option></select></label>
+<label>从哪版开始<select id="base"></select></label>
+<label>检查哪一处<select id="slot"></select></label></div>
+<section id="clips"></section>
+<div id="focus"></div>
+<div id="scores"></div>
+<p class="note">所有数值按原段、备选、无法取舍的顺序显示，单位为 %。每次判断已平均三种选项排列。</p>
+<div class="head"><h2>比较同一位置的两段</h2><div><button id="forward">先看原段</button> <button id="reverse">先看备选</button></div></div>
+<div class="pair" id="options"></div>
+<details id="context" open><summary>查看判断时同时提供的前后片段</summary><div class="pair" id="fixed"></div></details>
+<details class="details"><summary>查看两道比较题的原文</summary><p id="job"></p><div id="paper"></div></details>
+<div id="case"></div>
+<footer>每块展示本次判断使用的八帧与段内语音转写。点击缩略图可查原帧。上方链接为已核验的本地成片。剧情与例句仅供逐案复查，不能替代人工观感或官方评测。</footer>
+</main><script>
+const DATA=__DATA__;
+const $=id=>document.getElementById(id), el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+const names={original:'保留原段',alternate:'选择备选',abstain:'无法取舍',disputed:'顺序不一致'};
+const arms={manual_fixed_always:'手写题',auto_fixed_always:'自动题',manual_visible_fixed_always:'手写背景 · 行为题',auto_visible_fixed_always:'自动背景 · 行为题',manual_full_always:'手写题 · 有关键词',manual_none_always:'手写题 · 无关键词',auto_full_always:'自动题 · 有关键词',auto_none_always:'自动题 · 无关键词'};
+const labels={highlight:'单看精彩度',edit:'看剪辑位置'};
+const roles={goal:'说出目标',conflict:'遇到阻碍',choice:'做出决定',consequence:'看到后果'};
+const cards=['从化学转向分子生物学','在 Hall 的实验室里汇合的研究','Davis 对酵母作图的启发'];
+let data,arm,code,slot,item,flip=false;
+function block(name,ref){
+ const b=data.blocks[ref],node=el('div',null,'panel'),g=el('div',null,'frames');
+ node.append(el('h3',name+' · '+b.interval.map(n=>n.toFixed(2)).join('–')+' 秒'));
+ for(const [hash,t] of b.frames){
+  const pic=el('figure'),a=el('a'),img=el('img');a.href=data.media[hash][0];a.target='_blank';a.rel='noopener';
+  img.src=data.media[hash][2];img.alt=t+' 秒';a.append(img,el('time',t.toFixed(2)));pic.append(a);g.append(pic)
+ }
+ node.append(g,el('div',b.speech||'无段内转写','speech'));return node
+}
+function showOrder(){
+ $('forward').setAttribute('aria-pressed',String(!flip));$('reverse').setAttribute('aria-pressed',String(flip));
+ const options=[block('原段',item.parts.original),block('备选',item.parts.alternate)];
+ $('options').replaceChildren(...(flip?options.reverse():options))
+}
+function scores(r,swap){
+ const v=r.scores,vals=swap?[v.second,v.first,v.abstain]:[v.first,v.second,v.abstain];
+ const node=el('div',null,'score'),bar=el('div',null,'stripe');
+ vals.forEach((x,i)=>{if(i)node.append(' / ');const c=['yes','no','unclear'][i];const n=el(x===Math.max(...vals)?'b':'span',(100*x).toFixed(1),c);node.append(n);const part=el('i',null,c);part.style.width=(100*x)+'%';bar.append(part)});
+ node.append(bar);return node
+}
+function display(){
+ slot=$('slot').value;item=data.slots[slot];$('clips').replaceChildren();$('scores').replaceChildren();
+ for(const k of ['','highlight','edit']){
+  const tag=k?arm+'_'+k:arm,r=data.clips[tag],pos=r.change&&data.slots[r.change].index+1;
+  const panel=el('div',null,'panel'+(slot===r.change?' selected':''));
+  const link=el('a',k?labels[k]:'原成片');link.href=r.uri;link.target='_blank';link.rel='noopener';
+  panel.append(link,el('span',r.whole+(code==='P08'?' 处剧情':' 条同章例句')+' · '+r.seconds.toFixed(2)+' 秒','note'));
+  if(pos){const btn=el('button','查看实际换片的位置 '+pos);btn.onclick=()=>{$('slot').value=r.change;display()};panel.append(btn)}
+  else if(k)panel.append(el('span','两次都选备选的位置为零','note'));
+  $('clips').append(panel)
+ }
+ const role=code==='P05'?cards[Math.floor(item.index/2)]:roles[item.goal.split(' ').at(-1).replace('.','')];
+ $('focus').textContent='当前位置 '+(item.index+1)+'　'+(role||item.goal);
+ $('job').textContent=item.goal;
+ const top=el('div',null,'track');for(const s of ['提问方式','先原段，后备选','先备选，后原段'])top.append(el('strong',s));$('scores').append(top);
+ for(const [k,label] of Object.entries(labels)){
+  const row=el('div',null,'track'),box=el('div'),selected=data.clips[arm+'_'+k].change===slot;
+  box.append(el('b',label),el('div',selected?'已换备选':names[item.decisions[k].decision],selected?'yes':'note'));
+  row.append(box,scores(item.raw[k][0],false),scores(item.raw[k][1],true));
+  $('scores').append(row)
+ }
+ showOrder();
+ const shown=Object.entries({before:'固定前段',after:'固定后段'}).filter(([k])=>item.parts[k]);
+ $('fixed').className='pair'+(shown.length===1?' single':'');
+ $('fixed').replaceChildren(...shown.map(([k,title])=>block(title,item.parts[k])));
+ const x=item.evidence.difference,unit=code==='P08'?'剧情处数':'同章例句数';
+ $('case').textContent='单独替换此处的事后核对　'+unit+'变化 '+(x.delta>0?'+':'')+x.delta+'，新增 '+(x.gained.join('、')||'无')+'，失去 '+(x.lost.join('、')||'无')+'。标记没有参与原位选择。';
+}
+function change(){
+ arm=$('base').value;const list=Object.entries(data.slots).filter(([k,v])=>v.base===arm);
+ $('slot').replaceChildren(...list.map(([k,v])=>new Option('位置 '+(v.index+1)+' · '+Math.round(data.blocks[v.parts.original].interval[0])+' 秒',k)));
+ $('slot').value=data.clips[arm+'_edit'].change||data.clips[arm+'_highlight'].change||list[0][0];display()
+}
+function init(){
+ code=$('film').value; data=DATA[code];
+ $('base').replaceChildren(...data.starts.map(k=>new Option(arms[k],k)));change()
+}
+$('film').onchange=init;$('base').onchange=change;$('slot').onchange=display;
+$('forward').onclick=()=>{flip=false;showOrder()};$('reverse').onclick=()=>{flip=true;showOrder()};
+for(const [k,t] of Object.entries(DATA.questions))$('paper').append(el('strong',labels[k]),el('p',t));
+init()
+</script></body></html>

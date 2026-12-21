@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>JEV 剪辑复核 · 从片段到连接</title>
+<style>
+:root{--ink:#142c36;--muted:#526674;--teal:#076d65;--rule:#d3dfdd;--tint:#e2f2ed;--clay:#963d20}
+*{box-sizing:border-box}
+body{background:#f9faf7;color:var(--ink);font:15px/1.52 system-ui,"Noto Sans CJK SC",sans-serif;margin:0}
+main{max-width:1270px;padding:22px 30px 42px;margin:auto}
+header,nav,.flex,.head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-bottom:14px;border-bottom:2px solid var(--ink)}
+strong,summary,a{color:var(--teal)}summary{cursor:pointer}
+h1{font:700 clamp(26px,3.1vw,38px)/1.25 Georgia,serif;letter-spacing:-.02em;margin:12px 0 0}
+p{margin:7px 0}small,.note{font-size:13px;color:var(--muted)}
+h2{font-size:19px;margin:22px 0 8px}h3{font-size:16px;margin:0}
+select,button{font:inherit;color:inherit;border:1px solid #93aba8;border-radius:5px;background:white;min-height:36px;padding:3px 10px;cursor:pointer;max-width:100%}
+button:disabled{opacity:.42}button:enabled:hover,button[aria-pressed=true]{background:var(--teal);color:white}
+nav{justify-content:flex-start;padding:12px 0;gap:7px}
+a{text-underline-offset:3px}
+[hidden]{display:none!important}
+#focus{border-left:4px solid var(--teal);padding:10px 15px;background:var(--tint);font-weight:550}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+figure{margin:0;position:relative;min-width:0}
+figure img{width:100%;display:block;aspect-ratio:16/9;background:#142c36;object-fit:contain}
+time{background:rgba(8,23,31,.83);color:white;font:11px/1.45 ui-monospace,monospace;padding:0 4px;position:absolute;bottom:0;left:0}
+.frames{margin:8px 0 4px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px}
+.speech{color:#394d59;font:14px/1.48 system-ui,sans-serif;overflow:auto;max-height:106px;overflow-wrap:anywhere}
+.panel{background:white;border:1px solid var(--rule);padding:12px 15px;min-width:0}
+#contexts{margin:10px 0 12px}
+.track{display:grid;grid-template-columns:minmax(145px,1.2fr) 1fr 1fr;gap:12px;align-items:center;border-bottom:1px solid var(--rule);padding:8px 0}
+.track>div{min-width:0;overflow-wrap:anywhere}
+.track a{font-size:14px}
+.score{font-variant-numeric:tabular-nums;font-size:15px;line-height:1.35}
+.stripe{display:flex;padding-top:5px;width:100%;height:11px;gap:0}
+.stripe i,.legend i{display:inline-block}
+.yes{color:var(--teal)}.no{color:var(--clay)}.unclear{color:var(--muted)}
+i.yes{background:var(--teal)}i.no{background:#bf693d}i.unclear{background:#a7b4ba}
+.legend i{width:9px;height:9px;margin:0 4px 0 9px}
+.details{border-left:3px solid #b3c4c1;padding:3px 14px;margin:9px 0 16px}
+.details b{display:inline-block;min-width:44px}
+footer{font-size:13px;color:var(--muted);padding-top:24px}
+@media(max-width:780px){main{padding:14px}.pair{grid-template-columns:1fr;gap:10px}.flex{gap:6px}nav{display:grid;grid-template-columns:min-content 1fr min-content;gap:6px}#film,#cases{grid-column:1/-1}nav button{font-size:14px;white-space:nowrap;padding:3px 8px}h1{font-size:23px}.track{grid-template-columns:25% 1fr 1fr;gap:7px;font-size:13px}.score{font-size:12px}.panel{padding:9px}time{font-size:10px}.speech{max-height:95px}h2{font-size:17px}.track a{font-size:12px}#focus{font-size:14px}.frames{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body><main>
+<header><strong>HighlightJEV　/　剪辑复核</strong><small>本机开发样本　·　Valen Decision 1.5 4B</small></header>
+<h1>换掉前段，JEV 还会连着剪吗？</h1>
+<p id="summary"></p>
+<nav aria-label="定位">
+<select id="film" aria-label="素材"><option value="P08">P08　电影</option><option value="P05">P05　访谈</option></select>
+<button id="back">上一处</button><select id="edge" aria-label="后一段"></select><button id="next">下一处</button>
+<span id="cases" class="flex"></span>
+</nav>
+<div id="focus"></div>
+<div class="flex" id="contexts"><div><button id="near">原相邻片段</button> <button id="far">换成远处片段</button></div>
+<small>固定 B，仅更换 A。时间供查阅，跨段提问没有展示时间戳。</small></div>
+<div class="pair" id="pair"></div>
+<div class="head"><h2>两段合看时，JEV 怎么判断</h2><small class="legend">选项概率（%） <i class="yes"></i>是 <i class="no"></i>否 <i class="unclear"></i>看不清</small></div>
+<div id="pairs"></div>
+<details class="details"><summary>查看三道原题与选项</summary><div id="joint"></div></details>
+<div class="head"><h2 id="heading">只看 B 的单段判断</h2><select id="origin" aria-label="原题背景"><option value="auto">自动题背景</option><option value="manual">手写题背景</option></select></div>
+<p class="note" id="hint"></p>
+<div id="roles"></div>
+<details class="details"><summary>查看本段实际题目与选项</summary><div id="questions"></div></details>
+<footer>候选编号从 0 开始。概率取三种选项顺序的均值，第一项严格大于其余两项才算肯定。回访点来自开发材料，不代表官方得分。图片链接打开本机原帧，成片链接打开已核验的文件。</footer>
+</main>
+<script>
+const DATA=__DATA__;
+const $=id=>document.getElementById(id),fmt=v=>v.toFixed(2),cls=['yes','no','unclear'],cn=['是','否','看不清'];
+const keys={thread:'讲同一件事',response:'后段给出回应或结果',together:'两段值得连放'};
+const isYes=p=>p.yes>Math.max(p.no,p.unclear),gate=r=>isYes(r.scores.thread)&&isYes(r.scores.together);
+let code='P08',data,mode='near',b=75;
+function el(tag,text,style){const d=document.createElement(tag);if(text!=null)d.textContent=text;if(style)d.className=style;return d}
+function href(url,text){const d=el('a',text);d.href=url;d.target='_blank';d.rel='noopener';return d}
+function frame(idx,title){
+ const m=data.media[idx],p=el('section',null,'panel'),grid=el('div',null,'frames');
+ p.append(el('h3',title+' · #'+idx+'　'+fmt(m.start)+'–'+fmt(m.end)+' 秒'));
+ for(const [path,t,img] of m.images){
+  const f=el('figure'),a=href(path),image=el('img');image.src=img;image.alt=fmt(t)+' 秒的输入帧';
+  a.append(image,el('time',fmt(t)));f.append(a);grid.append(f)
+ }
+ p.append(grid,el('div',m.asr.inside||'该段没有转写。','speech'));return p
+}
+function row(parent,what,left,right){
+ const d=el('div',null,'track');
+ for(const o of [what,left,right]){
+  const w=el('div');if(o instanceof Node)w.append(o);else w.textContent=o;d.append(w)
+ }
+ $(parent).append(d)
+}
+function score(p){
+ const d=el('div',null,'score'),bar=el('div',null,'stripe');
+ cls.forEach((k,i)=>{
+  const val=p[k]*100;
+  const num=el(p[k]===Math.max(...Object.values(p))?'b':'span',val.toFixed(1),k);
+  if(i)d.append(' / ');d.append(num);
+  const part=el('i',null,k);part.style.width=val+'%';bar.append(part)
+ });d.append(bar);return d
+}
+function questions(parent,src,title){
+ parent.append(el('strong',title));
+ for(const q of Object.values(src)){
+  parent.append(el('p',q.instructions));
+  cls.forEach((k,i)=>{const d=el('div',null,'note');d.append(el('b',cn[i],k),q.criteria[k]);parent.append(d)})
+ }
+}
+function explain(){
+ const film=code==='P08',left=film?$('origin').value:'manual',right=film?left+'_visible':'auto';
+ $('origin').hidden=!film;
+ $('heading').textContent='候选 #'+b+' 在单段判断中是否入选';
+ $('hint').textContent=film?'比较原有题目与人工改写的六道行为题。程序仍安排 11 个剧情位置。点击成片链接可打开完整剪辑。':'访谈保留三章和原关键词规则，比较手写与自动两套题。';
+ const x=data.selected[left],y=data.selected[right],heads=film?['原题','改问可观察的行为']:['手写题','自动题'];
+ $('roles').replaceChildren();$('questions').replaceChildren();
+ const chosen=s=>s.roles[b]?'入选 · '+data.labels[s.roles[b]]:'未入选';
+ row('roles','本段用途',...[x,y].map((s,i)=>el('strong',heads[i]+' · '+chosen(s))));
+ row('roles','查看成片',...[x,y].map(s=>href(s.path,fmt(s.duration)+' 秒 · '+s.summary.whole+(film?' 处剧情':' 条同章例句'))));
+ for(const [k,v] of Object.entries(data.labels))row('roles',v,score(x.scores[b][k]),score(y.scores[b][k]));
+ [x,y].forEach((s,i)=>questions($('questions'),s.questions,heads[i]));
+}
+function draw(){
+ const n=data.pairs.near[b-1],f=data.pairs.far[b-1],v=mode==='near'?n:f;
+ $('edge').value=b;$('back').disabled=b===1;$('next').disabled=b===data.pairs.near.length;
+ for(const k of ['near','far'])$(k).setAttribute('aria-pressed',String(k===mode));
+ $('pair').replaceChildren(frame(v.a,'A 前段'),frame(b,'B 后段'));
+ $('pairs').replaceChildren();
+ const phrase=r=>gate(r)?'满足连接条件':'未满足连接条件';
+ row('pairs','问题',el('strong','原相邻 · '+phrase(n)),el('strong','换前段 · '+phrase(f)));
+ for(const [k,title] of Object.entries(keys))row('pairs',title,score(n.scores[k]),score(f.scores[k]));
+ $('focus').textContent='原前段 #'+n.a+' 与 #'+b+' '+phrase(n)+'。换为 #'+f.a+' 后'+(gate(n)===gate(f)?'，结论不变。':'，'+phrase(f)+'。')+' 只有“同一件事”和“值得连放”都获肯定，才保留原连接奖励。';
+ explain()
+}
+function go(j){b=j;draw()}
+function reset(){
+ code=$('film').value;data=DATA[code];mode='near';
+ const count=data.pairs.near.length, g=data.joins;
+ $('summary').textContent='原片 '+count+' 对相邻候选中，'+g.near+' 对满足连接条件。固定后段并换掉前段后有 '+g.far+' 对满足。两组均来自同一条原片。';
+ $('edge').replaceChildren(...data.pairs.near.map(r=>new Option('B #'+r.b+' · '+Math.round(data.media[r.b].start)+' 秒',r.b)));
+ $('cases').replaceChildren();
+ const items=code==='P08'?[[75,'问到琴师'],[18,'借琴遭拒'],[124,'连接被否'],[166,'交出乐器']]:[[37,'第二章接话'],[38,'另一剪点'],[92,'访谈末段']];
+ for(const [id,tag] of items){const bt=el('button',tag);bt.onclick=()=>{mode='near';go(id)};$('cases').append(bt)}
+ go(items[0][0])
+}
+$('back').onclick=()=>go(b-1);$('next').onclick=()=>go(b+1);
+$('edge').onchange=e=>go(Number(e.target.value));$('origin').onchange=explain;$('film').onchange=reset;
+for(const x of ['near','far'])$(x).onclick=()=>{mode=x;draw()};
+questions($('joint'),DATA.joint,'两段合看');reset()
+</script></body></html>

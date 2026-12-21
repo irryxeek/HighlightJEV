@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>哪一道题改变了剪单 · HighlightJEV</title>
+<style>
+__THEME__
+.filters{display:flex;align-items:end;flex-wrap:wrap;gap:10px;padding:10px 0}
+.filters label{color:var(--muted);font-size:13px;max-width:100%}
+.filters select{margin-top:4px;display:block;font-size:15px}
+#clips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 15px}
+#clips a{font-weight:bold}#clips .note{display:block;margin:3px 0}
+#clips button{border:0;background:none;min-height:22px;text-align:left;padding:0;font-size:13px;text-decoration:underline;color:var(--teal)}
+#clips .selected{background:var(--tint);border-color:var(--teal)}
+#fixed.single{grid-template-columns:1fr}
+#fixed.single .frames{grid-template-columns:repeat(8,minmax(0,1fr))}
+#case{border-left:4px solid #b86538;background:#f9eee5;padding:9px;margin:12px 0}
+#scores .track{padding:6px 0}
+#options{margin-top:6px}
+details{margin-top:14px}
+@media(max-width:780px){#clips{grid-template-columns:1fr 1fr;gap:5px}#clips a{font-size:14px}
+#fixed.single .frames{grid-template-columns:repeat(4,minmax(0,1fr))}#clips .note{font-size:12px}
+.track{grid-template-columns:28% 1fr 1fr}.score{font-size:11px}.track .note{font-size:11px}
+.filters{gap:7px}.filters select{font-size:14px}.head button{font-size:13px}}
+</style></head>
+<body><main>
+<header><strong>HighlightJEV　/　剪辑判断</strong><small>本机开发样本　·　Valen Decision 1.5 4B</small></header>
+<h1>问清要点、单问衔接，会换掉哪一段？</h1>
+<p>同一位置放两段备选，交换顺序再问。两次都选备选才允许替换。每版只改一处，取两次判断中较小的领先幅度最大的位置。</p>
+<div class="filters">
+<label>原片<select id="film"><option value="P05">P05　访谈</option><option value="P08">P08　电影</option></select></label>
+<label>初剪<select id="base"></select></label>
+<label>原片位置<select id="slot"></select></label>
+<button id="next">下一个旧题分歧</button>
+</div>
+<section id="clips"></section>
+<div id="focus"></div>
+<div id="scores"></div>
+<p class="note legend">图中每组概率按<i class="yes"></i>原段、<i class="no"></i>备选、<i class="unclear"></i>无法取舍排列，单位为 %。每题取三种答案排列的均值。两道题的概率各占一半。</p>
+<details><summary>查看四个单题的决定和实际英文问题</summary><div id="single"></div><p id="job"></p><div id="paper"></div></details>
+<div id="case"></div>
+<div class="head"><h2>JEV 看到的候选与对白</h2><div><button id="forward">先看原段</button> <button id="reverse">先看备选</button></div></div>
+<div class="pair" id="options"></div>
+<details open><summary>查看两种顺序都保留的上下文</summary><div class="pair" id="fixed"></div></details>
+<footer>每段八帧，点开可在本机检查原图。上方成片链接按实际剪单复用文件。统计只追踪两条开发原片的例句与剧情时间区间。连贯性仍需观众判断。</footer>
+</main>
+<script>
+const DATA=__DATA__;
+const $=id=>document.getElementById(id), el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+const names={original:'保留原段',alternate:'备选胜出',abstain:'无法取舍',disputed:'换序分歧'};
+const labels={highlight:'精彩度',edit:'旧位置题',focus:'讲清要点',link:'衔接自然',control:'两道旧题',split:'新题分开问',joint:'新题一起问'};
+let data,arm,code,slot,item,flip=false;
+__COMMON__
+function votes(target,kinds){
+ const holder=$(target),head=el('div',null,'track');
+ for(const label of ['提问与决定','先原段，后备选','先备选，后原段'])head.append(el('strong',label));
+ holder.replaceChildren(head);
+ for(const k of kinds){
+  const row=el('div',null,'track'),info=el('div'),state=item.decisions[k],used=data.changed[arm+'_'+k]===slot;
+  info.append(el('b',labels[k]),el('div',used?'已换备选':names[state],used?'yes':state==='disputed'?'no':'note'));
+  row.append(info,scores(item.raw[k][0],false),scores(item.raw[k][1],true));holder.append(row);
+ }
+}
+function display(){
+ slot=$('slot').value;item=data.slots[slot];$('clips').replaceChildren();
+ for(const k of ['','control','split','joint']){
+  const r=data.clips[k?arm+'_'+k:arm],panel=el('div',null,'panel'+(slot===r.change?' selected':''));
+  const link=el('a',k?labels[k]:'初剪');link.href=r.uri;link.target='_blank';link.rel='noopener';
+  panel.append(link,el('span',r.whole+(code==='P08'?' 处剧情':' 条同章例句')+' · '+r.seconds.toFixed(1)+' 秒','note'));
+  if(r.change){const btn=el('button','查看换段位置 '+(data.slots[r.change].index+1));btn.onclick=()=>{$('slot').value=r.change;display()};panel.append(btn)}
+  else if(k)panel.append(el('span','全片沿用初剪','note'));
+  $('clips').append(panel)
+ }
+ $('focus').textContent='位置 '+(item.index+1)+'　旧位置题单问时'+names[item.decisions.edit]+'。对比两种提问方式和相同次数的旧题组合。';
+ $('job').textContent=item.goal;
+ votes('scores',['control','split','joint']);votes('single',['highlight','edit','focus','link']);
+ showOrder();
+ const keep=Object.entries({before:'固定前段',after:'固定后段'}).filter(([k])=>item.parts[k]);
+ $('fixed').className='pair'+(keep.length===1?' single':'');$('fixed').replaceChildren(...keep.map(([k,title])=>block(title,item.parts[k])));
+ const x=item.evidence.difference;
+ $('case').textContent='只换此处，'+(code==='P08'?'完整剧情':'同章例句')+'会'+(x.delta===0?'数量持平':(x.delta>0?'增加 ':'减少 ')+Math.abs(x.delta))+'。新增 '+(x.gained.join('、')||'无')+'，失去 '+(x.lost.join('、')||'无')+'。仅事后核对。';
+}
+function change(key){
+ arm=$('base').value;const list=Object.entries(data.slots).filter(([k,v])=>v.base===arm);
+ $('slot').replaceChildren(...list.map(([k,v])=>new Option('位置 '+(v.index+1)+' · '+Math.round(data.blocks[v.parts.original].interval[0])+' 秒'+(data.disputed.includes(k)?'　分歧':''),k)));
+ $('slot').value=key||list.find(([k])=>data.disputed.includes(k))?.[0]||list[0][0];display();
+}
+function init(){
+ code=$('film').value;data=DATA[code];
+ $('base').replaceChildren(...data.starts.map(k=>new Option(arms[k],k)));
+ $('next').disabled=!data.disputed.length;change();
+}
+$('next').onclick=()=>{
+ const d=data.disputed,k=d[(d.indexOf(slot)+1)%d.length];$('base').value=data.slots[k].base;change(k)
+};
+$('film').onchange=init;$('base').onchange=()=>change();$('slot').onchange=display;
+$('forward').onclick=()=>{flip=false;showOrder()};$('reverse').onclick=()=>{flip=true;showOrder()};
+for(const [k,t] of Object.entries(DATA.questions))$('paper').append(el('strong',labels[k]),el('p',t));
+init()
+</script></body></html>

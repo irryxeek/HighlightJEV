@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>P01 篮球逐球回看 · HighlightJEV</title>
+<style>
+:root{--ink:#112e35;--dim:#496368;--line:#d6e2df;--lake:#006859;--rust:#a13b1b;--mist:#ecf4f0;--pale:#fbf9f3}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.48 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums;background:#fafbf9}
+main{width:min(1160px,95%);margin:auto;padding:20px 0 32px}
+header,nav,.actions,.brand,.quick,.headline,.side,.stat,.shot{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,nav,.headline,.shot{justify-content:space-between}
+.brand{color:var(--lake);font-weight:730;font-size:14px;letter-spacing:.3px}
+.mono{font-family:ui-monospace,"DejaVu Sans Mono",monospace}
+h1{font-size:clamp(23px,2.1vw,32px);letter-spacing:-.5px;margin:4px 0 9px;line-height:1.3}
+header{border-bottom:1px solid var(--line);padding-bottom:10px}
+label,small,.small{font-size:13px;color:var(--dim)}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #b5c9c3;border-radius:6px;padding:6px 11px;background:white;min-height:35px}
+select{font-weight:600;color:var(--ink)}button:hover,select:hover{border-color:var(--lake)}button[aria-pressed="true"]{background:var(--lake);border-color:var(--lake);color:white}
+:focus-visible{outline:3px solid #d69339;outline-offset:2px}
+nav{padding:13px 0}a{color:var(--lake);text-underline-offset:3px;text-decoration-thickness:1px;font-weight:600}
+#lead{border-left:4px solid var(--lake);background:var(--mist);padding:11px 15px;line-height:1.6;margin-bottom:14px}
+#lead strong{color:var(--lake);font-size:17px}#lead .summary{margin-top:3px}
+.grid{display:grid;grid-template-columns:180px repeat(3,minmax(0,1fr)) minmax(230px,1.46fr);align-items:center;gap:16px}
+.labels{color:var(--dim);padding:0 10px 7px;font-size:13px;font-weight:600}
+.data{border-top:1px solid var(--line);background:white;padding:9px 10px}
+.data.source{background:#eaf1f1;border-top-color:#9eb8b5}.data.new{background:#f2f9f5}
+.cell h3{margin:0;font-size:17px}.cell p{margin:3px 0 0;font-size:13px;color:var(--dim)}
+.shot{gap:5px}
+figure{margin:0;min-width:0;text-align:center}
+img,.blank{display:block;width:100%;max-height:98px;object-fit:contain;aspect-ratio:16/9;border-radius:3px;background:#10262b}
+.blank{display:grid;place-items:center;background:repeating-linear-gradient(-45deg,#f6eee8,#f6eee8 5px,#fcf6f0 5px,#fcf6f0 10px);color:#874126;font-size:13px}
+figcaption{color:var(--dim);font-size:12px;margin-top:3px}
+b.yes{color:var(--lake)}b.no{color:var(--rust)}
+.stat{justify-content:space-between;gap:6px;margin-bottom:4px}
+.stat span{color:var(--dim);font-size:13px}
+.bar{background:#e6edeb;border-radius:3px;width:100%;height:5px;overflow:hidden;margin:5px 0}
+.bar i{height:100%;background:var(--lake);display:block}.bar i.low{background:#c66438}
+details{border:1px solid var(--line);border-radius:6px;margin-top:16px;background:white;padding:12px 16px}
+summary{cursor:pointer;font-weight:660}
+.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}h4{font-size:16px;margin:14px 0 6px}
+.side{gap:3px 8px;margin-top:5px;line-height:1.6;font-size:13px}
+.side span{white-space:nowrap}
+footer{margin-top:15px;color:var(--dim);font-size:13px}footer p{margin:4px 0}
+@media(max-width:920px){
+ .grid{grid-template-columns:145px repeat(3,minmax(0,1fr)) 185px;gap:9px}
+ .proof{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+ main{width:94%;padding-top:12px}.actions,.quick{gap:5px}.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+ .labels{position:sticky;top:0;padding:7px 3px;text-align:center;background:#fafbf9;z-index:1}
+ .labels span:first-child,.labels span:last-child{display:none}
+ .cell,.extra{grid-column:1/-1}
+ .cell{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:4px}
+ .extra .stat{margin-bottom:0}.cell p{margin:0}
+ .data{padding:10px 7px 14px}
+ .extra small{display:block}
+ .bar{height:4px}.blank{font-size:12px}
+ button,select{padding:5px 9px}
+ #lead{padding:9px 11px}header{gap:3px}
+ #bank{max-width:100%}
+ .small{font-size:12px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="brand">HighlightJEV　/　P01 篮球　·　开发样例</div>
+<h1>一球的起因、出手和结果，剪完还剩多少？</h1></div>
+<label>初选方案　<select id="bank" aria-label="初选方案"></select></label></header>
+<nav aria-label="切换事件">
+<div class="actions"><button id="prev" aria-label="上一球">←</button><select id="event" aria-label="按原片时刻选球"></select><button id="next" aria-label="下一球">→</button></div>
+<div class="quick"><small>重点回看</small><button data-event="E14">E14 结果</button><button data-event="E15">E15 起因</button><button data-event="E17">E17 出手</button></div>
+</nav>
+<div id="lead" aria-live="polite"></div>
+<div class="grid labels"><span>剪辑问题</span><span>起因附近</span><span>动作时刻</span><span>结果附近</span><span>连续画面覆盖率</span></div>
+<section id="rows" aria-label="原片和四份实际成片"></section>
+<details id="more"><summary>查看 Valen 在这段的选项概率和实际剪点</summary><div id="prob" class="proof"></div><p class="small">定位题将镜头划成 A 至 E 五块，首尾两块各 1.5 秒，再往内各 1.5 秒，其余归入 C。起止位置看不清或顺序冲突时，整段保留。前两种问法也允许选看不清。数字为同题多轮换位后的平均概率。</p></details>
+<footer>
+<p>一场比赛，20 个本地参考回合。每版的达标球数与本地分均按整条成片计算。评分程序逐球寻找最完整的连续画面，起因、动作、结果三段各覆盖至少 80% 才达标。分数还受无关时长与原声保留影响。这是使用公开程序和本地参考的诊断，不是排行榜得分。</p>
+<p>上排为原片，下面各排从实际输出文件抽帧。图下是各自的播放时间，剪点与匹配范围用原片时间表示。原片首尾各内移 0.25 秒取样，中间取参考动作时刻，缩略图用于核对剪点，不代表连续覆盖率，也不等同于模型输入。临近剪点可能有取帧和匹配误差。</p>
+<p>仅供本机研究，链接需能读取原片和成片。页面离线运行，内含受限画面，请勿转发。</p>
+</footer>
+</main>
+<script type="application/json" id="input">__REPORT__</script>
+<script>
+const data=JSON.parse(document.querySelector('#input').textContent);
+const id=s=>document.getElementById(s), num=x=>Number(x.toFixed(3)), pct=x=>Number((100*x).toFixed(2))+"%";
+const range=span=>span.map(num).join("–")+" 秒";
+const seek=(url,a,b,label)=>'<a href="'+url+'#t='+num(a)+','+num(b)+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a>';
+const names=["起因","动作","结果"];
+function thumb(p,i,original){
+ const alt=names[i]+(original?"原片":"成片");
+ return '<figure>'+(p?'<img alt="'+alt+'" src="'+data.images[p.img]+'"><figcaption>'+num(p.t)+' 秒</figcaption>':'<div class="blank">没剪入</div><figcaption>—</figcaption>')+'</figure>';
+}
+const bars=v=>v.map((x,j)=>'<div class="stat"><span>'+names[j]+'</span><b class="'+(x>=.8?'yes':'no')+'">'+pct(x)+'</b></div><div class="bar"><i class="'+(x<.8?'low':'')+'" style="width:'+pct(x)+'"></i></div>').join('');
+const label={trim:'剪掉',keep:'保留',unclear:'存疑保留'};
+function decisions(a){
+ const names=a.arm==='locate'?{unclear:'看不清'}:a.arm==='keep'?{yes:'保留',no:'剪掉',unclear:'看不清'}:{yes:'剪掉',no:'保留',unclear:'看不清'};
+ const part=(s,i)=>'<div class="side"><strong>'+(i?'尾':'头')+' · '+label[a.actions[i]]+'</strong>'+Object.entries(a.probs[s]).map(([key,v])=>'<span>'+(names[key]||key)+' '+pct(v)+'</span>').join('')+'</div>';
+ return '<div class="small">原段 '+range(a.span)+'<br>剪成 '+range(a.cut)+'</div>'+part('head',0)+part('tail',1);
+}
+const choose=id('event'),bank=id('bank');
+for(const [i,b] of Object.entries(data.banks)) bank.add(new Option(b.label+' · '+b.arms[0].n+' 段',i));
+for(const e of data.events) choose.add(new Option(e.key+'　'+e.side+'　'+num(e.center)+' 秒',e.key));
+choose.value='E14';
+function show(){
+ const e=data.events.find(x=>x.key===choose.value),b=data.banks[bank.value],arms=b.arms;
+ document.querySelectorAll('[data-event]').forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.event===e.key)));
+ const base=arms[0].info[e.key],loc=arms[3].info[e.key];
+ const weak=x=>names.filter((n,i)=>x.coverage[i]<.8).join('、');
+ const msg=!base.spans.length?'初选已漏掉这球，后面只裁短，无法找回。':!base.ok?'裁短前就未达标。先核对原剪单与参考的重叠。':!loc.ok?'定位题剪完后，'+weak(loc)+'覆盖不足 80%。':!arms[1].info[e.key].ok?'定位题保住了这球。直接问能否剪掉时，'+weak(arms[1].info[e.key])+'覆盖不足。':!arms[2].info[e.key].ok?'定位题保住了这球。反问是否必留时，'+weak(arms[2].info[e.key])+'覆盖不足。':'这一球在原剪单和三种问法下均达标。';
+ id('lead').innerHTML='<div class="headline"><strong>'+e.key+'　'+msg+'</strong>'+seek(data.source,Math.max(0,e.a-1.5),e.b+1.5,'看原片前后')+'</div><div class="summary">原片 '+range([e.a,e.b])+'　·　动作 '+num(e.center)+' 秒　·　'+b.label+'，各版共用同一批 '+arms[0].n+' 段</div>';
+ const source='<div class="grid data source"><div class="cell"><h3>原片</h3><p>本地参考 '+e.key+' · '+e.side+'</p></div>'+e.frames.map((p,i)=>thumb(p,i,true)).join('')+'<div class="extra"><b>参考范围</b>　'+range([e.a,e.b])+'<br><small>下方每行使用同一组原片时刻</small></div></div>';
+ id('rows').innerHTML=source+arms.map((r,i)=>{
+  const m=r.info[e.key],text=m.ok?'达标':!m.spans.length?'未剪入':'未达标';
+  const links=m.spans.map(s=>seek(r.file,...s.out,range(s.src))).join(' / ');
+  const clip=links||'未覆盖参考范围';
+  return '<div class="grid data '+(i===3?'new':'')+'"><div class="cell"><div class="shot"><h3>'+r.label+'</h3><b class="'+(m.ok?'yes':'no')+'">'+text+'</b></div><p>'+clip+'</p><p>全片 '+num(r.seconds)+' 秒 · '+r.passed+' 球</p><p>本地分 '+r.score.toFixed(2)+'</p></div>'+m.frames.map((p,j)=>thumb(p,j,false)).join('')+'<div class="extra">'+bars(m.coverage)+'<small>'+(m.match?'匹配 '+range(m.match):'未匹配到连续画面')+'</small></div></div>';
+ }).join('');
+ id('prob').innerHTML=arms.slice(1).map(r=>'<section><h4>'+r.label+'</h4>'+(r.info[e.key].answers.map(decisions).join('<hr>')||'初选中没有这一球。')+'</section>').join('');
+}
+function step(delta){choose.selectedIndex=(choose.selectedIndex+delta+choose.length)%choose.length;show()}
+id('prev').onclick=()=>step(-1);id('next').onclick=()=>step(1);choose.onchange=show;bank.onchange=show;
+for(const t of document.querySelectorAll('[data-event]'))t.onclick=()=>{choose.value=t.dataset.event;show()};
+show();
+</script>
+</body>
+</html>

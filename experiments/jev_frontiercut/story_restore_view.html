@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>换一组上下文，JEV 会改选吗</title>
+<style>__THEME__
+.tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:11px 0}
+#summary,table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{text-align:right;padding:6px 10px;border-bottom:1px solid var(--rule)}
+td:first-child,th:first-child{text-align:left}
+th{font-weight:550;color:var(--muted)}
+td{background:#fff}
+#summary td:nth-child(2){color:var(--teal);font-weight:700}
+#summary tr:last-child td{background:var(--tint)}
+#stage{align-items:center;margin:16px 0 6px}
+#stage h2{margin:0}
+#stage button{margin-left:4px}
+#choices{margin:8px 0 12px}
+#choices tr td.good{color:var(--teal);font-weight:650}
+#choices tr td.bad{color:var(--clay)}
+#choices tr td.active,#choices tr th.active{background:var(--tint)}
+#middle .panel{border-top:3px solid var(--teal)}
+#context .frames{grid-template-columns:repeat(8,minmax(0,1fr))}
+#context .speech{max-height:76px}
+details{margin-top:15px}
+#focus{margin:10px auto}
+@media(max-width:780px){
+td,th{font-size:12px;padding:6px 4px}#context .frames{grid-template-columns:repeat(4,minmax(0,1fr))}
+h1{font-size:24px}.tools button,.tools select,#stage button{font-size:13px;padding:3px 6px}
+#stage{gap:4px}#stage button{margin:0 4px 0 0}
+}
+</style></head>
+<body><main>
+<header><strong>HighlightJEV　/　上下文检验</strong><small>片源次序可核对　·　两条开发素材</small></header>
+<h1>换掉前后文，模型会换选中间的片段吗？</h1>
+<p>原片每六段为一组，挖掉第 2 和第 5 段。每次都给同一对备选。只有两次都放回原处，才算还原整组。</p>
+<div class="tools"><select aria-label="原片" id="film"><option value="P05">访谈</option><option value="P08">电影</option></select><span id="scope"></span></div>
+<table id="summary"><thead><tr><th>方法</th><th>全对</th><th>都选反</th><th>同一段</th><th>有未定</th><th>选对空位</th></tr></thead><tbody id="stats"></tbody></table>
+<div class="tools">
+<button id="back">上一组</button><select aria-label="组别" id="group"></select><button id="next">下一组</button>
+<span class="note">组名按原片起点和还原题结果标记</span></div>
+<div id="stage" class="head"><h2>对照两种上下文</h2><div><button id="first">看第一处</button><button id="last">看第二处</button></div></div>
+<table id="choices"><thead><tr><th>判断依据</th><th id="column0">第一处</th><th id="column1">第二处</th><th>整组</th></tr></thead><tbody id="ballots"></tbody></table>
+<p class="note">甲和乙是两个固定候选。模型行的括号给出把两种展示顺序还原到同一候选后，选择甲的平均概率。实际取舍仍需两次都认同。程序的两个相似度没有换算成概率。</p>
+<div id="focus"></div>
+<div class="pair" id="context"></div>
+<h2>始终相同的两个候选</h2><div class="pair" id="middle"></div>
+<details><summary>查看三道原题、当前空位两种顺序的回答</summary><div id="prompts"></div></details>
+<footer>每段展示输入的八帧与段内转写。原片时间与甲、乙身份只在回看时显示。还原片源次序衡量对上下文的反应，剪辑后是否更适合观看仍需观众评价。</footer>
+</main>
+<script>
+const DATA=__DATA__;
+const $=k=>document.getElementById(k),el=(tag,txt,c)=>{const n=document.createElement(tag);if(txt!=null)n.textContent=txt;if(c)n.className=c;return n};
+const labels={color:'画面颜色',words:'对白词汇',highlight:'问精彩度',link:'问衔接',restore:'问原段'};
+const pick={original:'甲',alternate:'乙',disputed:'分歧',abstain:'未定'};
+const result={both:'全对',opposite:'都选反',same:'同一段',unresolved:'有未定'};
+let data,group=0,side=0;
+function block(name,i){
+ const b=data.blocks[i],panel=el('div',null,'panel'),grid=el('div',null,'frames');
+ panel.append(el('h3',name+' · '+b.start.toFixed(2)+'–'+b.end.toFixed(2)+' 秒'));
+ for(const [url,t,thumbnail] of b.images){
+  const pic=el('figure'),a=el('a'),img=el('img');a.href=url;a.target='_blank';a.rel='noopener';
+  img.src=thumbnail;img.alt=t+' 秒';a.append(img,el('time',t.toFixed(2)));pic.append(a);grid.append(pic);
+ }
+ panel.append(grid,el('div',b.words||'无段内转写','speech'));return panel
+}
+function show(){
+ const index=group*2+side,pos=group*6+side*3,slots=[group*2,group*2+1];
+ $('first').setAttribute('aria-pressed',String(side===0));$('last').setAttribute('aria-pressed',String(side===1));
+ $('column0').className=side===0?'active':'';$('column1').className=side===1?'active':'';
+ $('context').replaceChildren(block('原片前段',pos),block('原片后段',pos+2));
+ $('middle').replaceChildren(block('候选甲',group*6+1),block('候选乙',group*6+4));
+ $('focus').textContent='第 '+(group+1)+' 组 · '+(side?'第二处':'第一处')+'　按原片顺序应选'+pick[data.actual[index]]+'。切换另一处，比较前后画面和对白。';
+ $('ballots').replaceChildren();$('prompts').replaceChildren();
+ for(const [key,name] of Object.entries(labels)){
+  const tr=el('tr'),pair=data.methods[key].pairs[group];tr.append(el('td',name));
+  slots.forEach((i,s)=>{
+   const row=data.choices[i][key],p=data.raw[i][key],pct=p?' ('+(50*(p[0].scores.first+p[1].scores.second)).toFixed(1)+'%)':'';
+   const text=pick[row.decision]+pct,cls=pair.slots[s]==='correct'?'good':pair.slots[s]==='wrong'?'bad':'note';
+   tr.append(el('td',text,cls+(s===side?' active':'')));
+  });
+  tr.append(el('td',result[pair.group]));$('ballots').append(tr);
+  if(!DATA.questions[key])continue;
+  const q=el('div',null,'details');q.append(el('b',name),el('p',DATA.questions[key]));
+  data.raw[index][key].forEach((v,i)=>{
+   const s=v.scores,arr=i?[s.second,s.first,s.abstain]:[s.first,s.second,s.abstain];
+   q.append(el('p',(i?'乙先展示':'甲先展示')+'　'+arr.map((x,j)=>['甲','乙','无偏好'][j]+' '+(x*100).toFixed(1)+'%').join('　')));
+  });
+  $('prompts').append(q);
+ }
+}
+function move(i){group=(i+$('group').length)%$('group').length;$('group').value=group;show()}
+function init(){
+ data=DATA[$('film').value];side=0;
+ const n=data.actual.length/2;
+ $('scope').textContent=n+' 组，共 '+2*n+' 个空位';
+ $('stats').replaceChildren();
+ for(const [k,label] of Object.entries(labels)){
+  const m=data.methods[k].summary,r=el('tr');r.append(el('td',label));
+  for(const key of Object.keys(result))r.append(el('td',m.groups[key]));
+  r.append(el('td',m.positions.correct+' / '+2*n));$('stats').append(r);
+ }
+ $('group').replaceChildren(...data.methods.restore.pairs.map((p,i)=>new Option('第 '+(i+1)+' 组 · '+Math.round(data.blocks[i*6].start)+' 秒 · '+result[p.group],i)));
+ move(0)
+}
+$('film').onchange=init;$('group').onchange=()=>move(Number($('group').value));
+$('first').onclick=()=>{side=0;show()};$('last').onclick=()=>{side=1;show()};
+$('back').onclick=()=>move(group-1);$('next').onclick=()=>move(group+1);
+init();
+</script></body></html>

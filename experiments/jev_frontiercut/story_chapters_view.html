@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P05 · 访谈剪辑对照 | HighlightJEV</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f4;color:#17332f;font:16px/1.6 "Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:1250px;margin:auto;padding:28px clamp(12px,3vw,46px) 70px}
+a{color:#055a74;text-decoration:underline;text-underline-offset:.24em}a:hover{color:#003648}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,4.8vw,42px);line-height:1.35;letter-spacing:.01em}h2{font-size:22px}h3{font-size:18px}
+header p,.muted,.legend,small,footer{color:#516865}header p{max-width:65em;margin-top:7px}
+.top{display:flex;justify-content:space-between;color:#00695a;font-weight:650;font-size:14px;gap:15px;margin-bottom:9px}
+.kicker{color:#31635a;font-size:14px;font-weight:700;letter-spacing:.05em}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.sheet{border:1px solid #cbd7d4;border-radius:12px;background:white;padding:clamp(12px,2.3vw,26px);min-width:0}
+#left{border-top:5px solid #00796c}#right{border-top:5px solid #895127}#right .kicker{color:#7e4a22}
+.topics{display:flex;flex-wrap:wrap;gap:6px;margin:24px 0 12px}
+button,select{font:inherit;font-weight:500;color:#153b36;border:1px solid #b6ccc8;border-radius:7px;padding:8px 12px;cursor:pointer;background:#fff;max-width:100%;min-width:0}
+button[aria-pressed=true]{color:white;background:#114a43;border-color:#114a43}
+button:hover,select:hover{border-color:#076050}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #2971cf;outline-offset:3px}
+select{display:block;width:100%;font-weight:640;margin:8px 0}
+.line{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.metric{display:flex;flex-wrap:wrap;gap:0 17px;padding:10px 0;color:#4f6462;font-size:14px}
+.metric b{color:#143f38;font:650 26px/1.4 system-ui;font-variant-numeric:tabular-nums;margin-right:3px}
+.cut{display:block;width:100%;padding:8px 10px;text-align:left;margin:7px 0;font-size:15px;font-variant-numeric:tabular-nums}
+.cut[aria-pressed=true]{background:#e0f1ec;color:#10483f;border:1px solid #007265;box-shadow:inset 4px 0 #007265}#right .cut[aria-pressed=true]{background:#fbf0e5;border-color:#8f5225;color:#703909;box-shadow:inset 4px 0 #8f5225}
+.cut small{display:block;color:inherit}
+.note{background:#e5efeb;padding:12px 16px;border-radius:6px;margin:10px 0 13px}
+.legend,small,figcaption,footer{font-size:14px}
+#checklist{display:grid;gap:0;margin:10px 0}
+.fact{display:grid;grid-template-columns:1fr 3.6em 3.6em;gap:10px;align-items:center;border-top:1px solid #dce5e2;padding:9px 0;font-size:15px}
+.fact b{display:block}.fact>span{text-align:center;font-weight:650}.yesA{color:#006957}.yesB{color:#84420b}.no{color:#697973;font-weight:400}
+#frames{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+img{width:100%;display:block;border-radius:5px;background:#e9efec}
+figure{margin:0}figcaption{text-align:center;color:#4e6664;font-variant-numeric:tabular-nums}
+.note p{margin:0 0 4px}
+.answer{font-variant-numeric:tabular-nums;font-size:15px;background:#f1f6f4;padding:8px 12px;border-radius:6px;margin:9px 0}
+.answer b{color:#006652}#judges article:last-child b{color:#83401b}
+.track{display:flex;gap:2px;height:8px;margin:6px 0;border-radius:4px;overflow:hidden}
+.track span:nth-child(1){background:#007c68}.track span:nth-child(2){background:#a15027}.track span:nth-child(3){background:#9daaa6}
+#transcript{font-family:Georgia,serif;font-size:19px;line-height:1.66;padding:10px 0;color:#1b3431}
+details{margin-top:12px;border-top:1px solid #cadad4;padding-top:10px}summary{cursor:pointer;font-weight:650}
+details p{margin-top:8px}section{margin-top:18px}footer{padding:17px 0}.framebar a{margin-right:1em}
+@media(max-width:760px){.cards{grid-template-columns:1fr;gap:10px}#frames{grid-template-columns:1fr 1fr}h2{font-size:19px}select{font-size:15px;padding-inline:5px}.fact{font-size:14px;grid-template-columns:1fr 2.3em 2.3em}.topics button{flex:1 1 95px;padding:8px 4px}.cut{font-size:14px}.top{font-size:13px}.metric{gap:0 10px}.line{gap:6px}}
+.fragment{margin-top:10px;border-left:3px solid #ad652b;padding:9px 15px;background:#fffbf3}
+.fragment .gap{color:#8d441d;background:#ffeacf}
+.fragment .retained{font-weight:650;color:#174d42}
+.fragment p[lang]{font:17px/1.55 Georgia,serif;margin:5px 0 8px}
+.fragment a{font-size:14px}
+</style>
+<main>
+<header>
+<div class="top"><span>HighlightJEV　/　P05</span><span>本机开发复核</span></div>
+<h1>同一段访谈，换个问法会剪掉什么？</h1>
+<p>两版都保留 318 秒访谈原声和 12 秒题卡。切换章节和两边的问法，点下面的片段，就能对照同一段原话在两版中的判断。未入选的一侧也显示当时的回答。</p>
+</header>
+<div id="topics" class="topics" role="group" aria-label="选择一章"></div>
+<div class="line"><h2 id="question"></h2><button id="swap">互换两版</button></div>
+<div id="request" class="muted" lang="en"></div>
+<div class="cards"><article class="sheet" id="left"></article><article class="sheet" id="right"></article></div>
+<div id="shared" class="note" aria-live="polite"></div>
+<section class="sheet">
+<h2>这一章有没有把要点讲全？</h2>
+<p class="legend">每个要点有两部分。已登记原话只要有一种说法被完整剪入对应章，就计入这一项。同一项只算一次。</p>
+<div id="checklist"></div>
+</section>
+<section class="sheet" id="detail">
+<div class="line"><h2 id="target"></h2><a id="source" target="_blank" rel="noopener">打开原片这一段 ↗</a></div>
+<p id="selected" class="muted"></p>
+<div id="frames"></div>
+<p class="legend">以下肯定、否定、不确定三项概率是同一问题轮换三次选项后的均值。每章按肯定概率在全部 228 个候选中排名。程序还检查片段长度、起始词和时间顺序。</p>
+<div id="judges" class="cards"></div>
+<h3>模型看到的转写</h3>
+<p class="legend">中间为准备播放的原话。灰色文字只提供前后各 5 秒的参照。自动转写可能有误。</p>
+<div class="muted" lang="en" id="before"></div><div id="transcript" lang="en"></div><div class="muted" lang="en" id="after"></div>
+<p id="matches" class="note"></p>
+<div id="partialBox" hidden>
+<h3>哪些登记原话只播了一部分</h3>
+<p class="legend">深绿色为这段实际保留的词，浅橙色为剪点外的词。每行展示一种登记说法，不单独计分。另一处说法若完整保留，同一项仍以整章结果为准。</p>
+<div id="partials"></div>
+</div>
+</section>
+<footer>只对应 P05-0001 的同一份口述史。画面取自 Valen 实际输入的八张源帧，网页显示缩略图。片段编号从 0 开始。时间均以原片秒数显示，成片链接按实际播放位置起播。这里的 24 项来自本机开发记录，未提供给模型。独立观众评价和官方结论均待验证。请在有本机文件访问权限的浏览器打开。</footer>
+</main>
+<script>
+"use strict";
+const data=/*DATA*/;
+const $=id=>document.getElementById(id);
+const labels=["转向分子生物学","Hall 实验室","Davis 与物理图谱"];
+const letters="ABC",sides=["甲","乙"];
+let pair=["auto","auto_reverse"],chapter=1,clip=0;
+const make=(tag,content,cls)=>{const elem=document.createElement(tag);if(content!==undefined)elem.textContent=content;if(cls)elem.className=cls;return elem};
+const time=t=>t.toFixed(2);
+const pct=v=>(v*100).toFixed(1)+"%";
+const view=i=>data.views[pair[i]];
+const chosen=i=>view(i).selected.filter(c=>c.role===chapter);
+const info=(i,j)=>view(i).parts.filter(x=>x[0]===letters[j]);
+const playLink=(path,label,when)=>{const el=make("a",label);el.href=path+"#t="+when;el.target="_blank";el.rel="noopener";return el};
+const sentence=(k)=>{const p=data.reference.find(e=>e.key===k.slice(0,2));return p?p.parts[+k.slice(-1)]:""};
+function side(i){
+ const dest=$(i?"right":"left"),v=view(i);
+ dest.replaceChildren();
+ const name=make("label",sides[i]+" 版","kicker");name.htmlFor="method"+i;
+ const select=make("select");select.id=name.htmlFor;
+ for(const [key,row] of Object.entries(data.views)){const opt=make("option",row.name);opt.value=key;select.append(opt)}
+ select.value=pair[i];select.onchange=()=>{pair[i]=select.value;refresh(false)};
+ dest.append(name,select);
+ const metric=make("div",undefined,"metric");
+ for(const [x,y] of [[v.parts.length,"/ 24 项"],[v.pairs,"/ 12 点"],[v.forward.toFixed(1),"秒前向"]]){
+ const t=make("span");t.append(make("b",x),y);metric.append(t)}
+ dest.append(metric,make("h3","本章放对 "+info(i,chapter).length+" / 8 项"));
+ for(const entry of chosen(i)){
+   const r=data.clips[entry.i],item=make("button",undefined,"cut");
+   item.append(make("span","#"+entry.i+"　"+time(r.start)+" – "+time(r.end)+" 秒"),
+      make("small","本章肯定 "+pct(v.answers[entry.i][chapter][0])+" · 成片第 "+time(entry.play)+" 秒"));
+   item.dataset.key=entry.i;
+   item.onclick=()=>{clip=entry.i; focusClip(); if(matchMedia("(max-width:760px)").matches)$("detail").scrollIntoView({block:"start"})};
+   dest.append(item)
+ }
+ dest.append(playLink(v.movie,"播放本章 ↗",Math.max(0,chosen(i)[0].play-4)));
+}
+function common(){
+ let total=0;
+ for(const a of view(0).selected)for(const b of view(1).selected){
+  if(a.role!==b.role)continue;
+  const x=data.clips[a.i],y=data.clips[b.i];
+  total+=Math.max(0,Math.min(x.end,y.end)-Math.max(x.start,y.start))
+ }
+ return total
+}
+function coverage(){
+ $("shared").textContent="两版全片共用 "+time(common())+" / 318 秒同章原声。计时不含模型加载和成片导出。相同判断复用已有记录。";
+ const box=$("checklist");box.replaceChildren();
+ const h=make("div",undefined,"fact");
+ h.append(make("b","信息项"),make("span","甲"),make("span","乙"));box.append(h);
+ for(const p of data.reference.filter(x=>x.key.startsWith(letters[chapter]))){
+  for(let j=0;j<2;j++){
+    const f=make("div",undefined,"fact"),text=make("div");
+    if(!j)text.append(make("b",p.name));
+    text.append(p.parts[j]);f.append(text);
+    for(let i=0;i<2;i++){const ok=view(i).parts.includes(p.key+"-"+j);f.append(make("span",ok?"有":"—",ok?(i?"yesB":"yesA"):"no"))}
+    box.append(f)
+  }
+ }
+}
+function showAnswer(i){
+ const v=view(i),decision=v.answers[clip],box=make("article");
+ box.append(make("h3",sides[i]+" · "+v.name));
+ const qs=data.questions[v.family];
+ for(let j=0;j<3;j++){
+  const row=make("div",undefined,"answer"),p=decision[j],band=make("div",undefined,"track");
+  row.append(make("b",labels[j]));
+  for(const x of p){const fill=make("span");fill.style.flexGrow=x;band.append(fill)}
+  row.append(band,make("small","肯定 "+pct(p[0])+"　否定 "+pct(p[1])+"　不确定 "+pct(p[2])));
+  box.append(row)
+ }
+ const d=make("details");d.append(make("summary","查看本章问题原文和选项"));
+ const q=qs[chapter],instr=make("p",q.instructions);instr.lang="en";d.append(instr);
+ for(const [k,val] of Object.entries(q.criteria))d.append(make("p",k+" · "+val));
+ box.append(d);return box
+}
+function showPartial(r){
+ const box=$("partials");box.replaceChildren();
+ $("partialBox").hidden=r.partials.length===0;
+ for(const v of r.partials){
+   const card=make("article",undefined,"fragment");
+   const [a,b]=v.interval;
+   const missing=[v.head?"开头差 "+time(v.head)+" 秒":"",v.tail?"结尾差 "+time(v.tail)+" 秒":""].filter(Boolean).join(" · ");
+   card.append(make("strong",v.item+"　"+sentence(v.item)));
+   card.append(make("div",missing+" · 保留 "+v.kept+" / "+v.count+" 个转写词","muted"));
+   const text=make("p");text.lang="en";
+   for (const [line,cls] of [[v.left,"gap"],[v.kept_words,"retained"],[v.right,"gap"]]){
+     if(line){if(text.firstChild) text.append(" ");text.append(make("span",line,cls))}
+   }
+   card.append(text,playLink(data.source,time(a)+" – "+time(b)+" 秒 · 回听这处完整原话 ↗",time(a)+","+time(b)));
+   box.append(card);
+ }
+}
+function focusClip(){
+ for(const item of document.querySelectorAll(".cut"))item.setAttribute("aria-pressed",String(+item.dataset.key===clip));
+ const r=data.clips[clip],a=time(r.start),b=time(r.end);
+ $("target").textContent="候选 #"+clip+"　"+a+" – "+b+" 秒";
+ $("source").href=data.source+"#t="+a+","+b;
+ $("selected").textContent=pair.map((_,i)=>{const selected=view(i).selected.find(c=>c.i===clip);return sides[i]+"版"+(selected?"选在第 "+(selected.role+1)+" 章":"未选这段")}).join("　/　");
+ const frames=$("frames");frames.replaceChildren();
+ for(const [k,t] of r.frames){const figure=make("figure"),pic=new Image();pic.alt="原片 "+time(t)+" 秒";pic.src=data.images[k];figure.append(pic,make("figcaption",time(t)+" 秒"));frames.append(figure)}
+ $("judges").replaceChildren(showAnswer(0),showAnswer(1));
+ $("before").textContent=r.words.before||"";
+ $("after").textContent=r.words.after||"";
+ $("transcript").textContent=r.words.inside;
+ showPartial(r);
+ $("matches").textContent=r.hits.length?"这一段完整保留的核对信息共 "+r.hits.length+" 项。"+r.hits.map(sentence).join(" "):"这一段没有完整覆盖登记原话。它仍可能包含有用的解释，需听原声判断。";
+}
+function refresh(reset){
+ const nav=$("topics");nav.replaceChildren();
+ labels.forEach((title,j)=>{const b=make("button",letters[j]+" · "+title);b.setAttribute("aria-pressed",String(chapter===j));b.onclick=()=>{chapter=j;refresh(true)};nav.append(b)});
+ $("question").textContent=labels[chapter];$("request").textContent=data.titles[chapter];
+ side(0);side(1);coverage();
+ const left=chosen(0).map(k=>k.i),right=chosen(1).map(k=>k.i);
+ if(reset||!left.concat(right).includes(clip))clip=left.find(i=>!right.includes(i))??left[0];
+ focusClip()
+}
+$("swap").onclick=()=>{pair.reverse();refresh(false)};
+refresh(true)
+</script>
+</html>

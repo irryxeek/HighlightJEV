@@ -1,0 +1,136 @@
+{
+  "local_only": true,
+  "code": "bcec7872a26dba17d37957b7223d5c2fcdd0cc90aa3f499e00225d83bc9c42eb",
+  "protocol": "20b48aa45d5b0acf925fe0bc33a04df96215f6f5f21ef55c40fa30cf51f2eb70",
+  "parent": "fdafc8795f71d2680bdf36661c1f5d14d20e1ad868ab76421e788079b313f9ce",
+  "data": "eb7757ebafd61ec0e5bbf3747fcf896c5af54f004578e0e20360a71189ba6ba9",
+  "summary": {
+    "part0": {
+      "n": 11,
+      "flips": 0,
+      "max_span": 0.19040984091403523,
+      "mean_span": 0.07616478786021696,
+      "positive": {
+        "no": 3,
+        "yes": 3,
+        "unclear": 3,
+        "all": 3
+      }
+    }
+  },
+  "plans": {
+    "no": {
+      "assignments": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "cuts": [
+        [
+          34.21,
+          51.07
+        ],
+        [
+          84.84,
+          122.59
+        ]
+      ]
+    },
+    "yes": {
+      "assignments": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "cuts": [
+        [
+          34.21,
+          51.07
+        ],
+        [
+          84.84,
+          122.59
+        ]
+      ]
+    },
+    "unclear": {
+      "assignments": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "cuts": [
+        [
+          34.21,
+          51.07
+        ],
+        [
+          84.84,
+          122.59
+        ]
+      ]
+    },
+    "all": {
+      "assignments": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "cuts": [
+        [
+          34.21,
+          51.07
+        ],
+        [
+          84.84,
+          122.59
+        ]
+      ]
+    }
+  },
+  "cost": {
+    "calls": 11,
+    "questions": 22,
+    "preprocess_s": 0.6975668300874531,
+    "forward_s": 2.0915275455918163,
+    "elapsed_s": 2.823412097757682,
+    "logical_tokens": 7115,
+    "visual_tokens": 1848
+  }
+}

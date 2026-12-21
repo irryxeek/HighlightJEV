@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HighlightJEV · 三种剪辑任务</title>
+<style>
+body{margin:0;background:#f4f5f1;color:#152e35;font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto;padding:3vw 4vw}header{font-weight:700;color:#08685f;letter-spacing:.08em}
+h1{font-size:clamp(28px,3.4vw,46px);line-height:1.3;margin:.6em 0 .2em}
+h2{font-size:20px;margin:.1em 0 .3em}p{margin:0 0 1em}nav,.actions{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;border:1px solid #cbd8d4;color:#17413f;border-radius:5px;padding:7px 15px;background:#fff;cursor:pointer}
+button:hover{border-color:#108373}button[aria-pressed=true]{background:#125e55;color:white;border-color:#125e55}
+section{display:grid;grid-template-columns:1.85fr 1fr;gap:26px;margin-top:20px}
+video{display:block;aspect-ratio:16/9;width:100%;background:#091818;margin-bottom:12px;border-radius:7px}
+aside{padding:18px 20px;background:#fff;border-top:4px solid #21786a}#time{color:#09655c;font-weight:700}
+#cuts button{font-size:14px;margin:0 4px 6px 0;padding:4px 7px;font-variant-numeric:tabular-nums}
+small{display:block;color:#45615d;margin-top:16px}button:focus-visible{outline:3px solid #e87b42}
+@media(max-width:760px){section{grid-template-columns:1fr}main{padding:20px 14px}}
+</style>
+<main><header>HighlightJEV　 /　 本地原声样片</header>
+<h1>同一份素材，换个问题会剪出什么？</h1>
+<p>三条 TVSum 短片上的自拟任务。仅用于检查剪辑流程，没有使用 FrontierCutBench 题面、原片或官方评分。</p>
+<nav id="cases"></nav><section>
+<div><video id="film" controls playsinline preload="metadata"></video><div class="actions" id="arms"></div>
+<small>同一项里的各版都用原声。允许时长不同，请结合右侧的原片区间核对改动。</small></div>
+<aside><h2 id="question"></h2><p id="detail"></p><div id="time"></div>
+<small>点击原片区间，在集锦中播放对应片段</small><div id="cuts"></div></aside></section>
+<small>Valen-Decision-1.5-4B　·　问题与结果用于开发诊断，未开展人工盲评。</small></main>
+<script>
+const data=__DATA__, el=k=>document.getElementById(k), film=el("film"), fmt=n=>Number(n.toFixed(2));
+function b(id,t,on,f){const node=document.createElement("button");node.textContent=t;node.setAttribute("aria-pressed",String(on));node.onclick=f;el(id).appendChild(node)}
+function show(k,i){
+ const rec=data[k],arm=rec.edits[i];
+ for(const id of ["cases","arms","cuts"])el(id).replaceChildren();
+ for(const [key,g] of Object.entries(data))b("cases",g.about[0]+" · "+g.about[1],key===k,()=>show(key,2));
+ rec.edits.forEach((a,j)=>b("arms",a.title,i===j,()=>show(k,j)));
+ el("question").textContent=rec.about[2];el("detail").textContent=rec.about[3];
+ el("time").textContent=arm.cuts.length+" 段 · "+fmt(arm.duration)+" 秒";
+ film.pause();film.src=arm.src;film.load();
+ let offset=0;
+ for(const [s,e] of arm.cuts){
+   const start=offset;
+   b("cuts",fmt(s)+"–"+fmt(e)+" 秒",false,()=>{film.currentTime=start;film.play().catch(()=>{})});
+   offset+=e-s;
+ }
+}
+show("ride",2);
+</script></html>

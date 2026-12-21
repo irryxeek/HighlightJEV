@@ -3528,6 +3528,3023 @@
       "source_sha256": "7724ff593cadf2e006c0f7e17f7ecca2bbe9283fc9c2ed05dba3042a043110c2",
       "publication_sha256": "7724ff593cadf2e006c0f7e17f7ecca2bbe9283fc9c2ed05dba3042a043110c2",
       "publication_changes": "Unmodified CPU analysis of the archived single- and split-packet scores"
+    },
+    {
+      "source": "MERIT:diagnostics/svh_fixed5_asr_transcripts.py",
+      "destination": "diagnostics/svh_fixed5_asr_transcripts.py",
+      "source_sha256": "2fe1aa2cf0327dc21c67f41fe9bbf3fb3c5c00d75ff8b32a657035b0c2ea80db",
+      "publication_sha256": "98e17bb3e1fe80ad20324743615cc1c21b44309145153704ec02313d7979401d",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:diagnostics/svh_montage32_evaluate.py",
+      "destination": "diagnostics/svh_montage32_evaluate.py",
+      "source_sha256": "e438eb8f0b215f52a0078dae26e35f06ed0e0c5987adb45a736cc301a6e5b1c5",
+      "publication_sha256": "179b8ea790994338144a108b7ab83173e41e1eff882a06c3f599d0f027057691",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:diagnostics/svh_montage32_prepare.py",
+      "destination": "diagnostics/svh_montage32_prepare.py",
+      "source_sha256": "a9b6c7c9a62ba75b94c638121d3beb84825eee9954aefc93ea034b8b76e09a1e",
+      "publication_sha256": "a10078a870b850fac12ae0a35244bf7aeafb7093a3310c5ce28d7c4ba68be643",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/agenticvs_transfer/media.py",
+      "destination": "experiments/agenticvs_transfer/media.py",
+      "source_sha256": "a0353dbb919c89cd51872610fbf0e40b73a1aa665e3eef618ba7d1b12644d8eb",
+      "publication_sha256": "34d4896360e81a135ee7cb27148e46a5c45b0e6c742227cbdcd269450bf80389",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/agenticvs_transfer/transcribe.py",
+      "destination": "experiments/agenticvs_transfer/transcribe.py",
+      "source_sha256": "2864d5153f69720b67659677df4369ac2217e479ca501cd5c147067253f96e06",
+      "publication_sha256": "e6150245b4d12add6f874ebcef45573a7ebbc6d981e319de7751ed857fc5a93d",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/access.py",
+      "destination": "experiments/jev_frontiercut/access.py",
+      "source_sha256": "f51e72d633df1b86ac683b7a73a0d171731053668b40f5601a6411f626673f5e",
+      "publication_sha256": "f51e72d633df1b86ac683b7a73a0d171731053668b40f5601a6411f626673f5e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_compare.py",
+      "destination": "experiments/jev_frontiercut/brief_compare.py",
+      "source_sha256": "e6fc9992701bdd16e8da806b3d4b98e85b6129681bf52acf3e0529de6eea077f",
+      "publication_sha256": "e6fc9992701bdd16e8da806b3d4b98e85b6129681bf52acf3e0529de6eea077f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_filter.py",
+      "destination": "experiments/jev_frontiercut/brief_filter.py",
+      "source_sha256": "3036378cd3f84fa3b424dccfe64d2c37f3123a108c723e62b8c0bed3f466c055",
+      "publication_sha256": "3036378cd3f84fa3b424dccfe64d2c37f3123a108c723e62b8c0bed3f466c055",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_parse.py",
+      "destination": "experiments/jev_frontiercut/brief_parse.py",
+      "source_sha256": "78db577e1785f9de4a2f7c416be2dc407a3f8e4fd22d7bebdd2e8ce659e3ee22",
+      "publication_sha256": "a7fb4b91617400b5f20e97da060464d5cfc1b71edfd252cc1c7fa98f32671e60",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_run.py",
+      "destination": "experiments/jev_frontiercut/brief_run.py",
+      "source_sha256": "3147421f982599b29b07f74ae4006bd264f92b6b3f868f4d5a43a8849aa0404b",
+      "publication_sha256": "3147421f982599b29b07f74ae4006bd264f92b6b3f868f4d5a43a8849aa0404b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_salience.py",
+      "destination": "experiments/jev_frontiercut/brief_salience.py",
+      "source_sha256": "3d8f1860d0fc9820c715f85e7c160d22270243cbdbbb56df12e4f74a76f3609b",
+      "publication_sha256": "3d8f1860d0fc9820c715f85e7c160d22270243cbdbbb56df12e4f74a76f3609b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_viewer.html",
+      "destination": "experiments/jev_frontiercut/brief_viewer.html",
+      "source_sha256": "993be7d44697ea2f199c76d0e8fd201dd992524e6ef8813a0b7554835c3f2f7e",
+      "publication_sha256": "993be7d44697ea2f199c76d0e8fd201dd992524e6ef8813a0b7554835c3f2f7e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/brief_viewer.py",
+      "destination": "experiments/jev_frontiercut/brief_viewer.py",
+      "source_sha256": "bafe99339d5c21a5164cb92a9df6985251659d2d0bae860a9680e059155a1c45",
+      "publication_sha256": "bafe99339d5c21a5164cb92a9df6985251659d2d0bae860a9680e059155a1c45",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/briefs.py",
+      "destination": "experiments/jev_frontiercut/briefs.py",
+      "source_sha256": "bb88da030d8fb1d33e5f49e52b4b0458f94d8d7d4d0f21f1c1a1b7d53db1d177",
+      "publication_sha256": "bb88da030d8fb1d33e5f49e52b4b0458f94d8d7d4d0f21f1c1a1b7d53db1d177",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/catalog.json",
+      "destination": "experiments/jev_frontiercut/catalog.json",
+      "source_sha256": "a651af7224b0c9b1861887a71e6198065d356a9d9d9e2ece3d52dbe7d977b445",
+      "publication_sha256": "a651af7224b0c9b1861887a71e6198065d356a9d9d9e2ece3d52dbe7d977b445",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/catalog.py",
+      "destination": "experiments/jev_frontiercut/catalog.py",
+      "source_sha256": "7e0de8fc9f24a44674fdc4a6924fe1967a0829f0b08313cce5b442238cfb4841",
+      "publication_sha256": "7e0de8fc9f24a44674fdc4a6924fe1967a0829f0b08313cce5b442238cfb4841",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/ceremony_attributed.json",
+      "destination": "experiments/jev_frontiercut/ceremony_attributed.json",
+      "source_sha256": "9896839a14762ef229f7789beddb5a01022d6e039fb88e1e57eaa4c417b0aace",
+      "publication_sha256": "9896839a14762ef229f7789beddb5a01022d6e039fb88e1e57eaa4c417b0aace",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/ceremony_attributed_export.json",
+      "destination": "experiments/jev_frontiercut/ceremony_attributed_export.json",
+      "source_sha256": "44209a6c3c9ab93a09647680c35074513d162b7a3f5ecc1630fed89e2294a5e1",
+      "publication_sha256": "44209a6c3c9ab93a09647680c35074513d162b7a3f5ecc1630fed89e2294a5e1",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/ceremony_delivery.json",
+      "destination": "experiments/jev_frontiercut/ceremony_delivery.json",
+      "source_sha256": "2c32397011e79c585dbfcd0a5f7a23fa523870e636c9a9d8d385a2d007296587",
+      "publication_sha256": "2c32397011e79c585dbfcd0a5f7a23fa523870e636c9a9d8d385a2d007296587",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/ceremony_local_v2.json",
+      "destination": "experiments/jev_frontiercut/ceremony_local_v2.json",
+      "source_sha256": "b91f4776da54e4dbaf149e05d41f9996de8266aefb462a27d8723a15408c4886",
+      "publication_sha256": "b91f4776da54e4dbaf149e05d41f9996de8266aefb462a27d8723a15408c4886",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/ceremony_permutation.json",
+      "destination": "experiments/jev_frontiercut/ceremony_permutation.json",
+      "source_sha256": "51c8372d6643170a6d4819a51ce735c49b30325c52586b2043942935352a4e12",
+      "publication_sha256": "51c8372d6643170a6d4819a51ce735c49b30325c52586b2043942935352a4e12",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/edit_limits.py",
+      "destination": "experiments/jev_frontiercut/edit_limits.py",
+      "source_sha256": "51fe8d83ef7128454f7caf2ae3edc72376f4b3aee4a2e6a184bec9e8f31ad6b3",
+      "publication_sha256": "51fe8d83ef7128454f7caf2ae3edc72376f4b3aee4a2e6a184bec9e8f31ad6b3",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/edit_limits_dp.py",
+      "destination": "experiments/jev_frontiercut/edit_limits_dp.py",
+      "source_sha256": "a7c0cd4f42f34819a882c02f4971519775bca8425dfffd4e7e746ed0e864b11a",
+      "publication_sha256": "a7c0cd4f42f34819a882c02f4971519775bca8425dfffd4e7e746ed0e864b11a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/interview_attributed.json",
+      "destination": "experiments/jev_frontiercut/interview_attributed.json",
+      "source_sha256": "d42df2846c7217b77935f02e74d792c6a2fffcd3dad22878522d137817e23cd8",
+      "publication_sha256": "d42df2846c7217b77935f02e74d792c6a2fffcd3dad22878522d137817e23cd8",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/interview_attributed_export.json",
+      "destination": "experiments/jev_frontiercut/interview_attributed_export.json",
+      "source_sha256": "2555e3c8f06fe3a6f44af1fc3fad18e506b5b8719a654ee989495ef3636aa328",
+      "publication_sha256": "2555e3c8f06fe3a6f44af1fc3fad18e506b5b8719a654ee989495ef3636aa328",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/interview_delivery.json",
+      "destination": "experiments/jev_frontiercut/interview_delivery.json",
+      "source_sha256": "69f9848588175a3d27570b0d4716dad5524842e77ead8942f936c2839227038d",
+      "publication_sha256": "69f9848588175a3d27570b0d4716dad5524842e77ead8942f936c2839227038d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/interview_grid.py",
+      "destination": "experiments/jev_frontiercut/interview_grid.py",
+      "source_sha256": "be01ad3a464e56dc3221acd193645c401968d6d6284ea5ed8225d2525f1d192c",
+      "publication_sha256": "be01ad3a464e56dc3221acd193645c401968d6d6284ea5ed8225d2525f1d192c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/interview_grid_eval.py",
+      "destination": "experiments/jev_frontiercut/interview_grid_eval.py",
+      "source_sha256": "7a6430b183f55991ae3ce90772c643517c1ce08bc454a8f0a461efa1cd7d4346",
+      "publication_sha256": "7a6430b183f55991ae3ce90772c643517c1ce08bc454a8f0a461efa1cd7d4346",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/interview_local.json",
+      "destination": "experiments/jev_frontiercut/interview_local.json",
+      "source_sha256": "d93cb52e0c0ee7fd7eb98006bb212d7cb19b1289148be65f49fb423c6bbc33f8",
+      "publication_sha256": "d93cb52e0c0ee7fd7eb98006bb212d7cb19b1289148be65f49fb423c6bbc33f8",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/interview_local_v2.json",
+      "destination": "experiments/jev_frontiercut/interview_local_v2.json",
+      "source_sha256": "9447b4c5698931b77e5e3e3f868291d3be56a4d0d24028486ac8c4e97ce68b83",
+      "publication_sha256": "9447b4c5698931b77e5e3e3f868291d3be56a4d0d24028486ac8c4e97ce68b83",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/interview_permutation.json",
+      "destination": "experiments/jev_frontiercut/interview_permutation.json",
+      "source_sha256": "0155d08b52c15649a642bb6e90579b6f60b58f30e33be6f54d0047bd4be058b7",
+      "publication_sha256": "0155d08b52c15649a642bb6e90579b6f60b58f30e33be6f54d0047bd4be058b7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/local.py",
+      "destination": "experiments/jev_frontiercut/local.py",
+      "source_sha256": "2c2c2bd6b171af96daab9dce471c36d68f56296a00089361037115df6c060a92",
+      "publication_sha256": "ff31051c3396c8bc197004f91e62ad77d4572c22fe9e3000b0042ac4712224ab",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/local_p01_arms.py",
+      "destination": "experiments/jev_frontiercut/local_p01_arms.py",
+      "source_sha256": "3253bc170aecf64ffa3568f60ae8d3bc207ca0b2b2a452cf7c219baa3b70481f",
+      "publication_sha256": "b9d24600cfcbb0ec343828eb37ca8238f94754ade63f711702c84405df4e856d",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/local_p01_reference.py",
+      "destination": "experiments/jev_frontiercut/local_p01_reference.py",
+      "source_sha256": "16aedc77569ec1743d2a05f8c4f190a64fc45abda25e891bd58ae841601c39bd",
+      "publication_sha256": "16aedc77569ec1743d2a05f8c4f190a64fc45abda25e891bd58ae841601c39bd",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/local_p01_summary.py",
+      "destination": "experiments/jev_frontiercut/local_p01_summary.py",
+      "source_sha256": "53659c0c60d539d0b3ad6e13a63aa97ba262257aae1fb95429a326d631a88fb7",
+      "publication_sha256": "53659c0c60d539d0b3ad6e13a63aa97ba262257aae1fb95429a326d631a88fb7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/local_p05.py",
+      "destination": "experiments/jev_frontiercut/local_p05.py",
+      "source_sha256": "3d47ab24da042c22a38a0e7922aabab5087b29e302ea6f6a9a1d29c3895a6a74",
+      "publication_sha256": "fe1ec1bd0dfe1af0e433861555f165f8ff66236dda940c5e3828ef1b5053718a",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/local_p05_media.py",
+      "destination": "experiments/jev_frontiercut/local_p05_media.py",
+      "source_sha256": "2d9c0144f377bfb2703f96d27cb1b4c240ef950e30ee80b35ef45ed7599021da",
+      "publication_sha256": "2d9c0144f377bfb2703f96d27cb1b4c240ef950e30ee80b35ef45ed7599021da",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/offline_p01.py",
+      "destination": "experiments/jev_frontiercut/offline_p01.py",
+      "source_sha256": "0a277a7e253f7744e4590dce826263ef9e67c0165bd9131c89a1e6754a3304c4",
+      "publication_sha256": "7e520544e4f0c649a0d0c7eb9028fea94887ea124c44aa067509bbc64f5361b6",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_adaptive.py",
+      "destination": "experiments/jev_frontiercut/p01_adaptive.py",
+      "source_sha256": "712210a1de2605afa5fbd33604dde6ad5e7eef433292d7d829add9ba1fc282ea",
+      "publication_sha256": "712210a1de2605afa5fbd33604dde6ad5e7eef433292d7d829add9ba1fc282ea",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_aligned.py",
+      "destination": "experiments/jev_frontiercut/p01_aligned.py",
+      "source_sha256": "feafdd46e3c6d88e302c5f6541eb67965d2d80861de586642a6ac3e537a8c937",
+      "publication_sha256": "feafdd46e3c6d88e302c5f6541eb67965d2d80861de586642a6ac3e537a8c937",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_attribution.py",
+      "destination": "experiments/jev_frontiercut/p01_attribution.py",
+      "source_sha256": "c3453859e215824aa04117f3d0c8442e000004471757bffabdec72416c210ff0",
+      "publication_sha256": "c3453859e215824aa04117f3d0c8442e000004471757bffabdec72416c210ff0",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_budget.py",
+      "destination": "experiments/jev_frontiercut/p01_budget.py",
+      "source_sha256": "cf648bec5e19a8ae826932286098d0d7bb7eada322697449da5937601a076b97",
+      "publication_sha256": "cf648bec5e19a8ae826932286098d0d7bb7eada322697449da5937601a076b97",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_budget_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_budget_eval.py",
+      "source_sha256": "575e2f42cd432ba74e7774dd3b5c8fc1e7894fd9fb4f771b84864b3fae01363e",
+      "publication_sha256": "575e2f42cd432ba74e7774dd3b5c8fc1e7894fd9fb4f771b84864b3fae01363e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_budget_view.html",
+      "destination": "experiments/jev_frontiercut/p01_budget_view.html",
+      "source_sha256": "4f00634a4112ba230833c67a395b2fea63005821d5462a86ffd34ec11558b193",
+      "publication_sha256": "4f00634a4112ba230833c67a395b2fea63005821d5462a86ffd34ec11558b193",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_budget_view.py",
+      "destination": "experiments/jev_frontiercut/p01_budget_view.py",
+      "source_sha256": "4a9536f7b2227e61b2eb1f49ddf3cf5e57f541ddcdc01ed1c35900925445f1ad",
+      "publication_sha256": "4a9536f7b2227e61b2eb1f49ddf3cf5e57f541ddcdc01ed1c35900925445f1ad",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_cut.py",
+      "destination": "experiments/jev_frontiercut/p01_cut.py",
+      "source_sha256": "7107b06fc69f2b03e426555a9079f8a9b34a869efe5d0fd13b642bcf483eaa3a",
+      "publication_sha256": "7107b06fc69f2b03e426555a9079f8a9b34a869efe5d0fd13b642bcf483eaa3a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_cycle.py",
+      "destination": "experiments/jev_frontiercut/p01_cycle.py",
+      "source_sha256": "e36b9a61319c2a436e4165ef7dbec49a1bbea2d0e4ec4a51f798c819867c53b1",
+      "publication_sha256": "e36b9a61319c2a436e4165ef7dbec49a1bbea2d0e4ec4a51f798c819867c53b1",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_depth.py",
+      "destination": "experiments/jev_frontiercut/p01_depth.py",
+      "source_sha256": "93292a2bc19d2b448dfcf2a373d20e1bf3e7c157492e81ef9ddfe5f7ba99147b",
+      "publication_sha256": "93292a2bc19d2b448dfcf2a373d20e1bf3e7c157492e81ef9ddfe5f7ba99147b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_depth_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_depth_eval.py",
+      "source_sha256": "80c9e5b7c95c036c253eb77821813b4c13660099b1cc31a2eba715fce12d7d11",
+      "publication_sha256": "80c9e5b7c95c036c253eb77821813b4c13660099b1cc31a2eba715fce12d7d11",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_distance.py",
+      "destination": "experiments/jev_frontiercut/p01_distance.py",
+      "source_sha256": "a19b4529f6cd7d1710cb262475a37a4ab41f386acdbbd568371fce4ee3de7802",
+      "publication_sha256": "a19b4529f6cd7d1710cb262475a37a4ab41f386acdbbd568371fce4ee3de7802",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_edit.py",
+      "destination": "experiments/jev_frontiercut/p01_edit.py",
+      "source_sha256": "f715bfacb4ccdd09a54fafa59113586d1e30b4685aaa37c94511d3801ed0766b",
+      "publication_sha256": "f715bfacb4ccdd09a54fafa59113586d1e30b4685aaa37c94511d3801ed0766b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_equal.py",
+      "destination": "experiments/jev_frontiercut/p01_equal.py",
+      "source_sha256": "659e2261b753abcddc225d0b3c7cb58538c5257c10ce07e158aac231e53f38a8",
+      "publication_sha256": "659e2261b753abcddc225d0b3c7cb58538c5257c10ce07e158aac231e53f38a8",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_equal_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_equal_eval.py",
+      "source_sha256": "f9569a58f34b6b2b01959b3362795e2f8f2c69c0c0c2ce623604d4dec285aef0",
+      "publication_sha256": "f9569a58f34b6b2b01959b3362795e2f8f2c69c0c0c2ce623604d4dec285aef0",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_equal_view.html",
+      "destination": "experiments/jev_frontiercut/p01_equal_view.html",
+      "source_sha256": "0066461f95d06f47491dcc5d9538970cf2b23d7c05736cce409dfe9a3c6972ac",
+      "publication_sha256": "0066461f95d06f47491dcc5d9538970cf2b23d7c05736cce409dfe9a3c6972ac",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_equal_view.py",
+      "destination": "experiments/jev_frontiercut/p01_equal_view.py",
+      "source_sha256": "eaa7f47055e69adbf85c6168da0256ad493dc68682f4e475871776b201f1f12b",
+      "publication_sha256": "eaa7f47055e69adbf85c6168da0256ad493dc68682f4e475871776b201f1f12b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_factor.py",
+      "destination": "experiments/jev_frontiercut/p01_factor.py",
+      "source_sha256": "4a909e26a9bce62ffe9703978aa2d99613375159921f58b3cca8f33d8e4a2f0f",
+      "publication_sha256": "4a909e26a9bce62ffe9703978aa2d99613375159921f58b3cca8f33d8e4a2f0f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_factor_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_factor_eval.py",
+      "source_sha256": "de81225c657448ef21dbef0078736d0a65f578e79b650b5ea4d629b25c0ea729",
+      "publication_sha256": "de81225c657448ef21dbef0078736d0a65f578e79b650b5ea4d629b25c0ea729",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_factor_plan.py",
+      "destination": "experiments/jev_frontiercut/p01_factor_plan.py",
+      "source_sha256": "4b754a805e78f9b8b1101b7921d6926849acaf5759d79ca08e402b8eb905a83f",
+      "publication_sha256": "4b754a805e78f9b8b1101b7921d6926849acaf5759d79ca08e402b8eb905a83f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_feasibility.py",
+      "destination": "experiments/jev_frontiercut/p01_feasibility.py",
+      "source_sha256": "817874e90813b9cddd9c6c8478b79a4c3e6ed45a77b107ae07d81c8e13654b92",
+      "publication_sha256": "817874e90813b9cddd9c6c8478b79a4c3e6ed45a77b107ae07d81c8e13654b92",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_flanks.py",
+      "destination": "experiments/jev_frontiercut/p01_flanks.py",
+      "source_sha256": "426d66c8c96c3bd64d906be13e58552abf7fec9eedc5e3a6466788f9411be2a6",
+      "publication_sha256": "426d66c8c96c3bd64d906be13e58552abf7fec9eedc5e3a6466788f9411be2a6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_handoff.py",
+      "destination": "experiments/jev_frontiercut/p01_handoff.py",
+      "source_sha256": "bc1880bd37f3ab97903c8ce37fec1a2f526e0506014fd5380c424ef3b7274785",
+      "publication_sha256": "bc1880bd37f3ab97903c8ce37fec1a2f526e0506014fd5380c424ef3b7274785",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_handoff_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_handoff_eval.py",
+      "source_sha256": "2db5ee44ae237faed11fc5a7525c47f7effb465b35f14d45589e92f524b456f7",
+      "publication_sha256": "2db5ee44ae237faed11fc5a7525c47f7effb465b35f14d45589e92f524b456f7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_handoff_plan.py",
+      "destination": "experiments/jev_frontiercut/p01_handoff_plan.py",
+      "source_sha256": "7e13a7ed44cedec29a96e9522d3f341a90b8d52cc37595aa00b11c2639dbf479",
+      "publication_sha256": "7e13a7ed44cedec29a96e9522d3f341a90b8d52cc37595aa00b11c2639dbf479",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_keep.py",
+      "destination": "experiments/jev_frontiercut/p01_keep.py",
+      "source_sha256": "aa013ba1652482e953d29dd87bff956d48680d2ea2c1a53017b324e51812693e",
+      "publication_sha256": "aa013ba1652482e953d29dd87bff956d48680d2ea2c1a53017b324e51812693e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_lead.py",
+      "destination": "experiments/jev_frontiercut/p01_lead.py",
+      "source_sha256": "93f5817d233de3acfc1bdb696718cd35ecfe464b1553a84be353f719da161523",
+      "publication_sha256": "93f5817d233de3acfc1bdb696718cd35ecfe464b1553a84be353f719da161523",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_order.py",
+      "destination": "experiments/jev_frontiercut/p01_order.py",
+      "source_sha256": "ca2df03f65424ef2fa9664b7d90c28dbdc9b4cb4f4695e83e3b93576aacd4820",
+      "publication_sha256": "ca2df03f65424ef2fa9664b7d90c28dbdc9b4cb4f4695e83e3b93576aacd4820",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_playback.py",
+      "destination": "experiments/jev_frontiercut/p01_playback.py",
+      "source_sha256": "a068ebbb452ec4004cb367ea06ac22589b3dfd51482eaac916c6ef97dc551494",
+      "publication_sha256": "a068ebbb452ec4004cb367ea06ac22589b3dfd51482eaac916c6ef97dc551494",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_playback_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_playback_eval.py",
+      "source_sha256": "b8a3798109f41eff63c1c55a8236397b1e7e4c453d446a1bacadca39d09e4197",
+      "publication_sha256": "b8a3798109f41eff63c1c55a8236397b1e7e4c453d446a1bacadca39d09e4197",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_playback_plan.py",
+      "destination": "experiments/jev_frontiercut/p01_playback_plan.py",
+      "source_sha256": "dc8b93fb94f3d10d9236e888fb2f00d2a15ef7b580dcd97ba0acd9b626d83b95",
+      "publication_sha256": "dc8b93fb94f3d10d9236e888fb2f00d2a15ef7b580dcd97ba0acd9b626d83b95",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_position.py",
+      "destination": "experiments/jev_frontiercut/p01_position.py",
+      "source_sha256": "f107840196eecd78997bcdb87c33560d5a9f1b8cb9d70065c2093d96237bdfd7",
+      "publication_sha256": "f107840196eecd78997bcdb87c33560d5a9f1b8cb9d70065c2093d96237bdfd7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_release.py",
+      "destination": "experiments/jev_frontiercut/p01_release.py",
+      "source_sha256": "2a1a167510c6c52d6f28c3c00c9c2273fdba899d4d8c3076a43dbdc85776c876",
+      "publication_sha256": "2a1a167510c6c52d6f28c3c00c9c2273fdba899d4d8c3076a43dbdc85776c876",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_release_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_release_eval.py",
+      "source_sha256": "88b9bcf14c1e7bc113b238a1904a20ab8b9d260206a3ccf2b725d15dd4031d51",
+      "publication_sha256": "88b9bcf14c1e7bc113b238a1904a20ab8b9d260206a3ccf2b725d15dd4031d51",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_remove.py",
+      "destination": "experiments/jev_frontiercut/p01_remove.py",
+      "source_sha256": "30c65363039ec77851467a337fc35a7792da36d89e432bf542ecb65c6fe1e10d",
+      "publication_sha256": "30c65363039ec77851467a337fc35a7792da36d89e432bf542ecb65c6fe1e10d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_remove_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_remove_eval.py",
+      "source_sha256": "02a70ee63aa1c78a6fddc33d46228a047290530118527a128b3c4454cc11106c",
+      "publication_sha256": "02a70ee63aa1c78a6fddc33d46228a047290530118527a128b3c4454cc11106c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_remove_plan.py",
+      "destination": "experiments/jev_frontiercut/p01_remove_plan.py",
+      "source_sha256": "5aa16874223be8ae66cbf6366b9e1dc4a5922d39341701c0cf3fa6e2532e7166",
+      "publication_sha256": "5aa16874223be8ae66cbf6366b9e1dc4a5922d39341701c0cf3fa6e2532e7166",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_restart.py",
+      "destination": "experiments/jev_frontiercut/p01_restart.py",
+      "source_sha256": "caf9523a93bee6bd626e5d53b9651aba952cfdaac5b2253db319331e7c7afebc",
+      "publication_sha256": "caf9523a93bee6bd626e5d53b9651aba952cfdaac5b2253db319331e7c7afebc",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_restart_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_restart_eval.py",
+      "source_sha256": "0a91c2182522e9845453ee6cc1db07accf462ccd992430dd14c063405efb93b8",
+      "publication_sha256": "0a91c2182522e9845453ee6cc1db07accf462ccd992430dd14c063405efb93b8",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_restart_trace.py",
+      "destination": "experiments/jev_frontiercut/p01_restart_trace.py",
+      "source_sha256": "7ff6d29cffb0bce1835942036f0633a78a4e688835a556a88260f32e89876007",
+      "publication_sha256": "7ff6d29cffb0bce1835942036f0633a78a4e688835a556a88260f32e89876007",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_restart_view.html",
+      "destination": "experiments/jev_frontiercut/p01_restart_view.html",
+      "source_sha256": "3b9b522202f1c8ceec622a533885709578f564f0b591cbce9610cfd46ebb86df",
+      "publication_sha256": "3b9b522202f1c8ceec622a533885709578f564f0b591cbce9610cfd46ebb86df",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_restart_view.py",
+      "destination": "experiments/jev_frontiercut/p01_restart_view.py",
+      "source_sha256": "e6a19523a64069102d68e7f99705db4e4c9a63654ecf3183f5c52a233ca17db6",
+      "publication_sha256": "e6a19523a64069102d68e7f99705db4e4c9a63654ecf3183f5c52a233ca17db6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_review_gallery.html",
+      "destination": "experiments/jev_frontiercut/p01_review_gallery.html",
+      "source_sha256": "8ecaa513514773662c0efa09a3cc822ecdb3705f0d5879fa826e61d0bc3efa9e",
+      "publication_sha256": "8ecaa513514773662c0efa09a3cc822ecdb3705f0d5879fa826e61d0bc3efa9e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_review_gallery.py",
+      "destination": "experiments/jev_frontiercut/p01_review_gallery.py",
+      "source_sha256": "7967ed9324a92c204477b0b1c4cce45f310cd3023cbd083de46fa552560aadd7",
+      "publication_sha256": "7967ed9324a92c204477b0b1c4cce45f310cd3023cbd083de46fa552560aadd7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_review_trace.py",
+      "destination": "experiments/jev_frontiercut/p01_review_trace.py",
+      "source_sha256": "7ee2d79b9d4c1327e9e298b16e17ad961bc0795085603af975f4a269bf4359a9",
+      "publication_sha256": "7ee2d79b9d4c1327e9e298b16e17ad961bc0795085603af975f4a269bf4359a9",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_rim.py",
+      "destination": "experiments/jev_frontiercut/p01_rim.py",
+      "source_sha256": "745f8a5967b1a5e3ab56810abbb4c63e15d9a6f53ec3925fff83833db8e90ae8",
+      "publication_sha256": "745f8a5967b1a5e3ab56810abbb4c63e15d9a6f53ec3925fff83833db8e90ae8",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_rim_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_rim_eval.py",
+      "source_sha256": "c63d1aa73abb9cd6a4030e385d858f69faea8ff3573ff4b31e214cb4205e2ce7",
+      "publication_sha256": "c63d1aa73abb9cd6a4030e385d858f69faea8ff3573ff4b31e214cb4205e2ce7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_rim_plan.py",
+      "destination": "experiments/jev_frontiercut/p01_rim_plan.py",
+      "source_sha256": "b5a9b0437c8758614d8279112f1daaa3495d1e0c35303c958136db1da9593e1d",
+      "publication_sha256": "b5a9b0437c8758614d8279112f1daaa3495d1e0c35303c958136db1da9593e1d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_shift.py",
+      "destination": "experiments/jev_frontiercut/p01_shift.py",
+      "source_sha256": "646e2924792bb48969adb1fdfe267920ff8f4ca3e1dd46bf08992816b6180e36",
+      "publication_sha256": "646e2924792bb48969adb1fdfe267920ff8f4ca3e1dd46bf08992816b6180e36",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_shift_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_shift_eval.py",
+      "source_sha256": "5e0eaf6d555233ad6ee26c10ba439c2b4444754087224f5a40821586b0da73e6",
+      "publication_sha256": "5e0eaf6d555233ad6ee26c10ba439c2b4444754087224f5a40821586b0da73e6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_shortlist.py",
+      "destination": "experiments/jev_frontiercut/p01_shortlist.py",
+      "source_sha256": "6467605223f42d88eb528084cf73d08e201e34e34d2fe332809f519a9eeb8a23",
+      "publication_sha256": "6467605223f42d88eb528084cf73d08e201e34e34d2fe332809f519a9eeb8a23",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_shortlist_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_shortlist_eval.py",
+      "source_sha256": "7933f0ca170f9e16bae509bac433c97047049737b918598818869e44734ea509",
+      "publication_sha256": "7933f0ca170f9e16bae509bac433c97047049737b918598818869e44734ea509",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_shortlist_plan.py",
+      "destination": "experiments/jev_frontiercut/p01_shortlist_plan.py",
+      "source_sha256": "2d31262e82a2570d86ecb68c2d9ff88347012a7fd7a0e2387366a1c597208ac3",
+      "publication_sha256": "2d31262e82a2570d86ecb68c2d9ff88347012a7fd7a0e2387366a1c597208ac3",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_tail.py",
+      "destination": "experiments/jev_frontiercut/p01_tail.py",
+      "source_sha256": "ace5816753eaddaa50740235bc79c8b09712adf9ebbf5ae3a699d7bca16337ef",
+      "publication_sha256": "ace5816753eaddaa50740235bc79c8b09712adf9ebbf5ae3a699d7bca16337ef",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_tail_eval.py",
+      "destination": "experiments/jev_frontiercut/p01_tail_eval.py",
+      "source_sha256": "898ee92394e43913ca978515e0f1b8cddcee63befe9c8432a8b5a509daddf700",
+      "publication_sha256": "898ee92394e43913ca978515e0f1b8cddcee63befe9c8432a8b5a509daddf700",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_veto.py",
+      "destination": "experiments/jev_frontiercut/p01_veto.py",
+      "source_sha256": "36fb1b7d1f8cd5e6e1ac07223a570e0cac6d33ef1a004f9f4bb2327699172f1f",
+      "publication_sha256": "36fb1b7d1f8cd5e6e1ac07223a570e0cac6d33ef1a004f9f4bb2327699172f1f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_watch.html",
+      "destination": "experiments/jev_frontiercut/p01_watch.html",
+      "source_sha256": "617509d08e22ec69cbb4a96d0eda126b559a5c80151def1c9b65028183b05b7a",
+      "publication_sha256": "617509d08e22ec69cbb4a96d0eda126b559a5c80151def1c9b65028183b05b7a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_watch.py",
+      "destination": "experiments/jev_frontiercut/p01_watch.py",
+      "source_sha256": "a271c14bb93c3a62f689a7a69c689c76717216750c293b509b4ad436ad8ac15c",
+      "publication_sha256": "a271c14bb93c3a62f689a7a69c689c76717216750c293b509b4ad436ad8ac15c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p05_boundary.py",
+      "destination": "experiments/jev_frontiercut/p05_boundary.py",
+      "source_sha256": "be3ae875e09038669d91d980cfce2b9ccf28d7719b4eda17f2b19e43fa5c908c",
+      "publication_sha256": "beec2ec382e8181e242c8297db49cd19595c952bcbcf65e5da27394aa95e9f01",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p05_edit.py",
+      "destination": "experiments/jev_frontiercut/p05_edit.py",
+      "source_sha256": "fae70b3aca17aeb83c3692a48eb31f93e629c55238347ca776c5a996057cc38c",
+      "publication_sha256": "fae70b3aca17aeb83c3692a48eb31f93e629c55238347ca776c5a996057cc38c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p08_coda.py",
+      "destination": "experiments/jev_frontiercut/p08_coda.py",
+      "source_sha256": "7502ad704d6940b033e0401718f0349c4a7c31e923ddcc74144c08a0b3468b24",
+      "publication_sha256": "7502ad704d6940b033e0401718f0349c4a7c31e923ddcc74144c08a0b3468b24",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p08_edit.py",
+      "destination": "experiments/jev_frontiercut/p08_edit.py",
+      "source_sha256": "097e0c5b68a11967bca9f6db01534dbcde61535e1435d7a30898c2eee0a46849",
+      "publication_sha256": "097e0c5b68a11967bca9f6db01534dbcde61535e1435d7a30898c2eee0a46849",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/permute.py",
+      "destination": "experiments/jev_frontiercut/permute.py",
+      "source_sha256": "bcec7872a26dba17d37957b7223d5c2fcdd0cc90aa3f499e00225d83bc9c42eb",
+      "publication_sha256": "bcec7872a26dba17d37957b7223d5c2fcdd0cc90aa3f499e00225d83bc9c42eb",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/pilot.py",
+      "destination": "experiments/jev_frontiercut/pilot.py",
+      "source_sha256": "fd3b5ce67e577a977071a477a0df762297dadb6510d1b52b059330cc8d506437",
+      "publication_sha256": "364a25a34e62c82a2b5fc0aa71d412242089edd1494c6b4e58bef130fad2c544",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/pilot_asr.py",
+      "destination": "experiments/jev_frontiercut/pilot_asr.py",
+      "source_sha256": "c7680a4767c3e9e4b7310f854594647af1465b4f10125bc55d576ac47be090a4",
+      "publication_sha256": "a6d0973abf2f8e3c504a6f0992ec14a0f80af89cee346e56bb577abb8b28442a",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/pilot_review.html",
+      "destination": "experiments/jev_frontiercut/pilot_review.html",
+      "source_sha256": "fc4a2d3db04b20c31b0688777a6552266571887d23c3153ae7415ec8f7a811c2",
+      "publication_sha256": "fc4a2d3db04b20c31b0688777a6552266571887d23c3153ae7415ec8f7a811c2",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/pilot_review.py",
+      "destination": "experiments/jev_frontiercut/pilot_review.py",
+      "source_sha256": "2c99b7e7f61c25a8efe714e287a0b17618e2ccdf9193521d4806b199838d685e",
+      "publication_sha256": "2c99b7e7f61c25a8efe714e287a0b17618e2ccdf9193521d4806b199838d685e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/preview.html",
+      "destination": "experiments/jev_frontiercut/preview.html",
+      "source_sha256": "e64f3d625f15070de1ac8bba04063a0b58175cd9f61d000b27acc5bb8339eb65",
+      "publication_sha256": "e64f3d625f15070de1ac8bba04063a0b58175cd9f61d000b27acc5bb8339eb65",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/preview.json",
+      "destination": "experiments/jev_frontiercut/preview.json",
+      "source_sha256": "9df09c5e4371f03438131f04aec052299a9bb058726b55c8c38ea0789bb124ed",
+      "publication_sha256": "9df09c5e4371f03438131f04aec052299a9bb058726b55c8c38ea0789bb124ed",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/preview.py",
+      "destination": "experiments/jev_frontiercut/preview.py",
+      "source_sha256": "ecbc07172721e2e0b2dd73a6abc049f029e04501ca8390e4d3f7b77553f0a14d",
+      "publication_sha256": "ecbc07172721e2e0b2dd73a6abc049f029e04501ca8390e4d3f7b77553f0a14d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/reader_pack.html",
+      "destination": "experiments/jev_frontiercut/reader_pack.html",
+      "source_sha256": "491697c6350f19425c4c2f3b3e93cf1b38615b5ae9bc8d221f201bfe82851249",
+      "publication_sha256": "491697c6350f19425c4c2f3b3e93cf1b38615b5ae9bc8d221f201bfe82851249",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/reader_pack.py",
+      "destination": "experiments/jev_frontiercut/reader_pack.py",
+      "source_sha256": "e277afa5c78f137be430bab19b3c9f7667f5d61348038e39e3b06e6ff2d9ea4a",
+      "publication_sha256": "e277afa5c78f137be430bab19b3c9f7667f5d61348038e39e3b06e6ff2d9ea4a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/recheck_eval.py",
+      "destination": "experiments/jev_frontiercut/recheck_eval.py",
+      "source_sha256": "a97fcc4ebfda5592f22c6e530e57edcad1f2efe4ab8f8d34e6a2f96799bfbcec",
+      "publication_sha256": "a97fcc4ebfda5592f22c6e530e57edcad1f2efe4ab8f8d34e6a2f96799bfbcec",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/recheck_explorer.html",
+      "destination": "experiments/jev_frontiercut/recheck_explorer.html",
+      "source_sha256": "02164cd38fe986daada0d390433c15c90c72899e987280729d42741fb0c83f19",
+      "publication_sha256": "02164cd38fe986daada0d390433c15c90c72899e987280729d42741fb0c83f19",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/recheck_explorer.py",
+      "destination": "experiments/jev_frontiercut/recheck_explorer.py",
+      "source_sha256": "b6718b68fe773f559afb9cce6edaa198e3a7f616528921f5227c83238ae6a164",
+      "publication_sha256": "b6718b68fe773f559afb9cce6edaa198e3a7f616528921f5227c83238ae6a164",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/recheck_negative.py",
+      "destination": "experiments/jev_frontiercut/recheck_negative.py",
+      "source_sha256": "5bc39fd6bacfd8211a8f08ed9a547fd4382c673163ac289631e12fdd502a495d",
+      "publication_sha256": "5bc39fd6bacfd8211a8f08ed9a547fd4382c673163ac289631e12fdd502a495d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/recheck_p01.py",
+      "destination": "experiments/jev_frontiercut/recheck_p01.py",
+      "source_sha256": "ab52f02a44370c8b64137c078b59fe6ea2503062cde50d4a17c4bcc12e8890c6",
+      "publication_sha256": "ab52f02a44370c8b64137c078b59fe6ea2503062cde50d4a17c4bcc12e8890c6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/render.py",
+      "destination": "experiments/jev_frontiercut/render.py",
+      "source_sha256": "5fc0e0c767df4bde9b9922203f13d5f16aa24daa0d2a7aaa2d62d3a0a177296b",
+      "publication_sha256": "5fc0e0c767df4bde9b9922203f13d5f16aa24daa0d2a7aaa2d62d3a0a177296b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_1220.sh",
+      "destination": "experiments/jev_frontiercut/replay_1220.sh",
+      "source_sha256": "90046a67b217532c09e077a96802df34cba605973e38bf81282d4d0f2a8980c4",
+      "publication_sha256": "a55f4828225b34da364b681ccdd22a025740785287e8eba37f05d4d36c7f4a3b",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_alone_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_alone_1221.sh",
+      "source_sha256": "36054b1670b0c0a5ae188b65b72a8520245a7b03df605cd2769d29065b551a46",
+      "publication_sha256": "3d413bba2857bb61964cea044c01ea964621e660065555ba21055ee533ecc666",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_bridge_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_bridge_1221.sh",
+      "source_sha256": "4517706d9b45277a7b2a6191dcb0a00e93772ba08b68a3c91f6721b80e3299a2",
+      "publication_sha256": "44a0a99e508fb5e91997b41ff091b25f8fb6bf64598ff96dca1b4498824ab9c7",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_budget_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_budget_1221.sh",
+      "source_sha256": "6cffb574797528fc1653eebc3ae641f13948a78d34547cc0bb1a7e856adfb728",
+      "publication_sha256": "c19abd9ca8d5d58b6d08565a32215336871154e82959745a5d4d34791c65bd4d",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_context_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_context_1221.sh",
+      "source_sha256": "70397ac5f70c77a148777d6d9f198de34d981641352aff777ede19cfd31cbfbb",
+      "publication_sha256": "3c42459e0fe614c908e8b307e6e03d33c720ef3c6b90d6fe212695ebeabc159e",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_copy_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_copy_1221.sh",
+      "source_sha256": "d954d77f92cf087db48fdfc69de2c23ff6d2d90c0eb8dab06ef37ddf6b354eb1",
+      "publication_sha256": "01861812d2485b64f14931735357e24831a8767b6794de243aabc79e314ec06b",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_depth_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_depth_1221.sh",
+      "source_sha256": "482fb91b06c192a56ab79a736ce941978ff7e4059d85ba313f928d02e48aaa9d",
+      "publication_sha256": "cb75a4d3dd28bfbbaf5763b609c0e5b9fa7d55e46386dee25985e00806af78ad",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_duel_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_duel_1221.sh",
+      "source_sha256": "09ffd1613c07fe03c50ac8616ed4759b998872710461170f83128588f57df880",
+      "publication_sha256": "8e36ab8f94cddd0323c3edc7459ad3f07b526d81f25ed2bb70fcd1e4c70af884",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_ending_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_ending_1221.sh",
+      "source_sha256": "c1f645a660c363223e797c69fe06863c56d1b28b943c414bfd65cc73296bc4f2",
+      "publication_sha256": "635e81336e294d32e99b74382b95bca7006860e2ca787daa77e1c89a3014104b",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_equal_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_equal_1221.sh",
+      "source_sha256": "f0623b560346f010f27f469ba309641684e206a15f4a29834f9bccf9a78878f9",
+      "publication_sha256": "dffb85879a164cbcde9b6e2b46308934634ac9e0854b6b4b79383b8a4d8e59d5",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_factor_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_factor_1221.sh",
+      "source_sha256": "a7f6ac21e3580d141675305ded145f59defefcdad92928108854d8a04c9b24c6",
+      "publication_sha256": "dfeb33b75befb563a23d344d8535413b43fd667c9ce930429fc8408c340d16ab",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_handoff_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_handoff_1221.sh",
+      "source_sha256": "21f633d7af4fb888ca524c6c15eda1589d20cd2b33f67037807c7e7aeeadfe6c",
+      "publication_sha256": "ac68070565f11835e7b4b20f405d84393e16993d88650389c68b65940fb53457",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_isolation_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_isolation_1221.sh",
+      "source_sha256": "50ea4b9643aedec5b840b2b8238bf405e0ae633505c6c9d3dbc4174ed5aa6c17",
+      "publication_sha256": "470b3f498266724e60c01fa5914a007af1a0e731d5075e470b5635854d8ad35f",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_keep_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_keep_1221.sh",
+      "source_sha256": "cc84dc20777bc4426b1516307b05f8819b1aea1e27281e134100df505fc6af00",
+      "publication_sha256": "e1f5a500af7fd0c0c93fd7f6d9b26c358f5dc12543f7ec3e2aff3e80ab1fde1b",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_limits_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_limits_1221.sh",
+      "source_sha256": "497f52cf93c49a678205292a5954aa7469a841e112c072b83a79b258b45edd8c",
+      "publication_sha256": "9acf047dabfa92f8a7a48bc06779028db03e0ff6e25953b2988b303cb0f5a2c2",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_matched_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_matched_1221.sh",
+      "source_sha256": "405ac498533e07d0e1628761a2a9f8d14fc3faccae92bb906598fcda6c5f0b41",
+      "publication_sha256": "7f3151a0ba0ae7e48f75f7b6f20e8db34a3fe1b8d755ea111c2d5c37be38bec6",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_name_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_name_1221.sh",
+      "source_sha256": "03cf3fbd0b9d995c779d24497266e0dee1d02b15834aa15674aaae9a448a0325",
+      "publication_sha256": "279e74d5f413e406d7c85c007bc6f096cc68d8410de3cdf5c7bcb8f49f19bb43",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_order_1220.sh",
+      "destination": "experiments/jev_frontiercut/replay_order_1220.sh",
+      "source_sha256": "5ce86694426e081ed77025715a1f8505915c43360b45a7ce112ee4ea8b242512",
+      "publication_sha256": "f4c11ad4a2107d364db7ca64a97c28212c6f2f94fdc9e78d27e5915698478e5c",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_playback_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_playback_1221.sh",
+      "source_sha256": "b6d09644cc2f8e54726a5243f00256941e18e79d27b13886d4ce5774c751ac9d",
+      "publication_sha256": "72a110ee1f474b23421c4746404841bbc900f0056c4c9a2e7b5c07b824c5937c",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_preview_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_preview_1221.sh",
+      "source_sha256": "b4edf80d2e5fcb32d569f8bc3f1b6f5afe9f3de055bdfb51dadc79582314a648",
+      "publication_sha256": "7ce0af6c9dbb196bf5a0cefe4e6ff9489f080ac2773a1e7dd9ffa240d974aa2a",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_release_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_release_1221.sh",
+      "source_sha256": "75d8a8aa6f0b82a72c69beaa26169bdec70be65704defdf16c92f8da33ca0899",
+      "publication_sha256": "6647c2aea80155bc731fc58907e6055a32c8395ec9649b73da92acb716995a6a",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_remove_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_remove_1221.sh",
+      "source_sha256": "5f0976b4342916ec72cbf3abf654aa68de7a283e802a7406fc7dcdc28ce46e19",
+      "publication_sha256": "de84212e193d54c8ba6f7e7e8dd6ca04f488b5da51898d41ea7ecba9799bd49f",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_restart_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_restart_1221.sh",
+      "source_sha256": "b79a6054b3f68d9bac04586de2827310d595965e328952c50a03c6807a7d4a14",
+      "publication_sha256": "ca02b5a5b22d6771c11a9bf9d73e06a6bbe0ba7d1d2a75a23c4fb437f212a54d",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_rim_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_rim_1221.sh",
+      "source_sha256": "bd83bd4f3e64dd0efae400e24c1a1ee8d8a0b24748e659694b24c66606b8a181",
+      "publication_sha256": "a5171d500c067f0a0d2b0785e357d81612c982d5ae9956771e05c8fed605c8dd",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_roles_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_roles_1221.sh",
+      "source_sha256": "a05ca8c90cc3a13154d21a9dccf86b60ddcb1c3aacd133ce9d192bea3045d835",
+      "publication_sha256": "f03fdb1794a58ca40cfb63fed4d40686285d9ac9ffbd134f6f231976f4279b69",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_scope_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_scope_1221.sh",
+      "source_sha256": "d5909b5e1e98d679b4debe25cd5fc5f01006f5bbbcdc5603bb1bd330e0dd292b",
+      "publication_sha256": "138e4e8663ab6ffc49bb623d000ebd4a479f5db28bde67df522b117b045c7094",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_second_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_second_1221.sh",
+      "source_sha256": "5cd3077a604ac96a44ef5d7689ab354e8a78774d67fa1555b0e2d1e082e14543",
+      "publication_sha256": "3aa20aa49e9d0c7be11b269619ffcd6226659efe3320ffdb16f94186b45f0914",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_sense_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_sense_1221.sh",
+      "source_sha256": "a3ec14aefe54cec3a54cdabe9e769f19622f7e9ca7b2d5fd067fafa21a76cdae",
+      "publication_sha256": "808585541a8bf88dc72aab1d138ffad6c4207e96191b08f3d7dc66806adc2d98",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_shortlist_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_shortlist_1221.sh",
+      "source_sha256": "ffccb2579cd904b7c92eb99033293e9d46396c552694372afa8631660692364c",
+      "publication_sha256": "c6dde3a6946140854baaee9579d4b074da1da59fc79c5ca351b37318208a4532",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_slots_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_slots_1221.sh",
+      "source_sha256": "c06d7a3ad21b57631cad8e22118b90d82b20646cc559ed97e6604c820fc711e2",
+      "publication_sha256": "c451f8463ed4ce97207005a7b4aa2776780b1782d533b81575b7b131eb5b0be6",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_span_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_span_1221.sh",
+      "source_sha256": "b4e3d87ced2d0eb9a42d714d61472baeae35057333e1cc9cda1ca36b065b2bd9",
+      "publication_sha256": "72b92e078d3fce6fe4e99282bcd0bffb8e01af5d3232571be4866ddd9babb5f0",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_story_axes_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_story_axes_1221.sh",
+      "source_sha256": "b7d339e073084b684f8d0ee293eb5511bf5e7bc36b3b954a8549c148eb966f24",
+      "publication_sha256": "69bd723f7dc1ae0f51cd9046a985efe56e8dfcbf4950175c18a85dff179a6b7b",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_story_delta_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_story_delta_1221.sh",
+      "source_sha256": "e1c30b9520b50adaa6014221e9669ac93a8c6133c21e35be255b58c8e4d37f02",
+      "publication_sha256": "a52a650e9f366f0fb868d60a24330d7b54bcbd18a02f377ff60cc75cf5c2f53d",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_story_link_1220.sh",
+      "destination": "experiments/jev_frontiercut/replay_story_link_1220.sh",
+      "source_sha256": "655faa88b6b5668d22f4b2e047a2a24421494e640b00a0567e04882c1191e683",
+      "publication_sha256": "f5b993f58e210a377893e810643029726e3f91ae50e662f82c43fb9c766280e0",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_story_priority_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_story_priority_1221.sh",
+      "source_sha256": "58f139495b6f954e64cc2eebe894ea8eb83b711b187e9f7746613f325d0d3304",
+      "publication_sha256": "24b61cff6033184ec3ffe258b982add2dabe742ecb18bd5aa1b7d1f24ade0226",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_story_replace_1220.sh",
+      "destination": "experiments/jev_frontiercut/replay_story_replace_1220.sh",
+      "source_sha256": "27d5001144163b71cf1871fb3ae6b6308709cadceb9f7e828c13cc744a9f6b4c",
+      "publication_sha256": "be4557a9473242d567ad761ddf72315017fd2dfc01fb3a288026a937461ff290",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_story_restore_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_story_restore_1221.sh",
+      "source_sha256": "b808afb4d9cf650e45568c443146d451140114417b1ebdeb9d87b792fdbd4910",
+      "publication_sha256": "1805636eda9ae8671d6bcb986fc384dc96a3ddf84a76e1c9a656f155353939af",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_tail_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_tail_1221.sh",
+      "source_sha256": "6bf5cd5f1539548b878cc2c2734a2e20e6e6290a33fc574cdc3aa4fd684a0c9b",
+      "publication_sha256": "3ce5754fa7b9eeabb41569c0c70d9eed6fcee9ba65e728bfbc1848236df40a0e",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_tolerance_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_tolerance_1221.sh",
+      "source_sha256": "0ce8bc6594ec8350ca45426d1e0d80c9e29220e815782f91f375bab079c641b5",
+      "publication_sha256": "c42b6dcc93e4d152927e3e687eb10385d34c1aaa944f48601d506c1a7f0b56ef",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/replay_topic_1221.sh",
+      "destination": "experiments/jev_frontiercut/replay_topic_1221.sh",
+      "source_sha256": "6a1cda058564895206f66b1b0359afeb02f58134b28cbccdb2931075d33b44ff",
+      "publication_sha256": "490ba4aceb8c96bdce6676c16f9a986ef021e73989bab3cfc540531101fa629f",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/ride_delivery.json",
+      "destination": "experiments/jev_frontiercut/ride_delivery.json",
+      "source_sha256": "0cd4f703cf83cff7474a52d81a0489ae89e5decb061f7106a2c92eb86b90dfa3",
+      "publication_sha256": "0cd4f703cf83cff7474a52d81a0489ae89e5decb061f7106a2c92eb86b90dfa3",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/ride_local.json",
+      "destination": "experiments/jev_frontiercut/ride_local.json",
+      "source_sha256": "a1074e78c4ae56c55c9a0d02e2d10c2ef3159f1e03fa15a21f7559863faaf625",
+      "publication_sha256": "a1074e78c4ae56c55c9a0d02e2d10c2ef3159f1e03fa15a21f7559863faaf625",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/ride_local_v2.json",
+      "destination": "experiments/jev_frontiercut/ride_local_v2.json",
+      "source_sha256": "2500b7670945dbc5248701d13715964efbb81e70f07316636c8f3607a8efa03b",
+      "publication_sha256": "2500b7670945dbc5248701d13715964efbb81e70f07316636c8f3607a8efa03b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/ride_permutation.json",
+      "destination": "experiments/jev_frontiercut/ride_permutation.json",
+      "source_sha256": "d192e5720afe0247fb1295af0ac39a584520d4d1667614e1e5b139694f9bd7c5",
+      "publication_sha256": "d192e5720afe0247fb1295af0ac39a584520d4d1667614e1e5b139694f9bd7c5",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/roles.py",
+      "destination": "experiments/jev_frontiercut/roles.py",
+      "source_sha256": "eca1cd53aa4df194bec20da6cd603e5e28ec28be6726883fa070d386892ab756",
+      "publication_sha256": "eca1cd53aa4df194bec20da6cd603e5e28ec28be6726883fa070d386892ab756",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_allocate.py",
+      "destination": "experiments/jev_frontiercut/story_allocate.py",
+      "source_sha256": "95bbe8dffbe24221613ced4076e87323bd19d7519dc2f9e944092d54b9b78676",
+      "publication_sha256": "95bbe8dffbe24221613ced4076e87323bd19d7519dc2f9e944092d54b9b78676",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_allocation.py",
+      "destination": "experiments/jev_frontiercut/story_allocation.py",
+      "source_sha256": "c1919d7e0b7dce44d153e40eb28e2e6d96cbe53410059124b6022fbeb0bd0cf7",
+      "publication_sha256": "c1919d7e0b7dce44d153e40eb28e2e6d96cbe53410059124b6022fbeb0bd0cf7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_alone.py",
+      "destination": "experiments/jev_frontiercut/story_alone.py",
+      "source_sha256": "771d132af4a237291e19ac0685f75380e168e28850b119387591e07335cd8727",
+      "publication_sha256": "771d132af4a237291e19ac0685f75380e168e28850b119387591e07335cd8727",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_alone_plan.py",
+      "destination": "experiments/jev_frontiercut/story_alone_plan.py",
+      "source_sha256": "0f65c7a6d9cf2e4dc4ddf1aa765086bebc5eb5943170fd27f5d037ba2958ff9a",
+      "publication_sha256": "0f65c7a6d9cf2e4dc4ddf1aa765086bebc5eb5943170fd27f5d037ba2958ff9a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_axes.py",
+      "destination": "experiments/jev_frontiercut/story_axes.py",
+      "source_sha256": "f795a132d661dafeb3415b8c7a432969697d1f444a9a830dd3f0de12b20622da",
+      "publication_sha256": "f795a132d661dafeb3415b8c7a432969697d1f444a9a830dd3f0de12b20622da",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_axes_decide.py",
+      "destination": "experiments/jev_frontiercut/story_axes_decide.py",
+      "source_sha256": "5d89501fad3082d670e9f5ff7676c993b6b4086c52f8ca65a7b393f31bcc641f",
+      "publication_sha256": "5d89501fad3082d670e9f5ff7676c993b6b4086c52f8ca65a7b393f31bcc641f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_axes_eval.py",
+      "destination": "experiments/jev_frontiercut/story_axes_eval.py",
+      "source_sha256": "853d15d987270488a4ac498ba6a9909c45939de20c3460d248347af1634a14e6",
+      "publication_sha256": "853d15d987270488a4ac498ba6a9909c45939de20c3460d248347af1634a14e6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_axes_mean.py",
+      "destination": "experiments/jev_frontiercut/story_axes_mean.py",
+      "source_sha256": "46a7fabe7edc2987473197ca505c3ed88a120caea754ce48584e7b7dcb791f24",
+      "publication_sha256": "46a7fabe7edc2987473197ca505c3ed88a120caea754ce48584e7b7dcb791f24",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_axes_view.html",
+      "destination": "experiments/jev_frontiercut/story_axes_view.html",
+      "source_sha256": "2201000e5ea493e6f4a850cf763d13322272dc0a35cc262ced739d56a91035e6",
+      "publication_sha256": "2201000e5ea493e6f4a850cf763d13322272dc0a35cc262ced739d56a91035e6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_axes_view.py",
+      "destination": "experiments/jev_frontiercut/story_axes_view.py",
+      "source_sha256": "daab61ab6b3d59d5ff8f8d1d78d57d5693191725d6e3fabe7423e4e54ed278a3",
+      "publication_sha256": "daab61ab6b3d59d5ff8f8d1d78d57d5693191725d6e3fabe7423e4e54ed278a3",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_beats.py",
+      "destination": "experiments/jev_frontiercut/story_beats.py",
+      "source_sha256": "02eb060c40dd03d772007472018a646f9dbff16b79cb5811c1bbabf1206b3e65",
+      "publication_sha256": "02eb060c40dd03d772007472018a646f9dbff16b79cb5811c1bbabf1206b3e65",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_blind.py",
+      "destination": "experiments/jev_frontiercut/story_blind.py",
+      "source_sha256": "5f860cdb4d4e576ceccaea955d7e614dbf030d0389fafc8b7abd6dc278b89739",
+      "publication_sha256": "5f860cdb4d4e576ceccaea955d7e614dbf030d0389fafc8b7abd6dc278b89739",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_blocks.py",
+      "destination": "experiments/jev_frontiercut/story_blocks.py",
+      "source_sha256": "666a77cc3e8311ce3f4c9ba395543a30e671f467753597b5650d7186389746a9",
+      "publication_sha256": "666a77cc3e8311ce3f4c9ba395543a30e671f467753597b5650d7186389746a9",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_blocks_eval.py",
+      "destination": "experiments/jev_frontiercut/story_blocks_eval.py",
+      "source_sha256": "e444c03f95812cd104d3c7886841fb55d8bfcc61b26f78c32c97ca0f69968c56",
+      "publication_sha256": "e444c03f95812cd104d3c7886841fb55d8bfcc61b26f78c32c97ca0f69968c56",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_boundary.py",
+      "destination": "experiments/jev_frontiercut/story_boundary.py",
+      "source_sha256": "8813e087b2a86da6d1ac0a1c7a39ce1826ff9b62c7685e74722abd56f87349be",
+      "publication_sha256": "8813e087b2a86da6d1ac0a1c7a39ce1826ff9b62c7685e74722abd56f87349be",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge.py",
+      "destination": "experiments/jev_frontiercut/story_bridge.py",
+      "source_sha256": "f4841e01b245ea9ba53e2ed613b0cad4b0abee7e940f256b07a75d162206093a",
+      "publication_sha256": "f4841e01b245ea9ba53e2ed613b0cad4b0abee7e940f256b07a75d162206093a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_contrast.py",
+      "destination": "experiments/jev_frontiercut/story_bridge_contrast.py",
+      "source_sha256": "143e85bf3f9917ff0b10725f81cc8c8a974eb090f719e48e0e4bda21e2b12687",
+      "publication_sha256": "143e85bf3f9917ff0b10725f81cc8c8a974eb090f719e48e0e4bda21e2b12687",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_contrast_eval.py",
+      "destination": "experiments/jev_frontiercut/story_bridge_contrast_eval.py",
+      "source_sha256": "3c6eca8291feccd9dfab77f7667e4f0ffe4c622c76862d57004a8407cfa7e7d5",
+      "publication_sha256": "3c6eca8291feccd9dfab77f7667e4f0ffe4c622c76862d57004a8407cfa7e7d5",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_decide.py",
+      "destination": "experiments/jev_frontiercut/story_bridge_decide.py",
+      "source_sha256": "94742a38b43e202365f4389312fc83752d0f8127d0d1c9661e1899f9e539ec3d",
+      "publication_sha256": "94742a38b43e202365f4389312fc83752d0f8127d0d1c9661e1899f9e539ec3d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_eval.py",
+      "destination": "experiments/jev_frontiercut/story_bridge_eval.py",
+      "source_sha256": "9626581e474978ad74d2413c582c66a949186b72d9b52b15b489271668599998",
+      "publication_sha256": "9626581e474978ad74d2413c582c66a949186b72d9b52b15b489271668599998",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_local.py",
+      "destination": "experiments/jev_frontiercut/story_bridge_local.py",
+      "source_sha256": "01f7b5f1b20ab6897e02c42c19d7e60b56f48ab364e1ad0e974ee5f9e85ad8ec",
+      "publication_sha256": "01f7b5f1b20ab6897e02c42c19d7e60b56f48ab364e1ad0e974ee5f9e85ad8ec",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_pairs.py",
+      "destination": "experiments/jev_frontiercut/story_bridge_pairs.py",
+      "source_sha256": "60651fe315a167d1a4ebea66d9c64a2a98707642901889b0cdcb40cca15f45e0",
+      "publication_sha256": "60651fe315a167d1a4ebea66d9c64a2a98707642901889b0cdcb40cca15f45e0",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_pairs_1221.tsv",
+      "destination": "experiments/jev_frontiercut/story_bridge_pairs_1221.tsv",
+      "source_sha256": "2f3e1e1bfee5d384c630c7b289d6319cdadb84a2097d62aaee4e7e2d4881bfd8",
+      "publication_sha256": "2f3e1e1bfee5d384c630c7b289d6319cdadb84a2097d62aaee4e7e2d4881bfd8",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_rank.py",
+      "destination": "experiments/jev_frontiercut/story_bridge_rank.py",
+      "source_sha256": "ec21d8fbae44abdb9fc2e615a43a48a2e2622951ce45c538def051f05aab0b6c",
+      "publication_sha256": "ec21d8fbae44abdb9fc2e615a43a48a2e2622951ce45c538def051f05aab0b6c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_view.html",
+      "destination": "experiments/jev_frontiercut/story_bridge_view.html",
+      "source_sha256": "86a4e667bcabbb6feb19e368b45e6779cb5ccf35181f71a6d90810c59d76edba",
+      "publication_sha256": "86a4e667bcabbb6feb19e368b45e6779cb5ccf35181f71a6d90810c59d76edba",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_bridge_view.py",
+      "destination": "experiments/jev_frontiercut/story_bridge_view.py",
+      "source_sha256": "e7781042164ace22ef094b5fefaf3f77160ebdeefb5f97d1596eff1c818d6595",
+      "publication_sha256": "e7781042164ace22ef094b5fefaf3f77160ebdeefb5f97d1596eff1c818d6595",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_channels.py",
+      "destination": "experiments/jev_frontiercut/story_channels.py",
+      "source_sha256": "9990076e68626818ff13244f4a8262e96839a87f82f1815ed9afcc2d5d90354d",
+      "publication_sha256": "9990076e68626818ff13244f4a8262e96839a87f82f1815ed9afcc2d5d90354d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_chapters_view.html",
+      "destination": "experiments/jev_frontiercut/story_chapters_view.html",
+      "source_sha256": "a1c233d9daffb0a292427457ecaf4125676f878c6f48ae97ab0557459f347811",
+      "publication_sha256": "a1c233d9daffb0a292427457ecaf4125676f878c6f48ae97ab0557459f347811",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_chapters_view.py",
+      "destination": "experiments/jev_frontiercut/story_chapters_view.py",
+      "source_sha256": "a37a7d7dd4c5d952f549bfb2e768f82618117bec7cfdf1ace20ed90049a2fee5",
+      "publication_sha256": "a37a7d7dd4c5d952f549bfb2e768f82618117bec7cfdf1ace20ed90049a2fee5",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_choice.py",
+      "destination": "experiments/jev_frontiercut/story_choice.py",
+      "source_sha256": "e66d268ab29df22d91dc86698a29f6265162c5df06fe6f5333389567df110bf6",
+      "publication_sha256": "e66d268ab29df22d91dc86698a29f6265162c5df06fe6f5333389567df110bf6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_claims.py",
+      "destination": "experiments/jev_frontiercut/story_claims.py",
+      "source_sha256": "9d135b883172503ee7f7f8d71d152793edb0287614b35ce2027a7d6940f78b1d",
+      "publication_sha256": "9d135b883172503ee7f7f8d71d152793edb0287614b35ce2027a7d6940f78b1d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_contest.py",
+      "destination": "experiments/jev_frontiercut/story_contest.py",
+      "source_sha256": "49f666fad59ca69eb5935d0be617afa08d8d744dbabd5b93defaf09bd34101b9",
+      "publication_sha256": "49f666fad59ca69eb5935d0be617afa08d8d744dbabd5b93defaf09bd34101b9",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_contest_eval.py",
+      "destination": "experiments/jev_frontiercut/story_contest_eval.py",
+      "source_sha256": "5950d1044b2c70a89c5cbf4c80005d15a4dd2541e4462347244f1fb371fa2d99",
+      "publication_sha256": "5950d1044b2c70a89c5cbf4c80005d15a4dd2541e4462347244f1fb371fa2d99",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_context.py",
+      "destination": "experiments/jev_frontiercut/story_context.py",
+      "source_sha256": "b1ceb6520e38981aaed1e285152811ade55e57bd5e2bd662731ddbfef8677d87",
+      "publication_sha256": "b1ceb6520e38981aaed1e285152811ade55e57bd5e2bd662731ddbfef8677d87",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_context_eval.py",
+      "destination": "experiments/jev_frontiercut/story_context_eval.py",
+      "source_sha256": "d24953b8456be1b7f0c9640dbbd4dc5e5752b6477883dd0a2c3c92adbe3a395d",
+      "publication_sha256": "d24953b8456be1b7f0c9640dbbd4dc5e5752b6477883dd0a2c3c92adbe3a395d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_context_plan.py",
+      "destination": "experiments/jev_frontiercut/story_context_plan.py",
+      "source_sha256": "1ed83c18436459c206bfe6e38b636e62167d5c51521d1403d5c5f2f895ac6779",
+      "publication_sha256": "1ed83c18436459c206bfe6e38b636e62167d5c51521d1403d5c5f2f895ac6779",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_context_trace.py",
+      "destination": "experiments/jev_frontiercut/story_context_trace.py",
+      "source_sha256": "3094baac438231e980b43262aac8c9de1e999691ca0c138d4db3139fc4c01b90",
+      "publication_sha256": "3094baac438231e980b43262aac8c9de1e999691ca0c138d4db3139fc4c01b90",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_copy.py",
+      "destination": "experiments/jev_frontiercut/story_copy.py",
+      "source_sha256": "e2291ff15feb7a33247d761407b4dadcba9bb51babf979ee5bb35102757eec60",
+      "publication_sha256": "e2291ff15feb7a33247d761407b4dadcba9bb51babf979ee5bb35102757eec60",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_copy_eval.py",
+      "destination": "experiments/jev_frontiercut/story_copy_eval.py",
+      "source_sha256": "154da513762d81d9c830b0df5acf09d4246b9570d34385e7fe4fbee6d4cea9eb",
+      "publication_sha256": "154da513762d81d9c830b0df5acf09d4246b9570d34385e7fe4fbee6d4cea9eb",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_copy_natural.py",
+      "destination": "experiments/jev_frontiercut/story_copy_natural.py",
+      "source_sha256": "d19358ed6f054edf19d3bc9bdddb074a7396f01a59ef36bc60b8efa05f1ca9b6",
+      "publication_sha256": "d19358ed6f054edf19d3bc9bdddb074a7396f01a59ef36bc60b8efa05f1ca9b6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_copy_view.html",
+      "destination": "experiments/jev_frontiercut/story_copy_view.html",
+      "source_sha256": "35703117cc56bec2684855c119eafa0dc2d037d0a6fb349f335abd9ac1205aad",
+      "publication_sha256": "35703117cc56bec2684855c119eafa0dc2d037d0a6fb349f335abd9ac1205aad",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_copy_view.py",
+      "destination": "experiments/jev_frontiercut/story_copy_view.py",
+      "source_sha256": "42f842c4953b81f6dbac9104d03f2f54a6a583c8a88b0f31d3a87318ee0099e3",
+      "publication_sha256": "42f842c4953b81f6dbac9104d03f2f54a6a583c8a88b0f31d3a87318ee0099e3",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_coupling.py",
+      "destination": "experiments/jev_frontiercut/story_coupling.py",
+      "source_sha256": "0a9c503a739d59f26ccb75b70a427a75d2a6b7c30ca54b2d83da751ccdd9abf5",
+      "publication_sha256": "0a9c503a739d59f26ccb75b70a427a75d2a6b7c30ca54b2d83da751ccdd9abf5",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_cues.py",
+      "destination": "experiments/jev_frontiercut/story_cues.py",
+      "source_sha256": "89730bdef7535b30e18f25e03a0e265218e34bf68fe94f0998240e546778c0ed",
+      "publication_sha256": "89730bdef7535b30e18f25e03a0e265218e34bf68fe94f0998240e546778c0ed",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_cut_audit.py",
+      "destination": "experiments/jev_frontiercut/story_cut_audit.py",
+      "source_sha256": "06dca6f4bafbe0986f50c12f072b7dd3d355d24f93aea3eabe71dc450f1eea47",
+      "publication_sha256": "06dca6f4bafbe0986f50c12f072b7dd3d355d24f93aea3eabe71dc450f1eea47",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_delta.py",
+      "destination": "experiments/jev_frontiercut/story_delta.py",
+      "source_sha256": "8c4c90ac65e7342ff82176cf9402bc69059ff72ad4e587275757e6dbfce11546",
+      "publication_sha256": "8c4c90ac65e7342ff82176cf9402bc69059ff72ad4e587275757e6dbfce11546",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_delta_decide.py",
+      "destination": "experiments/jev_frontiercut/story_delta_decide.py",
+      "source_sha256": "91b7d8ac072a2b6df3170547bef50f32c0555eedf908e42a491545c93d10bc32",
+      "publication_sha256": "91b7d8ac072a2b6df3170547bef50f32c0555eedf908e42a491545c93d10bc32",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_delta_eval.py",
+      "destination": "experiments/jev_frontiercut/story_delta_eval.py",
+      "source_sha256": "cb9e8f052b00cbf414a3afa219042a083ecbf8180b30092f0080b47e06a71f40",
+      "publication_sha256": "cb9e8f052b00cbf414a3afa219042a083ecbf8180b30092f0080b47e06a71f40",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_delta_stability.py",
+      "destination": "experiments/jev_frontiercut/story_delta_stability.py",
+      "source_sha256": "8127be3fe9b41884abe5368c87f00cb61a4bbb911e5baf9966e7c6c5873b917d",
+      "publication_sha256": "8127be3fe9b41884abe5368c87f00cb61a4bbb911e5baf9966e7c6c5873b917d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_delta_view.html",
+      "destination": "experiments/jev_frontiercut/story_delta_view.html",
+      "source_sha256": "885fceccb29184606bab93ab12bf970dbd3c7f702c28a3da905f325b40512ed3",
+      "publication_sha256": "885fceccb29184606bab93ab12bf970dbd3c7f702c28a3da905f325b40512ed3",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_delta_view.py",
+      "destination": "experiments/jev_frontiercut/story_delta_view.py",
+      "source_sha256": "1f761d217a96acc7af9311c8c1df1a2ba67e355db33060d1002ca1287b3d39cd",
+      "publication_sha256": "1f761d217a96acc7af9311c8c1df1a2ba67e355db33060d1002ca1287b3d39cd",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_duel.py",
+      "destination": "experiments/jev_frontiercut/story_duel.py",
+      "source_sha256": "63b9b2d420844bef419ce36ddfa5bccb7cbef37d1876e38788a8946c5e95809c",
+      "publication_sha256": "63b9b2d420844bef419ce36ddfa5bccb7cbef37d1876e38788a8946c5e95809c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_duel_eval.py",
+      "destination": "experiments/jev_frontiercut/story_duel_eval.py",
+      "source_sha256": "b33f562c3388479ac6f069d28ac75e1d9e93d591b75c2fe255f720f22ed57d98",
+      "publication_sha256": "b33f562c3388479ac6f069d28ac75e1d9e93d591b75c2fe255f720f22ed57d98",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_duel_select.py",
+      "destination": "experiments/jev_frontiercut/story_duel_select.py",
+      "source_sha256": "b743729f1c5370a5225490b3dcb108a347ae613fa573d97e4dfbd5d67179c496",
+      "publication_sha256": "b743729f1c5370a5225490b3dcb108a347ae613fa573d97e4dfbd5d67179c496",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_ending.py",
+      "destination": "experiments/jev_frontiercut/story_ending.py",
+      "source_sha256": "003db1cc9ea62b97d4bcab7bf6b0e99a6bbcdb83aae3594ec56990916b62205c",
+      "publication_sha256": "003db1cc9ea62b97d4bcab7bf6b0e99a6bbcdb83aae3594ec56990916b62205c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_ending_dp.py",
+      "destination": "experiments/jev_frontiercut/story_ending_dp.py",
+      "source_sha256": "8a8c4a0fbbe71b6632b5281c452853432567e6530fafb005ac6473e75b2e4938",
+      "publication_sha256": "8a8c4a0fbbe71b6632b5281c452853432567e6530fafb005ac6473e75b2e4938",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_ending_eval.py",
+      "destination": "experiments/jev_frontiercut/story_ending_eval.py",
+      "source_sha256": "e0f148cc96e3b724d6cffedd8977e8de4c5b2266d8b2f3bd7a5d84c39c34361c",
+      "publication_sha256": "e0f148cc96e3b724d6cffedd8977e8de4c5b2266d8b2f3bd7a5d84c39c34361c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_ending_view.html",
+      "destination": "experiments/jev_frontiercut/story_ending_view.html",
+      "source_sha256": "77edb6b6eb6eb12f235bf567b540932e751e9028f6a15eb9342cbd9a748d3876",
+      "publication_sha256": "77edb6b6eb6eb12f235bf567b540932e751e9028f6a15eb9342cbd9a748d3876",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_ending_view.py",
+      "destination": "experiments/jev_frontiercut/story_ending_view.py",
+      "source_sha256": "4d33f6be0fcb1be50c76e0ecf973723f7d6f855278b7829b78110d1fd7e1a276",
+      "publication_sha256": "4d33f6be0fcb1be50c76e0ecf973723f7d6f855278b7829b78110d1fd7e1a276",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_equal.py",
+      "destination": "experiments/jev_frontiercut/story_equal.py",
+      "source_sha256": "a78270cdf365ef9bd34ce53e97e55fca4461c8f14b3e3bd87c9274a179ea3a4a",
+      "publication_sha256": "a78270cdf365ef9bd34ce53e97e55fca4461c8f14b3e3bd87c9274a179ea3a4a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_equal_eval.py",
+      "destination": "experiments/jev_frontiercut/story_equal_eval.py",
+      "source_sha256": "81dcfa3496fd839f41984971c849344153241085dcc558ece348753b341034c5",
+      "publication_sha256": "81dcfa3496fd839f41984971c849344153241085dcc558ece348753b341034c5",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_evidence.py",
+      "destination": "experiments/jev_frontiercut/story_evidence.py",
+      "source_sha256": "6fb08e39ebda09de85f6ba101fb3d2b508c4b12171ae61e22ce242125431e9aa",
+      "publication_sha256": "6fb08e39ebda09de85f6ba101fb3d2b508c4b12171ae61e22ce242125431e9aa",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_factors.py",
+      "destination": "experiments/jev_frontiercut/story_factors.py",
+      "source_sha256": "a1f3823f67918de483fd2316aa6d98adb7daa306e66e923a635c8a0ccc8c065d",
+      "publication_sha256": "a1f3823f67918de483fd2316aa6d98adb7daa306e66e923a635c8a0ccc8c065d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_factors_eval.py",
+      "destination": "experiments/jev_frontiercut/story_factors_eval.py",
+      "source_sha256": "440382afc499501689d7b0c98962403eda58952e94a423137e1371252f5ba0bf",
+      "publication_sha256": "440382afc499501689d7b0c98962403eda58952e94a423137e1371252f5ba0bf",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_followup.py",
+      "destination": "experiments/jev_frontiercut/story_followup.py",
+      "source_sha256": "a8c066b08d854dd0a00dcc6e5b76580dcb9dacc31b11b723ae4bc4e25dd453f2",
+      "publication_sha256": "a8c066b08d854dd0a00dcc6e5b76580dcb9dacc31b11b723ae4bc4e25dd453f2",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_headroom.py",
+      "destination": "experiments/jev_frontiercut/story_headroom.py",
+      "source_sha256": "1e20636deb5b5c71f5e72e1993a98a745c576999da3ebd6b6467eab8271b273d",
+      "publication_sha256": "1e20636deb5b5c71f5e72e1993a98a745c576999da3ebd6b6467eab8271b273d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_isolation.py",
+      "destination": "experiments/jev_frontiercut/story_isolation.py",
+      "source_sha256": "c03d9dfdc92d81a74cf01b58351947aaf0edf1df247a0500557b30fbb3143bbf",
+      "publication_sha256": "c03d9dfdc92d81a74cf01b58351947aaf0edf1df247a0500557b30fbb3143bbf",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_isolation_plan.py",
+      "destination": "experiments/jev_frontiercut/story_isolation_plan.py",
+      "source_sha256": "d7a36ff28f21c3f64c95bc60771ea6c33df702607b878d98269c354a76947372",
+      "publication_sha256": "d7a36ff28f21c3f64c95bc60771ea6c33df702607b878d98269c354a76947372",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_join.py",
+      "destination": "experiments/jev_frontiercut/story_join.py",
+      "source_sha256": "82e96eea6258c8e92bc03736e888923c8f06342d76cb32ae9093b226878dbc0e",
+      "publication_sha256": "82e96eea6258c8e92bc03736e888923c8f06342d76cb32ae9093b226878dbc0e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_keep.py",
+      "destination": "experiments/jev_frontiercut/story_keep.py",
+      "source_sha256": "3065c5f636b39ec7aa980601781c6e7a6cf12d90c02274b5a4fa01a5806d6e85",
+      "publication_sha256": "3065c5f636b39ec7aa980601781c6e7a6cf12d90c02274b5a4fa01a5806d6e85",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_keep_eval.py",
+      "destination": "experiments/jev_frontiercut/story_keep_eval.py",
+      "source_sha256": "215482498ad5f69df37b6d89150b0d0be2a8a7adcb09cdd0979b52d146dba2b3",
+      "publication_sha256": "215482498ad5f69df37b6d89150b0d0be2a8a7adcb09cdd0979b52d146dba2b3",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_link.py",
+      "destination": "experiments/jev_frontiercut/story_link.py",
+      "source_sha256": "e581443e56e8697da2a4b0a0ad75f4a074a87526e5d582249397dd0241b944d4",
+      "publication_sha256": "e581443e56e8697da2a4b0a0ad75f4a074a87526e5d582249397dd0241b944d4",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_link_attribution.py",
+      "destination": "experiments/jev_frontiercut/story_link_attribution.py",
+      "source_sha256": "aecc4b5839471d4e71c6ed796fc6d44d54ce18e9ad2849090c54a8a2d939752e",
+      "publication_sha256": "aecc4b5839471d4e71c6ed796fc6d44d54ce18e9ad2849090c54a8a2d939752e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_link_eval.py",
+      "destination": "experiments/jev_frontiercut/story_link_eval.py",
+      "source_sha256": "f01ed552a03f27d0e00b772e85873cf82c3472defb7ee658d932265254e0f2d5",
+      "publication_sha256": "f01ed552a03f27d0e00b772e85873cf82c3472defb7ee658d932265254e0f2d5",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_link_plan.py",
+      "destination": "experiments/jev_frontiercut/story_link_plan.py",
+      "source_sha256": "989ea582d5010367efd66bd544a4b2dadd3a934e5c182827378a946ca9b694eb",
+      "publication_sha256": "989ea582d5010367efd66bd544a4b2dadd3a934e5c182827378a946ca9b694eb",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_link_view.html",
+      "destination": "experiments/jev_frontiercut/story_link_view.html",
+      "source_sha256": "ecbe021e332f1851e7fae362ffa1bf22eba837d4e4ac7473cbf0f5cc0662261d",
+      "publication_sha256": "ecbe021e332f1851e7fae362ffa1bf22eba837d4e4ac7473cbf0f5cc0662261d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_link_view.py",
+      "destination": "experiments/jev_frontiercut/story_link_view.py",
+      "source_sha256": "6f90abaf43de6a0a556f970ca724c2453250c1f174179074461d71857ba4b53b",
+      "publication_sha256": "6f90abaf43de6a0a556f970ca724c2453250c1f174179074461d71857ba4b53b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_listen.py",
+      "destination": "experiments/jev_frontiercut/story_listen.py",
+      "source_sha256": "5d7cc73c9ff79887c3e6db57214c6a14ca33f71962425e7875f8326fca9a34dc",
+      "publication_sha256": "5d7cc73c9ff79887c3e6db57214c6a14ca33f71962425e7875f8326fca9a34dc",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_loss.py",
+      "destination": "experiments/jev_frontiercut/story_loss.py",
+      "source_sha256": "1c612638d4790239d8a5347887ce6b5867a1ff4eb7b2366f7680e18524743178",
+      "publication_sha256": "1c612638d4790239d8a5347887ce6b5867a1ff4eb7b2366f7680e18524743178",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_mapping.py",
+      "destination": "experiments/jev_frontiercut/story_mapping.py",
+      "source_sha256": "39150e67ed28a2ef0028f63fd8669db5b5e5fad673aa478d97c2ed10a9797404",
+      "publication_sha256": "39150e67ed28a2ef0028f63fd8669db5b5e5fad673aa478d97c2ed10a9797404",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_mapping_eval.py",
+      "destination": "experiments/jev_frontiercut/story_mapping_eval.py",
+      "source_sha256": "5483dada6b7a2bf1d107d5188259fb004863f75a9c4215dd62f59c2883d71ae9",
+      "publication_sha256": "5483dada6b7a2bf1d107d5188259fb004863f75a9c4215dd62f59c2883d71ae9",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_marked.py",
+      "destination": "experiments/jev_frontiercut/story_marked.py",
+      "source_sha256": "93998c417f97c2cac95c0b9080ac56fcf5dd779dbf16953b8cfde5e87005d59c",
+      "publication_sha256": "93998c417f97c2cac95c0b9080ac56fcf5dd779dbf16953b8cfde5e87005d59c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_matched.py",
+      "destination": "experiments/jev_frontiercut/story_matched.py",
+      "source_sha256": "a5fb8b777b571880922d31599045e890ff0b94235235819865e7d22a56cc234c",
+      "publication_sha256": "a5fb8b777b571880922d31599045e890ff0b94235235819865e7d22a56cc234c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_matched_clock.py",
+      "destination": "experiments/jev_frontiercut/story_matched_clock.py",
+      "source_sha256": "f6ca76f2b6090640c7d7126a9e87c0caf66c804db310a1bc7688783d32b79997",
+      "publication_sha256": "f6ca76f2b6090640c7d7126a9e87c0caf66c804db310a1bc7688783d32b79997",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_matched_dp.py",
+      "destination": "experiments/jev_frontiercut/story_matched_dp.py",
+      "source_sha256": "03beec72c67cd9fbbaca6ac351df31d548dcefa5ebcce6178cb8a05bb24cdc25",
+      "publication_sha256": "03beec72c67cd9fbbaca6ac351df31d548dcefa5ebcce6178cb8a05bb24cdc25",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_matched_eval.py",
+      "destination": "experiments/jev_frontiercut/story_matched_eval.py",
+      "source_sha256": "fd26aad2dd090feef2576127d9386d9116722897c32e8ca41cd7855731857181",
+      "publication_sha256": "fd26aad2dd090feef2576127d9386d9116722897c32e8ca41cd7855731857181",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_matched_render.py",
+      "destination": "experiments/jev_frontiercut/story_matched_render.py",
+      "source_sha256": "fe9c9559f15819e82032d0e26cd2c6a2a47856f547b2b55ed435fe4f9c318ec5",
+      "publication_sha256": "fe9c9559f15819e82032d0e26cd2c6a2a47856f547b2b55ed435fe4f9c318ec5",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_matched_view.html",
+      "destination": "experiments/jev_frontiercut/story_matched_view.html",
+      "source_sha256": "df260afdac3115dccb00dab2f18c18873e185ac7bc61f265ef5335358b36203a",
+      "publication_sha256": "df260afdac3115dccb00dab2f18c18873e185ac7bc61f265ef5335358b36203a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_matched_view.py",
+      "destination": "experiments/jev_frontiercut/story_matched_view.py",
+      "source_sha256": "76d82f76fe0ef2fba6a21c697742883c24816f3861cdb6ccfb82256811a00836",
+      "publication_sha256": "76d82f76fe0ef2fba6a21c697742883c24816f3861cdb6ccfb82256811a00836",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_name.py",
+      "destination": "experiments/jev_frontiercut/story_name.py",
+      "source_sha256": "14286aa204b1243257e8ce39985a4a71a05af08919701064b811b546e7173936",
+      "publication_sha256": "14286aa204b1243257e8ce39985a4a71a05af08919701064b811b546e7173936",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_name_eval.py",
+      "destination": "experiments/jev_frontiercut/story_name_eval.py",
+      "source_sha256": "3c449bc90e86741392cbac936c83b3d5f813eae0ef852bfa7c1453957ff2346e",
+      "publication_sha256": "3c449bc90e86741392cbac936c83b3d5f813eae0ef852bfa7c1453957ff2346e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_name_select.py",
+      "destination": "experiments/jev_frontiercut/story_name_select.py",
+      "source_sha256": "d6fbbff0b1e59df6fd5e69a77a4af3739bcc81895e9c4d18b06d97dc31774c92",
+      "publication_sha256": "d6fbbff0b1e59df6fd5e69a77a4af3739bcc81895e9c4d18b06d97dc31774c92",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_null.py",
+      "destination": "experiments/jev_frontiercut/story_null.py",
+      "source_sha256": "eb63b828cee9bda6a194d1e54fc9e51906efc1983d00db82b8df659c11c4ec00",
+      "publication_sha256": "eb63b828cee9bda6a194d1e54fc9e51906efc1983d00db82b8df659c11c4ec00",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_order.py",
+      "destination": "experiments/jev_frontiercut/story_order.py",
+      "source_sha256": "bfaefecf65d6299c15aa2c1288e479a90d7b2833802002ec905c773527e51f1d",
+      "publication_sha256": "bfaefecf65d6299c15aa2c1288e479a90d7b2833802002ec905c773527e51f1d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_packet.py",
+      "destination": "experiments/jev_frontiercut/story_packet.py",
+      "source_sha256": "dfc226492adbbae8911e7964698c820f6699ad31d9c421c3428b2e036b7bc646",
+      "publication_sha256": "dfc226492adbbae8911e7964698c820f6699ad31d9c421c3428b2e036b7bc646",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_packet_eval.py",
+      "destination": "experiments/jev_frontiercut/story_packet_eval.py",
+      "source_sha256": "3e43d6c5bd6543c2c6954f70a94060f4af5156ef0a7dd4a7cf51ebc8c08b4228",
+      "publication_sha256": "3e43d6c5bd6543c2c6954f70a94060f4af5156ef0a7dd4a7cf51ebc8c08b4228",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_panel.py",
+      "destination": "experiments/jev_frontiercut/story_panel.py",
+      "source_sha256": "82828eafe708fead230eac32b35434f47af92673e057d4ff1838b64abe2c9f5d",
+      "publication_sha256": "82828eafe708fead230eac32b35434f47af92673e057d4ff1838b64abe2c9f5d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_position.py",
+      "destination": "experiments/jev_frontiercut/story_position.py",
+      "source_sha256": "271e81931950762388b901e44f359c291f4ecd45e459b0285b9275e313e20d20",
+      "publication_sha256": "271e81931950762388b901e44f359c291f4ecd45e459b0285b9275e313e20d20",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_preview.py",
+      "destination": "experiments/jev_frontiercut/story_preview.py",
+      "source_sha256": "a66f4f5425828039e777b67a7dc65f38d0a1dc101818a690653749d4253b1b08",
+      "publication_sha256": "a66f4f5425828039e777b67a7dc65f38d0a1dc101818a690653749d4253b1b08",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_preview_eval.py",
+      "destination": "experiments/jev_frontiercut/story_preview_eval.py",
+      "source_sha256": "4e4f7834305122b93cfc82ce336cd3f3813ccb6486ffc8ae894e79b3415c4a87",
+      "publication_sha256": "4e4f7834305122b93cfc82ce336cd3f3813ccb6486ffc8ae894e79b3415c4a87",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_preview_select.py",
+      "destination": "experiments/jev_frontiercut/story_preview_select.py",
+      "source_sha256": "fdb899406142d4b46f311131ea1064c1fbc5da27cde6fd819e948b31fdbd47c7",
+      "publication_sha256": "fdb899406142d4b46f311131ea1064c1fbc5da27cde6fd819e948b31fdbd47c7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_priority.py",
+      "destination": "experiments/jev_frontiercut/story_priority.py",
+      "source_sha256": "e797e1bf5877889596d9b2f53c559681150d39cdf49db75ce4699f4e806b39d4",
+      "publication_sha256": "e797e1bf5877889596d9b2f53c559681150d39cdf49db75ce4699f4e806b39d4",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_priority_decide.py",
+      "destination": "experiments/jev_frontiercut/story_priority_decide.py",
+      "source_sha256": "b55f8499f3be9455bc13fcfdc483117639ded85ff40cc7842d4244803c3d9599",
+      "publication_sha256": "b55f8499f3be9455bc13fcfdc483117639ded85ff40cc7842d4244803c3d9599",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_priority_eval.py",
+      "destination": "experiments/jev_frontiercut/story_priority_eval.py",
+      "source_sha256": "eea3137a4395c30c8b9ed1fd5684ed5b7a0ab55aae8f0eb4e5d1baf22efa3c3c",
+      "publication_sha256": "eea3137a4395c30c8b9ed1fd5684ed5b7a0ab55aae8f0eb4e5d1baf22efa3c3c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_quote.py",
+      "destination": "experiments/jev_frontiercut/story_quote.py",
+      "source_sha256": "20be402253cf9a1c696448be0f5ee4e39d6028663b59807c13047f33ddcbb0eb",
+      "publication_sha256": "20be402253cf9a1c696448be0f5ee4e39d6028663b59807c13047f33ddcbb0eb",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_quote_eval.py",
+      "destination": "experiments/jev_frontiercut/story_quote_eval.py",
+      "source_sha256": "e1373b367fa4190ffecdd8e615a1de781e43f943915c741689262e98a6398abc",
+      "publication_sha256": "e1373b367fa4190ffecdd8e615a1de781e43f943915c741689262e98a6398abc",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_recheck.py",
+      "destination": "experiments/jev_frontiercut/story_recheck.py",
+      "source_sha256": "6be4dc1b2d806464ad602f8c18483c41a9c9ca307915436a4f947a0efe3d5cbb",
+      "publication_sha256": "6be4dc1b2d806464ad602f8c18483c41a9c9ca307915436a4f947a0efe3d5cbb",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_replace.py",
+      "destination": "experiments/jev_frontiercut/story_replace.py",
+      "source_sha256": "0edd1a0373e60301fef42298b2b4c4e94c0079d56933ba2df5ed5a716d3d2045",
+      "publication_sha256": "0edd1a0373e60301fef42298b2b4c4e94c0079d56933ba2df5ed5a716d3d2045",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_replace_ask.py",
+      "destination": "experiments/jev_frontiercut/story_replace_ask.py",
+      "source_sha256": "40e07d3d74bf2c83093a9827041a5935bc1dd86396594e0739b4e5b5db72e5c0",
+      "publication_sha256": "40e07d3d74bf2c83093a9827041a5935bc1dd86396594e0739b4e5b5db72e5c0",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_replace_decide.py",
+      "destination": "experiments/jev_frontiercut/story_replace_decide.py",
+      "source_sha256": "0a1aa02e8bfd4a324d0af36d9934cc6addf35d83d68b219f596d8e50a7a70c67",
+      "publication_sha256": "0a1aa02e8bfd4a324d0af36d9934cc6addf35d83d68b219f596d8e50a7a70c67",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_replace_eval.py",
+      "destination": "experiments/jev_frontiercut/story_replace_eval.py",
+      "source_sha256": "57095653e682f6298e67e30537fd4b5380b34bb8611ee4ce98e46f25d721b037",
+      "publication_sha256": "57095653e682f6298e67e30537fd4b5380b34bb8611ee4ce98e46f25d721b037",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_replace_order.py",
+      "destination": "experiments/jev_frontiercut/story_replace_order.py",
+      "source_sha256": "f0afd9adec653be4a18de2081f434cbd1288697ec718761877264119bd637ac2",
+      "publication_sha256": "f0afd9adec653be4a18de2081f434cbd1288697ec718761877264119bd637ac2",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_replace_view.html",
+      "destination": "experiments/jev_frontiercut/story_replace_view.html",
+      "source_sha256": "e3b1c87d0dcbccfbf779b2799c0a68df51a7132cfc8885aa3ba769e3488f47ff",
+      "publication_sha256": "e3b1c87d0dcbccfbf779b2799c0a68df51a7132cfc8885aa3ba769e3488f47ff",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_replace_view.py",
+      "destination": "experiments/jev_frontiercut/story_replace_view.py",
+      "source_sha256": "2a6475ed48ae137dc35e527870c4f9b844ceed47950800fdd649830b171a500f",
+      "publication_sha256": "2a6475ed48ae137dc35e527870c4f9b844ceed47950800fdd649830b171a500f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_restore.py",
+      "destination": "experiments/jev_frontiercut/story_restore.py",
+      "source_sha256": "ab7977cf5f6f6b33e00ad6c1cbd355880ca8bbf4576a1d517c683f787eb3a915",
+      "publication_sha256": "ab7977cf5f6f6b33e00ad6c1cbd355880ca8bbf4576a1d517c683f787eb3a915",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_restore_decide.py",
+      "destination": "experiments/jev_frontiercut/story_restore_decide.py",
+      "source_sha256": "b0a5575de0621ae0dc94a94709220962cb6edb24dbe9e30e829fef5fb00363af",
+      "publication_sha256": "b0a5575de0621ae0dc94a94709220962cb6edb24dbe9e30e829fef5fb00363af",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_restore_eval.py",
+      "destination": "experiments/jev_frontiercut/story_restore_eval.py",
+      "source_sha256": "9a8b29589862f4b4acf6a042fda96a105b8594c3f1f5c5ce3bfb6cf9f9a593bd",
+      "publication_sha256": "9a8b29589862f4b4acf6a042fda96a105b8594c3f1f5c5ce3bfb6cf9f9a593bd",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_restore_inputs.py",
+      "destination": "experiments/jev_frontiercut/story_restore_inputs.py",
+      "source_sha256": "246aaaff65a6a6a637f5346f2227e91451b8aad7625ae30396c42510b2eb69e3",
+      "publication_sha256": "246aaaff65a6a6a637f5346f2227e91451b8aad7625ae30396c42510b2eb69e3",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_restore_probe.py",
+      "destination": "experiments/jev_frontiercut/story_restore_probe.py",
+      "source_sha256": "ac3e1b7deacd4fd150f080920390281bdd5dabae482dbc7f341fee97818853f1",
+      "publication_sha256": "ac3e1b7deacd4fd150f080920390281bdd5dabae482dbc7f341fee97818853f1",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_restore_view.html",
+      "destination": "experiments/jev_frontiercut/story_restore_view.html",
+      "source_sha256": "85227667d337a7a58a542c2254357a0bcdd2523e0c83b603926753ee1f4d7cb7",
+      "publication_sha256": "85227667d337a7a58a542c2254357a0bcdd2523e0c83b603926753ee1f4d7cb7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_restore_view.py",
+      "destination": "experiments/jev_frontiercut/story_restore_view.py",
+      "source_sha256": "4c2eb38ec44b56fdae897c505ec1e9bcb1d5b8c8721266f857085aa25bd0278b",
+      "publication_sha256": "4c2eb38ec44b56fdae897c505ec1e9bcb1d5b8c8721266f857085aa25bd0278b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_roles.py",
+      "destination": "experiments/jev_frontiercut/story_roles.py",
+      "source_sha256": "cf4609f1948f0ea56383b091acba618ed5d600239d015f7ae2c7d06bb6f51280",
+      "publication_sha256": "cf4609f1948f0ea56383b091acba618ed5d600239d015f7ae2c7d06bb6f51280",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_roles_plan.py",
+      "destination": "experiments/jev_frontiercut/story_roles_plan.py",
+      "source_sha256": "e5a12ab6e08b186d343b07ce9e412c34446bbe84eb3fe94226008550cc77e4bc",
+      "publication_sha256": "e5a12ab6e08b186d343b07ce9e412c34446bbe84eb3fe94226008550cc77e4bc",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_rotate.py",
+      "destination": "experiments/jev_frontiercut/story_rotate.py",
+      "source_sha256": "4c14ed47103c4c14b72783b99a05878dbf706a35c33a77998e82146da453372e",
+      "publication_sha256": "4c14ed47103c4c14b72783b99a05878dbf706a35c33a77998e82146da453372e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_rotate_eval.py",
+      "destination": "experiments/jev_frontiercut/story_rotate_eval.py",
+      "source_sha256": "0d1afc5bdc1e13f1e657c93b3308d32d8e36b06d1993422060e69791388dd2fa",
+      "publication_sha256": "0d1afc5bdc1e13f1e657c93b3308d32d8e36b06d1993422060e69791388dd2fa",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_safe_delivery.py",
+      "destination": "experiments/jev_frontiercut/story_safe_delivery.py",
+      "source_sha256": "69b1bc96095e519eb99303b409d096893f399088c5f5903f4d0f5f0db0acd73d",
+      "publication_sha256": "69b1bc96095e519eb99303b409d096893f399088c5f5903f4d0f5f0db0acd73d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_scope.py",
+      "destination": "experiments/jev_frontiercut/story_scope.py",
+      "source_sha256": "330dc56bff8bea5c7fae976f67fdbf10a1121cc5471debfe5d971f943b8cdc2f",
+      "publication_sha256": "330dc56bff8bea5c7fae976f67fdbf10a1121cc5471debfe5d971f943b8cdc2f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_scope_eval.py",
+      "destination": "experiments/jev_frontiercut/story_scope_eval.py",
+      "source_sha256": "9a5b38f626d033c0674607049a49f5b06ac2d523dc6dff9efc2915faa04f34c7",
+      "publication_sha256": "9a5b38f626d033c0674607049a49f5b06ac2d523dc6dff9efc2915faa04f34c7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_second.py",
+      "destination": "experiments/jev_frontiercut/story_second.py",
+      "source_sha256": "197b2ce886c643542072345465da136dc812358f4486cd42fae4675089543dd2",
+      "publication_sha256": "197b2ce886c643542072345465da136dc812358f4486cd42fae4675089543dd2",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_second_decide.py",
+      "destination": "experiments/jev_frontiercut/story_second_decide.py",
+      "source_sha256": "5fdfde69c665445a907e286e6337946455b44690bcf87e5a0fb8e6615e3da8ec",
+      "publication_sha256": "5fdfde69c665445a907e286e6337946455b44690bcf87e5a0fb8e6615e3da8ec",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_second_eval.py",
+      "destination": "experiments/jev_frontiercut/story_second_eval.py",
+      "source_sha256": "adacfde31a89943a6ab960ac83e6bd2a9ed04b2050da81df55808261a89944f4",
+      "publication_sha256": "adacfde31a89943a6ab960ac83e6bd2a9ed04b2050da81df55808261a89944f4",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_second_report.py",
+      "destination": "experiments/jev_frontiercut/story_second_report.py",
+      "source_sha256": "bb978c1f54d40583874a1d6d0f17299b043bdddda78a65402e01fbd29d8eb0a9",
+      "publication_sha256": "bb978c1f54d40583874a1d6d0f17299b043bdddda78a65402e01fbd29d8eb0a9",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_second_view.html",
+      "destination": "experiments/jev_frontiercut/story_second_view.html",
+      "source_sha256": "4d5aa8f833fee18f29cfb4c6e28def60d02e23a379aa92d7e119fe73de9be9c4",
+      "publication_sha256": "4d5aa8f833fee18f29cfb4c6e28def60d02e23a379aa92d7e119fe73de9be9c4",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_second_view.py",
+      "destination": "experiments/jev_frontiercut/story_second_view.py",
+      "source_sha256": "7b045b5fc341682468525536f24eb490bf756ed6e06cef318fe983aed7c9131f",
+      "publication_sha256": "7b045b5fc341682468525536f24eb490bf756ed6e06cef318fe983aed7c9131f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense.py",
+      "destination": "experiments/jev_frontiercut/story_sense.py",
+      "source_sha256": "5e7e802a1dd6baa1244585e280565d6800df24b28f400a7e0670815ede71a229",
+      "publication_sha256": "5e7e802a1dd6baa1244585e280565d6800df24b28f400a7e0670815ede71a229",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_control.py",
+      "destination": "experiments/jev_frontiercut/story_sense_control.py",
+      "source_sha256": "511ac2f369c0479c4e1b29ae9c758440a5e79dd2ea9efd5f46c47195aa7fc73f",
+      "publication_sha256": "511ac2f369c0479c4e1b29ae9c758440a5e79dd2ea9efd5f46c47195aa7fc73f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_control_eval.py",
+      "destination": "experiments/jev_frontiercut/story_sense_control_eval.py",
+      "source_sha256": "759c74957844e03cc66c6064f72166ca411fba1be898905c07dbd00bda9d6e0a",
+      "publication_sha256": "759c74957844e03cc66c6064f72166ca411fba1be898905c07dbd00bda9d6e0a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_cut.py",
+      "destination": "experiments/jev_frontiercut/story_sense_cut.py",
+      "source_sha256": "8bb68998d21e9d64338cd144371257e5b3eed5feaee4defc5b5dab45ba4069ac",
+      "publication_sha256": "8bb68998d21e9d64338cd144371257e5b3eed5feaee4defc5b5dab45ba4069ac",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_decide.py",
+      "destination": "experiments/jev_frontiercut/story_sense_decide.py",
+      "source_sha256": "4e69c99bc274a7cf8148b049ee68c3a51f17404da3295146f92aad09cb2bf3c0",
+      "publication_sha256": "4e69c99bc274a7cf8148b049ee68c3a51f17404da3295146f92aad09cb2bf3c0",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_eval.py",
+      "destination": "experiments/jev_frontiercut/story_sense_eval.py",
+      "source_sha256": "7faed33951c35d1e0f21b53f457cbb1fcb63b6fff64791def7c0e68a92648fae",
+      "publication_sha256": "7faed33951c35d1e0f21b53f457cbb1fcb63b6fff64791def7c0e68a92648fae",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_facts.py",
+      "destination": "experiments/jev_frontiercut/story_sense_facts.py",
+      "source_sha256": "ca718f64ae418836b2cabc5f5cce6215e52677dea790e422d9ff45fdfa34fd07",
+      "publication_sha256": "ca718f64ae418836b2cabc5f5cce6215e52677dea790e422d9ff45fdfa34fd07",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_pool.py",
+      "destination": "experiments/jev_frontiercut/story_sense_pool.py",
+      "source_sha256": "5474ad5ab6e49b5f17929863b8a2c12c07d2fcc227a3163bfd87284e767a73f6",
+      "publication_sha256": "5474ad5ab6e49b5f17929863b8a2c12c07d2fcc227a3163bfd87284e767a73f6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_shift.py",
+      "destination": "experiments/jev_frontiercut/story_sense_shift.py",
+      "source_sha256": "31f216c913e2962bb2a95d5a80ac68821d9e8d3482b9422292374ff7d831cf2f",
+      "publication_sha256": "31f216c913e2962bb2a95d5a80ac68821d9e8d3482b9422292374ff7d831cf2f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_stability.py",
+      "destination": "experiments/jev_frontiercut/story_sense_stability.py",
+      "source_sha256": "bf46dd2b81ab1e6cbf20670626758000cf9bdcd24e470161c7bd54e68c062d3a",
+      "publication_sha256": "bf46dd2b81ab1e6cbf20670626758000cf9bdcd24e470161c7bd54e68c062d3a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_table.py",
+      "destination": "experiments/jev_frontiercut/story_sense_table.py",
+      "source_sha256": "442b4e2ef788be8e1e78be945d8a4ae89abb5d5dbb2c6ffa5a38585813c544b9",
+      "publication_sha256": "442b4e2ef788be8e1e78be945d8a4ae89abb5d5dbb2c6ffa5a38585813c544b9",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_view.html",
+      "destination": "experiments/jev_frontiercut/story_sense_view.html",
+      "source_sha256": "5ca6e810d0065e8faa1ea0db477e823bac64ed505d3fb1a063265e9a05146390",
+      "publication_sha256": "5ca6e810d0065e8faa1ea0db477e823bac64ed505d3fb1a063265e9a05146390",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_sense_view.py",
+      "destination": "experiments/jev_frontiercut/story_sense_view.py",
+      "source_sha256": "718e9c291f325648238c279c6db1f09c02c0c44696d37d0312ffa8f0d93897d0",
+      "publication_sha256": "718e9c291f325648238c279c6db1f09c02c0c44696d37d0312ffa8f0d93897d0",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_slots.py",
+      "destination": "experiments/jev_frontiercut/story_slots.py",
+      "source_sha256": "42e23c845fef34677199e62fc27afc318d128ffe04c4741197aff05e40c65132",
+      "publication_sha256": "42e23c845fef34677199e62fc27afc318d128ffe04c4741197aff05e40c65132",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_span.py",
+      "destination": "experiments/jev_frontiercut/story_span.py",
+      "source_sha256": "42e7b084afc80673d10edd7bb62cc79bc4ca8a6ee18184621a6871d0313ab7ca",
+      "publication_sha256": "42e7b084afc80673d10edd7bb62cc79bc4ca8a6ee18184621a6871d0313ab7ca",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_span_eval.py",
+      "destination": "experiments/jev_frontiercut/story_span_eval.py",
+      "source_sha256": "712478cf18b6f13be47d3717ae61c86dce93aaa0f04daa00f151902c1d53bfa1",
+      "publication_sha256": "712478cf18b6f13be47d3717ae61c86dce93aaa0f04daa00f151902c1d53bfa1",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_span_plan.py",
+      "destination": "experiments/jev_frontiercut/story_span_plan.py",
+      "source_sha256": "bf326fe8e0b59cc59e1655174e8f369c2c7b7158d13cb4b4e1c1c8afbf0accb9",
+      "publication_sha256": "bf326fe8e0b59cc59e1655174e8f369c2c7b7158d13cb4b4e1c1c8afbf0accb9",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_support.py",
+      "destination": "experiments/jev_frontiercut/story_support.py",
+      "source_sha256": "19b345beb8dd53c1df6705ba8df0cb44a866c19cce634c3b5765f5e69637f78b",
+      "publication_sha256": "19b345beb8dd53c1df6705ba8df0cb44a866c19cce634c3b5765f5e69637f78b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_tolerance.py",
+      "destination": "experiments/jev_frontiercut/story_tolerance.py",
+      "source_sha256": "c24cc2fbb17ad80fad0c2de0cd88727d173a38271533940d87af2ceeabe53c56",
+      "publication_sha256": "c24cc2fbb17ad80fad0c2de0cd88727d173a38271533940d87af2ceeabe53c56",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_tolerance_eval.py",
+      "destination": "experiments/jev_frontiercut/story_tolerance_eval.py",
+      "source_sha256": "b169f0b31cbc0bfb7f35d4c302a7c5d3bb1417bbab3c586ba25bf362b4f29e87",
+      "publication_sha256": "b169f0b31cbc0bfb7f35d4c302a7c5d3bb1417bbab3c586ba25bf362b4f29e87",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_topic.py",
+      "destination": "experiments/jev_frontiercut/story_topic.py",
+      "source_sha256": "f1c298b64ac7eb7fd3728eaef47ced8bbd34407d8685a29551b6a79ec8a82759",
+      "publication_sha256": "f1c298b64ac7eb7fd3728eaef47ced8bbd34407d8685a29551b6a79ec8a82759",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_topic_eval.py",
+      "destination": "experiments/jev_frontiercut/story_topic_eval.py",
+      "source_sha256": "9409941c5e249926a39dc21652ffc46d765598e6bd0b450257397401acb417d8",
+      "publication_sha256": "9409941c5e249926a39dc21652ffc46d765598e6bd0b450257397401acb417d8",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_topic_plan.py",
+      "destination": "experiments/jev_frontiercut/story_topic_plan.py",
+      "source_sha256": "c3b3661e13b5bfdad16f3b72a4461d45e171c2cd3b39c136da176421f0b624b2",
+      "publication_sha256": "c3b3661e13b5bfdad16f3b72a4461d45e171c2cd3b39c136da176421f0b624b2",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_trace.py",
+      "destination": "experiments/jev_frontiercut/story_trace.py",
+      "source_sha256": "d940c31fdd51d7d2166538ad3461865a37d290e1ab7f55da518a86c1e57be8d1",
+      "publication_sha256": "d940c31fdd51d7d2166538ad3461865a37d290e1ab7f55da518a86c1e57be8d1",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_tradeoff.py",
+      "destination": "experiments/jev_frontiercut/story_tradeoff.py",
+      "source_sha256": "41c5d474a1629ef3e51f3bb96b256bdf0580e3fa4ec0305917abb9c976a5fb4c",
+      "publication_sha256": "41c5d474a1629ef3e51f3bb96b256bdf0580e3fa4ec0305917abb9c976a5fb4c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_tradeoff_check.py",
+      "destination": "experiments/jev_frontiercut/story_tradeoff_check.py",
+      "source_sha256": "619f2bde09911bd93af3ce36321ff4f445ffd030104f976806c3fa749fef1779",
+      "publication_sha256": "619f2bde09911bd93af3ce36321ff4f445ffd030104f976806c3fa749fef1779",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_tradeoff_eval.py",
+      "destination": "experiments/jev_frontiercut/story_tradeoff_eval.py",
+      "source_sha256": "806d3076cd514c80166ef92e0903c67c795ba5feed1de8444a775be57481a955",
+      "publication_sha256": "806d3076cd514c80166ef92e0903c67c795ba5feed1de8444a775be57481a955",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_transfer_eval.py",
+      "destination": "experiments/jev_frontiercut/story_transfer_eval.py",
+      "source_sha256": "aabc062f7bea812a8cf6d2682f88e004a880fab830dec94e4b7d6d39af32f04b",
+      "publication_sha256": "aabc062f7bea812a8cf6d2682f88e004a880fab830dec94e4b7d6d39af32f04b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_transfer_plan.py",
+      "destination": "experiments/jev_frontiercut/story_transfer_plan.py",
+      "source_sha256": "4e9a2c61ca3eabec94aa365c0f6672aa0414dd2350429eb577bb2dae3d906785",
+      "publication_sha256": "4e9a2c61ca3eabec94aa365c0f6672aa0414dd2350429eb577bb2dae3d906785",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_watch.html",
+      "destination": "experiments/jev_frontiercut/story_watch.html",
+      "source_sha256": "309acfc0f29a2d52532f43e3ab4e8e384e13e3a343ea794a2cfa67f0d0fb30c1",
+      "publication_sha256": "309acfc0f29a2d52532f43e3ab4e8e384e13e3a343ea794a2cfa67f0d0fb30c1",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/story_watch.py",
+      "destination": "experiments/jev_frontiercut/story_watch.py",
+      "source_sha256": "cf7038e8309be7807269565bcea8105566a7439f352068eb88feb3ece4aa6fb6",
+      "publication_sha256": "cf7038e8309be7807269565bcea8105566a7439f352068eb88feb3ece4aa6fb6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/verify_decision_summary.py",
+      "destination": "experiments/jev_frontiercut/verify_decision_summary.py",
+      "source_sha256": "5540b933d928e2302a457540c27cae611181ae5d882fb6985e4438678b8c57f1",
+      "publication_sha256": "5540b933d928e2302a457540c27cae611181ae5d882fb6985e4438678b8c57f1",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_block_values/prepare.py",
+      "destination": "experiments/sv_block_values/prepare.py",
+      "source_sha256": "ad45afcc063ea01587a3664156e935f9ba2ff141beed6dfcf0cad462171a9515",
+      "publication_sha256": "8e345bdf65ea357064bf2a88f70d85ea285c94b106ef1c41636f0eb02a1a0250",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/sv_call_timing/packets.py",
+      "destination": "experiments/sv_call_timing/packets.py",
+      "source_sha256": "1c714602189a0db5e759f923c3db35687d0cec20f24090f7b0351073ae74b3d3",
+      "publication_sha256": "701585487bac2160ef38fe144f1ab108a8d85c73cf223bdab7da7f50b2694e6c",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_direct/edge.py",
+      "destination": "experiments/sv_jev_direct/edge.py",
+      "source_sha256": "7c5416879360d4ed8bff4761e97bdfd3725511f33946c4c39a50630c3ca9d338",
+      "publication_sha256": "7c5416879360d4ed8bff4761e97bdfd3725511f33946c4c39a50630c3ca9d338",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_direct/measure.py",
+      "destination": "experiments/sv_jev_direct/measure.py",
+      "source_sha256": "9cc91fed054b763f0de8a2a00d251c06fdbd6a3744c172a128b8772d8c1c39e4",
+      "publication_sha256": "9cc91fed054b763f0de8a2a00d251c06fdbd6a3744c172a128b8772d8c1c39e4",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_direct/run.py",
+      "destination": "experiments/sv_jev_direct/run.py",
+      "source_sha256": "0e02470b0180a843a97c0917589e95c28366ae6e24d30d5ed21e20470a6dd1fc",
+      "publication_sha256": "44ae7998816a17902023b7eaa9dc1dd21158b163ae128f3006836db797bd1614",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_direct/sanity.py",
+      "destination": "experiments/sv_jev_direct/sanity.py",
+      "source_sha256": "71a0ee223c1800bcad946534df1110d42063804522ac1da85d6e23e1720e5af2",
+      "publication_sha256": "6b9c37c36f9ca861f6e9e2ee75e0bbb93eb5ceec1da1b0b7141819c88604a848",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_direct/score_reel.py",
+      "destination": "experiments/sv_jev_direct/score_reel.py",
+      "source_sha256": "61965892263ca37543ef34efa9c8c2182b6335c5bd96bda3d966467a533ce370",
+      "publication_sha256": "61965892263ca37543ef34efa9c8c2182b6335c5bd96bda3d966467a533ce370",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_direct/slate.py",
+      "destination": "experiments/sv_jev_direct/slate.py",
+      "source_sha256": "758d112c80c81f61b72f57e041958f09e462572442d77fd16cc883cfcfa3aa89",
+      "publication_sha256": "758d112c80c81f61b72f57e041958f09e462572442d77fd16cc883cfcfa3aa89",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_isolate/order.py",
+      "destination": "experiments/sv_jev_isolate/order.py",
+      "source_sha256": "4bbd78aaaeefd49cabaf169071cec0148725477d0ac99b039276af46524a3366",
+      "publication_sha256": "4bbd78aaaeefd49cabaf169071cec0148725477d0ac99b039276af46524a3366",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_isolate/run.py",
+      "destination": "experiments/sv_jev_isolate/run.py",
+      "source_sha256": "991714c0a58283fe3ac389a459a4e879de285738f5fb023e72ac80d2efa5f927",
+      "publication_sha256": "991714c0a58283fe3ac389a459a4e879de285738f5fb023e72ac80d2efa5f927",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_position/api.py",
+      "destination": "experiments/sv_jev_position/api.py",
+      "source_sha256": "fd51a7657fc6324e0205819c86d02de6c47ebd7a8d60eebe61677bcc258fa85c",
+      "publication_sha256": "fd51a7657fc6324e0205819c86d02de6c47ebd7a8d60eebe61677bcc258fa85c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_position/common.py",
+      "destination": "experiments/sv_jev_position/common.py",
+      "source_sha256": "9c4d320d4c10e2f866717510e0b7d0a63252bfa5f3eb33a906a7fb2548c3602d",
+      "publication_sha256": "9c4d320d4c10e2f866717510e0b7d0a63252bfa5f3eb33a906a7fb2548c3602d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_position/evidence.py",
+      "destination": "experiments/sv_jev_position/evidence.py",
+      "source_sha256": "a2418ec9c8115482c8e81019efc459b0721a3f731ace8e3526d0fbe73ef02a20",
+      "publication_sha256": "a2418ec9c8115482c8e81019efc459b0721a3f731ace8e3526d0fbe73ef02a20",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_position/panels.py",
+      "destination": "experiments/sv_jev_position/panels.py",
+      "source_sha256": "2fd7b1f8a98920d415b608bbd411e5227d8f0b74b11fc21c3718d5714108cad6",
+      "publication_sha256": "14bc2c94b76e83b65009cb375c132e3ac7013ab5cdc4c5310ca21eb25fd90a52",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_position/witness.py",
+      "destination": "experiments/sv_jev_position/witness.py",
+      "source_sha256": "9e579581a756589e877528e533132128933242ea37b90931bfc637a69bd9ffb7",
+      "publication_sha256": "9e579581a756589e877528e533132128933242ea37b90931bfc637a69bd9ffb7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_jev_removal/inspect_loss.py",
+      "destination": "experiments/sv_jev_removal/inspect_loss.py",
+      "source_sha256": "7190598d74774137250a55f2a35e575ebfdfe84918e229625197e0acebe871ab",
+      "publication_sha256": "02d9627aabb87d346868ae0ba7861cc44c0c0e1b22a8d259188f7c2663989a2f",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_specificity/valen.json",
+      "destination": "experiments/sv_joint_specificity/valen.json",
+      "source_sha256": "1a5d5b89239a6fe9aa1100aea97552dea2be73da77ffd161cc26f1ed351f2d23",
+      "publication_sha256": "1a5d5b89239a6fe9aa1100aea97552dea2be73da77ffd161cc26f1ed351f2d23",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_transfer/controls.py",
+      "destination": "experiments/sv_joint_transfer/controls.py",
+      "source_sha256": "c20ca9a85c02c11b12f0b93125605cdc0ed6ce7ba4beceed72926e6d924029e6",
+      "publication_sha256": "c20ca9a85c02c11b12f0b93125605cdc0ed6ce7ba4beceed72926e6d924029e6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_transfer/prepare.py",
+      "destination": "experiments/sv_joint_transfer/prepare.py",
+      "source_sha256": "93226fd061690b689a612ee5011f0cf9d4fbb60d146bbba0ba8b02d56b90a99c",
+      "publication_sha256": "895e86537c3c303c97329651755f554af9c4548ed40a93b4d5db1d8020fa3eb6",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_transfer/schedules.py",
+      "destination": "experiments/sv_joint_transfer/schedules.py",
+      "source_sha256": "9c83cc080a0988f95f888e976db2206546f1de63fbd1e6bd4d60f3f2482f3908",
+      "publication_sha256": "9c83cc080a0988f95f888e976db2206546f1de63fbd1e6bd4d60f3f2482f3908",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_videojev/evaluate.py",
+      "destination": "experiments/sv_joint_videojev/evaluate.py",
+      "source_sha256": "c371f4800edb12c1467a095df79338dda46e2e0db48a9729b66929ebebbf8018",
+      "publication_sha256": "c371f4800edb12c1467a095df79338dda46e2e0db48a9729b66929ebebbf8018",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_videojev/infer.py",
+      "destination": "experiments/sv_joint_videojev/infer.py",
+      "source_sha256": "f156f7afcc19cd4c402fa8e60247b8db3c8bcde11c7e98be98afb7c7b8da7dd2",
+      "publication_sha256": "ab67c2c7ce75f67517713506f1c35361bb521fefda4a17223f1e9c6f7e108a9e",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_videojev/plan.py",
+      "destination": "experiments/sv_joint_videojev/plan.py",
+      "source_sha256": "1c74f244f4c1477234d89f4a7ff44e7a9af69ed9da8d195a4602b190ed67d346",
+      "publication_sha256": "1c74f244f4c1477234d89f4a7ff44e7a9af69ed9da8d195a4602b190ed67d346",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_visible/attribution.py",
+      "destination": "experiments/sv_joint_visible/attribution.py",
+      "source_sha256": "50d9f8f0de3daa4087f28ecf530e6e455ae2d250f7b948c269ca582cb16cc932",
+      "publication_sha256": "50d9f8f0de3daa4087f28ecf530e6e455ae2d250f7b948c269ca582cb16cc932",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_visible/balance.py",
+      "destination": "experiments/sv_joint_visible/balance.py",
+      "source_sha256": "ef737fbfe35a2ba59fca2f78507b63e83246383615af3e337748d5a98102346d",
+      "publication_sha256": "ef737fbfe35a2ba59fca2f78507b63e83246383615af3e337748d5a98102346d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_visible/base.py",
+      "destination": "experiments/sv_joint_visible/base.py",
+      "source_sha256": "88d9aee6ad8870d67fe7ee2cb1725b618e136c91373ae6036a2691c143c6b45a",
+      "publication_sha256": "0eb35b814180dca40dfc812229aa2eb7e4d8a3130bfeb8591b5d8038ef65122d",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_visible/fresh.py",
+      "destination": "experiments/sv_joint_visible/fresh.py",
+      "source_sha256": "9638f10b383cb03814cc8133ef5fae4af5e79f001ef37302c4efbc68af1f8d5b",
+      "publication_sha256": "9638f10b383cb03814cc8133ef5fae4af5e79f001ef37302c4efbc68af1f8d5b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_visible/objective.py",
+      "destination": "experiments/sv_joint_visible/objective.py",
+      "source_sha256": "6d267e09e06dbaf6cab5194a492e16f0b90d5e8beb4e637d83ccd13ee314c21a",
+      "publication_sha256": "6d267e09e06dbaf6cab5194a492e16f0b90d5e8beb4e637d83ccd13ee314c21a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_visible/probes.py",
+      "destination": "experiments/sv_joint_visible/probes.py",
+      "source_sha256": "aeee1d1313ac4c4fb25896139e6aa24581ca7c0f25764c0d611f30a95a58fc9a",
+      "publication_sha256": "aeee1d1313ac4c4fb25896139e6aa24581ca7c0f25764c0d611f30a95a58fc9a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_visible/remaining.py",
+      "destination": "experiments/sv_joint_visible/remaining.py",
+      "source_sha256": "bfdd90b6d1f654565889d427b2b46f846a295c464c37afb66480fb243bde1fc1",
+      "publication_sha256": "bfdd90b6d1f654565889d427b2b46f846a295c464c37afb66480fb243bde1fc1",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_visible/replay.py",
+      "destination": "experiments/sv_joint_visible/replay.py",
+      "source_sha256": "6e693941c1e86258abc49443b312cf470f3543bd1e48fe6a7959340671e66685",
+      "publication_sha256": "6e693941c1e86258abc49443b312cf470f3543bd1e48fe6a7959340671e66685",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_visible/replication.py",
+      "destination": "experiments/sv_joint_visible/replication.py",
+      "source_sha256": "7a17166d1f05dbe5e0d9efa6ad9fa12f152a1f56532deb634ad1ddd51061a8c9",
+      "publication_sha256": "7a17166d1f05dbe5e0d9efa6ad9fa12f152a1f56532deb634ad1ddd51061a8c9",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_visible/reviews.py",
+      "destination": "experiments/sv_joint_visible/reviews.py",
+      "source_sha256": "3884f125b0b19140a7d32c2ad1c62c27f01551ea73ce2b93c6cb8b13314eb94b",
+      "publication_sha256": "3884f125b0b19140a7d32c2ad1c62c27f01551ea73ce2b93c6cb8b13314eb94b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:experiments/sv_joint_visible/rotation.py",
+      "destination": "experiments/sv_joint_visible/rotation.py",
+      "source_sha256": "ec60980bfbb5812ef2fa2a28623346d1fa683d48e028bc20082be96937c45165",
+      "publication_sha256": "ec60980bfbb5812ef2fa2a28623346d1fa683d48e028bc20082be96937c45165",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:requirements-joint-edit.txt",
+      "destination": "requirements-joint-edit.txt",
+      "source_sha256": "35232339f2748883ae655bd3ce4c5dac35742ca3edef435c0fc76d322d4cf4e3",
+      "publication_sha256": "35232339f2748883ae655bd3ce4c5dac35742ca3edef435c0fc76d322d4cf4e3",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/__init__.py",
+      "destination": "src/highlightjev/joint_edit/__init__.py",
+      "source_sha256": "3a799e4fea5a5ecf54ed886cbb63eec2561d61aac1fe8ee006e0647a337a189a",
+      "publication_sha256": "3a799e4fea5a5ecf54ed886cbb63eec2561d61aac1fe8ee006e0647a337a189a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/blind.py",
+      "destination": "src/highlightjev/joint_edit/blind.py",
+      "source_sha256": "adc81dacbcf5c1fbd04293768628c90729bad8f1aabbf92c1bc28d05da22bc41",
+      "publication_sha256": "adc81dacbcf5c1fbd04293768628c90729bad8f1aabbf92c1bc28d05da22bc41",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/direct.py",
+      "destination": "src/highlightjev/joint_edit/direct.py",
+      "source_sha256": "fd7f739a320bc18c96962bcd8d35f2201500615886612b4cca646e6a2df41d2a",
+      "publication_sha256": "fd7f739a320bc18c96962bcd8d35f2201500615886612b4cca646e6a2df41d2a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/e1.py",
+      "destination": "src/highlightjev/joint_edit/e1.py",
+      "source_sha256": "2437ec3d69efb3ebfa8a63ebd6d716fcc9a70f8934c5c1db2b184da81fd56ee6",
+      "publication_sha256": "2437ec3d69efb3ebfa8a63ebd6d716fcc9a70f8934c5c1db2b184da81fd56ee6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/eligibility.py",
+      "destination": "src/highlightjev/joint_edit/eligibility.py",
+      "source_sha256": "fc8f617a4de99c5ca743a73bdc01a04915eb4ad0799b176e6d7122a544a91536",
+      "publication_sha256": "fc8f617a4de99c5ca743a73bdc01a04915eb4ad0799b176e6d7122a544a91536",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/evaluate.py",
+      "destination": "src/highlightjev/joint_edit/evaluate.py",
+      "source_sha256": "5a6a5349dbffc3c70994e989762185fc05cf57d1c8b368876b99fa8422baf3c5",
+      "publication_sha256": "5a6a5349dbffc3c70994e989762185fc05cf57d1c8b368876b99fa8422baf3c5",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/inference.py",
+      "destination": "src/highlightjev/joint_edit/inference.py",
+      "source_sha256": "d779337eb9040261a2bd55b552196b76112136eb088bdd73beb3f80a6001e7ad",
+      "publication_sha256": "d779337eb9040261a2bd55b552196b76112136eb088bdd73beb3f80a6001e7ad",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/media.py",
+      "destination": "src/highlightjev/joint_edit/media.py",
+      "source_sha256": "b01b0b002cf54045366176d0ba1f9add87ed2fe1f24a8df982bdaddcf7535ed8",
+      "publication_sha256": "b01b0b002cf54045366176d0ba1f9add87ed2fe1f24a8df982bdaddcf7535ed8",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/overlap.py",
+      "destination": "src/highlightjev/joint_edit/overlap.py",
+      "source_sha256": "28874adb71713aa74ec279fd4e13c73a08f454b631855f88a58b45f3a1012ed7",
+      "publication_sha256": "28874adb71713aa74ec279fd4e13c73a08f454b631855f88a58b45f3a1012ed7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/pipeline.py",
+      "destination": "src/highlightjev/joint_edit/pipeline.py",
+      "source_sha256": "13d96c76ab13eaaa584ae92aca220899a55dab950505a919de4077a6814dd184",
+      "publication_sha256": "13d96c76ab13eaaa584ae92aca220899a55dab950505a919de4077a6814dd184",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/planner.py",
+      "destination": "src/highlightjev/joint_edit/planner.py",
+      "source_sha256": "71023dc6862c269045b4eec9690e6fa519e83649e35ed1288c2e380a4e01cd92",
+      "publication_sha256": "71023dc6862c269045b4eec9690e6fa519e83649e35ed1288c2e380a4e01cd92",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/protocol.py",
+      "destination": "src/highlightjev/joint_edit/protocol.py",
+      "source_sha256": "f56da86f7dd7ca351f29b93d18cb4099839439079bea3c1c931cfcc9c87dba1a",
+      "publication_sha256": "f56da86f7dd7ca351f29b93d18cb4099839439079bea3c1c931cfcc9c87dba1a",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/reel.py",
+      "destination": "src/highlightjev/joint_edit/reel.py",
+      "source_sha256": "d73d629fc73a5bb431e50181f6c0ef2182a8d6f8d7952c147846e1183e22110f",
+      "publication_sha256": "d73d629fc73a5bb431e50181f6c0ef2182a8d6f8d7952c147846e1183e22110f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/removal.py",
+      "destination": "src/highlightjev/joint_edit/removal.py",
+      "source_sha256": "217f94da0dc64c90e1491341b0ff9aa0af13f50cc165e56b41db49255a78e2e1",
+      "publication_sha256": "217f94da0dc64c90e1491341b0ff9aa0af13f50cc165e56b41db49255a78e2e1",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/replace_cut.py",
+      "destination": "src/highlightjev/joint_edit/replace_cut.py",
+      "source_sha256": "e260799cf6b60dcc3cebff96be01beb6789ec227bf7bc2654dfa29f3a44c053f",
+      "publication_sha256": "e260799cf6b60dcc3cebff96be01beb6789ec227bf7bc2654dfa29f3a44c053f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/scout.py",
+      "destination": "src/highlightjev/joint_edit/scout.py",
+      "source_sha256": "b79895c9e0dfb6a72897fcf0c4f5dc1aae001cae394e20ff059a6f979a715c76",
+      "publication_sha256": "b79895c9e0dfb6a72897fcf0c4f5dc1aae001cae394e20ff059a6f979a715c76",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/stakes.py",
+      "destination": "src/highlightjev/joint_edit/stakes.py",
+      "source_sha256": "de871be70689730272d8205a09ee4a804fb15f82638c19543c8ee918f7fd4b33",
+      "publication_sha256": "de871be70689730272d8205a09ee4a804fb15f82638c19543c8ee918f7fd4b33",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_edit/witness.py",
+      "destination": "src/highlightjev/joint_edit/witness.py",
+      "source_sha256": "f39c70b0abb9485ae9a4969e73aeb8713227e4f9a9ae819de8de86ba44c73c78",
+      "publication_sha256": "f39c70b0abb9485ae9a4969e73aeb8713227e4f9a9ae819de8de86ba44c73c78",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/joint_videojev.py",
+      "destination": "src/highlightjev/joint_videojev.py",
+      "source_sha256": "ca17c883ac37bac2857b0a050bc8c13c7432d627462072de06f17c8b23d4043f",
+      "publication_sha256": "ca17c883ac37bac2857b0a050bc8c13c7432d627462072de06f17c8b23d4043f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/valen_flow_backend.py",
+      "destination": "src/highlightjev/valen_flow_backend.py",
+      "source_sha256": "666bcb15544c41ac8b561ffa7629d01d9fdf2991439830d8e11aff20c0d11472",
+      "publication_sha256": "9a7d9c59ec3189242593c366e8b2e7aae586e83aa167755cb9559fe5c6e260e6",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:src/highlightjev/valen_highlight_score.py",
+      "destination": "src/highlightjev/valen_highlight_score.py",
+      "source_sha256": "380a862d50ca7e20e4045b90ec7b9488b2ddbcc29815739d9dbae626a8f67c35",
+      "publication_sha256": "380a862d50ca7e20e4045b90ec7b9488b2ddbcc29815739d9dbae626a8f67c35",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:src/highlightjev/valen_timechoice_driver.py",
+      "destination": "src/highlightjev/valen_timechoice_driver.py",
+      "source_sha256": "f050dc3b896a8ba1849a1274265c96511fb9fcfe28c5b54f0b2866e8af6f2104",
+      "publication_sha256": "9e20cbfe1ea97b1da05731b86e7cd9e935ff92088c2d5eb783857c91fccd5342",
+      "publication_changes": "FrontierCutBench editing experiments and test dependencies. Machine paths use environment defaults where needed."
+    },
+    {
+      "source": "MERIT:tests/test_jev_brief_compare.py",
+      "destination": "tests/test_jev_brief_compare.py",
+      "source_sha256": "6019d7223fcf36e8a15b41b13a112174bc091c619110c1d7edb7aa1e0327f7c6",
+      "publication_sha256": "6019d7223fcf36e8a15b41b13a112174bc091c619110c1d7edb7aa1e0327f7c6",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_brief_parse.py",
+      "destination": "tests/test_jev_brief_parse.py",
+      "source_sha256": "36a74449c91c5d697e9b17f07b27faef1e67dfa8a561fd915883db583c940cb3",
+      "publication_sha256": "36a74449c91c5d697e9b17f07b27faef1e67dfa8a561fd915883db583c940cb3",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_brief_viewer.py",
+      "destination": "tests/test_jev_brief_viewer.py",
+      "source_sha256": "53c15d555200851030b96413b8474b30fec76216bd7f79a4101bb8d9d15e841d",
+      "publication_sha256": "53c15d555200851030b96413b8474b30fec76216bd7f79a4101bb8d9d15e841d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_access.py",
+      "destination": "tests/test_jev_frontiercut_access.py",
+      "source_sha256": "bfd64591d1b91568afe9e286eb136af9c78c36672def1acc6d526a78fa5a1d19",
+      "publication_sha256": "bfd64591d1b91568afe9e286eb136af9c78c36672def1acc6d526a78fa5a1d19",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_attribution.py",
+      "destination": "tests/test_jev_frontiercut_attribution.py",
+      "source_sha256": "c0a6bac6acd7847e3d8d3e595e8cd5b84aa01e84df4cef82f06ceac87f30b794",
+      "publication_sha256": "c0a6bac6acd7847e3d8d3e595e8cd5b84aa01e84df4cef82f06ceac87f30b794",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_axes.py",
+      "destination": "tests/test_jev_frontiercut_axes.py",
+      "source_sha256": "b59540f2e88b7ad7ad021c8ce315ad9543e1dc732947b9699978c4728480052e",
+      "publication_sha256": "b59540f2e88b7ad7ad021c8ce315ad9543e1dc732947b9699978c4728480052e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_blocks.py",
+      "destination": "tests/test_jev_frontiercut_blocks.py",
+      "source_sha256": "fbacb01a0ee2c309422529adb2149d1bc2fbcea46d28a24e4c224f5063c5dece",
+      "publication_sha256": "fbacb01a0ee2c309422529adb2149d1bc2fbcea46d28a24e4c224f5063c5dece",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_bridge.py",
+      "destination": "tests/test_jev_frontiercut_bridge.py",
+      "source_sha256": "79c204de3bbfaea7682134135779f690b56c1022b6994614c72ff327a1db05ec",
+      "publication_sha256": "79c204de3bbfaea7682134135779f690b56c1022b6994614c72ff327a1db05ec",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_bridge_local.py",
+      "destination": "tests/test_jev_frontiercut_bridge_local.py",
+      "source_sha256": "ea50ebae33519fe47f97e918ef68c3758ae4ee8803e2b0c303c4bc96d7e24612",
+      "publication_sha256": "ea50ebae33519fe47f97e918ef68c3758ae4ee8803e2b0c303c4bc96d7e24612",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_briefs.py",
+      "destination": "tests/test_jev_frontiercut_briefs.py",
+      "source_sha256": "35bfd1988d1652f276c7aee5825185bde6f8f883e743cdebdc808435dbb5b930",
+      "publication_sha256": "35bfd1988d1652f276c7aee5825185bde6f8f883e743cdebdc808435dbb5b930",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_budget.py",
+      "destination": "tests/test_jev_frontiercut_budget.py",
+      "source_sha256": "82aa506fd1d1f195d270e21e99b6983714e161557e3b9e14a25b2880632a3c18",
+      "publication_sha256": "82aa506fd1d1f195d270e21e99b6983714e161557e3b9e14a25b2880632a3c18",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_catalog.py",
+      "destination": "tests/test_jev_frontiercut_catalog.py",
+      "source_sha256": "85ca0eb60caf8e234b57990fda6ddd1824b08733608ce64809ec4e2c0923137e",
+      "publication_sha256": "85ca0eb60caf8e234b57990fda6ddd1824b08733608ce64809ec4e2c0923137e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_choices.py",
+      "destination": "tests/test_jev_frontiercut_choices.py",
+      "source_sha256": "7963c384cc3f482a45c8343a8f1ca054e472dc4939049779b4ecf83e6ba64704",
+      "publication_sha256": "7963c384cc3f482a45c8343a8f1ca054e472dc4939049779b4ecf83e6ba64704",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_context.py",
+      "destination": "tests/test_jev_frontiercut_context.py",
+      "source_sha256": "0907744e7d0eb622ee205dae5248a99dff4f3ad78544350dcc49d4ab8bab0f5f",
+      "publication_sha256": "0907744e7d0eb622ee205dae5248a99dff4f3ad78544350dcc49d4ab8bab0f5f",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_copy.py",
+      "destination": "tests/test_jev_frontiercut_copy.py",
+      "source_sha256": "0f236db9ed3724928ca391a9cd08b143666302273c43c2dcf35169c4c90268c1",
+      "publication_sha256": "0f236db9ed3724928ca391a9cd08b143666302273c43c2dcf35169c4c90268c1",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_decomposition.py",
+      "destination": "tests/test_jev_frontiercut_decomposition.py",
+      "source_sha256": "052c1b5df12e9a6e597c8f7fb2baeb4030aace8fe5315a8a97223c1f46aa8f47",
+      "publication_sha256": "052c1b5df12e9a6e597c8f7fb2baeb4030aace8fe5315a8a97223c1f46aa8f47",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_delta.py",
+      "destination": "tests/test_jev_frontiercut_delta.py",
+      "source_sha256": "9f8661c447b3a4281f14951086b7e55036b924b9e9a70e915245cf0d6df22b56",
+      "publication_sha256": "9f8661c447b3a4281f14951086b7e55036b924b9e9a70e915245cf0d6df22b56",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_duel.py",
+      "destination": "tests/test_jev_frontiercut_duel.py",
+      "source_sha256": "8cbc9087efe8b85142b59e5f4fdba507c82450acdd01b434874103b871c6a403",
+      "publication_sha256": "8cbc9087efe8b85142b59e5f4fdba507c82450acdd01b434874103b871c6a403",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_edges.py",
+      "destination": "tests/test_jev_frontiercut_edges.py",
+      "source_sha256": "fcba9bc33d3426824de257cec3df72cc94cab0f69d541b2442146cfc99d0d937",
+      "publication_sha256": "fcba9bc33d3426824de257cec3df72cc94cab0f69d541b2442146cfc99d0d937",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_equal.py",
+      "destination": "tests/test_jev_frontiercut_equal.py",
+      "source_sha256": "b64a495d0a58f94e39e5bf22d1d1b8215de8daf6c9e4b33b3185e2ddbf4925b4",
+      "publication_sha256": "b64a495d0a58f94e39e5bf22d1d1b8215de8daf6c9e4b33b3185e2ddbf4925b4",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_feasibility.py",
+      "destination": "tests/test_jev_frontiercut_feasibility.py",
+      "source_sha256": "36bc0c10cf77286d2a6d6da5340753786695377abbfed651efa78125db5f903c",
+      "publication_sha256": "36bc0c10cf77286d2a6d6da5340753786695377abbfed651efa78125db5f903c",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_handoff.py",
+      "destination": "tests/test_jev_frontiercut_handoff.py",
+      "source_sha256": "8c45a23e18923f9ea199e370eab9c5ae046807f662b5a6653a21d85075306528",
+      "publication_sha256": "8c45a23e18923f9ea199e370eab9c5ae046807f662b5a6653a21d85075306528",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_keep.py",
+      "destination": "tests/test_jev_frontiercut_keep.py",
+      "source_sha256": "2e6e8377f557bb8584b73f19983772661e51dd8ab51e7c8d01fe65a015be3908",
+      "publication_sha256": "2e6e8377f557bb8584b73f19983772661e51dd8ab51e7c8d01fe65a015be3908",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_limits.py",
+      "destination": "tests/test_jev_frontiercut_limits.py",
+      "source_sha256": "4493ea36be56f63af015ae82adc6617caec8e1c7ea026aabe1f2d2dcd9478f60",
+      "publication_sha256": "4493ea36be56f63af015ae82adc6617caec8e1c7ea026aabe1f2d2dcd9478f60",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_location.py",
+      "destination": "tests/test_jev_frontiercut_location.py",
+      "source_sha256": "8f31a611ee3e4700a2ab6a736f7f1c240cdbe5addfe2b1d54ec9798cbe9b485d",
+      "publication_sha256": "8f31a611ee3e4700a2ab6a736f7f1c240cdbe5addfe2b1d54ec9798cbe9b485d",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_matched.py",
+      "destination": "tests/test_jev_frontiercut_matched.py",
+      "source_sha256": "da168923de488eb65fdd57172652232b9d5708fba85974c827578e1b9dff13a4",
+      "publication_sha256": "da168923de488eb65fdd57172652232b9d5708fba85974c827578e1b9dff13a4",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_order.py",
+      "destination": "tests/test_jev_frontiercut_order.py",
+      "source_sha256": "d868cecadec7586b05249b67b87611022387b5c74f02e948981849b81da34e94",
+      "publication_sha256": "d868cecadec7586b05249b67b87611022387b5c74f02e948981849b81da34e94",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_outcome.py",
+      "destination": "tests/test_jev_frontiercut_outcome.py",
+      "source_sha256": "a4ac870a797b716b3c8b14cb7ed758f1d74716ec9d00c417899fcddb4f711729",
+      "publication_sha256": "a4ac870a797b716b3c8b14cb7ed758f1d74716ec9d00c417899fcddb4f711729",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_pilot.py",
+      "destination": "tests/test_jev_frontiercut_pilot.py",
+      "source_sha256": "d863ea3f7669fbc555c369dffedc19a08995f1b11128fe2e65519db2559abc8e",
+      "publication_sha256": "d863ea3f7669fbc555c369dffedc19a08995f1b11128fe2e65519db2559abc8e",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_playback_decisions.py",
+      "destination": "tests/test_jev_frontiercut_playback_decisions.py",
+      "source_sha256": "2d6d0d49aeb55927e3a3a0bb2a5294f5c0e721c1ccc17b40108b0e649f4ec785",
+      "publication_sha256": "2d6d0d49aeb55927e3a3a0bb2a5294f5c0e721c1ccc17b40108b0e649f4ec785",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_playback_review.py",
+      "destination": "tests/test_jev_frontiercut_playback_review.py",
+      "source_sha256": "2bced6d5ac893db0d912c4babd2e8fe4ff0f6f0aeeb40cfcdf992d4bce743cbe",
+      "publication_sha256": "2bced6d5ac893db0d912c4babd2e8fe4ff0f6f0aeeb40cfcdf992d4bce743cbe",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_priority.py",
+      "destination": "tests/test_jev_frontiercut_priority.py",
+      "source_sha256": "69c42451a76f9363e7e798711d517d699781d7cd3026e6c93e7d6cf7374ff3e4",
+      "publication_sha256": "69c42451a76f9363e7e798711d517d699781d7cd3026e6c93e7d6cf7374ff3e4",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_recheck.py",
+      "destination": "tests/test_jev_frontiercut_recheck.py",
+      "source_sha256": "afb56f136645975eb6be7e267dc75f071ebf5e6079d8be834225cc214c79294b",
+      "publication_sha256": "afb56f136645975eb6be7e267dc75f071ebf5e6079d8be834225cc214c79294b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_render.py",
+      "destination": "tests/test_jev_frontiercut_render.py",
+      "source_sha256": "7cfcb9397b43e0f856e2af3ddfd0358ad13657145812f699e29bea2518c394c0",
+      "publication_sha256": "7cfcb9397b43e0f856e2af3ddfd0358ad13657145812f699e29bea2518c394c0",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_replace.py",
+      "destination": "tests/test_jev_frontiercut_replace.py",
+      "source_sha256": "d884211e80be1b178f4231ec5bffc236bdb8bcd2778d917c736a8a7947984726",
+      "publication_sha256": "d884211e80be1b178f4231ec5bffc236bdb8bcd2778d917c736a8a7947984726",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_restore.py",
+      "destination": "tests/test_jev_frontiercut_restore.py",
+      "source_sha256": "550f7d9815ddc6469ede75f689ad10fbeef04db3b25f63fc8c695c287c83067b",
+      "publication_sha256": "550f7d9815ddc6469ede75f689ad10fbeef04db3b25f63fc8c695c287c83067b",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_review_trace.py",
+      "destination": "tests/test_jev_frontiercut_review_trace.py",
+      "source_sha256": "d3d18aed406c562e1cc5148cfac2c909a492f264535b1ea6b8099e6397e186b0",
+      "publication_sha256": "d3d18aed406c562e1cc5148cfac2c909a492f264535b1ea6b8099e6397e186b0",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_sense.py",
+      "destination": "tests/test_jev_frontiercut_sense.py",
+      "source_sha256": "6c608ca8eeb81f99da6db00d3e8d7899d21d93016b5809dffdf44237061d21e0",
+      "publication_sha256": "6c608ca8eeb81f99da6db00d3e8d7899d21d93016b5809dffdf44237061d21e0",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_story_link.py",
+      "destination": "tests/test_jev_frontiercut_story_link.py",
+      "source_sha256": "a89e89867fc48d82d7c86d5b8d7f94277c3dde68e21d9f67310126e7b325c9e7",
+      "publication_sha256": "a89e89867fc48d82d7c86d5b8d7f94277c3dde68e21d9f67310126e7b325c9e7",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_topics.py",
+      "destination": "tests/test_jev_frontiercut_topics.py",
+      "source_sha256": "3b9ec328ded070af27737e3314c796984632af34c93646406b2c2df81634de05",
+      "publication_sha256": "3b9ec328ded070af27737e3314c796984632af34c93646406b2c2df81634de05",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_frontiercut_tradeoff.py",
+      "destination": "tests/test_jev_frontiercut_tradeoff.py",
+      "source_sha256": "6c53aead04f7b2f503f81b8507cf9fe90779eae4f477fe23ebe913839c37f5bf",
+      "publication_sha256": "6c53aead04f7b2f503f81b8507cf9fe90779eae4f477fe23ebe913839c37f5bf",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_local_p01.py",
+      "destination": "tests/test_jev_local_p01.py",
+      "source_sha256": "1af39eeb1bdd47ce22c812a04a11f1f805d5b74e286c1bf27af5f9b1543d9bea",
+      "publication_sha256": "1af39eeb1bdd47ce22c812a04a11f1f805d5b74e286c1bf27af5f9b1543d9bea",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_local_p05.py",
+      "destination": "tests/test_jev_local_p05.py",
+      "source_sha256": "aeb1ac5dc3ed722e6a97eae4a46b5b81a4bb28ff83fc07172d857b3e401a1776",
+      "publication_sha256": "aeb1ac5dc3ed722e6a97eae4a46b5b81a4bb28ff83fc07172d857b3e401a1776",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_offline_p01.py",
+      "destination": "tests/test_jev_offline_p01.py",
+      "source_sha256": "dbae2200ccaa2c6f874ffa89dee5751db9e2064199979b5259cb5009ff5d95e8",
+      "publication_sha256": "dbae2200ccaa2c6f874ffa89dee5751db9e2064199979b5259cb5009ff5d95e8",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_p05_boundary.py",
+      "destination": "tests/test_jev_p05_boundary.py",
+      "source_sha256": "0451f3444b90adae46086f7e47275cf17f725007c13002f95c0ae82364232129",
+      "publication_sha256": "0451f3444b90adae46086f7e47275cf17f725007c13002f95c0ae82364232129",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_p05_edit.py",
+      "destination": "tests/test_jev_p05_edit.py",
+      "source_sha256": "fc23a43fbc046af4381b428c22ba5bcc65dfc23f4d053dc5ac5ae016f1596720",
+      "publication_sha256": "fc23a43fbc046af4381b428c22ba5bcc65dfc23f4d053dc5ac5ae016f1596720",
+      "publication_changes": "Unchanged research source or small public experiment record."
+    },
+    {
+      "source": "MERIT:tests/test_jev_p08_edit.py",
+      "destination": "tests/test_jev_p08_edit.py",
+      "source_sha256": "a9a7681c8d6a05f996efefd1dfd0b25ae16510a4f8b66ff61b11b7e9b0ae4c04",
+      "publication_sha256": "a9a7681c8d6a05f996efefd1dfd0b25ae16510a4f8b66ff61b11b7e9b0ae4c04",
+      "publication_changes": "Unchanged research source or small public experiment record."
     }
   ],
   "publication_only": [
@@ -3669,7 +6686,7 @@
     "parent_receipts_verified": 75,
     "publication_validation_at": "2026-10-26T08:34:35.572578+00:00"
   },
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-21",
   "validation_history": [
     {
       "recorded_at": "2026-10-23T04:17:38.620816+00:00",

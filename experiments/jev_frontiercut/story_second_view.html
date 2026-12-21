@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>电影第二备选核验</title>
+<style>__THEME__
+main{max-width:1170px}h1{font-family:system-ui,sans-serif}p{overflow-wrap:anywhere}
+#settings{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}label{min-width:0;font-size:14px}select{display:block;margin-top:5px}
+#versions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:12px 0}
+#versions a{font-weight:bold}#versions button{font-size:14px}
+.quote{font:16px/1.52 Georgia,serif;max-height:180px;overflow:auto}
+#target{padding:10px 16px;background:#eef2f5;border-left:3px solid #45658c;margin:13px 0}
+#versions .active,.approved{background:var(--tint)}
+#alts .panel{border-top:3px solid var(--teal)}
+.answer{min-height:56px;font-size:14px;border-bottom:1px solid var(--rule);padding:5px 0;font-variant-numeric:tabular-nums}
+aside{line-height:1.6}summary{padding:7px 0}.highlight{color:var(--clay)}
+@media(max-width:720px){#versions{grid-template-columns:repeat(2,minmax(0,1fr))}.quote{font-size:15px}.answer{min-height:0}.pair{gap:8px}label{max-width:100%}}
+</style></head><body><main>
+<header><strong>HighlightJEV　/　P08 电影</strong><small>转写换片 · 开发素材 · 仅本机核对</small></header>
+<h1>多给一个备选，哪段能剪进电影？</h1>
+<p>固定初剪、片段位置和上下文，每个备选只和原段比较。四个版本点开可播放。对应的剧情计数来自同一部电影的九处本地回访点。</p>
+<div id="settings">
+<label>初剪<select id="arm"></select></label>
+<label>换片标准<select id="method"></select></label>
+<label>可替换的位置<select id="slot"></select></label>
+</div>
+<div id="versions"></div>
+<div id="focus"></div>
+<details><summary>前后保留的对白</summary><div class="pair" id="neighbours"></div></details>
+<section id="target"></section>
+<div class="pair" id="alts"></div>
+<p class="note" id="extra"></p>
+<details><summary>查看三个问题的原文</summary><div id="qs"></div></details>
+<footer>来源为 P08-0001 的 4 份初剪。仅 31 个位置有合法备选，其中 27 处有第二备选。没有第二备选时沿用第一名。对原段、备选和前后两段转写不全的比较一律保留。准入后只执行最有把握的一处。初剪用过原画面，本轮换段只读转写。参考信息只用于事后核对，没有评分员结果或官方成绩。</footer>
+</main><script>
+(()=>{
+'use strict';
+const D=__DATA__;
+__COMMON__
+const names={standalone:'单看用途',gain:'补足信息',overlap:'排除重复',distinct:'词汇重叠少',longer:'词数更多'},
+verdict={alternate:'同意更换',original:'选择原段',skip:'无法区分',conflict:'两次方向不一',missing:'缺少有效转写'};
+const policy={'':'初剪',first:'只看第一名',second:'优先看第二名',both:'两名都看'};
+const timing=r=>r.map(x=>x.toFixed(2)).join('–')+' 秒';
+function menu(id,items){
+ const node=$(id);node.replaceChildren();
+ for(const [key,v] of items){const o=el('option',v);o.value=key;node.append(o)}
+}
+function text(title,quote){
+ const n=el('section',null,'panel');n.append(el('h3',title),el('p',quote||'没有有效转写','quote'));return n
+}
+function update(){
+ const key=$('slot').value,r=D.slots[key],m=$('method').value,a=r.base;
+ const shelf=$('versions'),alts=$('alts');
+ shelf.replaceChildren();alts.replaceChildren();
+ for(const [v,label] of Object.entries(policy)){
+  const p=D.movies[v?a+'_'+m+'_'+v:a],card=el('div',null,'panel');
+  const link=el('a',label);link.href=p.uri;link.target='_blank';link.rel='noopener';
+  card.append(link,el('p',p.score+' / 9 处 · '+p.duration.toFixed(1)+' 秒'));
+  if(p.change){
+   const [k,n]=p.change.split('@');
+   if(k===key)card.classList.add('active');
+   const btn=el('button','第 '+D.slots[k].position+' 段 · 备选 '+n);
+   btn.onclick=()=>{$('slot').value=k;update()};card.append(btn);
+  }else card.append(el('small',v?'未执行更换':'原片段顺序'));
+  shelf.append(card)
+ }
+ $('focus').textContent='第 '+r.position+' 段　'+r.goal+(r.alternatives.length===1?'　仅一条合法备选':'');
+ $('neighbours').replaceChildren(text('前段',r.context.before),text('后段',r.context.after));
+ $('target').replaceChildren(el('h3','原段　'+timing(r.alternatives[0].proposal.before)),el('p',r.context.original,'quote'));
+ for(const item of r.alternatives){
+  const s=item.proposal,info=item.responses[m],x=text('备选 '+s.rank+'　'+timing(s.after),item.excerpt);
+  const outcomes=el('div',null,'answer');
+  if(info.decision==='alternate')outcomes.classList.add('approved');
+  outcomes.append(el('b',verdict[info.decision]));
+  if(item.missing.length)outcomes.append(el('p','缺失项　'+item.missing.map(t=>({original:'原段',alternate:'备选',before:'前段',after:'后段'})[t]).join('、')));
+  if(m in D.questions){
+   for(let i=0;i<2;i++){
+    const v=item.answers[i][m],vals=i?[v.B,v.A,v.skip]:[v.A,v.B,v.skip];
+    outcomes.append(el('p',(i?'备选先展示　':'原段先展示　')+vals.map(z=>(100*z).toFixed(1)).join(' / ')));
+   }
+  }else if(info.values)outcomes.append(el('p',(m==='longer'?'两段词数　':'与前后文重叠率　')+info.values.map(x=>m==='longer'?String(x):(100*Math.abs(x)).toFixed(1)+'%').join(' / ')));
+  x.append(outcomes,el('p','若单独换入，剧情 '+D.movies[a].score+' → '+s.summary.whole),
+    el('small','新增 '+(s.effect.gained.join('、')||'无')+'　移出 '+(s.effect.lost.join('、')||'无')));
+  alts.append(x)
+ }
+ $('extra').textContent=m in D.questions?'概率顺序为原段 / 备选 / 无法区分，单位为 %。重复题给出应剔除的对象，执行时保留另一段。':'程序对照只比较原话的词汇和词数，分数相同就保留原段。';
+}
+function selectArm(){
+ const v=Object.entries(D.slots).filter(([k,x])=>x.base===$('arm').value).sort((a,b)=>a[1].position-b[1].position);
+ menu('slot',v.map(([k,r])=>[k,'第 '+r.position+' 段 · '+r.alternatives.length+' 个备选']));
+ update()
+}
+menu('method',D.methods.map(m=>[m,names[m]]));menu('arm',D.starts.map(k=>[k,arms[k]]));
+for(const [k,t] of Object.entries(D.questions))$('qs').append(el('strong',names[k]),el('p',t));
+$('arm').onchange=selectArm;$('method').onchange=update;$('slot').onchange=update;
+$('method').value='gain';selectArm();$('slot').value='manual_fixed_always/8';update();
+})();
+</script></body></html>

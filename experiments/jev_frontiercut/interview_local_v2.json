@@ -1,0 +1,82 @@
+{
+  "benchmark_score": null,
+  "dataset": "TVSum local exercise only",
+  "source": "jcoYJXDG9sw",
+  "model": "74ef5ead978af0b6148771b13f500cc80123b9119d81a5c42e93744f8c714688",
+  "protocol": "f4bc73c566ffe163b9c34d52840a2008de20599109613cd7792aafedc37a6420",
+  "policy": "bb88da030d8fb1d33e5f49e52b4b0458f94d8d7d4d0f21f1c1a1b7d53db1d177",
+  "code": "2c2c2bd6b171af96daab9dce471c36d68f56296a00089361037115df6c060a92",
+  "inputs": {
+    "sha256": "3354cee170c1b9ace768883f058150869874ed27c2b60cf08b9f2272b5aa1db9",
+    "text": "768aea17372f56fbdcd2f6d29a436d1462d464350432eac4e55d89a9eccc254c",
+    "windows": "74e973b8a97ef2abfd4888fcc4b7d8215bb0b3d3054df882e5a103b75aaadeb0",
+    "brief": "17741122a9ed5b2e38b47865ed87492ba38296f1bde1cd42904731cd4071b565"
+  },
+  "decisions": "c7aa5503e2a687737141b1511deffef233993b061636ee5f0435d00cf7fe3087",
+  "candidates": 11,
+  "arms": {
+    "direct": {
+      "assignments": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "cuts": [
+        [
+          34.21,
+          68.07
+        ],
+        [
+          84.84,
+          103.36
+        ]
+      ],
+      "seconds": 52.38,
+      "duration_ok": true
+    },
+    "structured": {
+      "assignments": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "cuts": [
+        [
+          84.84,
+          122.59
+        ]
+      ],
+      "seconds": 37.75,
+      "duration_ok": true
+    }
+  },
+  "conflicts": {
+    "part0": 0,
+    "part1": 0,
+    "part2": 1,
+    "general": 3
+  },
+  "cost": {
+    "calls": 11,
+    "questions": 88,
+    "preprocess_s": 0.6807939310092479,
+    "forward_s": 1.253846293548122,
+    "elapsed_s": 1.9523481288924813,
+    "logical_tokens": 12329,
+    "visual_tokens": 1848
+  }
+}

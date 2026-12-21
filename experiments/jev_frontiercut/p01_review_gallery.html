@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>这段进球该删吗？ · HighlightJEV</title>
+<style>
+:root{--ink:#122c32;--muted:#4a6568;--paper:#f9f8f2;--green:#006657;--rust:#b3411c;--line:#cad7d2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1280px;margin:auto;padding:22px 4% 60px}
+header,.flex,.linkbar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+header{font-size:14px;letter-spacing:.04em;color:var(--green);font-weight:700;border-bottom:1px solid var(--line);padding-bottom:12px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(26px,3.1vw,41px);margin:17px 0 2px;line-height:1.45}
+h2{font-size:clamp(19px,2.1vw,26px)}
+h3{font-size:17px;margin:4px 0 9px}
+p,small,summary{color:var(--muted)}
+a,summary{color:var(--green);font-weight:650;text-underline-offset:4px}
+nav{display:grid;grid-template-columns:1fr 1.3fr 1.9fr auto;gap:12px;align-items:end;margin:19px 0 10px}
+label{font-size:14px;color:var(--muted);min-width:0}
+button,select{border:1px solid #9cb5af;background:white;color:var(--ink);padding:0 12px;border-radius:5px;font:inherit;min-height:43px;cursor:pointer}
+select{width:100%;margin-top:4px;font-size:16px}
+button:hover,button:focus-visible{background:#ddebe6}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #01766d;outline-offset:2px}
+#count,figcaption,footer,.prompt{font-size:14px}
+#count{margin-bottom:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:24px}
+.grid>*{min-width:0}
+article,aside{border-top:3px solid var(--ink);padding-top:12px}
+aside{border-color:var(--green)}
+.tag{font-size:14px;color:var(--green);font-weight:700}
+#event{padding:8px 0;font-size:15px}
+#hero{display:block;width:100%;max-height:355px;object-fit:contain;background:#121f24;aspect-ratio:16/9}
+figure{margin:0}
+figcaption{background:#122c32;color:white;padding:5px 10px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px}
+#thumbs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:11px 0 14px}
+#thumbs button{line-height:1;border:0;padding:2px 2px 4px;font-size:12px;color:var(--muted);background:none;border-radius:2px;position:relative}
+#thumbs button[aria-pressed=true]{background:var(--green);color:white}
+#thumbs img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#152e35;display:block;margin-bottom:5px}
+#thumbs .marked:before{content:"";position:absolute;left:5px;top:5px;width:8px;height:8px;border-radius:50%;background:#ffbe54;border:1px solid #442600}
+#words{background:#eeeee5;padding:10px 14px;overflow-wrap:anywhere;font-family:Georgia,serif;font-size:17px}
+#why{padding:9px 12px;background:#e1eee9;color:var(--green);margin:8px 0;font-weight:650}
+#why.conflict{background:#faeadd;color:#993616}
+section{padding:9px 0 12px;border-bottom:1px solid var(--line)}
+section:last-child{border-bottom:0}
+.row{display:grid;grid-template-columns:3.4em auto 5.05em;align-items:center;margin:3px 0;font-size:14px;color:var(--muted)}
+.row.lead{font-weight:730;color:var(--ink)}
+.track{height:10px;background:#e1e6df}
+.track b{display:block;height:100%;background:#90a7a0}
+.num{text-align:right}
+.row.lead .track b{background:var(--green)}
+.row.lead.drop .track b{background:var(--rust)}
+details,footer{border-top:1px solid var(--line);padding:13px 0;margin-top:14px;overflow-wrap:anywhere}
+summary{cursor:pointer}
+.prompt{margin:15px 0;max-width:85ch}
+.linkbar{justify-content:flex-start;margin:10px 0}
+.linkbar a{font-size:14px}
+@media(max-width:860px){nav{grid-template-columns:1fr 1fr}nav label:nth-child(3){grid-column:1/-1}nav .flex{justify-content:flex-start;grid-column:1/-1}.grid{grid-template-columns:1fr}#thumbs{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:510px){main{padding:14px 13px 36px}body{font-size:15px}nav{grid-template-columns:1fr}#thumbs{grid-template-columns:repeat(4,1fr);gap:4px}button{padding:0 9px}header{font-size:12px}.grid{gap:15px}}
+</style>
+<main>
+<header><span>HighlightJEV　/　篮球剪辑复核</span><span>P01-0001　·　本机开发样例</span></header>
+<h1>同一段进球，换个问法会删掉吗？</h1>
+<p>Valen 看过 65 个不同的实际剪段。有 16 段既答「不能直接播」，又答「不该删」。选一段看原画面和模型对每个选项的判断。</p>
+<nav aria-label="选择剪段">
+<label>初剪来源<select id="seed"><option value="all">全部去重</option><option value="manual">手写拆题</option><option value="auto">自动拆题</option></select></label>
+<label>核对范围<select id="kind"><option value="conflict">两问都答否</option><option value="missed">正问漏掉的参考球</option><option value="lost">两问合并仍漏球</option><option value="kept">两问一致保留</option><option value="drop">两问一致删除</option><option value="all">全部判断</option></select></label>
+<label>原片时间（秒）<select id="clip"></select></label>
+<div class="flex"><button id="prev">上一段</button><button id="next">下一段</button></div>
+</nav>
+<p id="count" role="status"></p>
+<div class="grid" id="detail">
+<article>
+<div class="flex"><h2 id="label"></h2><span class="tag" id="origin"></span></div>
+<p id="event"></p>
+<figure>
+<img id="hero" alt="当前选中的真实采样帧">
+<figcaption><span id="pts"></span><span id="phase"></span></figcaption>
+</figure>
+<div id="thumbs" aria-label="点击逐帧查看"></div>
+<small>橙点标出本机登记区间内的帧。首图默认取最靠近参考动作时刻的一帧，无对应参考时取中间帧。标记仅供事后核对。</small>
+<h3>模型收到的片内转写</h3><p id="words" lang="en"></p>
+</article>
+<aside>
+<h2 id="verdict"></h2><p id="why"></p>
+<div id="questions"></div>
+<small>合并时把「不删」算作保留，把「该删」算作删除，再对同一操作取平均。只问有没有进球是另做的对照，不参加合并。</small>
+</aside>
+</div>
+<details><summary>展开查阅三道原题和选项</summary><div id="raw" lang="en"></div></details>
+<footer><h3>打开本机成片</h3><div id="movies"></div>
+<p>一场比赛的两版初剪，手写题 60 段，自动题 19 段，其中 14 段相同。两问都答否的 16 段中，6 段包含 5 个不同的参考球，E15 有两种剪法。连续覆盖按本机参考区间核算，未登记不等于错误，概率也不代表观众偏好。</p></footer>
+</main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id);
+const seedName={auto:'自动拆题',manual:'手写拆题'};
+const format=t=>Number(t).toFixed(1);
+const interval=x=>format(x.start)+' – '+format(x.end)+' 秒';
+const names=['能按现在的剪点直接播吗？','这段应该删掉吗？','只问有没有合格的进球','正反两问按操作取平均'];
+let options=[];
+function put(parent,tag,text,cls=''){
+ const x=document.createElement(tag);x.className=cls;x.textContent=text;parent.append(x);return x
+}
+function match(x){
+ if($('seed').value!=='all'&&!x.groups.includes($('seed').value))return false;
+ return {conflict:x.state==='no_no',missed:x.events.length&&x.state!=='yes_no',lost:x.events.length&&!x.kept,kept:x.state==='yes_no',drop:x.state==='no_yes',all:true}[$('kind').value]
+}
+function filter(){
+ const last=$('clip').value;
+ options=data.clips.filter(match);
+ $('clip').replaceChildren(...options.map(x=>new Option(interval(x)+(x.events.length?'　'+x.events.map(e=>e.id).join('、'):''),x.id)));
+ if(options.some(x=>x.id===last))$('clip').value=last;
+ else $('clip').selectedIndex=Math.max(0,options.findIndex(x=>x.events.length));
+ show();
+}
+function show(){
+ const i=$('clip').selectedIndex,x=options[i];
+ const total=options.filter(x=>x.events.length).length,n=new Set(options.flatMap(x=>x.events.map(e=>e.id))).size;
+ $('count').textContent='第 '+(i+1)+' / '+options.length+' 段　·　其中 '+total+' 段连续覆盖了 '+n+' 个不同进球';
+ $('prev').disabled=i<=0;$('next').disabled=i>=options.length-1;
+ $('detail').hidden=!x;
+ if(!x)return;
+ $('label').textContent=interval(x);
+ $('origin').textContent=x.groups.map(s=>seedName[s]).join(' / ');
+ $('event').textContent=x.events.map(e=>e.id+'　参考区间 '+e.start_s+' – '+e.end_s+' 秒，动作时刻 '+e.action_s+' 秒').join('　')||'本段未连续覆盖登记的参考球。';
+ $('words').textContent=x.words||'本段没有转写';
+ const [a,b]=x.state.split('_');
+ $('verdict').textContent={no_no:'两次都答否，操作相反',yes_no:'两次都支持保留',no_yes:'两次都支持删除'}[x.state];
+ $('why').textContent='正问'+(a==='yes'?'保留':'删除')+'　·　反问'+(b==='no'?'保留':'删除')+'　·　合并后'+(x.kept?'保留':'删除');
+ $('why').className=x.state==='no_no'?'conflict':'';
+ $('questions').replaceChildren();
+ for(const j of [0,1,3,2]){
+  const p=x.scores[j],top=Math.max(...Object.values(p)),s=put($('questions'),'section','');
+  put(s,'h3',names[j]);
+  ['yes','no','unclear'].forEach((k,t)=>{
+   const labels=[['能播','不能播'],['该删','不该删'],['有进球','没有'],['保留','删除']];
+   const row=put(s,'div','','row'+(p[k]===top?' lead':'')+((j===1?t===0:t===1)?' drop':''));
+   put(row,'span',labels[j][t]||'存疑');
+   const b=put(put(row,'span','','track'),'b','');
+   b.style.width=(100*p[k])+'%';put(row,'span',(100*p[k]).toFixed(2)+'%','num')
+  })
+ }
+ const eventAt=t=>x.events.find(e=>t>=e.start_s&&t<e.end_s);
+ function selectFrame(idx){
+  const [t,sha]=x.pics[idx],e=eventAt(t);
+  $('hero').src=data.pictures[sha];
+  $('pts').textContent=(idx+1)+' / '+x.pics.length+' 帧　·　'+t.toFixed(3)+' 秒';
+  $('phase').textContent=e?e.id+(t<e.action_s?' · 动作时刻之前':' · 自动作时刻起'):'参考区间以外';
+  Array.from($('thumbs').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===idx?'true':'false'))
+ }
+ $('thumbs').replaceChildren();
+ let best=Math.floor(x.pics.length/2),distance=Infinity;
+ x.pics.forEach(([t,sha],idx)=>{
+  const b=put($('thumbs'),'button','',eventAt(t)?'marked':'');
+  b.setAttribute('aria-label','查看原片 '+t.toFixed(3)+' 秒画面');
+  const thumb=put(b,'img','');thumb.alt='';thumb.src=data.pictures[sha];
+  put(b,'span',t.toFixed(2));b.onclick=()=>selectFrame(idx);
+  for(const e of x.events)if(Math.abs(t-e.action_s)<distance){distance=Math.abs(t-e.action_s);best=idx}
+ });
+ selectFrame(best);
+}
+$('seed').onchange=$('kind').onchange=filter;$('clip').onchange=show;
+$('next').onclick=()=>{$('clip').selectedIndex++;show()};
+$('prev').onclick=()=>{$('clip').selectedIndex--;show()};
+data.questions.forEach((q,j)=>{
+ const d=put($('raw'),'div','','prompt');
+ put(d,'strong',names[j]);put(d,'p',q.instructions);
+ for(const [k,v] of Object.entries(q.criteria))put(d,'p',k+' · '+v)
+});
+for(const [seed,films] of Object.entries(data.reels)){
+ const row=put($('movies'),'div','','linkbar');put(row,'strong',seedName[seed]);
+ films.forEach((f,j)=>{
+  const a=put(row,'a',['初剪','仅正问','正反平均'][j]+' · '+f.seconds+' 秒');
+  a.href=f.url;a.target='_blank';a.rel='noopener'
+ })
+}
+filter();
+</script>
+</html>

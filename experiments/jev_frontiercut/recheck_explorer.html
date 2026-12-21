@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HighlightJEV · 剪辑回看</title>
+<style>
+:root{--fg:#122e35;--muted:#48656c;--teal:#006a5c;--sand:#faf9f5;--line:#d4dfdc;--red:#973d25;--blue:#224879}
+*{box-sizing:border-box}body{margin:0 auto;color:var(--fg);background:var(--sand);font:16px/1.6 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1320px;padding:1.5rem 3vw 2rem;margin:auto}header,.between,nav{display:flex;align-items:center;gap:.8rem;justify-content:space-between;flex-wrap:wrap}
+header{font-size:.9rem;border-bottom:1px solid var(--line);padding-bottom:1rem}header b{font-size:1.15rem;color:var(--teal)}
+nav{justify-content:start;gap:.35rem;margin-top:1.4rem}button,select,a{font:inherit;color:inherit}button,select{cursor:pointer;padding:.52rem .9rem;border:1px solid var(--line);border-radius:.48rem;background:white}
+button[aria-pressed=true],button:hover{background:var(--fg);color:white}button:disabled{opacity:.5}a{color:var(--teal);text-underline-offset:.24em;font-weight:650}
+h1{font-size:clamp(1.8rem,3.6vw,2.8rem);letter-spacing:-.03em;margin:1rem 0 .25rem;line-height:1.2}
+h2{margin:0;font-size:1.1rem}p{margin:.25rem 0 .85rem;color:var(--muted)}
+select{max-width:100%;text-overflow:ellipsis}#case{flex:1;min-width:0}#chooser{margin:1.4rem 0 .8rem;flex-wrap:nowrap}
+#frames{display:grid;grid-template-columns:repeat(3,1fr);background:#10262a;border-radius:.7rem;overflow:hidden;gap:3px}
+figure{margin:0;position:relative}figure img{width:100%;height:100%;object-fit:contain;aspect-ratio:16/9;display:block}figcaption{position:absolute;bottom:0;left:0;background:rgba(3,15,25,.8);color:#fff;padding:.2rem .5rem;font-size:.88rem}
+#detail{margin-top:.8rem}#ab{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.4rem 0}
+article{min-width:0;border-radius:.7rem;border:1px solid var(--line);background:white;padding:1rem 1.2rem;border-top:4px solid var(--teal)}
+article+article{border-top-color:var(--blue)}article select{max-width:80%}strong{font-size:1.65rem;letter-spacing:-.02em}
+.small{font-size:.9rem;color:var(--muted)}.ok,.abs,.part{font-weight:700;padding:.16rem .55rem;border-radius:.35rem;white-space:nowrap}
+.ok{color:var(--teal);background:#def2e9}.abs{color:#53666a;background:#edf1ef}.part{color:var(--red);background:#ffebe4}
+.bar{margin:1rem 0 .8rem;display:flex;gap:3px}.bar i{flex:1;min-width:1px;display:block;height:13px;background:#d9e3e2;border-radius:2px}
+.bar .hit{background:var(--teal)}.bar .partial{background:#c7714d}.bar .current{outline:2px solid #153243;outline-offset:1px}
+details{border-top:1px solid var(--line);padding:1rem 0;margin-top:.6rem}summary{cursor:pointer;color:var(--fg);font-weight:700}
+.wrap{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap}td,th{border-bottom:1px solid var(--line);padding:.65rem 1rem .65rem 0}th{color:var(--muted);font-weight:500}
+footer{color:var(--muted);font-size:.86rem;margin-top:1.4rem;padding-top:.8rem;border-top:1px solid var(--line)}
+@media(max-width:720px){#ab{grid-template-columns:1fr}main{padding:1rem}nav button{flex:1;padding:.4rem}figcaption{font-size:.68rem;padding:.1rem .25rem}#chooser{gap:.25rem}#chooser button{padding:.5rem}select{font-size:.9rem}header{font-size:.8rem}}
+</style></head>
+<body><main>
+<header><b>HighlightJEV　剪辑回看</b><span>FrontierCutBench　/　英文首题 · 本地开发记录　/　2026.12.20</span></header>
+<nav aria-label="切换任务"></nav>
+<h1 id="headline"></h1><p id="sub"></p>
+<div id="chooser" class="between"><button aria-label="上一处" id="prev">←</button><select id="case" aria-label="回访位置"></select><button aria-label="下一处" id="next">→</button></div>
+<div id="frames"></div>
+<div id="detail"></div>
+<div class="between"><span class="small" id="counter"></span><a id="original" target="_blank" rel="noopener">从原片回看 ↗</a></div>
+<section id="ab"></section>
+<p class="small" id="note"></p>
+<details open><summary>查看该处在各版成片中的位置</summary><div class="wrap"><table>
+<thead><tr><th>剪法</th><th>整片指标</th><th>成片秒数</th><th>当前片段</th><th>成片内位置</th></tr></thead><tbody></tbody></table></div></details>
+<footer>仅供本机核验。每题只有一条开发素材，不能据此推断跨题表现。视频链接指向服务器本地路径，须在有文件访问权限的环境中打开。时间按剪辑清单换算，播放器从约两秒前开始，可能有数帧误差。上方三张图直接取自原片，仅帮助找位置。<br>篮球采用公开程序和本地参考。访谈与电影只核对时间重合，不代替语义判断或观看体验。三项都没有官方成绩。</footer>
+</main>
+<script>
+"use strict";
+const DATA=__PRIVATE_LOCAL_DATA__;
+const el=s=>document.querySelector(s);
+let tab=0, cur=0, shown=[0,1];
+const fmt=t=>{const s=Math.floor(t);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+const txt=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const url=(src,t)=>txt(src)+'#t='+Math.max(0,t-2).toFixed(3);
+const opts=(arr,value)=>arr.map((s,i)=>'<option value="'+i+'"'+(i===value?' selected':'')+'>'+txt(s)+'</option>').join('');
+const cls=s=>['达标','完整'].includes(s)?'ok':s==='缺失'?'abs':'part';
+const badge=s=>'<span class="'+cls(s)+'">'+txt(s)+'</span>';
+const link=(f,m)=>m.offset===null?'—':'<a target="_blank" rel="noopener" href="'+url(f.url,m.offset)+'">'+fmt(m.offset)+' ↗</a>';
+function update(){
+ const d=DATA[tab], c=d.cases[cur];
+ el('#case').value=cur;
+ el('#prev').disabled=cur===0;el('#next').disabled=cur===d.cases.length-1;
+ el('#frames').innerHTML=c.images.map((src,i)=>'<figure><img alt="原片定位画面 '+(i+1)+'" src="'+src+'"><figcaption>'+['前段','中间','后段'][i]+'</figcaption></figure>').join('');
+ el('#detail').textContent=c.detail||c.title;
+ el('#counter').textContent='原片 '+c.a.toFixed(2)+' – '+c.b.toFixed(2)+' 秒　·　回访点 '+(cur+1)+' / '+d.cases.length;
+ el('#original').href=url(d.source,c.a);
+ el('#ab').innerHTML=shown.map((idx,j)=>{
+   const f=d.films[idx], m=f.marks[cur];
+   const bars=f.marks.map((x,n)=>'<i class="'+(cls(x.status)==='ok'?'hit':cls(x.status)==='part'?'partial':'')+(cur===n?' current':'')+'"></i>').join('');
+   return '<article><div class="between"><h2>剪法 '+(j+1)+'</h2><select id="arm'+j+'" aria-label="剪法 '+(j+1)+'">'+opts(d.films.map(x=>x.label),idx)+'</select></div><div class="bar">'+bars+'</div><div class="between"><strong>'+txt(f.metric)+'</strong><span class="small">整片 '+f.seconds.toFixed(2)+' 秒</span></div><div class="between">'+badge(m.status)+'<span>'+(m.offset===null?'当前时间未入片':('成片位置 '+link(f,m)))+'</span><a target="_blank" rel="noopener" href="'+txt(f.url)+'">打开整片 ↗</a></div></article>';
+ }).join('');
+ [0,1].forEach(n=>el('#arm'+n).onchange=e=>{shown[n]=Number(e.target.value);update()});
+ el('tbody').innerHTML=d.films.map(f=>'<tr><td>'+txt(f.label)+'</td><td>'+txt(f.metric)+'</td><td>'+f.seconds.toFixed(2)+'</td><td>'+badge(f.marks[cur].status)+'</td><td>'+link(f,f.marks[cur])+'</td></tr>').join('');
+}
+function choose(i){
+ tab=i; const d=DATA[i];cur=[d.cases.findIndex(c=>c.key==='E06'),d.cases.findIndex(c=>c.key==='C·修复'),7][i];
+ shown=[0,[1,8,4][i]];
+ el('nav').innerHTML=DATA.map((x,n)=>'<button aria-pressed="'+(n===i)+'">'+x.code+' '+x.title+'</button>').join('');
+ el('nav').querySelectorAll('button').forEach((button,n)=>button.onclick=()=>choose(n));
+ el('#headline').textContent=d.hint[0]; el('#sub').textContent=d.hint[1];
+ el('#case').innerHTML=opts(d.cases.map(c=>c.key+'　'+fmt(c.a)+'　'+c.title),cur);
+ el('#note').textContent='每格代表一处回访位置。深绿为完整或达标，橙色为局部保留、错章或未达标，灰色为缺失，描边标出当前选择。'+(i===1?'末两格为补充剪点检查，不计入 49 条例句。':'');
+ update();
+}
+el('#case').onchange=e=>{cur=Number(e.target.value);update()};
+el('#prev').onclick=()=>{if(cur>0){cur--;update()}};
+el('#next').onclick=()=>{if(cur<DATA[tab].cases.length-1){cur++;update()}};
+choose(0);
+</script></body></html>

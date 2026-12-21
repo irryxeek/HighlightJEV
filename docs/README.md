@@ -1,5 +1,9 @@
 # 文档索引
 
+**JEV 直接剪辑验证**（12 月 21 日） · [整体设计与决策流程](HighlightJEV_design_2026-12-20.html) · [三道开发题的结论](../experiments/jev_frontiercut/decisions_1221.md) · [实验、代码与复核入口](../experiments/jev_frontiercut/README.md) · [运行环境](frontiercutbench_for_highlightjev.md#运行与复核)
+
+[篮球审片遗漏的进球](../experiments/jev_frontiercut/p01_remove_results_1221.md) · [访谈的播放顺序与选项偏差](../experiments/jev_frontiercut/story_name_results_1221.md) · [电影摘要的片尾取舍](../experiments/jev_frontiercut/story_keep_results_1221.md)。每类使用一条英文开发素材，尚无官方成绩。下载 HTML 后可在浏览器离线阅读。
+
 **从剪辑需求到成片**（12 月 20 日） · [整体设计与 17 个决策问题](HighlightJEV_design_2026-12-20.html) · [人工设问与自动设问对照、官方评分方式](artifacts/highlightjev_frontiercut_2026-12-20/brief_results.md)
 
 下载 HTML 后用浏览器打开。三道开发题的六支成片均通过本地解码检查，尚无官方分数。

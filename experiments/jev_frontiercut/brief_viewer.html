@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>剪辑对照 · FrontierCutBench</title>
+<style>
+* { box-sizing:border-box }
+body {
+  margin:auto; max-width:1260px; padding:32px 4vw 80px;
+  font:15px/1.55 system-ui,sans-serif; background:#f5f5f1; color:#192e34;
+  font-variant-numeric:tabular-nums;
+}
+header { color:#31675e; font-size:13px; font-weight:700; letter-spacing:.08em }
+h1 { font-size:clamp(24px,4vw,36px); margin:6px 0 }
+h2 { font-size:23px; margin:22px 0 14px }
+h3 { font-size:17px; margin:0 0 12px }
+small,p { color:#546769; font-size:14px; margin:4px 0 }
+small { margin-left:6px; font-weight:500 }
+nav,.tools,.span,.bar,.timeline button { display:flex; align-items:center }
+nav { gap:8px; margin:22px 0 10px; border-bottom:1px solid #cdd8d6 }
+nav a { color:#476266; padding:10px 16px; text-decoration:none; border-bottom:3px solid transparent }
+nav span { margin-left:10px }
+nav a[aria-current] { color:#005e50; font-weight:bold; border-color:currentColor }
+aside { border-left:3px solid #547266; padding:8px 14px; margin-bottom:16px; white-space:pre-line }
+.pair,.groups { display:grid; gap:16px; align-items:start }
+.pair { grid-template-columns:1fr 1fr }
+section { background:white; padding:16px; border:1px solid #d8e0dd; border-radius:12px; min-width:0 }
+.A { --ink:#8b4617; --tint:#fff3e6 }
+.B { --ink:#006f65; --tint:#e4f6ef }
+.AB { --ink:#465d79; --tint:#eaf2fb }
+h3 b { padding:3px 9px; border-radius:5px; background:var(--tint); color:var(--ink); margin-right:6px }
+video,.empty { display:block; width:100%; aspect-ratio:16/9; background:#142125; border-radius:6px }
+.empty { display:grid; place-items:center; color:#ddd; margin-bottom:14px }
+button,summary,a { cursor:pointer; color:var(--ink); font:inherit }
+button { border:0; background:none; border-radius:4px; padding:6px 8px }
+button:hover,button.active,summary:hover { background:var(--tint) }
+.tools { margin:8px 0; gap:8px; font-size:14px; flex-wrap:wrap }
+.tools strong,.span time { margin-right:auto }
+.scroll { max-height:172px; overflow:auto; font-size:14px }
+.timeline { border-block:1px solid #e1e6e5; margin-bottom:6px }
+.timeline button { width:100%; text-align:left; gap:14px; color:#253a40; padding:8px 6px }
+.timeline time { font-weight:600; color:var(--ink) }
+summary { padding:8px 6px; font-weight:600 }
+.questions p[lang] { color:#1d4146; font-size:15px; margin:12px 0 }
+ol { padding-left:24px; overflow-wrap:anywhere }
+li b { color:var(--ink) }
+dl { display:grid; grid-template-columns:auto 1fr; gap:6px 10px; font-size:14px; margin:10px 0 18px }
+dt { color:#49636d; font-weight:600 }
+dd { margin:0 }
+.changes { margin-top:16px }
+.changes h3 { margin-bottom:0 }
+.groups { grid-template-columns:repeat(3,1fr) }
+.bar { height:9px; border-radius:3px; overflow:hidden; margin:14px 0 6px }
+.bar i { background:var(--ink); height:100% }
+.span { gap:4px; padding:4px; flex-wrap:wrap; border-top:1px solid #e1e6e5 }
+.span button { background:var(--tint); padding:4px 6px }
+@media(max-width:950px) { .groups { grid-template-columns:1fr; gap:0 } }
+@media(max-width:740px) {
+  body { padding:18px 3vw 40px }
+  h1 { font-size:clamp(19px,5.8vw,25px); text-wrap:balance }
+  nav { gap:0 }
+  nav a { flex:1; font-size:14px; text-align:center; padding:8px 4px }
+  nav span { display:block; margin:0 }
+  .pair { grid-template-columns:1fr }
+  .tools { gap:3px; font-size:13px }
+  section { padding:11px }
+  .scroll { max-height:145px }
+}
+</style>
+</head>
+<body>
+<header>HIGHLIGHTJEV　/　FRONTIERCUTBENCH</header>
+<h1>人工设问与 Qwen 填槽的剪辑对照</h1>
+<p>三道英文首题的开发试剪。A 为初剪，B 由 Qwen 填写问题槽位，两版均用 Valen 判断候选。仅限授权本地研究，暂无官方评分。</p>
+<p>左列时间为成片位置，右列为原片区间。点选可跳转播放，时间显示到百分之一秒。</p>
+<nav aria-label="切换任务"><!--TABS--></nav>
+<main><!--TASKS--></main>
+<script>
+const tabs = [...document.querySelectorAll('nav a')];
+const videos = [...document.querySelectorAll('video')];
+function showTask() {
+  const active = tabs.find(tab => tab.hash === location.hash) || tabs[0];
+  for (const video of videos) video.pause();
+  for (const tab of tabs) {
+    document.getElementById(tab.hash.slice(1)).hidden = tab !== active;
+    if (tab === active) tab.setAttribute('aria-current', 'page');
+    else tab.removeAttribute('aria-current');
+  }
+}
+window.addEventListener('hashchange', showTask);
+showTask();
+for (const video of videos) {
+  const cut = video.closest('.cut');
+  const rows = [...cut.querySelectorAll('.timeline button')];
+  video.addEventListener('play', () => {
+    for (const other of videos) if (other !== video) other.pause();
+  });
+  video.addEventListener('timeupdate', () => {
+    rows.forEach((row, i) => row.classList.toggle('active',
+      video.currentTime >= Number(row.dataset.t) &&
+      (!rows[i + 1] || video.currentTime < Number(rows[i + 1].dataset.t))));
+  });
+}
+for (const button of document.querySelectorAll('button[data-side]')) {
+  const task = button.closest('article');
+  const video = task.querySelector('.cut.' + button.dataset.side + ' video');
+  button.addEventListener('click', () => {
+    const bounds = video.getBoundingClientRect();
+    if (bounds.top < 0 || bounds.bottom > innerHeight) video.scrollIntoView({block:'center'});
+    video.currentTime = Number(button.dataset.t);
+    video.play().catch(error => {
+      if (error.name !== 'AbortError') {
+        video.closest('.cut').querySelector('.tools strong').textContent = '请单独打开视频';
+      }
+    });
+  });
+}
+</script>
+</body>
+</html>
