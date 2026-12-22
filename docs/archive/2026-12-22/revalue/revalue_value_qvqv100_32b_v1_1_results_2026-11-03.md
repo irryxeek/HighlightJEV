@@ -1,6 +1,6 @@
-# ReVALUE verifier 32B v1.2：取消资源额度后的固定 QV100 重跑结果
+# ReVALUE verifier 32B v1.1：固定 QV100 的 Q/QV 模型对照结果
 
-CPU 自动汇总时间：2026-11-03T07:01:52.976393+00:00。实验状态：`failed`。固定 100 条 query、139 个候选 × Q/QV 两臂，共 278 个正式请求槽位；实际尝试 74 次，重试 0 次。
+CPU 自动汇总时间：2026-11-02T19:53:46.581982+00:00。实验状态：`failed`。固定 100 条 query、139 个候选 × Q/QV 两臂，共 278 个正式请求槽位；实际尝试 20 次，重试 0 次。
 
 独立人工语义标签为 **0**，因此本实验尚不能证明价值提示改善语义核查。下述指标是固定候选的 IoU 错误代理筛查及输出机制诊断。原候选区间、分数、排序和 grounding 输出完全保留，没有新的定位性能提升结果。
 
@@ -8,7 +8,7 @@ CPU 自动汇总时间：2026-11-03T07:01:52.976393+00:00。实验状态：`fail
 
 本轮使用Qwen3-VL-32B-Instruct BF16，revision 0cfaf48183f594c314753d30a4c4974bc75f3ccb。与8B v2.4对照保持所有请求内容、采样、旧帧、schema与验收规则相同。TP=1/PP=3，每个worker联合三张空闲卡；仅一个组三卡并发，不使用其他用户占用卡。8192上下文、256预填充块、768MiB/rank KV、每rank 1GiB CPU权重offload为必要运行差异，gpu_memory_utilization=0.90，BF16权重不量化；不能作为纯参数量因果实验。
 
-用户明确要求取消额度限制并重新跑100条。本轮取消请求额度、总token额度、worker启动额度、每worker/累计GPU时长以及排队时限；按固定278条请求清单自然结束，计划使用一个持续运行的三卡worker。上下文8192和输出2048保留为原实验技术设置，不是累计资源预算。仍记录实际用量，不重复同一请求、不改采样、不覆盖旧结果；运行错误保留原记录并停止。历史v1保留0次正式请求、1次失败启动、4500 GPU秒保守记账（实际生命周期未知）；历史v1.1保留20次尝试、82736 token、9393.103510 GPU秒。新旧实验分别记账。GPU生命周期为进程组墙钟×3，含加载、预热和清理；未确认退出时标为未知。
+本轮由用户重新明确启动，保留v1首次启动失败，不覆盖历史。OOM、启动错误或超时保留并停止，不自动重试或降采样。v1.1硬上限：278次尝试、零请求重试、2,277,376 token、6次worker启动、每worker3250墙钟秒、累计58,500 GPU秒、同时最多3卡。旧v1另记0次正式请求、1次失败启动、4,500 GPU秒保守费用（实际生命周期未知）；新旧合计最多7次启动、63,000计费GPU秒。GPU生命周期按每个三卡进程组存活墙钟×3相加，含启动、预热和清理；故障预留单独报告，不混同单卡时间。
 
 ## 同一输入与验收口径：8B v2.4 对照 32B v1
 
@@ -16,11 +16,11 @@ CPU 自动汇总时间：2026-11-03T07:01:52.976393+00:00。实验状态：`fail
 
 | 指标 | Q 8B v2.4 | Q 32B v1 | Q+V 8B v2.4 | Q+V 32B v1 |
 |---|---:|---:|---:|---:|
-| 合法输出 | 136 | 33 | 137 | 33 |
-| 无效输出 | 3 | 4 | 2 | 4 |
-| 无效率 | 2.16% | 2.88% | 1.44% | 2.88% |
-| 未尝试 | 0 | 102 | 0 | 102 |
-| 证据不足 | 59 | 32 | 64 | 33 |
+| 合法输出 | 136 | 10 | 137 | 9 |
+| 无效输出 | 3 | 0 | 2 | 1 |
+| 无效率 | 2.16% | 0.00% | 1.44% | 0.72% |
+| 未尝试 | 0 | 129 | 0 | 129 |
+| 证据不足 | 59 | 9 | 64 | 9 |
 | supported | 70 | 0 | 63 | 0 |
 | 报警 | 7 | 1 | 10 | 0 |
 | IoU代理 TP / 正确报警 | 6 | 1 | 8 | 0 |
@@ -31,8 +31,8 @@ CPU 自动汇总时间：2026-11-03T07:01:52.976393+00:00。实验状态：`fail
 
 比较状态：`partial_campaign_full_denominator_comparison`。
 当前含未完成运行；保留完整分母，不把缺失响应当合法或视为完成效果验证。
-Q：旧 invalid→新合法 0 条；新判定分布 `{}`。新增报警 1 条，其中旧 invalid 转入 0 条、旧合法转入 1 条。两次均合法的语义配对分母为 33。
-QV：旧 invalid→新合法 0 条；新判定分布 `{}`。新增报警 0 条，其中旧 invalid 转入 0 条、旧合法转入 0 条。两次均合法的语义配对分母为 33。
+Q：旧 invalid→新合法 0 条；新判定分布 `{}`。新增报警 1 条，其中旧 invalid 转入 0 条、旧合法转入 1 条。两次均合法的语义配对分母为 10。
+QV：旧 invalid→新合法 0 条；新判定分布 `{}`。新增报警 0 条，其中旧 invalid 转入 0 条、旧合法转入 0 条。两次均合法的语义配对分母为 9。
 
 恢复合法输出不能直接解释为语义判断变准，更多 unknown 也不是反例检出收益。IoU仅为错误代理，独立人工语义标签为0；历史对照不能排除运行间非确定性。全部状态/判定转移、指标差值和失败类型见 model_comparison.json。
 
@@ -43,14 +43,14 @@ QV：旧 invalid→新合法 0 条；新判定分布 `{}`。新增报警 0 条�
 
 | 验收指标（各臂完整139分母） | Q | Q+V |
 |---|---:|---:|
-| 原始严格合法 | 5 | 4 |
-| 原始严格无效 | 32 | 33 |
-| 去重后合法 | 33 | 33 |
-| 去重后无效 | 4 | 4 |
-| 去重恢复合法 | 28 | 29 |
-| 发生去重 | 30 | 30 |
-| 去重后仍无效 | 2 | 1 |
-| 技术失败或未尝试 | 102 | 102 |
+| 原始严格合法 | 2 | 1 |
+| 原始严格无效 | 8 | 9 |
+| 去重后合法 | 10 | 9 |
+| 去重后无效 | 0 | 1 |
+| 去重恢复合法 | 8 | 8 |
+| 发生去重 | 8 | 8 |
+| 去重后仍无效 | 0 | 0 |
+| 技术失败或未尝试 | 129 | 129 |
 
 去重带来的合法率增加是验收规则效应，不是新模型学会了判断。8B v2.4已使用完全相同的验收策略，因此直接复用已完成评价，不重验或改写旧失败。8B单卡与32B三卡PP的运行差异及运行间非确定性仍需保留。
 
@@ -58,7 +58,7 @@ QV：旧 invalid→新合法 0 条；新判定分布 `{}`。新增报警 0 条�
 
 Q 为通用逐条件核查，QV 在相同 query 契约、候选、旧帧像素/PTS、模型、采样、输出 schema 和 CPU 检查上增加适用维度的证据提示。每候选每臂最多一次调用，零自动重试。差异检验这套提示包的增量，提示长度与注意力分配也随之改变，不能单独归因于抽象价值概念。
 
-冻结契约中 2 条 query 无适用价值维度；固定输入完全相同的重复对照共 2 对，两臂均尝试 1 对、均合法 1 对。可比较原文 1 对，其中完全相同 0 对；合法配对的语义状态一致 1 对，技术状态不同 0 对。失败和未尝试保留在完整对照分母。该对照仅检查相同输入的重复性，差异不能归为价值效果；没有新增实验臂、调用或子集性能优势结论。
+冻结契约中 2 条 query 无适用价值维度；固定输入完全相同的重复对照共 2 对，两臂均尝试 0 对、均合法 0 对。可比较原文 0 对，其中完全相同 0 对；合法配对的语义状态一致 0 对，技术状态不同 0 对。失败和未尝试保留在完整对照分母。该对照仅检查相同输入的重复性，差异不能归为价值效果；没有新增实验臂、调用或子集性能优势结论。
 
 两臂仅核查语义条件，没有新的边界判断、回看、帧解码、重排或边界改写。semantic supported 不能证明整个区间边界正确；现有 IoU 标签无法独立识别纯边界错误。
 
@@ -73,29 +73,28 @@ Q 为通用逐条件核查，QV 在相同 query 契约、候选、旧帧像素/P
 | 代理正确区间误报率 | 0.00% | 0.00% |
 | 全部候选 | 139 | 139 |
 | IoU 代理错误 | 85 | 85 |
-| 通过公共契约 | 33 | 33 |
+| 通过公共契约 | 10 | 9 |
 | 报警 | 1 | 0 |
 | 代理真阳性 | 1 | 0 |
 | 代理假阳性 | 0 | 0 |
 | 漏检代理错误 | 84 | 85 |
 | supported 中的代理错误 | 0 | 0 |
 | supported | 0 | 0 |
-| insufficient | 32 | 33 |
-| 技术失败或未尝试 | 106 | 106 |
+| insufficient | 9 | 9 |
+| 技术失败或未尝试 | 129 | 130 |
 
 两臂技术状态（单独列示，绝不并入 unknown）：
 
 ```json
 {
   "Q": {
-    "complete": 33,
-    "invalid": 4,
-    "not_attempted": 102
+    "complete": 10,
+    "not_attempted": 129
   },
   "QV": {
-    "complete": 33,
-    "invalid": 4,
-    "not_attempted": 102
+    "complete": 9,
+    "invalid": 1,
+    "not_attempted": 129
   }
 }
 ```
@@ -104,7 +103,7 @@ Q 为通用逐条件核查，QV 在相同 query 契约、候选、旧帧像素/P
 
 ## 配对变化与不确定性
 
-全部 139 个候选进入状态/报警配对；其中 31 对两臂均通过契约，语义状态配对只使用这 31 对。条件状态配对分母为 94/421 个条件出现。invalid 或缺失输出没有被改成 unknown。
+全部 139 个候选进入状态/报警配对；其中 9 对两臂均通过契约，语义状态配对只使用这 9 对。条件状态配对分母为 27/421 个条件出现。invalid 或缺失输出没有被改成 unknown。
 
 ```json
 {
@@ -121,15 +120,11 @@ Q 为通用逐条件核查，QV 在相同 query 契约、候选、旧帧像素/P
   },
   "status_transitions": {
     "complete": {
-      "complete": 31,
-      "invalid": 2
-    },
-    "invalid": {
-      "complete": 2,
-      "invalid": 2
+      "complete": 9,
+      "invalid": 1
     },
     "not_attempted": {
-      "not_attempted": 102
+      "not_attempted": 129
     }
   },
   "verdict_transitions": {
@@ -137,15 +132,11 @@ Q 为通用逐条件核查，QV 在相同 query 契约、候选、旧帧像素/P
       "insufficient": 1
     },
     "insufficient": {
-      "invalid": 2,
-      "insufficient": 30
-    },
-    "invalid": {
-      "insufficient": 2,
-      "invalid": 2
+      "invalid": 1,
+      "insufficient": 8
     },
     "not_attempted": {
-      "not_attempted": 102
+      "not_attempted": 129
     }
   },
   "semantic_state_transitions_both_valid": {
@@ -153,7 +144,7 @@ Q 为通用逐条件核查，QV 在相同 query 契约、候选、旧帧像素/P
       "unknown": 1
     },
     "unknown": {
-      "unknown": 30
+      "unknown": 8
     }
   },
   "condition_state_transitions_both_valid": {
@@ -161,7 +152,7 @@ Q 为通用逐条件核查，QV 在相同 query 契约、候选、旧帧像素/P
       "unknown": 1
     },
     "unknown": {
-      "unknown": 93
+      "unknown": 26
     }
   }
 }
@@ -245,22 +236,22 @@ source_video_id 聚类 bootstrap 使用同一组重采样同时计算 Q、QV 及
       "Q": {
         "valid_resamples": 10000,
         "ci95": [
-          0.1076923076923077,
-          0.38182133838383836
+          0.0,
+          0.20279973649538863
         ]
       },
       "QV": {
         "valid_resamples": 10000,
         "ci95": [
-          0.11538461538461539,
-          0.37013588263588254
+          0.0,
+          0.1812233068944476
         ]
       },
       "difference_QV_minus_Q": {
         "valid_paired_resamples": 10000,
         "ci95": [
-          -0.019230769230769218,
-          0.023076923076923078
+          -0.021739130434782594,
+          0.0
         ]
       }
     },
@@ -268,22 +259,22 @@ source_video_id 聚类 bootstrap 使用同一组重采样同时计算 Q、QV 及
       "Q": {
         "valid_resamples": 10000,
         "ci95": [
-          0.10768987341772153,
-          0.36486486486486486
+          0.0,
+          0.1812233068944476
         ]
       },
       "QV": {
         "valid_resamples": 10000,
         "ci95": [
-          0.11538461538461539,
-          0.37013588263588254
+          0.0,
+          0.1812233068944476
         ]
       },
       "difference_QV_minus_Q": {
         "valid_paired_resamples": 10000,
         "ci95": [
           0.0,
-          0.02542372881355931
+          0.0
         ]
       }
     },
@@ -323,87 +314,86 @@ source_video_id 聚类 bootstrap 使用同一组重采样同时计算 Q、QV 及
 ```json
 {
   "Q": {
-    "valid_output_denominator": 33,
+    "valid_output_denominator": 10,
     "full_candidate_denominator": 139,
     "excluded_technical_statuses": {
-      "invalid": 4,
-      "not_attempted": 102
+      "not_attempted": 129
     },
     "semantic_states": {
       "supported": 0,
       "contradicted": 1,
-      "unknown": 32
+      "unknown": 9
     },
     "required_condition_occurrences_in_full_population": 421,
-    "required_condition_occurrences_in_valid_outputs": 100,
+    "required_condition_occurrences_in_valid_outputs": 30,
     "required_condition_states": {
       "supported": 0,
       "contradicted": 1,
-      "unknown": 99
+      "unknown": 29
     },
     "dimensions": {
       "outcome": {
         "role_counts": {
-          "required": 1,
-          "not_applicable": 32
+          "required": 0,
+          "not_applicable": 10
         },
-        "required_condition_occurrences": 1,
+        "required_condition_occurrences": 0,
         "states": {
           "supported": 0,
           "contradicted": 0,
-          "unknown": 1
+          "unknown": 0
         },
         "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
       },
       "information": {
         "role_counts": {
-          "required": 5,
-          "not_applicable": 28
+          "required": 0,
+          "not_applicable": 10
         },
-        "required_condition_occurrences": 10,
+        "required_condition_occurrences": 0,
         "states": {
           "supported": 0,
           "contradicted": 0,
-          "unknown": 10
+          "unknown": 0
         },
         "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
       },
       "emotion": {
         "role_counts": {
+          "required": 0,
+          "not_applicable": 10
+        },
+        "required_condition_occurrences": 0,
+        "states": {
+          "supported": 0,
+          "contradicted": 0,
+          "unknown": 0
+        },
+        "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
+      },
+      "action": {
+        "role_counts": {
+          "required": 10,
+          "not_applicable": 0
+        },
+        "required_condition_occurrences": 20,
+        "states": {
+          "supported": 0,
+          "contradicted": 1,
+          "unknown": 19
+        },
+        "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
+      },
+      "sensory": {
+        "role_counts": {
           "required": 1,
-          "not_applicable": 32
+          "not_applicable": 9
         },
         "required_condition_occurrences": 1,
         "states": {
           "supported": 0,
           "contradicted": 0,
           "unknown": 1
-        },
-        "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
-      },
-      "action": {
-        "role_counts": {
-          "required": 29,
-          "not_applicable": 4
-        },
-        "required_condition_occurrences": 42,
-        "states": {
-          "supported": 0,
-          "contradicted": 1,
-          "unknown": 41
-        },
-        "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
-      },
-      "sensory": {
-        "role_counts": {
-          "required": 16,
-          "not_applicable": 17
-        },
-        "required_condition_occurrences": 20,
-        "states": {
-          "supported": 0,
-          "contradicted": 0,
-          "unknown": 20
         },
         "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
       }
@@ -412,87 +402,87 @@ source_video_id 聚类 bootstrap 使用同一组重采样同时计算 Q、QV 及
     "counts_do_not_measure_semantic_correctness": true
   },
   "QV": {
-    "valid_output_denominator": 33,
+    "valid_output_denominator": 9,
     "full_candidate_denominator": 139,
     "excluded_technical_statuses": {
-      "invalid": 4,
-      "not_attempted": 102
+      "invalid": 1,
+      "not_attempted": 129
     },
     "semantic_states": {
       "supported": 0,
       "contradicted": 0,
-      "unknown": 33
+      "unknown": 9
     },
     "required_condition_occurrences_in_full_population": 421,
-    "required_condition_occurrences_in_valid_outputs": 99,
+    "required_condition_occurrences_in_valid_outputs": 27,
     "required_condition_states": {
       "supported": 0,
       "contradicted": 0,
-      "unknown": 99
+      "unknown": 27
     },
     "dimensions": {
       "outcome": {
         "role_counts": {
-          "required": 1,
-          "not_applicable": 32
+          "required": 0,
+          "not_applicable": 9
         },
-        "required_condition_occurrences": 1,
+        "required_condition_occurrences": 0,
         "states": {
           "supported": 0,
           "contradicted": 0,
-          "unknown": 1
+          "unknown": 0
         },
         "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
       },
       "information": {
         "role_counts": {
-          "required": 5,
-          "not_applicable": 28
+          "required": 0,
+          "not_applicable": 9
         },
-        "required_condition_occurrences": 10,
+        "required_condition_occurrences": 0,
         "states": {
           "supported": 0,
           "contradicted": 0,
-          "unknown": 10
+          "unknown": 0
         },
         "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
       },
       "emotion": {
         "role_counts": {
+          "required": 0,
+          "not_applicable": 9
+        },
+        "required_condition_occurrences": 0,
+        "states": {
+          "supported": 0,
+          "contradicted": 0,
+          "unknown": 0
+        },
+        "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
+      },
+      "action": {
+        "role_counts": {
+          "required": 9,
+          "not_applicable": 0
+        },
+        "required_condition_occurrences": 18,
+        "states": {
+          "supported": 0,
+          "contradicted": 0,
+          "unknown": 18
+        },
+        "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
+      },
+      "sensory": {
+        "role_counts": {
           "required": 1,
-          "not_applicable": 32
+          "not_applicable": 8
         },
         "required_condition_occurrences": 1,
         "states": {
           "supported": 0,
           "contradicted": 0,
           "unknown": 1
-        },
-        "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
-      },
-      "action": {
-        "role_counts": {
-          "required": 29,
-          "not_applicable": 4
-        },
-        "required_condition_occurrences": 41,
-        "states": {
-          "supported": 0,
-          "contradicted": 0,
-          "unknown": 41
-        },
-        "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
-      },
-      "sensory": {
-        "role_counts": {
-          "required": 16,
-          "not_applicable": 17
-        },
-        "required_condition_occurrences": 20,
-        "states": {
-          "supported": 0,
-          "contradicted": 0,
-          "unknown": 20
         },
         "applicability_source": "deterministic_frozen_contract_mapping_not_model_detection"
       }
@@ -542,14 +532,14 @@ IoU 阈值 0.3/0.5/0.7 敏感性、query macro、全报警和旧版固定时长�
 
 | 记账 | Q | QV |
 |---|---:|---:|
-| 实际尝试 | 37 | 37 |
-| 账本 charged token（含故障保留） | 173042 | 184992 |
-| 已观测 prompt token | 150908 | 158049 |
-| 已观测 output token | 22134 | 26943 |
+| 实际尝试 | 10 | 10 |
+| 账本 charged token（含故障保留） | 40085 | 42651 |
+| 已观测 prompt token | 34190 | 35641 |
+| 已观测 output token | 5895 | 7010 |
 | 无完整实际 token 记录的尝试 | 0 | 0 |
-| 有记录的推理秒数合计 | 5,278.420 | 6,394.620 |
+| 有记录的推理秒数合计 | 1,395.939 | 1,653.831 |
 
-共享三卡PP worker：1 次；GPU 生命周期合计 35,372.022 GPU秒，记账 35,372.022 GPU秒；campaign 墙钟时间 11,792.040 秒。共享模型启动及清理成本不任意均摊为两臂 GPU 时间。
+共享三卡PP worker：1 次；GPU 生命周期合计 9,393.104 GPU秒，记账 9,393.104 GPU秒；campaign 墙钟时间 3,132.352 秒。共享模型启动及清理成本不任意均摊为两臂 GPU 时间。
 
 全部启动的终止已确认：True。CPU 收尾新增模型调用、token、GPU 分配、推理重试均为 0；旧 verifier 与其他实验账本独立。逐臂时间跨度、缺失成本记录及完整硬上限见 evaluation.json。
 
@@ -561,13 +551,13 @@ IoU 阈值 0.3/0.5/0.7 敏感性、query macro、全报警和旧版固定时长�
 
 ## 产物
 
-- 原始运行目录：`$ZEROSHOT_ARTIFACT_ROOT/revalue_value_qvqv100_32b_v1_2_2026-11-03`。
-- 完整归档（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_32b_v1_2_2026-11-03/README.md`）。
-- [设计 v2](revalue_value_judgement_design_v2_2026-10-31.md)。
+- 原始运行目录：`$ZEROSHOT_ARTIFACT_ROOT/revalue_value_qvqv100_32b_v1_1_2026-11-03`。
+- 完整归档（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_32b_v1_1_2026-11-03/README.md`）。
+- [设计 v2](../../../revalue_value_judgement_design_v2_2026-10-31.md)。
 - 归档含冻结协议/源码、278 请求、原始响应、全部失败、账本、退出收据、完整候选/条件/query CSV。
 
-响应冻结 SHA256：`211e93f354ece8ed1585789a75091fbbcfd0425f38f007272ba006c854b7c2ca`。
-评价 SHA256：`ed92f287e649304417ad1b819439b80f50a211fb495ff793fbe647f7378bdcf3`。
-最终账本 SHA256：`37037da1117e9175c7b19d743042c71630069cb8109b0041485b297772e2841d`。
+响应冻结 SHA256：`098166b65698405937bff90fa931d5427d0fc2941e093436c660ae4abe22c20a`。
+评价 SHA256：`eadf0fc93ca439d33660b207f0e761767212eef93756666b1cf2b8fb71058c89`。
+最终账本 SHA256：`083b5475ca91fce236735d48fd5056fd61da6fdea3991f9a76f014f6746759f4`。
 
 所有旧输入、输出、准备快照与失败保留，未覆盖历史记录，未推送远程。

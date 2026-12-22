@@ -39,7 +39,7 @@
 "$INFERENCE_PYTHON" experiments/revalue/observer_output_probe.py prepare \
   --run "$ZEROSHOT_ARTIFACT_ROOT/revalue_observer_output_v2_2026-10-26" \
   --reference "$ZEROSHOT_ARTIFACT_ROOT/revalue_frame_grounding_v1_2026-10-26" \
-  --protocol "$MERIT_ROOT/docs/revalue_observer_output_probe_protocol_2026-10-26.md"
+  --protocol "$MERIT_ROOT/docs/archive/2026-12-22/revalue/revalue_observer_output_probe_protocol_2026-10-26.md"
 "$INFERENCE_PYTHON" experiments/revalue/observer_output_probe.py run \
   --run "$ZEROSHOT_ARTIFACT_ROOT/revalue_observer_output_v2_2026-10-26"
 ```

@@ -144,6 +144,6 @@ v2 支持当前窗口与前两个窗口间的 `before / possible_link`，要求�
 ## 复查入口
 
 [- 实验入口与恢复命令](../experiments/highlight_evidence/README.md)
-- [方法新增内容](merit_method_additions_2026-10-16.md)
+- [方法新增内容](archive/2026-12-22/early/merit_method_additions_2026-10-16.md)
 - [完整研究方案](highlight_evidence_research_2026-10-16.md)
 [- 只读诊断脚本](../scripts/analyze_highlight_pilot.py)

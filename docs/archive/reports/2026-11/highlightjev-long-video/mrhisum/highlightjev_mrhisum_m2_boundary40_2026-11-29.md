@@ -44,4 +44,4 @@ Qwen 只在初始阶段决定全片切点。每个两秒窗从旧概览中取最
 
 人工高光覆盖以上轮官方 5 秒评价器的人工 Top 15% 和 Top 50% 标签为准。对每个视频求入选区间并集与人工正例的交集秒数，再计算按总人工高光秒数加权的覆盖率和逐视频平均。另报候选覆盖总时长和高光占候选时长的比例。mAP 比较沿用两秒分数到官方时间网格的投影，并以源视频配对计算描述区间。
 
-[旧 40 条实验](highlightjev_mrhisum_m3_tri_transfer_2026-11-29.md) · [既有 SVHighlights Qwen 分段](../../../../../highlightjev_svh_qwen35_semantic_partition7_protocol_2026-11-26.md)
+[旧 40 条实验](highlightjev_mrhisum_m3_tri_transfer_2026-11-29.md) · [既有 SVHighlights Qwen 分段](../../../../2026-12-22/highlightjev/highlightjev_svh_qwen35_semantic_partition7_protocol_2026-11-26.md)

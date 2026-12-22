@@ -33,6 +33,6 @@
 - 续接目录：`$ZEROSHOT_ARTIFACT_ROOT/revalue_value_qvqv100_v2_2_parallel_2026-11-02`。
 - 源码：`experiments/revalue_value_ablation_v2_2_parallel/`。
 - 准备/交接收据：`comparisons/qwen_direct/value_qvqv100_v2_2_parallel_preparation_2026-11-02/`。
-- 完整结果：`docs/revalue_value_qvqv100_v2_2_parallel_results_2026-11-02.md`。
+- 完整结果：`docs/archive/2026-12-22/revalue/revalue_value_qvqv100_v2_2_parallel_results_2026-11-02.md`。
 
 执行前完成账本并发、稀疏失败评价、调度预算和交接边界的CPU测试及源码审查，冻结后再启动。没有推送、模型或依赖变更，也不修改原预测和失败记录。

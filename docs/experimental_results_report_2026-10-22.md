@@ -285,6 +285,6 @@ TVSum、MR.HiSum、QFVS 的 No 输出比例分别约 93.19%、91.30%、99.54%，
 | QFVS 最终机器结果与对照 | evaluation.json（本地资料：`$ZEROSHOT_ARTIFACT_ROOT/reze_qfvs_pilot4_v1/evaluation.json`）、[诊断报告](reze_qfvs_analysis_2026-10-20.md) |
 | TVSum / MR.HiSum 完成核验及摘要诊断 | analysis.json（本地资料：`$ZEROSHOT_ARTIFACT_ROOT/analyses/reze_transfer_2026-10-22/analysis.json`）、[分析脚本](../scripts/analyze_reze_transfer_results.py) |
 | 更详细的原因分析与适配依据 | [跨数据集分析](reze_cross_dataset_results_analysis_2026-10-22.md) |
-| 无成绩项目的状态 | SVHighlights 状态指针（本地资料：`reze_svhighlights_current_run.local.json`）、[TVHighlights 数据核查](tvhighlights_download_2026-10-21.md) |
+| 无成绩项目的状态 | SVHighlights 状态指针（本地资料：`reze_svhighlights_current_run.local.json`）、[TVHighlights 数据核查](archive/2026-12-22/early/tvhighlights_download_2026-10-21.md) |
 
 已发布的详细报告与归档使用仓库内链接；未附的原始运行产物及实现依赖标注为本地资料。机器路径使用发布约定中的来源别名。冻结预测、失败尝试、源码快照和原始报告保留原状。

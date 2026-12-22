@@ -75,7 +75,7 @@ $LONGVT_ARTIFACT_ROOT/env/inference/bin/python $ZEROSHOT_ARTIFACT_ROOT/revalue_d
 
 ## 文件入口
 
-- [完整协议v1.1](../../../../revalue_direct_verifier_plan_v1_1_2026-10-30.md)：schema、输入、检测指标、门槛及失败处理。
+- [完整协议v1.1](../../../2026-12-22/revalue/revalue_direct_verifier_plan_v1_1_2026-10-30.md)：schema、输入、检测指标、门槛及失败处理。
 - 实现代码（本地资料：`$MERIT_ROOT/experiments/revalue_verifier/README.md`）、准备包（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/revalue_verifier_preparation_2026-10-30/README.md`）。
 - [原ReVALUE方案](../../../../revalue_execution_plan_v3_2026-10-23.md)、[grounding主线](../../../../temporal_grounding_mainline_2026-10-29.md)、[REZE Direct base结果](../../../../reze_direct_grounding_qv100_results_2026-10-30.md)。
 

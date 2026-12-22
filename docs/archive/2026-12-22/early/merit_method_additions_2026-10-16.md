@@ -1,18 +1,18 @@
 # 基于 MERIT 的高光检测方法新增内容说明
 
-> 发布说明（2026-10-22）：保留原报告的日期、指标和结论；调整引用链接与机器路径。历史命令和本地资料不表示本仓库附带完整运行环境，详见[报告发布约定](report_publication_workflow.md)。
+> 发布说明（2026-10-22）：保留原报告的日期、指标和结论；调整引用链接与机器路径。历史命令和本地资料不表示本仓库附带完整运行环境，详见[报告发布约定](../../../report_publication_workflow.md)。
 
 日期：2026-10-16。
 
 2026-10-17 更新：本文保留完整方法的设计目标。近期执行优先级已调整为
-[复用 2s 记忆、先诊断读取与评分](highlight_memory_reader_plan_2026-10-17.md)，
+[复用 2s 记忆、先诊断读取与评分](../../../highlight_memory_reader_plan_2026-10-17.md)，
 D0 在该轮仅作外部参照；四类 cue、事件链、比较和回看待基础读取验证后分别测试。
 随后 R1 已完成 20 条纯记忆读取测试，结果为 25.55 mAP / 30.00 Hit@1，
-仍未超过 D0；实际检验范围见[运行结果](highlight_memory_reader_run_2026-10-17.md)。
+仍未超过 D0；实际检验范围见[运行结果](../../../highlight_memory_reader_run_2026-10-17.md)。
 
 按照当前方案，方法在 MERIT 的多键记忆检索和时序邻域扩展基础上，新增三项核心设计：**高光证据记忆、证据缺口驱动的回源查证、候选高光的价值比较**。四类 cue、事件证据图和预算控制共同服务于查询相关的高光排序。
 
-本文说明相对原 MERIT 和本项目已有适配增加了什么。已接通四类 cue、候选检索、查证和比较的 20 条工程流程；当前运行与验证边界见[小规模测试报告](highlight_evidence_pilot_2026-10-16.md)。下文区分设计目标与已实现范围。
+本文说明相对原 MERIT 和本项目已有适配增加了什么。已接通四类 cue、候选检索、查证和比较的 20 条工程流程；当前运行与验证边界见[小规模测试报告](../../../highlight_evidence_pilot_2026-10-16.md)。下文区分设计目标与已实现范围。
 
 ## 1. 方法继承了什么
 
@@ -157,9 +157,9 @@ flowchart LR
 
 ## 相关材料
 
-- [完整研究方案](highlight_evidence_research_2026-10-16.md)
-- [原 MERIT 的 QVHighlights 适配](merit_qvhighlights_adaptation.md)
-- [M0/D0/H1 实现与实验结果](merit_hd_adapter_implementation_2026-10-16.md)
-[- 四类 cue 配置](../configs/highlight_value_schema.example.json)
-[- 新模块原型与运行说明](../experiments/highlight_evidence/README.md)
-- [本地 MERIT 论文](../papers/MERIT_2608.07663v2.pdf)
+- [完整研究方案](../../../highlight_evidence_research_2026-10-16.md)
+- [原 MERIT 的 QVHighlights 适配](../../../merit_qvhighlights_adaptation.md)
+- [M0/D0/H1 实现与实验结果](../../../merit_hd_adapter_implementation_2026-10-16.md)
+[- 四类 cue 配置](../../../../configs/highlight_value_schema.example.json)
+[- 新模块原型与运行说明](../../../../experiments/highlight_evidence/README.md)
+- [本地 MERIT 论文](../../../../papers/MERIT_2608.07663v2.pdf)

@@ -1,0 +1,17 @@
+# 组会材料
+
+[文档索引](../README.md) · [演示文稿目录](../presentations/) · [历史归档](../archive/README.md)
+
+## 2026 年 12 月 22 日 · 选中了高光，为什么还会剪掉结果？
+
+[汇报讲稿](../highlightjev_weekly_progress_2026-12-15_to_2026-12-22.md) · [一页摘要 PDF](../presentations/HighlightJEV_组会摘要_2026-12-15至12-22.pdf) · [实验数据备查](2026-12-22_实验数据备查.md)
+
+本次用体育、访谈和长片对照拆开看选片与剪辑边界。参与访谈独立核听的同学请直接阅读[核听说明](../../experiments/jev_frontiercut/interview_citation_listen_1222.md)，避免提前看到实验结论。
+
+## 往期汇报
+
+| 会议日期 | 主题 | 材料 |
+| --- | --- | --- |
+| 12 月 15 日 | 整段价值、细看预算与关键两秒 | [讲稿](../highlightjev_weekly_progress_2026-12-08_to_2026-12-15.md) · [PDF](../presentations/HighlightJEV_组会汇报_2026-12-08至12-15.pdf) · [PPT](../presentations/HighlightJEV_组会汇报_2026-12-08至12-15.pptx) · [研究问题](2026-12-15_研究问题摘要.md) |
+| 12 月 3 日 | 全场音量、解说和事件复评 | [讲稿](../highlightjev_weekly_progress_2026-11-26_to_2026-12-03.md) · [PDF](../presentations/HighlightJEV_组会汇报_2026-11-26至12-03.pdf) · [PPT](../presentations/HighlightJEV_组会汇报_2026-11-26至12-03.pptx) · [问答](2026-12-03_组会问答与待验证事项.md) |
+| 11 月 26 日 | 六阶段流程与三库初步验证 | [讲稿](../highlightjev_weekly_progress_2026-11-17_to_2026-11-26.md) · [完整流程 PPT](../presentations/HighlightJEV_组会汇报_2026-11-17至11-26_完整流程版.pptx) · [问题与回应](2026-11-26_师姐提问与后续回应.md) |

@@ -28,7 +28,7 @@
 
 控制器PID：15176；原GPU worker29742及0/2/3卡保持运行，无重新加载。准备时已有36次请求预留，均保留。
 
-完整范围与源码冻结：[scope_manifest](../comparisons/qwen_direct/value_qvqv20_32b_v1_2_scope_2026-11-03/scope_manifest.json)。
+完整范围与源码冻结：[scope_manifest](../../../../comparisons/qwen_direct/value_qvqv20_32b_v1_2_scope_2026-11-03/scope_manifest.json)。
 
 结果将自动保存到`docs/revalue_value_qvqv20_32b_v1_2_results_2026-11-03.md`。
 

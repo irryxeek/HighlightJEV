@@ -49,7 +49,7 @@ R2 的固定候选实验只验证局部机制；只有 R3 覆盖 A/B/C/D 的端�
 | REZE Agent 代码 | reze_agent_v2 目录目前只有 V1 候选对照；无完整事实卡、观察器、D 和四态闭环 | 新建独立 ReVALUE 模块，保留旧实现及快照 |
 | MERIT 原型 | 已有事实/关系验证、四态比较、有界观察等代码 | 逐项适配和测试，不能按文件存在宣布完整接入 |
 
-历史指标入口：[QV 全量报告](reze_fullval_results_2026-10-20.md)、[跨数据集报告](experimental_results_report_2026-10-22.md)、[QFVS 全量协议](reze_qfvs_full_validation_2026-10-23.md)。
+历史指标入口：[QV 全量报告](reze_fullval_results_2026-10-20.md)、[跨数据集报告](experimental_results_report_2026-10-22.md)、[QFVS 全量协议](archive/2026-12-22/reze/reze_qfvs_full_validation_2026-10-23.md)。
 
 本次核验使用的正式产物路径以 ZEROSHOT_ARTIFACT_ROOT 为根：
 - reze_agent_v2_v1_explore100/results/REPORT.md 与 decision.json；

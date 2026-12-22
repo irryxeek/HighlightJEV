@@ -53,13 +53,13 @@ F-local和FV-local最新一轮720/720请求完成，两个worker退出，零重�
 - D也使用详细的五维高光选择标准，并非“不判断价值”；它只是没有预先生成的文字记忆。
 - D最终读取全部密集帧，F/FV最终读取旧稀疏选择帧与文字。二者是不同上下文成本的系统比较，不是同视觉token条件的纯记忆消融。总成本还须计入建库。
 
-依据：[最新结果](revalue_tvsum_fact_local_40v_results_2026-11-07.md)、[执行与固定条件](archive/reports/2026-11/revalue-tvsum/evidence-checks/revalue_tvsum_fact_local_40v_execution_2026-11-07.md)、[旧V读取诊断](revalue_tvsum_value_read_40v_diagnosis_2026-11-07.md)。
+依据：[最新结果](../../../revalue_tvsum_fact_local_40v_results_2026-11-07.md)、[执行与固定条件](../../reports/2026-11/revalue-tvsum/evidence-checks/revalue_tvsum_fact_local_40v_execution_2026-11-07.md)、[旧V读取诊断](../../../revalue_tvsum_value_read_40v_diagnosis_2026-11-07.md)。
 
 ### 2.2 不要将不同版本混为一轮
 
 早期稀疏记忆的全50汇总已完成：F-relative 54.0501、FV-relative 53.1028。原val10复用，另外40条是原official train上的零样本开发实验，不能称官方test50。后续稀疏F读取对照在这40条上从52.6220到54.4187，区间跨0。现在的1fps F-local40是新版本，不能把不同采样、提示和阶段的均值差简单归因于1fps。
 
-详细价值提示的原40视频计划曾由用户改为1fps、先10条；中止前实际尝试110次，两臂各只完成6条选择，另外34条使用B0回退。其全分母detail−brief为−0.9020pp，不能将该部分运行误写为完整40条提示消融，也不能据此确认提示细化有效或无效。见[部分运行与完整分母报告](revalue_tvsum_value_detail_results_2026-11-06.md)。当前有详细价值模块的组合实验，尚未确认“提示细化本身”的贡献。
+详细价值提示的原40视频计划曾由用户改为1fps、先10条；中止前实际尝试110次，两臂各只完成6条选择，另外34条使用B0回退。其全分母detail−brief为−0.9020pp，不能将该部分运行误写为完整40条提示消融，也不能据此确认提示细化有效或无效。见[部分运行与完整分母报告](../../../revalue_tvsum_value_detail_results_2026-11-06.md)。当前有详细价值模块的组合实验，尚未确认“提示细化本身”的贡献。
 
 ## 3. 事实、价值和输出三个环节的瓶颈
 
@@ -120,7 +120,7 @@ F-local的113个“当前上下文没有局部事实”的建议中，**104个�
 
 QFVS的Uniform来自全片网格，而新模型受84候选池约束；4个源视频不能当40个独立视频。Mr.HiSum有60/190个F-read建议完全不进入最终KTS摘要，Constant F1=56.0692涉及恒定分数与背包选择，**不是均匀时间选片更懂视频**。QV的IoU错误只是筛查代理；“符合query”“区间边界准确”“更值得观看”是不同判断。
 
-依据：[QFVS](revalue_qfvs_memory_read_results_2026-11-06.md)、[Mr.HiSum结果](revalue_mrhisum_memory_read_results_2026-11-06.md)、[Mr.HiSum诊断](revalue_mrhisum_memory_diagnosis_2026-11-07.md)、[QV verifier](revalue_value_qvqv100_v2_4_results_2026-11-02.md)。
+依据：[QFVS](../../../revalue_qfvs_memory_read_results_2026-11-06.md)、[Mr.HiSum结果](../../../revalue_mrhisum_memory_read_results_2026-11-06.md)、[Mr.HiSum诊断](../../../revalue_mrhisum_memory_diagnosis_2026-11-07.md)、[QV verifier](../../../revalue_value_qvqv100_v2_4_results_2026-11-02.md)。
 
 ## 5. 下一步：先验证候选级价值核查，再决定是否修正结果
 

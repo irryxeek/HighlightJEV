@@ -2,7 +2,7 @@
 
 日期：2026-10-26。状态：**规划完成，尚未实现或启动本文的新实验。**
 
-本计划接续[来源绑定修复与单帧验证结果](revalue_frame_grounding_repair_results_2026-10-26.md)，细化[现阶段方案](revalue_current_experiment_plan_2026-10-26.md)的最小对照阶段；[总体设计 v3](revalue_execution_plan_v3_2026-10-23.md)、历史冻结协议、预测及停止决定继续保留。
+本计划接续[来源绑定修复与单帧验证结果](../../../revalue_frame_grounding_repair_results_2026-10-26.md)，细化[现阶段方案](../../../revalue_current_experiment_plan_2026-10-26.md)的最小对照阶段；[总体设计 v3](../../../revalue_execution_plan_v3_2026-10-23.md)、历史冻结协议、预测及停止决定继续保留。
 
 按用户要求，由临时实验规划子代理 `experiment_agent` 独立审查设计，主代理核对代码、账本并整理。本机未找到已安装的 `experiment-agent` 定义，因此这里使用临时角色，不代表调用了同名已安装插件或技能。
 
@@ -156,4 +156,4 @@ R3 的接口与 CPU 夹具可继续完善。真实 F_once / F_loop 的 A/B/C/D �
 
 本次只完成规划及子代理审阅，保存本文并同步本地发布目录、README 和文档索引。没有修改实验源码、启动 GPU、生成新预测、运行新测试或 Git 推送。原 `AGENTS.md` 和历史冻结计划保留不变。
 
-主要依据：[最新修复结果](revalue_frame_grounding_repair_results_2026-10-26.md)、[离线诊断](revalue_r2_offline_diagnosis_2026-10-26.md)、[现阶段方案](revalue_current_experiment_plan_2026-10-26.md)。机器依据为 `$ZEROSHOT_ARTIFACT_ROOT/revalue_frame_grounding_v1_2026-10-26/review/memory_overhead.json`、同运行的 `binding_audit/`，以及父 R2 的 `R2/ledger.json`；这些本地产物未因本文同步而上传。
+主要依据：[最新修复结果](../../../revalue_frame_grounding_repair_results_2026-10-26.md)、[离线诊断](../../../revalue_r2_offline_diagnosis_2026-10-26.md)、[现阶段方案](../../../revalue_current_experiment_plan_2026-10-26.md)。机器依据为 `$ZEROSHOT_ARTIFACT_ROOT/revalue_frame_grounding_v1_2026-10-26/review/memory_overhead.json`、同运行的 `binding_audit/`，以及父 R2 的 `R2/ledger.json`；这些本地产物未因本文同步而上传。

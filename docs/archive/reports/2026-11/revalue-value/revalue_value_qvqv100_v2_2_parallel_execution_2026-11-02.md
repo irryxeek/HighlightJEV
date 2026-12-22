@@ -26,7 +26,7 @@
 
 - [调度补充协议](revalue_value_qvqv100_v2_2_parallel_amendment_2026-11-02.md)
 - 当前运行：`$ZEROSHOT_ARTIFACT_ROOT/revalue_value_qvqv100_v2_2_parallel_2026-11-02`
-- 完成结果：`docs/revalue_value_qvqv100_v2_2_parallel_results_2026-11-02.md`（完成后生成）。
+- 完成结果：`docs/archive/2026-12-22/revalue/revalue_value_qvqv100_v2_2_parallel_results_2026-11-02.md`（完成后生成）。
 - 准备/交接记录：`$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_v2_2_parallel_preparation_2026-11-02`
 - manifest SHA256：`188e337053b782afa414d8a4445c64b59b8a37281fbf3640d7d1098bc3b517ac`
 - 本文件是启动快照，当前状态以新运行目录status.json、ledger.json及终态收据为准。

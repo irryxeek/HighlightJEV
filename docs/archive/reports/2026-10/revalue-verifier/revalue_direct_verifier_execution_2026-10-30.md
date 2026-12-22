@@ -10,11 +10,11 @@
 
 58个无效输出中，39个query直接证据并非全部片内，11个事实引用缺失或重复，其余8个属于query引文或事实/边界区域约束问题。全部139个响应正常stop，没有输出长度截断；这些契约失败不能写成OOM或重试失败。
 
-完整[结果报告](../../../../revalue_direct_verifier_results_2026-10-30.md)与归档（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/revalue_verifier_v1_1_2026-10-30/README.md`）已生成。最终ledger SHA256：`dd00c703ba9b2b06ce17686484bd2b7a9f42134744a7a24644a43bec8d372cb8`。本轮不扩大运行、不修改既有预测，未推送远程。
+完整[结果报告](../../../2026-12-22/revalue/revalue_direct_verifier_results_2026-10-30.md)与归档（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/revalue_verifier_v1_1_2026-10-30/README.md`）已生成。最终ledger SHA256：`dd00c703ba9b2b06ce17686484bd2b7a9f42134744a7a24644a43bec8d372cb8`。本轮不扩大运行、不修改既有预测，未推送远程。
 
 ## 授权与冻结
 
-用户在原会话明确回复“启动验证”，执行此前已审查的[固定协议 v1.1](../../../../revalue_direct_verifier_plan_v1_1_2026-10-30.md)。授权已绑定 manifest；原未授权收据与 CPU 准备快照保留。
+用户在原会话明确回复“启动验证”，执行此前已审查的[固定协议 v1.1](../../../2026-12-22/revalue/revalue_direct_verifier_plan_v1_1_2026-10-30.md)。授权已绑定 manifest；原未授权收据与 CPU 准备快照保留。
 
 - 启动时间：2026-10-30 19:46:07（北京时间）。
 - 固定范围：原 QV100 的 139 个有效 REZE Direct 区间；原预测、排序和边界不变。
@@ -50,7 +50,7 @@ ARS 账本已记录本次原话授权和启动；一次账本工具调用因 `co
 
 完成后自动生成：
 
-- `docs/revalue_direct_verifier_results_2026-10-30.md`：完整计数、筛查指标、状态/价值分布、预设门槛、成本与结论限制。
+- `docs/archive/2026-12-22/revalue/revalue_direct_verifier_results_2026-10-30.md`：完整计数、筛查指标、状态/价值分布、预设门槛、成本与结论限制。
 - `comparisons/qwen_direct/revalue_verifier_v1_1_2026-10-30/`：输入、原始输出、引用失败、源码、账本、退出收据与 CPU 评价；帧数组和模型保留 SSD，不复制。
 - 原运行目录 `cpu_finalizer_complete.json` 或 `cpu_finalizer_failure.json`：CPU 收尾最终状态。
 

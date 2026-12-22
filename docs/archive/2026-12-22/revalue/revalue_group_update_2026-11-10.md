@@ -17,6 +17,6 @@
 
 ## 汇报材料
 
-- [十页可编辑PPT](presentations/ReVALUE_组会汇报_2026-11-10.pptx)
-- [逐页讲稿](presentations/revalue_weekly_highlight_20261110/notes/total.md)
-- [页面源文件与验证](presentations/revalue_weekly_highlight_20261110/README.md)
+- [十页可编辑PPT](../../../presentations/ReVALUE_组会汇报_2026-11-10.pptx)
+- [逐页讲稿](../../../presentations/revalue_weekly_highlight_20261110/notes/total.md)
+- [页面源文件与验证](../../../presentations/revalue_weekly_highlight_20261110/README.md)

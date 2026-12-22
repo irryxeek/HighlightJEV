@@ -57,6 +57,6 @@ GPU 必须无计算进程、显存低于 512 MiB、利用率低于 5%，且 PCI/
 - 开发源码：$MERIT_ROOT/experiments/revalue_value_ablation_v2_1
 - 准备记录：$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_v2_1_preparation_2026-11-01
 - 完成归档：$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_v2_1_2026-11-01
-- 完成报告：$MERIT_ROOT/docs/revalue_value_qvqv100_v2_1_results_2026-11-01.md
+- 完成报告：$MERIT_ROOT/docs/archive/2026-12-22/revalue/revalue_value_qvqv100_v2_1_results_2026-11-01.md
 
 后台 CPU 收尾器自动生成本轮评价、修复前后比较和归档；失败不重复运行。准备或排队不称为已有实验效果。

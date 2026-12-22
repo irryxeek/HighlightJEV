@@ -2,7 +2,7 @@
 
 > 发布说明（2026-10-22）：保留原报告的日期、指标和结论；调整引用链接与机器路径。历史命令和本地资料不表示本仓库附带完整运行环境，详见[报告发布约定](report_publication_workflow.md)。
 
-记录日期：2026-10-22（北京时间）。本轮继续 MR.HiSum 后的跨数据集测试，选择已完整下载的 **TVSum 50 条视频**。TVSum 与 TVHighlights 是两个数据集；后者仍只有论文及补充资料，见[核查记录](tvhighlights_download_2026-10-21.md)。
+记录日期：2026-10-22（北京时间）。本轮继续 MR.HiSum 后的跨数据集测试，选择已完整下载的 **TVSum 50 条视频**。TVSum 与 TVHighlights 是两个数据集；后者仍只有论文及补充资料，见[核查记录](archive/2026-12-22/early/tvhighlights_download_2026-10-21.md)。
 
 ## 当前状态
 

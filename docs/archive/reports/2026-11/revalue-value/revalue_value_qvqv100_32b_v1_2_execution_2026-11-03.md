@@ -39,7 +39,7 @@
 - CPU审查（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_32b_v1_2_preparation_2026-11-03/runner_review.md`）
 - CPU测试收据（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_32b_v1_2_preparation_2026-11-03/cpu_test_receipt.json`）
 - 运行目录：`$ZEROSHOT_ARTIFACT_ROOT/revalue_value_qvqv100_32b_v1_2_2026-11-03`
-- 结束后结果报告：`docs/revalue_value_qvqv100_32b_v1_2_results_2026-11-03.md`（生成前不是已完成结果）
+- 结束后结果报告：`docs/archive/2026-12-22/revalue/revalue_value_qvqv100_32b_v1_2_results_2026-11-03.md`（生成前不是已完成结果）
 - 结束后完整归档：`comparisons/qwen_direct/value_qvqv100_32b_v1_2_2026-11-03`
 
 调度PID28562，CPU收尾PID28563，模型worker PID29742；PID仅作启动快照，实际归属以运行目录收据和创建时间核对。

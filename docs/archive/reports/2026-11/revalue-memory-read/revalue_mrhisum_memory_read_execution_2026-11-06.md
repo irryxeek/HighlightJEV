@@ -37,7 +37,7 @@ Mr.HiSum使用原生5秒建议网格、完整1秒分数导出，再评价mAP50�
 ## 产物和查询进度
 
 - [正式协议](revalue_mrhisum_memory_read_protocol_2026-11-06.md)。
-- [当前价值提示说明](../../../../highlight_value_prompt_current_2026-11-06.md)。
+- [当前价值提示说明](../../../2026-12-22/highlightjev/highlight_value_prompt_current_2026-11-06.md)。
 - 运行目录：`$ZEROSHOT_ARTIFACT_ROOT/revalue_mrhisum_memory_read_40v_27b_v1_2026-11-06`。
 - 进度：`status.json`、`ledger.json`、`heartbeat.json`；日志：`worker_0/worker.log`。
 - 自动收尾产物：`evaluation.json`、`complete.json`、`report.md`，以及项目`docs/revalue_mrhisum_memory_read_results_2026-11-06.md`。这些结果尚未完成，不把预计路径当已有结果。

@@ -33,4 +33,4 @@
 
 `comparison.json` SHA256：`8a11923a70d5515252a4f9dfa23522be303c3d3db63c920f8a14f54a329d5c19`。
 
-原方案与执行配置见[全量验证执行记录](reze_qfvs_full_validation_2026-10-23.md)。原运行、失败记录、开发结果和模型文件保持不变。
+原方案与执行配置见[全量验证执行记录](archive/2026-12-22/reze/reze_qfvs_full_validation_2026-10-23.md)。原运行、失败记录、开发结果和模型文件保持不变。

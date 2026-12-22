@@ -1,12 +1,12 @@
 # TVSum 与 MR.HiSum 下载记录
 
-> 发布说明（2026-10-22）：保留原报告的日期、指标和结论；调整引用链接与机器路径。历史命令和本地资料不表示本仓库附带完整运行环境，详见[报告发布约定](report_publication_workflow.md)。
+> 发布说明（2026-10-22）：保留原报告的日期、指标和结论；调整引用链接与机器路径。历史命令和本地资料不表示本仓库附带完整运行环境，详见[报告发布约定](../../../report_publication_workflow.md)。
 
 日期：2026-10-20；名称纠正：2026-10-21。
 
 **纠正：用户要求的 `tvhighlight` 指 TVHighlights。此前将其暂按 TVSum 处理是错误的名称映射。** 本文的 50 条视频属于 TVSum，不能计为 TVHighlights 下载完成。TVSum 已有文件保留；TVHighlights 的论文与补充材料已下载，视频和标注尚未取得，见[独立核查记录](tvhighlights_download_2026-10-21.md)。`mr.sum` 仍按此前的 MR.HiSum 范围执行。
 
-**TVSum 全部视频与标注已下载并检查；MR.HiSum 全量官方标注已下载，原视频范围为官方测试集 2,000 条。** 首轮取得 1,872 条，75 条补试于 2026-10-21 10:12 CST 完成，新增取得 19 条。合计 **1,891 条**，其中 **1,888 条**通过基础媒体和时长检查、3 条需时长复核；109 条未取得。合并数量见本机路径入口（本地资料：`tvsum_mrhisum_download.local.json`）中的 `MR.HiSum.live_status`，指向数据根目录的 `availability.json`；原 `raw/status.json` 保留首轮结果。后续已启动[固定 100 条 REZE 测试](archive/reports/2026-10/reze-cross-dataset/reze_mrhisum_execution_2026-10-21.md)。
+**TVSum 全部视频与标注已下载并检查；MR.HiSum 全量官方标注已下载，原视频范围为官方测试集 2,000 条。** 首轮取得 1,872 条，75 条补试于 2026-10-21 10:12 CST 完成，新增取得 19 条。合计 **1,891 条**，其中 **1,888 条**通过基础媒体和时长检查、3 条需时长复核；109 条未取得。合并数量见本机路径入口（本地资料：`tvsum_mrhisum_download.local.json`）中的 `MR.HiSum.live_status`，指向数据根目录的 `availability.json`；原 `raw/status.json` 保留首轮结果。后续已启动[固定 100 条 REZE 测试](../../reports/2026-10/reze-cross-dataset/reze_mrhisum_execution_2026-10-21.md)。
 
 ## 来源与范围
 
@@ -112,4 +112,4 @@ PYTHONPATH=$SHARED_DATA_ROOT/pdr_mem/tools/qfvs_inspection \
 
 运行依赖：Python 3.10、yt-dlp 2026.08.19、yt-dlp-ejs 0.8.0、Node 24.21.0、Decord 0.6.0、FFprobe 4.4.2；H5 检查使用已有独立目录的 h5py 3.15.1。EJS 单独安装在 SSD 工具目录，未升级推理环境。安装声明见 `pyproject.toml` 的 `download` 可选依赖；Node、FFmpeg/FFprobe 需另行提供。
 
-新增脚本通过 Ruff；H.264/AV1 选择回归测试通过（`python -m pytest tests/test_dataset_downloads.py -q`），systemd 配置检查通过。下载阶段未启动模型推理；2026-10-21 用户另行要求的 MR.HiSum 推理见[独立执行记录](archive/reports/2026-10/reze-cross-dataset/reze_mrhisum_execution_2026-10-21.md)。
+新增脚本通过 Ruff；H.264/AV1 选择回归测试通过（`python -m pytest tests/test_dataset_downloads.py -q`），systemd 配置检查通过。下载阶段未启动模型推理；2026-10-21 用户另行要求的 MR.HiSum 推理见[独立执行记录](../../reports/2026-10/reze-cross-dataset/reze_mrhisum_execution_2026-10-21.md)。

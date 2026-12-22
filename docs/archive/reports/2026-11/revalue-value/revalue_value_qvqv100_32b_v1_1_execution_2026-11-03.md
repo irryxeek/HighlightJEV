@@ -41,7 +41,7 @@
 - 运行器审查（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_32b_v1_1_preparation_2026-11-03/runtime_source_review.md`）
 - 启动与初始预测收据（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_32b_v1_1_preparation_2026-11-03/inference_started_receipt.json`）
 - 实时运行目录：`$ZEROSHOT_ARTIFACT_ROOT/revalue_value_qvqv100_32b_v1_1_2026-11-03`。
-- 完成后预计报告：`docs/revalue_value_qvqv100_32b_v1_1_results_2026-11-03.md`；本快照尚未生成。
+- 完成后预计报告：`docs/archive/2026-12-22/revalue/revalue_value_qvqv100_32b_v1_1_results_2026-11-03.md`；本快照尚未生成。
 - manifest SHA256：`f315fea1ecc382d23de48de0a4cc02f27cf8862579ba4facff583cc715f9714a`。
 - 旧v1 ledger SHA256：`f8b4245fd86bf804d1b13e6c4d21b2bdfb9b9e48ce3f469d46de79d9ba7eb7d3`。
 

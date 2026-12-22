@@ -2,7 +2,7 @@
 
 检验以通用视觉语言模型缩短候选边界，能否改善 Valen 高光复评。在已封存的新增 14 场中，每种运动按源视频哈希取一场，固定 7 场、每场 6 个 Direct 峰值。先冻结源、预测与时间轴，不读取人工标签。原 Direct 和固定三格复评全部复用。
 
-该方案完成 CPU 准备后停止，未启动 GPU 推理。随后在同七场改做[全片语义分段](../../../../../highlightjev_svh_qwen35_semantic_partition7_protocol_2026-11-26.md)。
+该方案完成 CPU 准备后停止，未启动 GPU 推理。随后在同七场改做[全片语义分段](../../../../2026-12-22/highlightjev/highlightjev_svh_qwen35_semantic_partition7_protocol_2026-11-26.md)。
 
 ## 分段与对照
 

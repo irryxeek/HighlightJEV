@@ -11,7 +11,7 @@
 3. 当前模块是 **单区间 verifier**：用 query 相关度、五类价值证据和边界检查筛查 Direct 的潜在错误。第一阶段只验证能否发现反例和控制误报，不改区间、不重排、不新增回看。
 4. 用户原话“启动验证”已经授权冻结的 v1.1 运行，授权已写入实时 `authorization.json`，无需再次询问同一轮许可。它不授权新版本、额外请求、重试或扩大样本。
 
-依据：[grounding 主线](temporal_grounding_mainline_2026-10-29.md)、[当前协议](revalue_direct_verifier_plan_v1_1_2026-10-30.md)、[启动记录](archive/reports/2026-10/revalue-verifier/revalue_direct_verifier_execution_2026-10-30.md)。旧文档的制定时状态保留为历史快照。
+依据：[grounding 主线](../../../temporal_grounding_mainline_2026-10-29.md)、[当前协议](revalue_direct_verifier_plan_v1_1_2026-10-30.md)、[启动记录](../../reports/2026-10/revalue-verifier/revalue_direct_verifier_execution_2026-10-30.md)。旧文档的制定时状态保留为历史快照。
 
 ## 2. 已确认事实：基线结果
 
@@ -28,7 +28,7 @@ REZE Direct QV100 已完成 100 次请求，98 条有有效区间，共 **139 �
 
 REZE Direct 使用 Qwen3-VL-8B-Instruct BF16，整视频2 FPS，实际242–300帧；greedy、128输出token、最多保留10个完整区间。视觉尺寸、采样相位和保序分数是本地重建约定，不能声称严格复现论文成绩。生成序号导出分数 `1/(rank+1)` 不是模型置信度。
 
-来源：[REZE Direct 完整结果](reze_direct_grounding_qv100_results_2026-10-30.md)。原自定义 QV20 grounding 的70%/50%来自不同样本，不应与本轮100条直接作提升对照。更早的整表同分、时间键、单目标评分实验属于机制诊断，不能算新 grounding 成绩。
+来源：[REZE Direct 完整结果](../../../reze_direct_grounding_qv100_results_2026-10-30.md)。原自定义 QV20 grounding 的70%/50%来自不同样本，不应与本轮100条直接作提升对照。更早的整表同分、时间键、单目标评分实验属于机制诊断，不能算新 grounding 成绩。
 
 ## 3. 已确认事实：正在执行的 verifier
 
@@ -163,7 +163,7 @@ REZE Direct 使用 Qwen3-VL-8B-Instruct BF16，整视频2 FPS，实际242–300�
 
 CPU finalizer已在运行，等待终态收据，最多等待4500秒。它只调用一次冻结评价器，CUDA不可见；异常则写失败收据，不自动重试、重启推理或终止模型。完成后预期生成：
 
-- `$MERIT_ROOT/docs/revalue_direct_verifier_results_2026-10-30.md`
+- `$MERIT_ROOT/docs/archive/2026-12-22/revalue/revalue_direct_verifier_results_2026-10-30.md`
 - `$MERIT_ROOT/comparisons/qwen_direct/revalue_verifier_v1_1_2026-10-30/`
 - run下 `prediction_freeze.json`、`evaluation.json`、`candidate_audit.csv`、`evaluation_complete.json`、`cpu_finalizer_complete.json`；失败时查 `cpu_finalizer_failure.json`。
 
@@ -213,7 +213,7 @@ ARS来源为 `$WORKSPACE_PARENT/.codex/skills/academic-research-suite/SKILL.md` 
 ```text
 请接续 $MERIT_ROOT 的当前 ReVALUE grounding 任务。
 
-先完整读取 $MERIT_ROOT/docs/handoff_revalue_verifier_2026-10-30.md，
+先完整读取 $MERIT_ROOT/docs/archive/2026-12-22/revalue/handoff_revalue_verifier_2026-10-30.md，
 再按需读取其中的冻结协议、运行收据和 academic-research-suite 技能。
 当前base是REZE Direct协议重建，任务是单区间verifier反例筛查，主线是grounding而不是排序。
 

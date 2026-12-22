@@ -48,7 +48,7 @@ C 只用原 E_memory 的活动 items，按 `(不含观察锚点, 最小锚点, �
 "$INFERENCE_PYTHON" experiments/revalue/memory_compaction_probe.py \
   --run "$ZEROSHOT_ARTIFACT_ROOT/revalue_memory_compaction_v1_2026-10-26" \
   --grounding-run "$ZEROSHOT_ARTIFACT_ROOT/revalue_frame_grounding_v1_2026-10-26" \
-  --protocol "$MERIT_ROOT/docs/revalue_memory_compaction_protocol_2026-10-26.md"
+  --protocol "$MERIT_ROOT/docs/archive/2026-12-22/revalue/revalue_memory_compaction_protocol_2026-10-26.md"
 ```
 
 冻结协议、源码快照、模型/tokenizer 版本、父记录哈希、23 条角色和 14 份视图。写出逐视图审计、兼容性收据、内容统计、成本和继续/停止决定。P0 的新模型调用、GPU 服务时间与新增 HD 预测均为 0，复用观察的历史成本另列。

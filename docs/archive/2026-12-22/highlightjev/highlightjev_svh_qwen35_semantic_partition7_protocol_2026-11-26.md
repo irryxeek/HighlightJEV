@@ -16,7 +16,7 @@
 
 至多 7 次 Qwen 生成与 42 次 Valen 复评，单空闲 GPU 顺序执行。Qwen 每次至多 14,000 输入 token 和 2,048 输出 token。Valen 沿用 16,384 逻辑 token 上限。预测封存后读取标注和计算指标。
 
-本地全片语义分段运行器 `$MERIT_ROOT/diagnostics/svh_qwen_semantic_partition.py` · [原固定三格消融](artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/report.md)
+本地全片语义分段运行器 `$MERIT_ROOT/diagnostics/svh_qwen_semantic_partition.py` · [原固定三格消融](../../../artifacts/highlightjev_valen_m3_independent_ablation_svh_extend14_2026-11-26/report.md)
 
 ## 帧锚定修订
 
@@ -28,4 +28,4 @@
 
 首批部分响应在列举视觉短语时触达输出上限。对已启动的 56 批次保留全部原始响应，在 Valen 评分和读取标签前用统一 CPU 规则保留已完成的合法前缀条目。截断处和遗漏区域单列。原帧的语义含义以逐帧抽查为参考。
 
-本地帧锚定分段运行器 `$MERIT_ROOT/diagnostics/svh_qwen_segment_evidence.py` · 本地 CPU 前缀提取 `$MERIT_ROOT/diagnostics/svh_qwen_segment_recover.py` · [分界帧抽查](artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/boundary_visual_audit.md) · [七场结果](artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/report.md)
+本地帧锚定分段运行器 `$MERIT_ROOT/diagnostics/svh_qwen_segment_evidence.py` · 本地 CPU 前缀提取 `$MERIT_ROOT/diagnostics/svh_qwen_segment_recover.py` · [分界帧抽查](../../../artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/boundary_visual_audit.md) · [七场结果](../../../artifacts/highlightjev_svh_qwen35_semantic_partition7_2026-11-26/report.md)

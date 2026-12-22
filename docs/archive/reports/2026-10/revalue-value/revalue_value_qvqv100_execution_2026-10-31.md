@@ -61,7 +61,7 @@
 
 完成后预定生成：
 
-- 报告：`$MERIT_ROOT/docs/revalue_value_qvqv100_results_2026-10-31.md`。
+- 报告：`$MERIT_ROOT/docs/archive/2026-12-22/revalue/revalue_value_qvqv100_results_2026-10-31.md`。
 - 归档：`$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_v2_2026-10-31/`。
 
 [完整冻结协议](revalue_value_qvqv100_protocol_2026-10-31.md)。IoU 是错误代理，不是独立语义真值；原区间未修改，不能据此宣称 grounding 性能提升。此次未推送。

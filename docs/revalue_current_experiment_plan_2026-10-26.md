@@ -2,7 +2,7 @@
 
 整理日期：2026-10-26；结果核验时间：北京时间 11:35。本文汇总原始框架要求、已完成实验和下一步顺序，作为现阶段阅读入口。**本次为方案整理，未启动新实验。**
 
-总体设计继续以[执行方案 v3](revalue_execution_plan_v3_2026-10-23.md)为准，其已对照用户提供的《ReVALUE_高光检测框架与模块图解_原版优化.docx》。已完成 R2 按[修复协议 v3](revalue_r2_repair_protocol_v3_2026-10-26.md)解释。本文不修改历史协议、预测或停止决定；新增诊断对照在执行前另建版本、冻结配置与预算。
+总体设计继续以[执行方案 v3](revalue_execution_plan_v3_2026-10-23.md)为准，其已对照用户提供的《ReVALUE_高光检测框架与模块图解_原版优化.docx》。已完成 R2 按[修复协议 v3](archive/2026-12-22/revalue/revalue_r2_repair_protocol_v3_2026-10-26.md)解释。本文不修改历史协议、预测或停止决定；新增诊断对照在执行前另建版本、冻结配置与预算。
 
 ## 1. 当前目标与方法定位
 
@@ -209,6 +209,6 @@ c1473cf620361cf5ddda06ad36121fab3410f72a17522b15af66e1d2dd771882
 
 实现位于 `$ZEROSHOT_ROOT/experiments/revalue/`，本地 Git 发布副本为 `baselines/zeroshot/experiments/revalue/`。当前已有 R0/R1/R2 运行器及 A/B/C/D 基础契约；本方案新增的最小对照、R3 实验运行器和 R4 冻结协议不能视为已完成。
 
-参考入口：[R1 结果](revalue_r1_results_2026-10-25.md)、[R2 故障诊断](revalue_r2_diagnosis_2026-10-26.md)、[R2 修复启动记录](revalue_r2_repair_execution_2026-10-26.md)、[QFVS 全量结果](reze_qfvs_full_results_2026-10-25.md)、[数据集输入输出与指标](datasets_inputs_outputs_metrics_2026-10-22.md)。历史启动记录保留当时状态；现阶段完成情况以本文及不可变运行产物为准。
+参考入口：[R1 结果](revalue_r1_results_2026-10-25.md)、[R2 故障诊断](archive/2026-12-22/revalue/revalue_r2_diagnosis_2026-10-26.md)、[R2 修复启动记录](archive/2026-12-22/revalue/revalue_r2_repair_execution_2026-10-26.md)、[QFVS 全量结果](reze_qfvs_full_results_2026-10-25.md)、[数据集输入输出与指标](datasets_inputs_outputs_metrics_2026-10-22.md)。历史启动记录保留当时状态；现阶段完成情况以本文及不可变运行产物为准。
 
 **下一次执行从步骤一的离线诊断开始。** 在此之前，没有新增 R2、R3、R4 或全量验证任务。

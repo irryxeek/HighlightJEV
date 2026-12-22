@@ -71,5 +71,5 @@ CPU prepare 写入共享契约、完整两臂输入、schema/实际 token 数、
 
 原始运行：`$ZEROSHOT_ARTIFACT_ROOT/revalue_value_qvqv100_v2_2026-10-31/`。
 完成后归档：`$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_v2_2026-10-31/`。
-结果报告：`$MERIT_ROOT/docs/revalue_value_qvqv100_results_2026-10-31.md`。
+结果报告：`$MERIT_ROOT/docs/archive/2026-12-22/revalue/revalue_value_qvqv100_results_2026-10-31.md`。
 无 GPU 推理发生时，不预填结果报告或把队列称为已运行。CPU finalizer 单次执行，失败不自动重复评价。此次不推送。

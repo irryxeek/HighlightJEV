@@ -77,7 +77,7 @@ TVSum 原任务是视频摘要，标题可提供视频主题。例如教程的�
 
 主要评价 **AP 和 AUC**，检查逐片段评分对高光与非高光的区分能力，并报告类别与整体表现。论文的“无需人工标注训练”不表示没有人工测试真值：测试片段有人工标注。[原论文](https://openaccess.thecvf.com/content/CVPR2026/papers/Qiu_TVHighlights_LLM-Guided_Human-Free_Collaborative_Training_for_Video_Highlight_Detection_in_CVPR_2026_paper.pdf)
 
-截至本文整理时，本地只有论文和补充材料，尚无可用原始视频与标注，因此没有本项目的推理或评价结果。[数据获取记录](tvhighlights_download_2026-10-21.md)
+截至本文整理时，本地只有论文和补充材料，尚无可用原始视频与标注，因此没有本项目的推理或评价结果。[数据获取记录](archive/2026-12-22/early/tvhighlights_download_2026-10-21.md)
 
 ## 3. 本项目 REZE 的实际输入与读出
 
@@ -125,6 +125,6 @@ selected_shot_ids = [17, 83, 216, ...]
 | MR.HiSum | 官方 test 2,000 条中的可用 1,888 条；不是无缺失完整测试集 | [全量可用集报告](reze_mrhisum_full_execution_2026-10-21.md) |
 | QFVS | 4 条完整长视频、固定 4 查询已完成原基线；新概念提示结果尚未纳入汇总 | [原结果分析](reze_qfvs_analysis_2026-10-20.md)、[适配报告](reze_qfvs_adaptation_2026-10-22.md) |
 | SVHighlights | 部分视频可用，已接入评价；此前七场 REZE 计划启动失败，无有效指标 | [跨数据集执行记录](archive/reports/2026-10/reze-cross-dataset/reze_cross_dataset_2026-10-20.md) |
-| TVHighlights | 论文资料已保存；尚无本地视频与标注，无实验结果 | [获取记录](tvhighlights_download_2026-10-21.md) |
+| TVHighlights | 论文资料已保存；尚无本地视频与标注，无实验结果 | [获取记录](archive/2026-12-22/early/tvhighlights_download_2026-10-21.md) |
 
 已有实验结果、差异解释和后续适配判断见[跨数据集结果与分析](reze_cross_dataset_results_analysis_2026-10-22.md)。

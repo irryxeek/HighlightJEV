@@ -27,7 +27,7 @@
 | 合法的 405 个价值字段中 361 NA、0 unknown；61/81 条五项全 NA | 应核查“无关”与“相关但不可确认”是否混淆 | 89.14% 是价值漏检率，或 NA 必须被消除 |
 | 冻结时长规则 precision/recall/误报=77.50%/36.47%/16.67%，verifier 为 53.70%/34.12%/46.30% | 简单规则仍需作为固定参照 | 两者报警集合互补就意味着融合会提高性能 |
 
-以上来自[原结果](revalue_direct_verifier_results_2026-10-30.md)与[已完成离线诊断](revalue_direct_verifier_offline_diagnosis_v1_2026-10-30.md)，未重跑评价。提示过短、全 NA 示例的诱导、多任务输出负担、同模型相关错误仍是假设。
+以上来自[原结果](archive/2026-12-22/revalue/revalue_direct_verifier_results_2026-10-30.md)与[已完成离线诊断](revalue_direct_verifier_offline_diagnosis_v1_2026-10-30.md)，未重跑评价。提示过短、全 NA 示例的诱导、多任务输出负担、同模型相关错误仍是假设。
 
 ## 2. 改进一：逐项核查 query，避免“识别到名词就通过”
 
@@ -109,8 +109,8 @@ qid 5466 需要确认剪辑软件是否展示视频制作过程，仅确认软�
 
 已有固定来源：
 
-- [v1.1 协议](revalue_direct_verifier_plan_v1_1_2026-10-30.md)、[结果](revalue_direct_verifier_results_2026-10-30.md)、[离线诊断](revalue_direct_verifier_offline_diagnosis_v1_2026-10-30.md)。
-- 固定案例证据（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/revalue_verifier_offline_v1_2026-10-30/case_review.md`）及[前端使用说明](revalue_trace_viewer_2026-10-30.md)。
+- [v1.1 协议](archive/2026-12-22/revalue/revalue_direct_verifier_plan_v1_1_2026-10-30.md)、[结果](archive/2026-12-22/revalue/revalue_direct_verifier_results_2026-10-30.md)、[离线诊断](revalue_direct_verifier_offline_diagnosis_v1_2026-10-30.md)。
+- 固定案例证据（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/revalue_verifier_offline_v1_2026-10-30/case_review.md`）及[前端使用说明](archive/2026-12-22/revalue/revalue_trace_viewer_2026-10-30.md)。
 - 实际冻结提示与校验代码（本地资料：`$ZEROSHOT_ARTIFACT_ROOT/revalue_direct_verifier_v1_1_2026-10-30/source_snapshot/contract.py`）。
 
 本轮只交付改进分析和 ARS 规划记录。未来还需冻结：准确子集/N、完整提示/schema、公共实现与条件清单、CPU 契约测试、上下文预算、人工核验标准、输出路径和运行入口。当前没有新可执行命令或新模型预算。

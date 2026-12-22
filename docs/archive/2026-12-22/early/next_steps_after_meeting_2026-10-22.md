@@ -1,8 +1,8 @@
 # 结合 10.13–10.20 会议纪要的下一步研究计划
 
-> 发布说明（2026-10-22）：保留原报告的日期、指标和结论；调整引用链接与机器路径。历史命令和本地资料不表示本仓库附带完整运行环境，详见[报告发布约定](report_publication_workflow.md)。
+> 发布说明（2026-10-22）：保留原报告的日期、指标和结论；调整引用链接与机器路径。历史命令和本地资料不表示本仓库附带完整运行环境，详见[报告发布约定](../../../report_publication_workflow.md)。
 
-整理日期：2026-10-22。依据：[最新实验汇总](experimental_results_report_2026-10-22.md)、本次提供的会议纪要、已有实现，以及 LensWalk / VideoJev 的公开资料。
+整理日期：2026-10-22。依据：[最新实验汇总](../../../experimental_results_report_2026-10-22.md)、本次提供的会议纪要、已有实现，以及 LensWalk / VideoJev 的公开资料。
 
 本文确定研究方向与分阶段对照，尚未启动 GPU 实验。旧 REZE v1 的 A 阶段停止决定和全部冻结结果保留；以下作为新的 v2 计划，具体数据清单、提示、参数和预算需在对应阶段开始前冻结。
 
@@ -201,7 +201,7 @@ VideoJev 的模型与训练方式不同于现有 Qwen3-VL-8B B0，替换后属�
 
 ## 11. 本次新增诊断的复查
 
-输入：[B0 全量预测](../comparisons/qvhighlights/reze_fullval_2026-10-20/fullval/results/B0_predictions.jsonl)；候选规则：[冻结排序实现](../comparisons/qvhighlights/reze_fullval_2026-10-20/fullval/run/source_snapshot/experiments/reze_evidence/ranking.py)。无模型调用、无标签读取、无原预测修改。
+输入：[B0 全量预测](../../../../comparisons/qvhighlights/reze_fullval_2026-10-20/fullval/results/B0_predictions.jsonl)；候选规则：[冻结排序实现](../../../../comparisons/qvhighlights/reze_fullval_2026-10-20/fullval/run/source_snapshot/experiments/reze_evidence/ranking.py)。无模型调用、无标签读取、无原预测修改。
 
 ```python
 selected = sorted(sorted(range(len(scores)), key=lambda i: (-scores[i], i))[:5])

@@ -35,7 +35,7 @@
 - [本轮协议](revalue_value_qvqv100_v2_1_protocol_2026-11-01.md)
 - 准备与收据（本地资料：`$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_v2_1_preparation_2026-11-01`）
 - 原始运行：$ZEROSHOT_ARTIFACT_ROOT/revalue_value_qvqv100_v2_1_2026-11-01
-- 完成后报告：$MERIT_ROOT/docs/revalue_value_qvqv100_v2_1_results_2026-11-01.md
+- 完成后报告：$MERIT_ROOT/docs/archive/2026-12-22/revalue/revalue_value_qvqv100_v2_1_results_2026-11-01.md
 - 完成后归档：$MERIT_ROOT/comparisons/qwen_direct/value_qvqv100_v2_1_2026-11-01
 
 本记录是启动时快照。后续进度以运行目录 status.json、ledger.json、退出与完成收据为准，不根据此静态快照重复启动。没有推送远程。

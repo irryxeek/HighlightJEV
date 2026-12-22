@@ -12,7 +12,7 @@
 | Verification Status | UNVERIFIED：尚无独立重现实验，不表示工程检查未通过 |
 | Version Label | exp_result_memory_compaction_output_v1 |
 
-依据：[原下一轮计划](revalue_next_experiment_plan_2026-10-26.md)、[CPU 执行协议](revalue_memory_compaction_protocol_2026-10-26.md)、[输出探针协议](revalue_observer_output_probe_protocol_2026-10-26.md)。原计划是历史快照；本轮按后续审查把观察内容核查前置于 GPU 比较，没有改写旧预测或降低门槛。
+依据：[原下一轮计划](archive/2026-12-22/revalue/revalue_next_experiment_plan_2026-10-26.md)、[CPU 执行协议](archive/2026-12-22/revalue/revalue_memory_compaction_protocol_2026-10-26.md)、[输出探针协议](archive/2026-12-22/revalue/revalue_observer_output_probe_protocol_2026-10-26.md)。原计划是历史快照；本轮按后续审查把观察内容核查前置于 GPU 比较，没有改写旧预测或降低门槛。
 
 ## 1. CPU 实验：相同事实换表示，再补回旧条目
 

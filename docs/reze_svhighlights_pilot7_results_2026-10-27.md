@@ -24,6 +24,6 @@ $ZEROSHOT_ARTIFACT_ROOT/reze_svhighlights_pilot7_gpu5_v2/
   video_summaries/
 ```
 
-本页指标转录自该运行的 `REPORT.md`；本地运行产物不随文档自动上传。历史失败、GPU 启动修复与冻结预算见[10 月 23 日执行记录](reze_next_stage_execution_status_2026-10-23.md)。该记录保留启动时状态，不代表现在仍在运行。
+本页指标转录自该运行的 `REPORT.md`；本地运行产物不随文档自动上传。历史失败、GPU 启动修复与冻结预算见[10 月 23 日执行记录](archive/2026-12-22/reze/reze_next_stage_execution_status_2026-10-23.md)。该记录保留启动时状态，不代表现在仍在运行。
 
 评价沿用冻结的 SVHighlights 官方指标实现；本页不新增论文方法对比或官方完整集成绩。后续长视频实验应另行固定样本、模态、预算和同成本观察对照。
