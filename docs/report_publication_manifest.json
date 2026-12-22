@@ -26109,9 +26109,9 @@
     {
       "source": "MERIT:docs/HighlightJEV_整体设计_2026-12-20.html",
       "destination": "docs/HighlightJEV_design_2026-12-20.html",
-      "source_sha256": "16a767ca597580112cd026feb8f92570c2b637ab782ec0fc13224b2b55385e6d",
-      "publication_sha256": "16a767ca597580112cd026feb8f92570c2b637ab782ec0fc13224b2b55385e6d",
-      "basis": "Follow one basketball play, then compare the editing decisions and local checks. Keep the established URL."
+      "source_sha256": "1b0ae18f190c3e6fd43adf9b4e3de6b6578414f2b5b2797d2e481fcf1dbbb701",
+      "publication_sha256": "1b0ae18f190c3e6fd43adf9b4e3de6b6578414f2b5b2797d2e481fcf1dbbb701",
+      "basis": "Explain the decision model, let readers try four equal-length cuts and audit an interview replacement. Retain the existing URL."
     },
     {
       "source": "MERIT:experiments/jev_frontiercut/brief_results.md",
@@ -27236,8 +27236,8 @@
     {
       "source": "MERIT:docs/highlightjev_weekly_progress_2026-12-15_to_2026-12-22.md",
       "destination": "docs/highlightjev_weekly_progress_2026-12-15_to_2026-12-22.md",
-      "source_sha256": "a05c8608ed01976905b02aff737c506f1a97a9107150c27bdb6d45a91fe15125",
-      "publication_sha256": "ef930266bb4024a173f15e25621f1a5c3708e21557e2de4adb0124ba2d56b257",
+      "source_sha256": "855b19031f57790bafe4bcb0f1d1b7375d3eaa3dd6b9bc6595aed46692690491",
+      "publication_sha256": "111419734eecc2e59c40cc80d3fac9f219453022f3824e4190af8517acb4ad4d",
       "basis": "Weekly presentation notes and supporting data. References point to the published reports and the text-only SV24 comparison."
     },
     {
@@ -27530,9 +27530,23 @@
     {
       "source": "MERIT:docs/meetings/README.md",
       "destination": "docs/meetings/README.md",
-      "source_sha256": "ab22a043ea0f7b978c8899bf32db78809df21114958c82d93407cb0758ce5a5e",
-      "publication_sha256": "77e5cc6eb89a0d800003d1cfb07762ea04da569b619a61de47f2ed810ff74f85",
+      "source_sha256": "d43f70a39dde344002fbd359706dba413232956147d424a130438379d4aa1c33",
+      "publication_sha256": "8f1cc110328e0c3488ea5f1a7cffa79533375c36bacbd2e3bea2c41793d957a1",
       "basis": "Repository navigation with publication-specific paths and report coverage. Historical entries retain the corresponding public version."
+    },
+    {
+      "source": "MERIT:docs/presentations/HighlightJEV_组会汇报_2026-12-15至12-22.pptx",
+      "destination": "docs/presentations/HighlightJEV_组会汇报_2026-12-15至12-22.pptx",
+      "source_sha256": "c874945dca93d9c24278a501cb4d022f513f3d39df309ddca5d42afb41351b33",
+      "publication_sha256": "c874945dca93d9c24278a501cb4d022f513f3d39df309ddca5d42afb41351b33",
+      "basis": "Editable slides with Chinese speaker notes. Local comparisons of JEV edit decisions, matched free throws and interview replacements. No private media."
+    },
+    {
+      "source": "MERIT:docs/presentations/HighlightJEV_组会汇报_2026-12-15至12-22.pdf",
+      "destination": "docs/presentations/HighlightJEV_组会汇报_2026-12-15至12-22.pdf",
+      "source_sha256": "1c2c6256d666c83784e9dcbcc0806e0e63c6b6aa8e2b3090030fc01e7ea7f2c3",
+      "publication_sha256": "1c2c6256d666c83784e9dcbcc0806e0e63c6b6aa8e2b3090030fc01e7ea7f2c3",
+      "basis": "PDF exported from the matching editable presentation. Local comparisons of JEV edit decisions, matched free throws and interview replacements. No private media."
     }
   ],
   "indexes": [
@@ -27546,8 +27560,8 @@
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
-      "source_sha256": "000679c63bfb2eec73904094291797fdf925c7c1feab2c95125dc9a7f7d3d1ba",
-      "publication_sha256": "851685663b7e9e31c3100421fa835a9f53fd00d3565b4b8aabf52ced3922f683",
+      "source_sha256": "bf45a8c403fe0aa1c7ffe970c074cb1d24dac5a1a76e827e0d45397828b7a325",
+      "publication_sha256": "67b83ab7e36c01551559bead9dd78144d66b2b96fd5f4be09da4dcec31a7c44d",
       "basis": "Task-based documentation index, sparse checkout and reproducibility links."
     }
   ],

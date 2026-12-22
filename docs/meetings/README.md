@@ -4,9 +4,11 @@
 
 ## 2026 年 12 月 22 日 · 选中了高光，为什么还会剪掉结果？
 
-[汇报讲稿](../highlightjev_weekly_progress_2026-12-15_to_2026-12-22.md) · [一页摘要 PDF](../presentations/HighlightJEV_组会摘要_2026-12-15至12-22.pdf) · [实验数据备查](2026-12-22_实验数据备查.md)
+[可编辑 PPT](../presentations/HighlightJEV_组会汇报_2026-12-15至12-22.pptx) · [投影版 PDF](../presentations/HighlightJEV_组会汇报_2026-12-15至12-22.pdf) · [汇报讲稿](../highlightjev_weekly_progress_2026-12-15_to_2026-12-22.md) · [一页摘要 PDF](../presentations/HighlightJEV_组会摘要_2026-12-15至12-22.pdf) · [实验数据备查](2026-12-22_实验数据备查.md)
 
-本次用体育、访谈和长片对照拆开看选片与剪辑边界。参与访谈独立核听的同学请直接阅读[核听说明](../../experiments/jev_frontiercut/interview_citation_listen_1222.md)，避免提前看到实验结论。
+本次汇报共 17 页。第 2 页对比已有方法，第 3–6 页逐球核对罚球剪点，第 11–13 页比较访谈换片的得失。[在技术文档里试剪两记罚球](../HighlightJEV_design_2026-12-20.html#cuts)。
+
+参与访谈独立核听的同学请直接阅读[核听说明](../../experiments/jev_frontiercut/interview_citation_listen_1222.md)，避免提前看到实验结论。
 
 ## 往期汇报
 

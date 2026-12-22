@@ -6,7 +6,7 @@
 
 | 你想了解什么 | 先读 | 再查 |
 | --- | --- | --- |
-| 怎样把剪辑要求变成 JEV 能回答的问题 | [整体设计 HTML](HighlightJEV_design_2026-12-20.html) | [方法详解](highlightjev_frontiercut_editing_2026-12-19.md) |
+| 为什么用 JEV 选剪点和换片 | [方法对照与交互试剪 HTML](HighlightJEV_design_2026-12-20.html) | [方法详解](highlightjev_frontiercut_editing_2026-12-19.md) |
 | 选片、补看和调整起止点分别有什么用 | [体育、访谈和长片对照](../experiments/jev_frontiercut/README.md) | [评测范围与限制](frontiercutbench_for_highlightjev.md) |
 | 体育转播里如何定位关键两秒 | [选段与精定位](highlightjev_weekly_progress_2026-12-08_to_2026-12-15.md) | [早期十事件复评基线](highlightjev_mainline.md) |
 | 如何与视频摘要方法比较 | [AgenticVS 在 SV35 上的对照](../experiments/agenticvs_sv35/report.md) | [TVSum 和 SumMe 的迁移验证](../experiments/agenticvs_transfer/report.md) |

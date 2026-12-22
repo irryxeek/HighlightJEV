@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta name="description" content="跟着一记篮下进球看懂 JEV 的选择题、判断概率和剪点，再对照访谈与电影的选片结果。">
+<meta name="description" content="用罚球和访谈展示 JEV 怎样把剪法写成选项，比较同一段素材的不同剪法，并核对成片究竟保留了什么。">
 <title>HighlightJEV · 从剪辑要求到成片</title>
 <style>
 *{box-sizing:border-box}
@@ -332,6 +332,64 @@ footer{font-size:14px}
  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
 }
 
+/* Matched, fixed-duration cuts. Each lane spans the same 14 seconds of context. */
+.edit-case{border-top:1px solid var(--line);margin-top:25px;padding-top:23px}
+.method-label{font-weight:650;color:var(--green);font-size:14px}
+.edit-case h3{font-size:21px;margin-top:4px}
+.edit-methods td:first-child{width:25%}
+.edit-methods td:nth-child(2){width:33%}
+#flow .edit-methods tr:last-child td{background:var(--soft);color:#075d54;font-weight:640}
+.cut-lab{padding:18px 20px 12px;border:1px solid #c6dcd9;break-inside:avoid}
+.cut-control{border:0;min-inline-size:0;padding:0;margin:0}
+.cut-control legend{padding:0 0 10px;font-weight:700}
+.cut-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.cut-options label{position:relative;cursor:pointer;min-width:0}
+.cut-options span{display:block;height:100%;font-size:15px;line-height:1.5;font-weight:680;background:#eef4f4;color:#194251;padding:10px 5px;text-align:center;border:2px solid transparent}
+.cut-options small{display:block;font-weight:480;color:inherit;font-size:13px}
+.cut-options input{position:absolute;opacity:0;width:1px;height:1px}
+.cut-options input:focus-visible+span{outline:3px solid #e19748;outline-offset:2px}
+.cut-options label:hover span{border-color:var(--green)}
+.cut-options input:checked+span{background:var(--green);color:#fff}
+.cut-key,.attempt-head,.cut-text{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 20px}
+.cut-key{margin:15px 0 0;font-size:13px;color:var(--gray)}
+.cut-key span:before{content:"";display:inline-block;width:16px;height:8px;margin-right:6px;background:var(--navy)}
+.cut-key span:nth-child(2):before,.cut-play{background:#00897b}
+.cut-key span:last-child:before,.cut-trim{background:#c2512c}
+.attempt{padding:14px 0 15px;border-bottom:1px solid var(--line)}
+.attempt-head b{font-size:18px;color:var(--navy)}
+.attempt-head span,.cut-text{font-size:14px;color:var(--gray)}
+.cut-track{position:relative;background:#eaf0f0;height:30px;margin:11px 0 8px}
+.cut-track i{position:absolute;height:12px;top:0}
+.cut-track .action-run{background:var(--navy)}
+.cut-track .cut-play{top:18px}
+.cut-track .cut-release{top:-4px;height:38px;width:2px;background:#fff;box-shadow:0 0 0 1px var(--navy)}
+.cut-text strong{margin-left:auto;font-size:16px}
+#cut-all{color:var(--ink);background:var(--soft);font-size:15px;padding:10px 13px;margin:13px 0 0}
+html:not(.js) .cut-lab{display:none}
+@media(max-width:790px){
+ .cut-options{grid-template-columns:1fr 1fr}
+ .cut-options span{font-size:14px}
+ .cut-lab{padding:12px}
+ .cut-text strong{flex-basis:100%}
+ .cut-key,.cut-text{gap:1px 12px}
+ .cut-records th,.cut-records td{padding:8px 4px;font-size:13px}
+}
+@media(max-width:620px){
+ .edit-methods,.edit-methods tbody,.edit-methods tr,.edit-methods td{display:block}
+ .edit-methods thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .edit-methods td,.edit-methods td:first-child,.edit-methods td:nth-child(2){width:100%;border:0;padding:0 10px 4px}
+ .edit-methods td:first-child{padding-top:10px}
+ .edit-methods td:last-child{padding-bottom:10px}
+ .cut-key{gap:1px 9px;font-size:12px}
+ .cut-key span:before{width:11px;margin-right:4px}
+ .attempt-head span{font-size:13px}
+ .cut-text,.cut-options small{font-size:12px}
+ .cut-options span{font-size:13px}
+ .cut-records th,.cut-records td{font-size:12px;padding:7px 3px}
+ .cut-records{table-layout:fixed}
+ .cut-records th:first-child{width:23%}
+}
+@media print{.cut-options label:not(:has(input:checked)){display:none}.cut-options{display:block}}
 </style>
 </head>
 <body id="top">
@@ -343,19 +401,34 @@ footer{font-size:14px}
   <span class="edition">FrontierCutBench　·　开发样片</span>
  </div>
  <h1>JEV 怎样把剪辑要求变成剪辑单</h1>
- <p>假设你要把一场比赛里所有的篮下进球剪成集锦。再精彩的远投也得跳过。<br>模型要逐项核对这次进攻是否符合要求，程序再决定从哪一秒剪到哪一秒。</p>
+ <p>检测能找到出手的瞬间。剪成 9.5 秒，要留多少准备动作，才有时间看清球进没进？<br>用两记罚球和一次访谈换片，看看模型怎么判断、程序怎么剪、观众最后看到什么。</p>
 </header>
 <nav aria-label="页内目录">
- <a href="#flow"><span>01</span>剪辑流程</a>
+ <a href="#flow"><span>01</span>为何用 JEV</a>
  <a href="#example"><span>02</span>看一记进球</a>
  <a href="#questions"><span>03</span>三类任务</a>
  <a href="#check"><span>04</span>初剪结果</a>
- <a href="#revise"><span>05</span>二次剪辑</a>
+ <a href="#revise"><span>05</span>试剪与换片</a>
  <a href="#experiments"><span>06</span>实验明细</a>
 </nav>
 <main>
 <section id="flow">
-<h2><span>01</span>从原片到第一版视频</h2>
+<h2><span>01</span>找到高光之后，为什么还要问 JEV？</h2>
+<p>一记罚球在第 89.45 秒出手，直到第 92.25 秒才看得到结果。固定剪法播到第 91.5 秒就停了。<strong>模型找对了球，观众却没看到结局。</strong>如果片长只有 9.5 秒，就得判断能从开头拿走多少时间，留给结尾。</p>
+<p>我们把能实际执行的几种剪法列成选项，交给决策模型比较。用同一组画面同时问动作、结果和收录条件，再让模型比较剪点。程序按回答选出不超时、互不重叠的组合，最后逐个核对哪一个动作剪全了、哪一段被剪坏了。</p>
+<div class="tab">
+<table class="edit-methods" aria-label="围绕同一次罚球比较任务形式与输出">
+<thead><tr><th>任务或方法</th><th>用罚球举例</th><th>答案的作用</th></tr></thead>
+<tbody>
+<tr><td><a href="https://mcg-nju.github.io/VideoJev/">VideoJev</a> 时间定位</td><td>哪段时间发生了罚球？</td><td>找到动作所在的区间，给后续剪辑提供候选。</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2605.03276">VEBench</a> 剪辑问答</td><td>哪段素材符合要求？动作在哪里？</td><td>用问答评测选片与时间定位等能力。</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2611.24098">RoughCut-Bench</a> 参考流程</td><td>从多份素材里选哪几段，怎么排？</td><td>根据候选内容和用户要求生成剪辑方案，再渲染成片。</td></tr>
+<tr><td>HighlightJEV 剪点实验</td><td>同样剪 9.5 秒，哪一版能看完准备、出手和结果？</td><td>模型给四种剪法分配概率。每个答案都指向具体的起止点，可以直接检查改这一刀的得失。</td></tr>
+</tbody></table></div>
+<p class="note">上表借同一场景解释任务输出。前两项分别举了定位和评测的例子，第三项是基准中的粗剪流程。这里仅比较任务和输出，没有在这场比赛上评测其他方法。</p>
+<blockquote><strong>为什么采用 JEV 式决策？</strong> 本地使用的 <a href="https://arxiv.org/abs/2612.19976">Valen Decision 1.5-4B</a> 能让多道问题共用一份输入，直接给每题各选项的概率。比如模型可以同时认出“确实出手”和“还看不清结果”。把两项判断与实际剪点对照，就能追查是模型没看清，还是观众没看到。</blockquote>
+<p>已有工作也会用选择题或生成剪辑单。我们要检验的是，<strong>把剪法写成选项，逐项判断修改后的得失，能否在同样片长内保住更多指定内容。</strong>可以直接<a href="#cuts">试剪两记罚球</a>，或<a href="#change19">看一段访谈该不该换</a>。</p>
+<h3 id="first-pass">先从原片剪出第一版</h3>
 <p>程序把原片切成可供选择的短片段，称为“候选”。JEV 通过一组选择题判断每段该不该留。程序把入选片段的起止时间按播放顺序列出来，就得到剪辑单。</p>
 <figure aria-label="先准备问题和候选，再由决策模型判断，最后按剪辑单导出视频">
 <div class="flow">
@@ -379,7 +452,7 @@ footer{font-size:14px}
 </section>
 <section id="example">
 <h2><span>02</span>一记进球怎样变成 9.5 秒的片段</h2>
-<p>看篮球原片的 <strong>05:30 至 05:35</strong>。球员在篮下起跳，随后对方在底线发球，解说也报了进球。模型看到这 5 秒里的 10 帧画面、片内转写和前后各 5 秒的转写。</p>
+<p>换到 P01-0001。用户要求剪出所有篮下进球，再精彩的远投也得跳过。看原片的 <strong>05:30 至 05:35</strong>。球员在篮下起跳，随后对方在底线发球，解说也报了进球。模型看到这 5 秒里的 10 帧画面、片内转写和前后各 5 秒的转写。</p>
 <div class="moment">
  <div class="cue"><span>P01　篮球</span>每一问都取概率最高的选项。四问全答“是”，程序才保留这段。</div>
  <div class="switch switch-shot" role="tablist" aria-label="对同一球换问法或换决策模型">
@@ -479,13 +552,81 @@ footer{font-size:14px}
 </div></details>
 </section>
 <section id="revise">
-<h2><span>05</span>拿到初剪后，哪些地方还能改</h2>
-<p>初剪问的是“这一段里有什么”。二次剪辑时，Valen 还能看到已经选好的内容和允许的改法。下面三种改法分别验证，互相独立。第 4 节的结果都没有经过这些修改。</p>
+<h2><span>05</span>实际换一种剪法，多留了什么？</h2>
+<p>第 4 节展示首题初剪。这里先用另外两道题试剪和换片，再看首题中的对白补充。三个实验各自固定原稿，不把它们串在一起计算收益。</p>
 <div class="edits">
- <div><b>裁短头尾</b><span>篮球的进攻从哪里开始？播到哪里才看得出得分？</span><a href="#trim">看剪点实验</a></div>
- <div><b>原位换段</b><span>换入新回答能多讲清什么？删掉原段会丢掉什么？</span><a href="#swap">看替换实验</a></div>
+ <div><b>移动剪点</b><span>同样长的片段，留多少时间给结尾？</span><a href="#cuts">试剪两记罚球</a></div>
+ <div><b>原位换段</b><span>换入新回答能多讲清什么？删掉原段会丢掉什么？</span><a href="#change19">看访谈换片</a></div>
  <div><b>补一句话</b><span>前后两段直接相接，观众知道下一句的来由吗？</span><a href="#insert">看电影例子</a></div>
 </div>
+<article id="cuts" class="edit-case">
+<div class="method-label">P01-0004　·　固定 17 段，只改剪点</div>
+<h3>第 1 球应该往后挪，第 28 球呢？</h3>
+<p>这场要求找出实况中的罚球，投失也算。它与第 2 节的篮下进球是两道题。原片长 70 分钟，程序先切成 840 个五秒窗，Valen 每窗看 10 帧和转写，分别判断是否出手、能否确认结果、是不是实况、是否应该收录。</p>
+<p>程序按出手和实况两项的判断挑出 111 段，前后各加 5 帧再问一遍。第一球的“能确认结果”从 7.2% 升到 80.8%。这只能说明模型多看到了画面。要让观众也看到，还得改剪点。</p>
+<p>为单测剪点，固定其中一版初剪的 17 段，每段 9.5 秒。模型看目标窗的 10 帧和前后各 9 帧，回答<strong>“保留出手所在的 5 秒，另外 4.5 秒怎么分，才能从准备看到结果？”</strong></p>
+<details id="cut-prompt"><summary>展开看实际提问、选项和补看规则</summary>
+<p>先筛出值得补看的目标。去掉无法同时看到两侧的首尾窗，对出手和实况两问分别算“是”的概率减去“否、看不清”中较高的概率。取两问中较小的差值，从大到小取 111 段。这个名额由实验预先固定，模型没有自主决定补看数量。</p>
+<p>选剪点时，输入包括剪辑需求、目标动作、转写和按时间排列的画面。五秒窗标为 TARGET。前面的 A、B、C 和后面的 D、E、F 每块各 1.5 秒、3 帧。模型必须从四版中挑最完整的一版，哪怕没有一版能剪全。下面是代码里用的英文题干和选项。</p>
+<blockquote lang="en">The five-second TARGET is already selected. You can keep exactly three additional consecutive side blocks around it. Each side block is 1.5 seconds. Which cut best shows this one play from its required beginning to its observable outcome, avoiding unrelated play? Choose the most complete even if no cut is perfect.</blockquote>
+<ol lang="en"><li>A B C TARGET. Keep all the extra time before the target.</li><li>B C TARGET D. Keep two blocks before and one after.</li><li>C TARGET D E. Keep one block before and two after.</li><li>TARGET D E F. Keep all the extra time after the target.</li></ol></details>
+<figure class="cut-lab" aria-labelledby="cut-title">
+<fieldset class="cut-control">
+<legend id="cut-title">选一种剪法，同时看看两球的成片</legend>
+<div class="cut-options">
+<label><input type="radio" name="cut-split" id="cut-earliest" value="0"><span>前 4.5 秒 · 后 0 秒<small>全部留给准备</small></span></label>
+<label><input type="radio" name="cut-split" id="cut-base" value="1"><span>前 3 秒 · 后 1.5 秒<small>原来的固定剪法</small></span></label>
+<label><input type="radio" name="cut-split" id="cut-chosen" value="2" checked><span>前 1.5 秒 · 后 3 秒<small>两球的模型选择</small></span></label>
+<label><input type="radio" name="cut-split" id="cut-latest" value="3"><span>前 0 秒 · 后 4.5 秒<small>全部留给后续</small></span></label>
+</div>
+</fieldset>
+<div class="cut-key" aria-hidden="true"><span>完整动作</span><span>实际播放</span><span>没播到的动作</span></div>
+<div id="cut-pair" aria-live="polite" aria-atomic="true">
+<div class="attempt" id="attempt-1">
+<div class="attempt-head"><b>第 1 球</b><span>准备 84 秒　出手 89.45 秒　结果 92.25 秒</span></div>
+<div class="cut-track" aria-hidden="true"><i class="action-run"></i><i class="cut-play"></i><i class="cut-trim"></i><i class="cut-release"></i></div>
+<div class="cut-text"><span class="cut-span"></span><span class="cut-pref"></span><strong></strong></div>
+</div>
+<div class="attempt" id="attempt-28">
+<div class="attempt-head"><b>第 28 球</b><span>准备 2977 秒　出手 2980.55 秒　结果 2982.95 秒</span></div>
+<div class="cut-track" aria-hidden="true"><i class="action-run"></i><i class="cut-play"></i><i class="cut-trim"></i><i class="cut-release"></i></div>
+<div class="cut-text"><span class="cut-span"></span><span class="cut-pref"></span><strong></strong></div>
+</div>
+<p id="cut-all"></p>
+</div>
+<figcaption>上条表示从准备到结果，下条是实际播放的 9.5 秒，竖线标出出手。选择概率表示模型对剪法的偏好。完整性按另行登记的动作起止时间核对，模型没有看到这些标记。</figcaption>
+</figure>
+<noscript><p>启用浏览器脚本后可交互切换剪点。下表列出了全部结果。</p></noscript>
+<details id="cut-record"><summary>查看四种剪法的选择概率和 17 段汇总</summary>
+<div class="tab"><table class="cut-records">
+<thead><tr><th>前留 / 后留（秒）</th><th>第 1 球</th><th>第 28 球</th><th>剪全的目标球</th><th>含相邻球</th></tr></thead>
+<tbody>
+<tr><td>4.5 / 0</td><td>12.4%</td><td>10.9%</td><td>7</td><td>8</td></tr>
+<tr><td>3 / 1.5</td><td>31.8%</td><td>36.2%</td><td>9</td><td>10</td></tr>
+<tr><td>1.5 / 3</td><td>37.6%</td><td>39.5%</td><td>7</td><td>11</td></tr>
+<tr><td>0 / 4.5</td><td>18.1%</td><td>13.4%</td><td>1</td><td>4</td></tr>
+<tr><td>逐段选</td><td>前 1.5 秒</td><td>前 1.5 秒</td><td>10</td><td>13</td></tr>
+</tbody></table></div>
+<p class="note">同一球只做一次剪点推理。输入含四套不同的选项顺序，程序按实际剪法还原概率后求平均，再选互不重叠且概率之和最大的组合。四舍五入后同一球的概率之和可能略有偏差。前四行把同一种剪法用于全部 17 段，最后一行允许每段不同。</p></details>
+<p><strong>两次都后移 1.5 秒，结果相反。</strong>第一球由 82–91.5 秒改为 83.5–93 秒，终于看到球的结果。第二十八球的准备从 2977 秒开始，改为 2978.5 秒开播就丢了开头。两球都更偏好后移，不代表每球都该往后剪。</p>
+<p>17 个原窗里共登记了 11 次目标出手。全部固定前留 3 秒，能剪全 9 次。全部后移 1.5 秒，只能剪全 7 次。<strong>逐段选择剪全 10 次，比原剪法净多 1 次</strong>，补全第 1、31 球，剪坏第 28 球。若连片尾顺带播出的相邻罚球也算上，总数才是 10 次变 13 次。角球和防守篮板各试一场，均未净增。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/event_transfer_results_1222.md">逐球核对与对照设置</a></p>
+</article>
+<article id="change19" class="edit-case">
+<div class="method-label">P05-0019　·　固定共同段，只替换另一段</div>
+<h3>换进来的访谈很精彩，整章会多讲清一件事吗？</h3>
+<p>第三章要谈两个问题，嘉宾怎样经营粉丝，怎样看大模型。如果只看打算换掉和换进来的两段，就不知道另一个保留的片段已经回答了什么。我们把<strong>共同段、原段、备选段</strong>放在同一次输入里，每段 8 帧和转写，分别问“听完哪一版能说出他怎样经营粉丝？”和“哪一版讲了他对大模型的看法？”</p>
+<div class="tab"><table class="edit-methods"><thead><tr><th>每个问题的判断</th><th>换片的影响</th><th>程序怎么用</th></tr></thead><tbody>
+<tr><td>仅改稿有</td><td>多讲清一个要点</td><td>记录一项预计增加的内容。</td></tr>
+<tr><td>仅原稿有</td><td>删掉一项已有回答</td><td>即使能增加另一项，也放弃这次替换。</td></tr>
+<tr><td>两版都有、都没有或无法判断</td><td>看不出有新增内容</td><td>保留三种不同的判断，都不计为新增。</td></tr>
+</tbody></table></div>
+<p>模型预计有增加且没有损失，程序还要核对片长，每题最多换一段。第 19 题将 2911.47–2970.70 秒换成 2970.81–3037.97 秒，按登记原话多留下了经营粉丝的回答，代价是<strong>多播 7.93 秒</strong>。要求不加时，这个改法就不能用。</p>
+<p>六道访谈题来自五份原片。固定 77 个备选，问“哪版更吸引人”或“哪版回答了更多要求”，两组各增加 3 项、又丢掉 2 项，最终都保留 22 项。逐项问再检查损失，增加 3 项、丢失 0 项。相对同一份原稿，三组分别多播 15.04 秒、16.95 秒和 31.08 秒，片长不同。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/interview_wide_results_1222.md">同一批候选的三种问法</a></p>
+<p>在 45 个登记要点中，逐项提问保留了 24 项。每题都不能比原稿长时，仍是原来的 21 项。第 22 题有个更短的备选能补上嘉宾患腮腺炎的原话，模型却更相信只有原稿讲了这件事。原稿里是否有同义回答，仍需独立核听。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/interview_no_extension_results_1222.md">不加时对照</a></p>
+<details id="joint-cost"><summary>一次同时问几件事，为什么还要重复推理？</summary><p>一轮输入共用三段素材，同时问本章的两到三项要求，另问吸引力和回答数量作对照。重复推理时改变两版的编号、素材展示顺序和问题顺序，检查模型有没有偏爱排在前面的选项。</p>
+<p>同一批 77 个备选，每个从 8 次改成 4 次，在两套均衡安排中都复现了全部换片决定。累计模型前向时间从 176.15 秒降至 89.72 秒或 86.43 秒。这里只测了减少重复提问的成本，还没有比较多题合问和逐题分问的耗时，也不能据此断言整条流程快于生成式剪辑。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/interview_wide_results_1222.md">提问顺序与计时</a></p></details>
+</article>
+<blockquote><strong>现阶段能说明什么？</strong> 罚球和访谈都能追查到是哪项判断改变了剪辑单。下一步要在新素材上固定候选、输入和片长，比较固定规则、直接选剪法、先判断缺哪部分再选剪法，并记录完整保留、误截和总耗时。现有结果还不能证明这种决策方式普遍优于直接生成剪辑方案。</blockquote>
 <article id="insert" class="insert-case">
 <h3>电影里，青年为什么突然拿到一把琴？</h3>
 <p>两段原声之间跳过了 16 分多钟。程序从跳过的内容中找出能放回去的片段，Valen 只读转写，判断加上哪一句才能让观众听懂下文。</p>
@@ -810,14 +951,51 @@ footer{font-size:14px}
 <p>三题最初的 6 份视频都能完整解码。这次访谈和电影的补段实验另核对了 24 个导出设置。去重后共 21 份成片，438 个原声抽查点都能在原片中匹配。没有剪点落在已登记的单词内部。</p>
 <p class="call"><strong>仍缺独立评价。</strong>此前冻结的三对成片已备好双人盲评材料，尚未收到 6 份独立反馈。新补段版未参加这组盲评。后续已用新素材比较同长剪法。还需要请没看过原片的人观看成片，复述关键内容。</p>
 </div></details>
-<aside class="scope"><strong>验证范围</strong>　篮球、访谈、电影各试剪两道英文题，访谈另测三道。所有数字来自本地参考和程序检查，尚无 FrontierCutBench 官方成绩。独立观众的盲评仍未完成。</aside>
+<aside class="scope"><strong>验证范围</strong>　首轮覆盖篮球、访谈和电影。第 5 节的罚球和访谈换片使用另外的开发题。所有数字来自本地参考和程序检查，尚无 FrontierCutBench 官方成绩。独立观众的盲评仍未完成。</aside>
 </section>
 </main>
 <footer><div><a href="#top">回到顶部 ↑</a>HighlightJEV　·　2026 年 12 月 22 日</div>
-<p>前五节展示 P01、P05、P08 三道首题。第六节补充各自的第二题和 P05-0003 至 0005。体育集锦对照来自 12 月 16 日的检测实验和 12 月 19 日的剪辑实验。页面可离线使用，不含原片。</p></footer>
+<p>第 2 至 4 节展示 P01、P05、P08 三道首题。第 5 节另用 P01-0004 和 P05-0018 至 0023，第 6 节补充各类第二题和 P05-0003 至 0005。体育集锦对照来自 12 月 16 日的检测实验和 12 月 19 日的剪辑实验。页面可离线使用，不含原片。</p></footer>
 
 <script>
 (() => {
+  // Static replay only. The reference action times are used after the model decision.
+  const throws = [
+    {id: 'attempt-1', core: 85, prep: 84, release: 89.45, result: 92.25, pref: [12.4,31.8,37.6,18.1]},
+    {id: 'attempt-28', core: 2980, prep: 2977, release: 2980.55, result: 2982.95, pref: [10.9,36.2,39.5,13.4]}
+  ];
+  const cutOptions = document.querySelectorAll('input[name="cut-split"]');
+  function drawCuts() {
+    const i = Number(document.querySelector('input[name="cut-split"]:checked').value);
+    const front = [4.5,3,1.5,0][i];
+    for (const shot of throws) {
+      const row = document.getElementById(shot.id);
+      const start = shot.core - front, end = start + 9.5;
+      function place(selector, a, b) {
+        const el = row.querySelector(selector);
+        el.style.left = (a - shot.core + 4.5) * 100 / 14 + '%';
+        if (b !== undefined) el.style.width = (b-a) * 100 / 14 + '%';
+      }
+      place('.action-run', shot.prep, shot.result);
+      place('.cut-play', start, end);
+      place('.cut-release', shot.release);
+      const late = start > shot.prep, early = end < shot.result;
+      if (late) place('.cut-trim', shot.prep, start);
+      else if (early) place('.cut-trim', end, shot.result);
+      else place('.cut-trim', start, start);
+      row.querySelector('.cut-span').textContent = '播放 ' + start + '–' + end + ' 秒';
+      row.querySelector('.cut-pref').textContent = '模型选择概率 ' + shot.pref[i].toFixed(1) + '%';
+      const verdict = row.querySelector('strong');
+      verdict.className = late || early ? 'bad' : 'good';
+      verdict.textContent = late ? '少了 ' + Number((start-shot.prep).toFixed(2)) + ' 秒准备动作'
+        : early ? '再过 ' + Number((shot.result-end).toFixed(2)) + ' 秒才能看到结果' : '准备、出手和结果都在';
+    }
+    document.getElementById('cut-all').textContent = '如果 17 段都这样剪，11 个目标球中能剪全 ' +
+      [7,9,7,1][i] + ' 个。允许 JEV 逐段选择时，能剪全 10 个。';
+  }
+  cutOptions.forEach(input => input.addEventListener('change',drawCuts));
+  window.addEventListener('pageshow', drawCuts);
+  drawCuts();
   const controls = new Map();
   document.documentElement.classList.add('js');
   for (const group of document.querySelectorAll('[role="tablist"]')) {
@@ -861,7 +1039,10 @@ footer{font-size:14px}
     if (!t) return;
     if (controls.has(t.id)) controls.get(t.id)();
     for (let a=t; a; a=a.parentElement) if (a.tagName === 'DETAILS') a.open=true;
-    if (t.type === 'radio') t.checked=true;
+    if (t.type === 'radio') {
+      t.checked=true;
+      if (t.name === 'cut-split') drawCuts();
+    }
     const anchor=t.matches('[role=tabpanel]')?t.parentElement.querySelector('[role=tablist]'):t;
     requestAnimationFrame(() => {anchor.scrollIntoView({block:'start'});current()});
   }
