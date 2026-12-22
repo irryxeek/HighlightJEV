@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta name="description" content="用罚球和访谈展示 JEV 怎样把剪法写成选项，比较同一段素材的不同剪法，并核对成片究竟保留了什么。">
+<meta name="description" content="跟着罚球、排球、访谈和电影的剪辑记录，看程序怎样从全片找候选、JEV 每次能看见什么，换回合或改剪点会改变什么。">
 <title>HighlightJEV · 从剪辑要求到成片</title>
 <style>
 *{box-sizing:border-box}
@@ -30,18 +30,7 @@ small,.note,figcaption{font-size:14px;color:var(--gray);line-height:1.72}
 figure{margin:17px 0 10px}figcaption{margin-top:10px}
 blockquote{margin:19px 0 0;padding:13px 20px;border-left:4px solid #168980;background:var(--soft);color:#184c4e}
 blockquote strong{color:#006b62}
-.flow{display:grid;grid-template-columns:1.1fr 39px 1fr 39px 1.05fr;align-items:stretch}
-.sources,.outputs{display:grid;gap:10px}
-.flow article{display:flex;flex-direction:column;justify-content:center;padding:15px 18px;line-height:1.6;background:var(--muted);border-top:3px solid #9abdb9}
-.flow article b{color:#0a3a48;font-size:17px}
-.flow article em{color:#00786b;font-size:12px;font-weight:700;font-style:normal;letter-spacing:.04em;margin:0 0 4px}
-.flow article p{font-size:14px;line-height:1.62;color:#445f6b;margin:5px 0 0}
-.flow .mainnode{background:#103a49;border-color:#27b09f}
-.flow .mainnode b{font-size:21px;color:white}.flow .mainnode em{color:#91e4d5}.flow .mainnode p{color:#dceff0}
-.flow .mainnode hr{border:none;border-top:1px solid #437380;margin:17px 0 10px;width:100%}
-.flow .mainnode .out{font-weight:650;color:#c0f0e4}
-.flow .result{background:#e5f4f0;border-color:#319e92}
-.arrow{display:grid;place-items:center;color:var(--green);font-size:25px}
+
 .tab{overflow-x:auto;margin:15px 0 10px}
 table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.62;text-align:left}
 td,th{padding:12px 14px;vertical-align:top;border-bottom:1px solid var(--line)}
@@ -105,15 +94,15 @@ footer a{float:right}
 .demo input[id=direct]:checked~.storyline .with,.demo input[id=direct]:checked~.with,
 .demo input[id=plus]:checked~.storyline .without,.demo input[id=plus]:checked~.without{display:none}
 .storyline .without{background:#f9ede4;border-inline:2px dashed #bc794d}.storyline .without b{color:#8e4020}
-@media(max-width:790px){.flow{grid-template-columns:1fr}.arrow{height:32px;transform:rotate(90deg);line-height:1}
- .sources,.outputs{grid-template-columns:1fr 1fr}.flow article{padding:13px}.flow .mainnode hr{margin:10px 0 2px}
+@media(max-width:790px){
+
  .compare{grid-template-columns:1fr;gap:0}.bound{gap:12px}.qs{grid-template-columns:1fr}
  .segment{min-width:155px}table{font-size:14px}td,th{padding:9px 10px}
  .over{font-size:12px}.over time{white-space:nowrap}nav{gap:6px 18px}.task{padding:15px}
  header p{font-size:16px}body{font-size:15px}button{padding:8px 11px}}
-@media(max-width:550px){.bound{grid-template-columns:1fr}.flow article b{font-size:15px}.flow .mainnode b{font-size:18px}.flow article p{font-size:13px}
+@media(max-width:550px){.bound{grid-template-columns:1fr}
  .over{font-size:11px;letter-spacing:.04em}.over time{letter-spacing:0}button{font-size:14px;flex:1;padding:8px 3px}
- h2{gap:9px}h1{font-size:27px}.flow .sources b,.flow .outputs b{font-size:14px}.flow article{padding:11px 10px}.flow article em{letter-spacing:0}section{padding-block:26px}header{padding-block:25px}
+ h2{gap:9px}h1{font-size:27px}section{padding-block:26px}header{padding-block:25px}
  .switch{gap:3px}.legend{gap:6px 10px}blockquote{padding-inline:13px}nav a{font-size:13px}
  .wide{min-width:0}.wide,.wide tbody,.wide tr,.wide td{display:block;width:100%}
  .wide thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
@@ -148,12 +137,9 @@ section>p:last-child,section>figure:last-child{margin-bottom:0}
 h2 span{font-size:.72em;letter-spacing:.04em}
 h2{line-height:1.45;font-size:clamp(21px,2.5vw,27px);margin-bottom:12px}
 h3{font-size:18px}
-.flow article{padding:13px 15px}
-.flow .mainnode b{font-size:20px}
-.flow .mainnode em{color:#94e4d9}
-.flow .mainnode .out{font-size:16px;word-break:keep-all}
+
 figcaption{margin-top:13px}
-.arrow{font-family:system-ui,sans-serif;font-weight:500}
+
 .moment{margin-top:16px}
 .cue{font-size:15px;line-height:1.65}
 .cue span{display:inline-block;background:#e7f4f1;color:#006a60;font-size:13px;font-weight:640;margin-right:11px;padding:3px 10px}
@@ -230,11 +216,11 @@ footer{font-size:14px}
  nav{font-size:14px}
  nav a{gap:5px}
  .paper{padding-inline:0}
- .flow .mainnode .out{font-size:14px}
+
 }
 @media(max-width:790px){
  nav{gap:0}nav a span{display:none}
- .flow .mainnode{text-align:center}
+
  header p br{display:none}
  .totals th,.totals td{padding:10px 8px}
  .answer td,.answer th{padding:8px}
@@ -251,9 +237,8 @@ footer{font-size:14px}
  nav a[aria-current]{background:#e0f2ef}
  nav a span{display:block;font-size:10px}
  section{padding-block:24px 26px}
- .flow .mainnode{text-align:left}
- .flow .mainnode hr{margin:6px 0 0}
- .task{padding:14px}
+
+.task{padding:14px}
  .decision{padding:3px 11px 15px}
  .edits>div{grid-template-columns:1fr auto;gap:2px 9px;padding:12px 0}
  .edits>div span{grid-column:1/-1;grid-row:2}
@@ -288,11 +273,8 @@ footer{font-size:14px}
  .demo label{padding:7px 10px;font-size:13px}
 }
 @media(max-width:440px){
- .flow .sources,.flow .outputs{grid-template-columns:1fr;gap:7px}
- .flow .sources b,.flow .outputs b{font-size:15px}
- .flow article{padding:10px 14px}
 
- .decision{padding-inline:5px}
+.decision{padding-inline:5px}
  .ticks{font-size:11px}
  .answer td,.answer th{padding:7px 3px}
  .rail{font-size:12px}
@@ -320,10 +302,9 @@ footer{font-size:14px}
  header,.over,.edition,header p,.brand,.brand span{color:#0b364a}
  .brand svg{display:none}
  section{padding-block:15px}h2,h3,summary{break-after:avoid}
- .decision,.strip,.storyline,.flow,.takeaway,.tab,.bound,.task,tr{break-inside:avoid}
- .flow{grid-template-columns:1fr 21px 1fr 21px 1fr}.arrow{transform:none;height:auto}
- .sources,.outputs{grid-template-columns:1fr}
- .js .task,.js .decision{margin-top:10px;border:1px solid var(--line)}
+ .decision,.strip,.storyline,.takeaway,.tab,.bound,.task,tr{break-inside:avoid}
+
+.js .task,.js .decision{margin-top:10px;border:1px solid var(--line)}
  .edits>div{grid-template-columns:95px 1fr}
  .qs{grid-template-columns:1fr 1fr}
  .tab{overflow:visible}table{font-size:9pt}
@@ -390,6 +371,271 @@ html:not(.js) .cut-lab{display:none}
  .cut-records th:first-child{width:23%}
 }
 @media print{.cut-options label:not(:has(input:checked)){display:none}.cut-options{display:block}}
+/* 先读主流程，再按任务追踪一条剪辑记录。 */
+@media screen{
+ header{padding-block:21px 24px}
+ header p{font-size:16px}
+ h1{font-size:clamp(25px,3.25vw,37px);margin:12px 0 6px}
+ #flow{padding-top:25px;padding-bottom:23px}
+}
+.wf-head,.wf-legend,.wf-legend span{display:flex;align-items:center}
+.wf-head{justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+.wf-head h2,.wf-cases h3{margin:0}
+.wf-legend{gap:20px;font-size:14px;color:var(--gray)}
+.wf-legend span{gap:7px;white-space:nowrap}
+.wf-legend span:before{content:"";width:13px;height:13px;background:#103d4d;border-radius:2px}
+.wf-legend span:nth-child(2):before{background:#f1f6f7;border:1px solid #a0bdc4}
+.wf-legend span:last-child:before{height:0;width:24px;background:none;border-top:2px dashed #a64e24}
+.wf-map{margin:18px 0 22px;break-inside:avoid}
+.wf-graphic{display:block;width:100%;height:auto}
+.wf-mobile{display:none}
+.wf-map figcaption{max-width:unset;margin:13px 0 0;line-height:1.75;color:#3d5b69}
+.wf-cases{border-top:1px solid var(--line);padding:19px 0 23px}
+.wf-cases h3{font-size:21px}
+.wf-choices{margin-top:12px;gap:4px}
+.wf-choices button{flex:1;padding:10px 8px}
+.wf-case{border:1px solid #c8deda;padding:15px 20px 16px;font-size:15px;line-height:1.68;break-inside:avoid;margin-top:10px}
+.js .wf-case{margin-top:0;border-top:none}
+.wf-case:focus-visible{outline:3px solid #e19748;outline-offset:2px}
+.wf-case h4{font-size:16px;font-weight:660;line-height:1.6;color:#113b4a;margin:0 0 13px}
+.wf-case h4 span{margin-right:12px;color:#00685f;font-size:.92em;letter-spacing:.02em;white-space:nowrap}
+.wf-body{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:22px}
+.wf-log{list-style:none;margin:0;padding:0}
+.wf-log li{display:grid;grid-template-columns:5em 1fr;position:relative;padding:0 0 12px 20px;line-height:1.7}
+.wf-log li:before{content:"";height:8px;width:8px;position:absolute;left:0;top:.6em;background:#00796e;border-radius:100%}
+.wf-log li:not(:last-child):after{content:"";position:absolute;top:calc(.6em + 8px);bottom:-.6em;left:3px;border-left:2px solid #b5d8d2}
+.wf-log li:last-child{padding-bottom:0}
+.wf-log b{color:#006b60}
+.wf-body aside{background:#f0f6f6;align-self:stretch;padding:15px 18px;display:flex;flex-direction:column;justify-content:center;line-height:1.55}
+.wf-type{font-weight:700;color:#254959;letter-spacing:.02em}
+.wf-entry{border-top:1px solid #cfdfdf;margin-top:10px;padding-top:9px}
+.wf-entry span,.wf-entry small{font-size:13px;line-height:1.55;color:#465f68;display:block}
+.wf-entry b{display:block;color:#0a3d4f;font-size:18px;line-height:1.6;font-variant-numeric:tabular-nums}
+.wf-entry+.wf-entry b{color:#006e63}
+.wf-entry+.wf-missing b{color:#98411e}
+.wf-body aside a{display:block;margin-top:14px;font-size:14px;font-weight:650}
+.wf-more{margin:0;border-top:1px solid var(--line)}
+.wf-more summary{padding-block:12px;font-size:15px;line-height:1.6}
+.wf-more summary:hover{text-decoration:underline;text-underline-offset:4px}
+.wf-more[open]{padding:0 0 14px}
+.wf-more[open] summary{color:var(--navy)}
+.wf-more p{font-size:15px;margin:5px 0 9px}
+.wf-more .note{font-size:14px}
+.wf-future summary span{color:#98411e;padding:2px 6px;background:#fff2e8;margin-right:10px;font-size:13px;white-space:nowrap}
+.wf-plan{display:flex;list-style:none;gap:31px;margin:16px 0;padding:0}
+.wf-plan li{flex:1;background:#fff6ee;padding:12px 15px;font-size:14px;position:relative}
+.wf-plan li:not(:last-child):after{content:"→";position:absolute;right:-26px;top:calc(50% - 17px);font-size:20px;color:#98411e}
+.wf-plan b{display:block;color:#914422;font-size:15px;margin-bottom:4px}
+.wf-step{font-size:15px;background:#f1f7f6;color:#234857;padding:11px 14px;border-left:3px solid #0d8479;line-height:1.7;margin:8px 0 17px}
+.wf-step strong{color:#006b60}
+@media screen and (min-width:860px) and (max-width:1049px){
+ header,nav,main,footer{padding-inline:3.6vw}
+ .wf-body{grid-template-columns:minmax(0,1fr) 235px;gap:16px}
+ .wf-body aside{padding:13px}
+}
+@media screen and (max-width:859px){
+ .wf-graphic,.wf-legend{display:none}
+ .wf-map{margin:12px 0 18px}
+ .wf-mobile{list-style:none;display:grid;gap:9px;padding:0;margin:0;font-size:14px;line-height:1.65;counter-reset:step}
+ .wf-mobile li{background:#f1f6f7;color:#254b5b;display:grid;grid-template-columns:180px 1fr;align-items:center;position:relative;gap:10px;padding:11px 14px 11px 48px;counter-increment:step}
+ .wf-mobile li:before{content:"0"counter(step);font-size:14px;color:inherit;font-weight:640;position:absolute;left:13px;top:50%;transform:translateY(-50%)}
+ .wf-mobile li:not(:last-child):after{content:"";position:absolute;height:9px;border-left:2px solid #7bafa8;bottom:-9px;left:21px}
+ .wf-mobile b{font-size:15px}
+ .wf-mobile .wf-judge{background:#103d4d;color:#f2fbfd}
+ .wf-judge b{color:#9aefdb}
+ .wf-mobile .wf-option{background:#fff5ed;color:#8b3d1a}
+ .wf-mobile .wf-option:after,.wf-mobile li:nth-child(3):after{border-left:2px dashed #a64e24}
+ .wf-mobile li:last-child{background:#e3f5ef;color:#095f54}
+ .wf-body{grid-template-columns:1fr;gap:15px}
+ .wf-body aside{display:grid;grid-template-columns:1fr 1fr;gap:6px 15px;padding:11px 14px}
+ .wf-body .wf-type,.wf-body aside a{grid-column:1/-1}
+ .wf-entry,.wf-body aside a{margin-top:2px}
+ .wf-plan{display:grid;gap:19px}
+ .wf-plan li:not(:last-child):after{content:"↓";left:20px;right:auto;top:auto;bottom:-23px;font-size:15px}
+}
+@media screen and (max-width:690px){
+ header p,.wf-more p,.wf-step{font-size:14px}
+ #flow{padding-top:20px}
+ .wf-mobile li{display:block;padding:10px 12px 10px 41px;line-height:1.6}
+ .wf-mobile li:before{top:11px;transform:none;left:11px}
+ .wf-mobile b{display:block;margin-bottom:1px}
+ .wf-map figcaption{font-size:13px}
+ .wf-cases{padding:15px 0 19px}
+ .wf-cases h3{font-size:18px}
+ .wf-case{padding:12px;font-size:14px}
+ .wf-case h4,.wf-more summary{font-size:14px}
+ .wf-case h4 span{display:block;margin:0 0 3px}
+ .wf-log li{display:block;padding-left:16px}
+ .wf-log b{display:block;margin-bottom:1px}
+ .wf-choices{gap:3px}
+ .wf-choices button{font-size:13px;line-height:1.5;padding:8px 0;white-space:nowrap}
+ .wf-entry b{font-size:16px}
+ .wf-body aside{padding:11px 12px}
+ .wf-more summary{padding-block:10px}
+}
+@media screen and (max-width:490px){
+ .wf-body aside{grid-template-columns:1fr;gap:7px}
+ .wf-entry{padding-top:6px}
+ .wf-entry span{display:inline-block;margin-right:9px}
+ .wf-entry b{display:inline}
+}
+@media screen and (max-width:360px){
+ .wf-choices button{font-size:12px}
+ .wf-case{padding:10px 9px}
+}
+@media print{
+ .wf-legend{font-size:10pt}
+ .wf-cases{break-before:page}
+ .wf-case,.wf-log,.wf-case h4{font-size:10pt}
+ .wf-case,.js .wf-case{margin:10px 0;border:1px solid var(--line);padding:12px}
+ .wf-body{grid-template-columns:1fr 205px;gap:12px}
+ .wf-body aside{padding:8px 12px}
+ .wf-entry b{font-size:10pt}
+ .wf-more:not([open]){display:none}
+}
+.wf-case .wf-more{margin-top:16px}
+.wf-case .wf-more:not([open]) summary{padding-bottom:0}
+.wf-case .wf-more[open]{padding-bottom:0}
+.wf-case .wf-more p{font-size:14px}
+.wf-map figcaption{display:flex;gap:5px 19px;flex-wrap:wrap;justify-content:space-between;align-items:baseline}
+.wf-map figcaption span{flex:1 1 570px}
+#save-workflow{background:transparent;color:#006d64;flex:0 0 auto;padding:1px 0;font-size:13px;font-weight:640}
+#save-workflow:hover{text-decoration:underline;text-underline-offset:4px}
+@media print{#save-workflow{display:none}}
+/* Keep the benchmark brief distinct from our prompts and sampling choices. */
+.source-brief,.scope-intro{font-size:15px;line-height:1.75;color:#284b59}
+.scope-intro{border-top:1px solid var(--line);padding:15px 0 5px}
+.scope-intro h3{margin:0;font-size:19px}
+.scope-intro p{margin:5px 0 9px}
+.scope-intro .wf-more{border-top:none}
+.scope-intro .wf-more summary{padding:1px 0 12px}
+.source-brief{background:var(--muted);border-left:3px solid #608491;margin:12px 0 15px;padding:10px 15px}
+.source-brief a{margin-left:15px;font-size:13px;white-space:nowrap}
+.source-brief p{margin:5px 0 0}
+.brief-topics{margin:5px 0 0;padding-left:1.5em}
+.brief-topics li::marker{font-weight:650;color:var(--ink)}
+.task .question-origin{margin:10px 0 8px;font-size:14px;color:var(--gray)}
+.question-origin strong{font-size:16px;color:var(--green)}
+.rally-scale{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:16px 0;background:#f1f7f6;padding:14px 18px;font-size:14px;color:var(--gray)}
+.rally-scale div+div{border-left:1px solid #bdd5d0;padding-left:25px}
+.rally-scale b,.rally-result b{display:block;color:var(--navy);font-size:20px}
+.rally-lab{padding:16px 18px;border:1px solid #bfd7d4}
+.rally-options{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rally-options span{padding-block:8px}
+.rally-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin:17px 0 5px;text-align:center}
+.rally-strip>div{display:grid;gap:1px;background:#f4f7f7;color:#536b74;font-size:15px;line-height:1.5;padding:9px 1px;border-top:3px solid #d0dddf}
+.rally-strip b{font-size:20px}
+.rally-strip small{font-size:13px;color:inherit}
+.rally-strip [data-in="yes"]{background:#f9eee5;color:#873b16;border-color:#b46032}
+.rally-strip [data-in="yes"][data-hit="10"]{background:#d8f1e9;color:#006254;border-color:#00756b}
+.rally-caption{font-size:13px;color:var(--gray);margin:6px 0 10px}
+.rally-result{border-top:1px solid var(--line);display:grid;align-items:center;grid-template-columns:144px 1fr;gap:14px;padding-top:10px}
+.rally-result b{font-size:26px;line-height:1.35}
+.rally-result p{font-size:15px;margin:0}
+.rally-result strong{display:block}
+.rally-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:19px}
+.rally-gallery figure,.rally-gallery>figcaption{margin:0}
+.rally-slate{display:grid;place-content:center;text-align:center;gap:5px;background:#103641;color:#fff;min-height:100px;padding:12px 2px}
+.rally-gallery figure:nth-of-type(n+3) .rally-slate{background:#e4f2ed;color:#0b594f}
+.rally-slate small{font-size:13px;color:inherit}
+.rally-slate b{font-size:clamp(17px,2vw,22px);line-height:1.4}
+.rally-gallery figcaption{font-size:13px;line-height:1.6;margin-top:6px}
+.rally-gallery figcaption b{font-size:15px;display:block;color:var(--ink)}
+.rally-gallery>figcaption{grid-column:1/-1}
+.rally-summary{border-block:1px solid var(--line);padding:14px 0;margin:5px 0 0}
+.rally-summary p{margin:6px 0}
+.rally-summary h4{margin:0;color:var(--ink);font-size:18px}
+.rally-bar{display:grid;grid-template-columns:8em 1fr 6em;gap:9px;align-items:center;font-size:15px;margin:11px 0;color:#234857}
+.rally-bar i{background:var(--muted);height:13px}
+.rally-bar em{display:block;height:100%;background:#6f8e98}
+.rally-bar b{text-align:right}
+.rally-bar[data-method="direct"] em{background:var(--green)}
+.rally-bar[data-method="sum"] em{background:#225161}
+.rally-bar.is-method{font-weight:700;color:var(--green)}
+.rally-probs{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;font-size:14px;margin:10px 0;color:var(--green)}
+.rally-probs span{background:var(--soft);display:flex;gap:3px;justify-content:space-between;padding:5px 9px}
+.all-probs{grid-template-columns:repeat(5,1fr);color:var(--gray)}
+.all-probs span{background:var(--muted)}
+.swap-demo{margin:17px 0;line-height:1.6}
+.swap-demo b{display:block;color:var(--navy)}
+.swap-demo span{font-variant-numeric:tabular-nums}
+.swap-fixed{display:flex;align-items:baseline;gap:15px;padding:10px 16px;background:#eaf1f3}
+.swap-versions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:7px}
+.swap-versions>div{background:#f5f7f8;padding:12px 16px;border-left:3px solid #496572}
+.swap-versions>div+div{background:var(--soft);border-color:var(--green)}
+.swap-versions small{display:block}
+.missed-swap{padding:20px 0 12px;border-top:1px solid var(--line)}
+.answer-track{padding:15px 20px;background:var(--muted);margin:10px 0}
+.answer-track figcaption{margin-top:0}
+.answer-axis{display:flex;justify-content:space-between;font-size:13px;color:var(--gray);padding-top:10px}
+.answer-lane{height:15px;position:relative;background:#dde8e8;margin:5px 0}
+.answer-lane i{position:absolute;height:100%}
+.answer-quote{left:15.066667%;width:15.311111%;background:#b55723}
+.answer-new{left:5.155556%;width:28.1%;background:var(--green)}
+.answer-old{left:34.311111%;width:63.111111%;background:#274c5b}
+.answer-legend{padding:0;margin:13px 0 0;list-style:none;font-size:14px}
+.answer-legend li{position:relative;padding-left:19px}
+.answer-legend li:before{content:"";position:absolute;left:0;top:.52em;width:10px;height:10px;background:#b55723}
+.answer-legend li:nth-child(2):before{background:var(--green)}
+.answer-legend li:nth-child(3):before{background:#274c5b}
+.answer-legend b{margin-right:10px}
+.answer-votes{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:10px 0;text-align:center;font-size:14px;color:var(--gray)}
+.answer-votes b{display:block;font-size:22px;color:var(--navy)}
+.answer-votes span:first-child,.answer-votes span:first-child b,.planned{color:var(--warm)}
+.rally-summary+#rally-bias{border:0}
+html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
+@media(max-width:790px){
+ .rally-gallery{grid-template-columns:1fr 1fr}
+ .rally-probs{grid-template-columns:repeat(3,1fr)}
+ .rally-scale{gap:11px;padding:12px}
+ .rally-scale b{font-size:17px}
+ .rally-scale div+div{padding-left:12px}
+}
+@media(max-width:620px){
+ .scope-intro h3{font-size:17px}
+ .scope-intro,.source-brief{font-size:14px}
+ .source-brief{padding:9px 12px}
+ .source-brief a{font-size:12px;margin-left:8px}
+ .rally-scale{grid-template-columns:1fr;gap:6px;font-size:13px}
+ .rally-scale>div,.rally-scale div+div{border:0;display:grid;grid-template-columns:45% 1fr;padding:0;gap:0 6px}
+ .rally-scale small{grid-row:span 2;align-self:center;font-size:13px}
+ .rally-scale b{font-size:16px}
+ .rally-lab{padding:12px 9px}
+ .rally-options{gap:3px}
+ .rally-options span{font-size:13px;padding:8px 1px;line-height:1.45}
+ .rally-options small{display:none}
+ .rally-strip{gap:3px;margin-top:10px}
+ .rally-strip>div,.rally-strip small{font-size:12px}
+ .rally-strip b{font-size:16px}
+ .rally-result{display:block}
+ .rally-result b,.rally-result strong{display:inline;font-size:16px;margin-right:6px}
+ .rally-result b{margin-left:8px}
+ .rally-result p{font-size:14px;margin-top:4px}
+ .rally-gallery{gap:8px}
+ .rally-gallery figcaption,.rally-gallery figcaption b{font-size:13px}
+ .rally-summary h4{font-size:16px}
+ .rally-bar{font-size:13px;grid-template-columns:7.2em 1fr 4.5em;gap:6px}
+ .rally-probs{font-size:13px}
+ .rally-probs span{padding:5px}
+ .swap-fixed{gap:2px;display:grid}
+ .swap-demo{font-size:14px}
+ .swap-versions>div{padding:9px}
+ .swap-versions small{font-size:12px}
+ .answer-track{padding:12px}
+ .answer-legend li{margin-top:6px}
+ .answer-votes{grid-template-columns:1fr;padding:0;gap:0}
+ .answer-votes span{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);align-items:center;padding:4px 12px}
+ .answer-votes b{font-size:17px}
+}
+@media(max-width:400px){
+ .rally-probs,.all-probs{grid-template-columns:repeat(2,1fr)}
+ .rally-options span{font-size:12px}
+ .swap-versions{grid-template-columns:1fr}
+}
+@media print{
+ .rally-options label:not(:has(input:checked)){display:none}
+ .rally-lab,.rally-gallery,.rally-summary,.swap-demo,.answer-track,.answer-votes{break-inside:avoid}
+}
 </style>
 </head>
 <body id="top">
@@ -398,23 +644,195 @@ html:not(.js) .cut-lab{display:none}
   <span class="brand"><svg viewBox="0 0 32 26" width="32" height="26" fill="none" aria-hidden="true">
    <path fill="#76dbca" d="M0 3h11v7H0zM14 3h17v7H14zM0 15h18v7H0zM21 15h10v7H21z"/><path stroke="white" stroke-width="2" d="M21 0 10 26"/>
   </svg>HighlightJEV <span>技术说明</span></span>
-  <span class="edition">FrontierCutBench　·　开发样片</span>
+  <span class="edition">FrontierCutBench　·　SVHighlights</span>
  </div>
- <h1>JEV 怎样把剪辑要求变成剪辑单</h1>
- <p>检测能找到出手的瞬间。剪成 9.5 秒，要留多少准备动作，才有时间看清球进没进？<br>用两记罚球和一次访谈换片，看看模型怎么判断、程序怎么剪、观众最后看到什么。</p>
+ <h1>从剪辑需求到成片，JEV 怎样做决定？</h1>
+ <p>程序从全片找候选，JEV 看局部画面和台词，判断该留哪段、从哪里剪。每个选择都能回到原片核对。</p>
 </header>
 <nav aria-label="页内目录">
- <a href="#flow"><span>01</span>为何用 JEV</a>
- <a href="#example"><span>02</span>看一记进球</a>
- <a href="#questions"><span>03</span>三类任务</a>
- <a href="#check"><span>04</span>初剪结果</a>
- <a href="#revise"><span>05</span>试剪与换片</a>
+ <a href="#flow"><span>01</span>工作流程</a>
+ <a href="#questions"><span>02</span>拆解需求</a>
+ <a href="#example"><span>03</span>判断候选</a>
+ <a href="#check"><span>04</span>核对初剪</a>
+ <a href="#revise"><span>05</span>试剪与改进</a>
  <a href="#experiments"><span>06</span>实验明细</a>
 </nav>
 <main>
 <section id="flow">
-<h2><span>01</span>找到高光之后，为什么还要问 JEV？</h2>
-<p>一记罚球在第 89.45 秒出手，直到第 92.25 秒才看得到结果。固定剪法播到第 91.5 秒就停了。<strong>模型找对了球，观众却没看到结局。</strong>如果片长只有 9.5 秒，就得判断能从开头拿走多少时间，留给结尾。</p>
+<div class="wf-head">
+ <h2><span>01</span>模型和程序怎样分工？</h2>
+ <div class="wf-legend" aria-label="流程图图例"><span>JEV 判断</span><span>程序执行</span><span>可选试剪</span></div>
+</div>
+<figure id="first-pass" class="wf-map">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="346" viewBox="0 0 960 346" role="img" aria-labelledby="wf-title wf-desc" class="wf-graphic">
+ <title id="wf-title">HighlightJEV 从原片到成片的工作流程</title>
+ <desc id="wf-desc">剪辑要求拆成问题，原片切成候选。JEV 对每个候选同时回答多题，程序按回答和约束编排初剪单。可以直接导出，也可另做一次试剪，按原片时间取出可选素材，JEV 比较剪法，程序检查约束，决定修改或保留初剪。FFmpeg 按选定剪辑单导出画面和原声。</desc>
+ <defs>
+  <marker id="wf-solid" viewBox="0 0 9 8" refX="8.5" refY="4" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path fill="#22656c" d="M0 0 9 4 0 8Z"/></marker>
+  <marker id="wf-extra" viewBox="0 0 9 8" refX="8.5" refY="4" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path fill="#a64e24" d="M0 0 9 4 0 8Z"/></marker>
+ </defs>
+ <rect width="960" height="346" fill="white"/>
+ <g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" fill="#183f50">
+  <g stroke="#22656c" stroke-width="2" marker-end="url(#wf-solid)" fill="none">
+   <path d="M201 42 H222 V65 H245"/><path d="M201 140 H222 V117 H245"/>
+   <path d="M454 91 H494"/><path d="M700 91 H778"/>
+  </g>
+  <text x="739" y="79" text-anchor="middle" fill="#245966" font-size="14">直接导出</text>
+  <g stroke="#a64e24" stroke-width="1.9" stroke-dasharray="6 4" marker-end="url(#wf-extra)" fill="none">
+   <path d="M597 182 V213 H101 V244"/>
+   <path d="M201 295 H245"/><path d="M454 295 H494"/>
+   <path d="M700 295 H870 V183"/>
+  </g>
+  <rect x="213" y="198" width="271" height="29" rx="14.5" fill="#fff2e8"/>
+  <text x="348.5" y="218" text-anchor="middle" fill="#98411e" font-weight="700">可选试剪　·　按任务比较不同剪法</text>
+  <text x="777" y="282" text-anchor="middle" fill="#98411e" font-size="14">采用选定版本</text>
+  <g fill="#f1f6f7" stroke="#c8dbdf">
+   <rect x="1" y="1" width="200" height="82" rx="7"/><rect x="1" y="99" width="200" height="82" rx="7"/>
+   <rect x="495" y="1" width="205" height="180" rx="7"/>
+   <rect x="1" y="245" width="200" height="100" rx="7"/><rect x="495" y="245" width="205" height="100" rx="7"/>
+  </g>
+  <g fill="#103d4d">
+   <rect x="246" y="1" width="208" height="180" rx="7"/><rect x="246" y="245" width="208" height="100" rx="7"/>
+  </g>
+  <rect x="779" y="1" width="180" height="180" rx="7" fill="#e3f5ef" stroke="#a5daca"/>
+  <g font-weight="700" font-size="18">
+   <text x="15" y="31">剪辑要求 → 问题</text>
+   <text x="15" y="130">全片 → 候选片段</text>
+   <text x="261" y="32" fill="#9aefdb">JEV 逐段判断</text>
+   <text x="510" y="32">程序编排初剪单</text>
+   <text x="794" y="32" fill="#006859">导出视频</text>
+   <text x="15" y="273">程序列出可选剪法</text>
+   <text x="261" y="273" fill="#9aefdb">JEV 比较剪法</text>
+   <text x="510" y="273">程序核对约束</text>
+  </g>
+  <text x="15" y="60">手写或用 Qwen 填模板</text>
+  <text x="15" y="159">起止时间、画面与台词</text>
+  <g fill="#f2fbfd">
+   <text x="261" y="65">一次看一段，同时答多题</text><text x="261" y="89">部分实验补看后再答</text>
+   <path d="M261 108 H439" stroke="#507380"/>
+   <text x="261" y="134" fill="#9aefdb">输出每题的选项概率</text>
+   <text x="261" y="159">是、否、证据不足</text>
+   <text x="261" y="304">哪一版补上了缺的内容？</text><text x="261" y="328">又会剪掉什么？</text>
+  </g>
+  <text x="510" y="65">按任务规则选片、排序</text><text x="510" y="89">检查片长和前后关系</text>
+  <path d="M510 108 H685" stroke="#b7ced1"/>
+  <text x="510" y="134" fill="#006859">初剪单中的每一条</text><text x="510" y="159">片段、起止点、播放顺序</text>
+  <text x="794" y="65">FFmpeg 按时间截取</text><text x="794" y="89">保留画面与原声</text>
+  <path d="M794 108 H944" stroke="#a1d3c4"/>
+  <text x="794" y="134" fill="#006859">成片后核对</text><text x="794" y="159">内容、片长与音画</text>
+  <text x="15" y="304">按原片时间找回素材</text><text x="15" y="328">移剪点、换段或补对白</text>
+  <text x="510" y="304">改动是否符合任务要求？</text><text x="510" y="328">采用新剪法或保留初剪</text>
+ </g>
+</svg>
+ <ol class="wf-mobile" aria-label="剪辑流程">
+  <li><b>准备问题和素材</b>按要求手写问题，或让 Qwen 填模板。程序把原片切成候选，记录起止时间、画面和台词。</li>
+  <li class="wf-judge"><b>JEV 逐段回答</b>一段素材同时问多题，得到“是”“否”“证据不足”的概率。部分实验还会补看前后画面再答。</li>
+  <li><b>程序编排初剪单</b>按任务规则选片，核对时长和顺序。每条记录写明播放哪一段、从哪秒开始和结束。可以直接导出。</li>
+  <li class="wf-option"><b>可选试剪 · 比较不同版本</b>程序按原片时间找回素材，列出可选剪法。JEV 判断移剪点、换段或补对白会改变什么。程序核对约束后采用新剪法或保留初剪。</li>
+  <li><b>按剪辑单导出</b>FFmpeg 截取并拼接画面和原声。成片后核对指定内容、片长和音画同步。</li>
+ </ol>
+ <figcaption><span>图中是 FrontierCutBench 三类任务的流程。JEV 每次判断一段，程序汇总全片的答案。<a href="#rally">体育集锦如何从六段选三段？</a></span><button type="button" id="save-workflow" hidden>下载总图 SVG ↓</button></figcaption>
+</figure>
+<div class="scope-intro" id="candidates">
+ <h3>从全片找候选，JEV 一次能看多少？</h3>
+ <p>初剪时，程序沿整条时间轴分段，逐段交给 Valen。模型能看当前片段的抽帧、转写和附近的台词，<strong>不会同时收到整部原片、全片概要或其他片段的答卷。</strong>试剪时只取这次改动需要比较的素材。</p>
+ <details class="wf-more">
+  <summary>看三道英文首题的 1,007 个候选怎样产生，以及后续换片要看几段</summary>
+  <div class="tab"><table class="wide"><thead><tr><th>首题</th><th>程序从全片提取候选</th><th>Valen 初剪时的一次输入</th></tr></thead>
+   <tbody>
+    <tr><td>P01 篮下进球</td><td data-label="分段">60 分 30 秒，每 5 秒切一段，共 726 段。</td><td data-label="逐段输入">一个五秒窗的 10 帧和解说转写。</td></tr>
+    <tr><td>P05 口述访谈</td><td data-label="分段">按句尾和停顿切分，排除明显的提问，剩 95 段。</td><td data-label="逐段输入">当前回答的 8 帧和转写。</td></tr>
+    <tr><td>P08 电影摘要</td><td data-label="分段">约每 24 秒找一次句尾或停顿，共 186 段。</td><td data-label="逐段输入">当前片段的 8 帧和台词。</td></tr>
+   </tbody>
+  </table></div>
+  <p>这三题都把片内台词和前后各 5 秒的文字分开标注。<a href="#score">若先按通用精彩度筛掉一半</a>，访谈原本选中的 13 段只能留下 4 段。这里保留逐段判断，避免删掉用户点名要听的回答。</p>
+  <p>试剪另有输入范围。<a href="#change19">访谈第 19 题换片</a>只比较三段原片。<a href="#rally">排球第 35 场重选</a>只看全场检测找出的六段，不再逐段读整场比赛。</p>
+ </details>
+</div>
+<div class="wf-cases" id="walkthrough">
+ <h3>跟着一条剪辑记录走一遍</h3>
+ <div role="tablist" class="switch wf-choices" aria-label="选择一条剪辑记录">
+  <button type="button" role="tab" id="trace-ball" aria-controls="route-p01">罚球 · 移剪点</button>
+  <button type="button" role="tab" id="trace-talk" aria-controls="route-p05">访谈 · 换回答</button>
+  <button type="button" role="tab" id="trace-film" aria-controls="route-p08">电影 · 选结尾</button>
+ </div>
+ <article role="tabpanel" class="wf-case" id="route-p01" tabindex="0" aria-labelledby="trace-ball">
+  <h4><span>P01-0004</span>找全实况罚球，罚失也算。观众得看见球进没进。</h4>
+  <div class="wf-body">
+   <ol class="wf-log">
+    <li><b>准备候选</b><span>70 分钟比赛切成 840 个五秒窗。第一球在第 89.45 秒出手，落在 85 至 90 秒的窗内。</span></li>
+    <li><b>模型回答</b><span>Valen 看 10 帧和转写，核对出手、结果、实况和收录。程序按出手和实况两项挑出 111 窗，前后各补 5 帧。这球“能确认结果”的概率从 <strong>7.2% 升到 80.8%</strong>。</span></li>
+    <li><b>程序初剪</b><span>按每窗四问中最低的一项分数排序，前留 3 秒、后留 1.5 秒，依次选出 17 个互不重叠的片段。这球到 91.5 秒就停，结果要到 <strong>92.25 秒</strong>才出现。</span></li>
+    <li><b>比较剪法</b><span>固定刚选的 17 段，JEV 每段看 28 帧，比较四种等长剪法。第一球的首选是前留 1.5 秒、后留 3 秒（37.6%）。程序选出总概率最高且不重叠的组合，采用了这版。</span></li>
+   </ol>
+   <aside>
+    <div class="wf-type">剪辑单节选　/　第 1 球</div>
+    <div class="wf-entry"><span>原剪点</span><b>82–91.5 秒</b><small>还差 0.75 秒才看到结果</small></div>
+    <div class="wf-entry"><span>新剪点</span><b>83.5–93 秒</b><small>同样 9.5 秒，准备和结果都在</small></div>
+    <a href="#cuts">试剪第 1 球和第 28 球 →</a>
+   </aside>
+  </div>
+ </article>
+ <article role="tabpanel" class="wf-case" id="route-p05" tabindex="0" aria-labelledby="trace-talk">
+  <h4><span>P05-0019</span>用嘉宾原话剪成 6 至 8 分钟。第三章还缺一段关于经营粉丝的回答。</h4>
+  <div class="wf-body">
+   <ol class="wf-log">
+    <li><b>准备候选</b><span>按说话停顿整理嘉宾回答。结合画面和转写，JEV 逐项判断每段是否谈到机器人伦理、粉丝运营和大模型。</span></li>
+    <li><b>程序初剪</b><span>三章各放两段原声。试换第三章的一段时，把另一段固定下来，程序找出同章可替换的回答。</span></li>
+    <li><b>模型比较</b><span>Valen 同时看两版共用的第一段，以及第二段的两个备选。每段 8 帧和转写。逐项问“听完哪一版，能说出嘉宾给的回答？”</span></li>
+    <li><b>程序取舍</b><span>模型预计替换后能补上一个要点，且不会丢掉已有回答。程序再检查时长。如果成片不能比初剪长，这次就得保留原段。</span></li>
+   </ol>
+   <aside>
+    <div class="wf-type">剪辑单节选　/　第三章</div>
+    <div class="wf-entry"><span>换出</span><b>2911.47–2970.70 秒</b><small>另一段原声保留</small></div>
+    <div class="wf-entry"><span>换入</span><b>2970.81–3037.97 秒</b><small>补上经营粉丝的回答，多播 7.93 秒</small></div>
+    <a href="#change19">看换片条件与时间代价 →</a>
+   </aside>
+  </div>
+ </article>
+ <article role="tabpanel" class="wf-case" id="route-p08" tabindex="0" aria-labelledby="trace-film">
+  <h4><span>P08-0004</span>把《Valkaama》剪成 90 至 180 秒，讲清人物做了什么选择，后来怎样了。</h4>
+  <div class="wf-body">
+   <ol class="wf-log">
+    <li><b>准备候选</b><span>按句尾和停顿把原片切成 220 段。每段取 8 帧，附片内及前后各 5 秒的英文字幕。</span></li>
+    <li><b>模型回答</b><span>分别问人物、目标、冲突、选择、后果和结局。问“这里交代了主角最后的处境吗？”时，<strong>第 206 段</strong>的肯定概率最高，达到 82.2%。</span></li>
+    <li><b>程序初剪</b><span>程序额外规定选 6 个候选、合成 3 段，先让总长尽量接近 135 秒，再看整组得分。它最后用<strong>第 194 段</strong>收尾。</span></li>
+    <li><b>核对缺口</b><span>强制用第 206 段收尾，观众也只看到人物抵达。关于回不回家的分歧在第 208 和 209 段，要把两段都留住才能播全。</span></li>
+   </ol>
+   <aside>
+    <div class="wf-type">剪辑单节选　/　最后一段</div>
+    <div class="wf-entry"><span>初剪第 194 段止于</span><b>4957.96 秒</b><small>改用模型首选也只到 5263.07 秒</small></div>
+    <div class="wf-entry wf-missing"><span>漏掉的决定</span><b>5292.36–5324.89 秒</b><small>本地登记的 6 对情节，初剪保留 0 对</small></div>
+    <a href="#film-limit">查看程序约束的影响 →</a>
+   </aside>
+  </div>
+<details id="film-limit" class="wf-more">
+ <summary>为什么电影选不到关键段落？看《Valkaama》的时长限制</summary>
+ <p>题面允许 90 至 180 秒。这次实验把目标设为 135 秒，把每段时长按百分之一秒取整后累加，并要求 6 个候选拼成 3 个连续播放段。想同时留下两处相关对白，部分组合仅因总时长差了 0.01 至 0.05 秒，就失去了入选机会。</p>
+ <div class="tab"><table class="wide">
+ <thead><tr><th>固定同一批候选</th><th>事后计算，最多能保留</th><th>用原模型回答，实际保留</th></tr></thead>
+ <tbody><tr><td>优先凑到原目标时长</td><td data-label="事后计算上限">1 / 6 对</td><td data-label="实际保留">0 / 6 对</td></tr>
+ <tr><td>允许片长相差半秒</td><td data-label="事后计算上限">2 / 6 对</td><td data-label="实际保留">0 / 6 对</td></tr></tbody>
+ </table></div>
+ <p>一对情节指两段有关联的原片内容，两段都要完整播出。这里的上限只用来检查程序允许哪些组合。模型选片时看不到登记表。放宽后多了一次机会，原有排序仍没选中。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/longform_results_1222.md">核对原片和时间限制</a></p>
+</details>
+ </article>
+</div>
+<details id="handover" class="wf-more">
+ <summary>剪辑单里存了什么？哪些内容会再次交给 JEV？</summary>
+ <div class="tab"><table class="wide">
+  <thead><tr><th>交接位置</th><th>留下什么</th><th>下一步怎么用</th></tr></thead>
+  <tbody>
+   <tr><td>准备候选 → 判内容</td><td data-label="记录">候选编号、原片起止点、抽帧和带时间的转写或字幕。</td><td data-label="读取">把当前候选与任务问题一起送入模型。相邻台词只供理解，不能算进实际播放内容。</td></tr>
+   <tr><td>判内容 → 编初剪单</td><td data-label="记录">每道题各选项的概率和对应候选。</td><td data-label="读取">篮球按条件筛选候选窗，访谈匹配章节，电影按叙事位置组合镜头。</td></tr>
+   <tr><td>初剪 → 试剪</td><td data-label="记录">已选片段、原片起止点、播放顺序和时长。</td><td data-label="读取">程序按时间找回原片。罚球重看出手前后，访谈把共同段和两段备选放在一起，补对白实验只读转写。每次重新组织输入。</td></tr>
+   <tr><td>定下剪辑单 → 导出</td><td data-label="记录">最终剪辑单，含原片区间、拼接顺序和任务所需题卡。</td><td data-label="读取">FFmpeg 按单导出。事后再用本地登记的动作、原话或关联情节核对遗漏。</td></tr>
+  </tbody>
+ </table></div>
+</details>
+<details id="why-jev" class="wf-more">
+ <summary>为什么把剪法写成选择题？它和时间定位、通用粗剪有什么区别？</summary>
+<p>知道球在 89.45 秒出手，还要判断能从开头挪多少时间给结尾，才可以让观众在 9.5 秒内看清准备、出手和结果。</p>
 <p>我们把能实际执行的几种剪法列成选项，交给决策模型比较。用同一组画面同时问动作、结果和收录条件，再让模型比较剪点。程序按回答选出不超时、互不重叠的组合，最后逐个核对哪一个动作剪全了、哪一段被剪坏了。</p>
 <div class="tab">
 <table class="edit-methods" aria-label="围绕同一次罚球比较任务形式与输出">
@@ -428,31 +846,59 @@ html:not(.js) .cut-lab{display:none}
 <p class="note">上表借同一场景解释任务输出。前两项分别举了定位和评测的例子，第三项是基准中的粗剪流程。这里仅比较任务和输出，没有在这场比赛上评测其他方法。</p>
 <blockquote><strong>为什么采用 JEV 式决策？</strong> 本地使用的 <a href="https://arxiv.org/abs/2612.19976">Valen Decision 1.5-4B</a> 能让多道问题共用一份输入，直接给每题各选项的概率。比如模型可以同时认出“确实出手”和“还看不清结果”。把两项判断与实际剪点对照，就能追查是模型没看清，还是观众没看到。</blockquote>
 <p>已有工作也会用选择题或生成剪辑单。我们要检验的是，<strong>把剪法写成选项，逐项判断修改后的得失，能否在同样片长内保住更多指定内容。</strong>可以直接<a href="#cuts">试剪两记罚球</a>，或<a href="#change19">看一段访谈该不该换</a>。</p>
-<h3 id="first-pass">先从原片剪出第一版</h3>
-<p>程序把原片切成可供选择的短片段，称为“候选”。JEV 通过一组选择题判断每段该不该留。程序把入选片段的起止时间按播放顺序列出来，就得到剪辑单。</p>
-<figure aria-label="先准备问题和候选，再由决策模型判断，最后按剪辑单导出视频">
-<div class="flow">
- <div class="sources">
-  <article><em>剪辑要求 → 问题</em><b>要核对哪些事实？</b><p>研究者可以直接写题，也可以让 Qwen 根据要求填写问题模板。</p></article>
-  <article><em>原片 → 候选</em><b>给模型看什么？</b><p>程序抽取画面，用 Whisper 把原声转成文字，标清哪些话在候选内。</p></article>
- </div>
- <div class="arrow" aria-hidden="true">→</div>
- <article class="mainnode"><em>JEV 决策模型</em><b>这一段符合要求吗？</b>
-  <p>一次看一个候选。针对同一组画面和文字，同时回答多道选择题。</p>
-  <hr><p class="out">是　／　否　／　证据不足</p><p>每道题都保留三个选项的概率。</p>
- </article>
- <div class="arrow" aria-hidden="true">→</div>
- <div class="outputs">
-  <article><em>程序 → 剪辑单</em><b>选哪些段，怎么排？</b><p>程序按任务规则使用答案，确定入选片段、剪点和播放顺序。</p></article>
-  <article class="result"><em>剪辑单 → 成片</em><b>按原片时间剪出视频</b><p>FFmpeg 同步截取画面和原声，按清单拼接，检查音画和时长。</p></article>
- </div>
+</details>
+<details id="proposed" class="wf-more wf-future">
+ <summary><span>待验证</span>下一版怎样用全片概要，让 JEV 决定何时补看、何时停剪？</summary>
+ <p>现在由实验程序指定复查的位置和剪法。下一轮先让视频理解模块按时间整理比赛比分、访谈主题或电影情节。每条记录附原片时刻，方便回看。JEV 再对照概要、当前剪辑单和剩余时长，判断缺口在哪里。</p>
+ <ol class="wf-plan">
+  <li><b>读当前剪辑单</b>还缺哪项要求？能再用多少秒？</li>
+  <li><b>JEV 选择下一步</b>补看、换片、移剪点、补对白，或停止。</li>
+  <li><b>程序检查并更新</b>只执行合法改动，更新剪辑单和剩余时间，再交给 JEV 判断。</li>
+ </ol>
+ <p>例如，观众已经看到主角到达目的地，却还不知道他是否回家。可以让模型决定要不要往后看，再比较保留争论与压缩前文的代价。达到预算或没有可行修改时，保留当前版本并列出未满足的要求。</p>
+ <p class="note">这一循环尚未验证。现有实验只比较程序预先列出的操作。<a href="#edit-plan">看三个任务各自的下一步问题与对照方式</a>。</p>
+</details>
+</section>
+<section id="questions">
+<h2><span>02</span>怎样把一句要求拆成几道能回答的题？</h2>
+<div class="wf-step"><strong>下面三节用同一批原片。</strong>选取 P01、P05、P08 各自的英文首题。先把要求写成问题，再跟踪一个候选的答案，最后核对三部初剪。</div>
+<p>篮球要确认一次动作，访谈要把回答放到对应章节，电影要交代人物的选择和后果。三类任务都用选择题，<strong>程序使用答案的方式不同</strong>。</p>
+<p><strong>原题给剪辑需求，我们把需求变成 17 道判断题。</strong>团队先定模板，Qwen3.5-9B 只读英文原题，填入人物、动作和主题。Valen 再看片段和转写回答。下方绿色题号对应模型收到的问题，中文为意译。</p>
+<div class="switch" role="tablist" aria-label="切换剪辑任务">
+<button type="button" role="tab" id="b01" aria-controls="p01">P01 篮球<span>4 问</span></button><button type="button" role="tab" id="b05" aria-controls="p05">P05 访谈<span>5 问</span></button><button type="button" role="tab" id="b08" aria-controls="p08">P08 电影<span>8 问</span></button>
 </div>
-<figcaption>这条流程可以直接出片。下文先用 Valen 作为 JEV 决策模型。裁短、换段和补对白是拿到初剪后单独测试的改法。</figcaption>
-</figure>
+<article role="tabpanel" tabindex="0" aria-labelledby="b01" id="p01" class="task">
+    <h3>找全实况中的有效篮下进球</h3>
+    <div class="source-brief"><strong>原题要求</strong><a href="https://huggingface.co/datasets/Einsia/FrontierCutBench/blob/39af0c3e51255699e267a65708d19b1ac5c4f7d8/tasks/en/P01-0001/instruction.md">P01-0001 英文原题 ↗</a><p>找出运动战中命中的近篮投篮，保留直接铺垫、出手、入网和同期原声，按原片顺序播放。同一球只收一次，排除罚球、远投、未进球及无效进球。</p></div>
+    <p class="question-origin"><strong>我们交给 Valen 的 4 问</strong>　把有效进球拆成动作、结果、实况和收录四项。</p>
+    <ol class="qs"><li>这里出现了运动战中命中的上篮、扣篮、近筐投篮或补篮吗？</li><li>出手后，球穿过篮筐了吗？</li><li>这是符合条件的真实动作吗？有没有可能是回放或应排除的类型？</li><li>这里有符合条件、值得剪入的事件吗？</li></ol>
+    <p class="policy"><b>我们的实验设置</b>　每 5 秒一窗，共 726 窗。每窗取 10 帧，附解说转写。四问都选“是”才保留。每窗向前留 3 秒、向后留 1.5 秒，合并重叠区间，按比赛时间播放。</p>
+    <details><summary>查看 Qwen 填好的英文目标、统一问句和 4 条判断原文</summary>
+    <div class="details" lang="en"><p>Create a highlight reel of made live-ball layups, dunks, close-range shots, and putbacks with their direct leads and releases in chronological order. Exclude: Free throws, long-range shots, missed shots, disallowed baskets, and non-direct leads.</p><p><strong>Does the evidence inside this excerpt support the following statement?</strong></p><ol><li>The excerpt shows a made live-ball layup, dunk, close-range shot near the rim, or putback.</li><li>The ball goes through the hoop after the shot release.</li><li>The action is a genuine eligible occurrence, not a replay or excluded kind.</li><li>The excerpt contains a qualifying event worth including in this edit.</li></ol></div></details></article>
+<article role="tabpanel" tabindex="0" aria-labelledby="b05" id="p05" class="task">
+    <h3>用嘉宾原话答清三个问题</h3>
+    <div class="source-brief"><strong>原题要求</strong><a href="https://huggingface.co/datasets/Einsia/FrontierCutBench/blob/39af0c3e51255699e267a65708d19b1ac5c4f7d8/tasks/en/P05-0001/instruction.md">P05-0001 英文原题 ↗</a><p>用 Maynard Olson 的原声剪成 5 至 6 分钟，按内容分章，用简短题卡代替采访者的提问。原题明确列出三个主题。</p><ol class="brief-topics"><li>Maynard Olson 如何从化学转向分子生物学？</li><li>他在 Ben Hall 实验室怎样把酵母遗传学和重组 DNA 技术结合起来？</li><li>Ron Davis 的想法如何启发了他的酵母物理图谱项目？</li></ol></div>
+    <p class="question-origin"><strong>我们交给 Valen 的 5 问</strong>　第 2 至 4 问对应原题的三个主题。第 1、5 问检查说话人和删掉这段的代价。</p>
+    <ol class="qs"><li>只有嘉宾 Maynard Olson 本人在说话吗？</li><li>他讲了自己如何从化学转向分子生物学吗？</li><li>他讲了如何在 Ben Hall 实验室结合酵母遗传学和重组 DNA 技术吗？</li><li>他具体讲了 Ron Davis 的想法如何启发酵母物理图谱项目吗？</li><li>删掉这段会丢掉一个独立的理由、例子或限定条件吗？</li></ol>
+    <p class="policy"><b>我们的实验设置</b>　按句尾和停顿切分，排除明显提问。共 95 个候选，每段取 8 帧。把相邻候选合成 20 至 85 秒的回答。结合预设关键词和主题判断，每章选两段，加一张 4 秒题卡。</p>
+    <details><summary>查看 Qwen 填好的英文目标、统一问句和 5 条判断原文</summary>
+    <div class="details" lang="en"><p>Create a 5-6 minute guest-soundbite short video covering Maynard Olson&#x27;s career transition, lab work, and project inspiration with question cards replacing interviewer speech.</p><p><strong>Does the evidence inside this excerpt support the following statement?</strong></p><ol><li>The named guest Maynard Olson speaks in his own voice without the interviewer.</li><li>Maynard Olson explains his transition from a background in chemistry to molecular biology.</li><li>Maynard Olson describes combining yeast genetics with recombinant DNA technology in Ben Hall&#x27;s lab.</li><li>Maynard Olson details how Ron Davis&#x27;s ideas inspired his yeast physical mapping project.</li><li>Deleting this passage would remove a distinct reason, example or qualification.</li></ol></div></details></article>
+<article role="tabpanel" tabindex="0" aria-labelledby="b08" id="p08" class="task">
+    <h3>让新观众看懂人物选择和后果</h3>
+    <div class="source-brief"><strong>原题要求</strong><a href="https://huggingface.co/datasets/Einsia/FrontierCutBench/blob/39af0c3e51255699e267a65708d19b1ac5c4f7d8/tasks/en/P08-0001/instruction.md">P08-0001 英文原题 ↗</a><p>用全片素材和原声剪出 180 至 300 秒的摘要，让没看过电影的人看懂人物目标、冲突、关键选择和后果，保留因果关系、人物身份和结局。</p></div>
+    <p class="question-origin"><strong>我们交给 Valen 的 8 问</strong>　前六问判断情节作用，最后两问检查片段能否独立播放、是否有实质内容。</p>
+    <ol class="qs"><li>这段介绍了核心人物和他们的具体处境吗？</li><li>这段让主角的动机更清楚了吗？</li><li>这里出现了阻碍，或交代了其中的利害吗？</li><li>这里呈现了人物的重要决定吗？</li><li>这里显示了先前行动的影响吗？</li><li>这里呈现了整个故事最后的结果吗？</li><li>单看这段，观众能看明白吗？</li><li>这里有实际的故事内容吗？</li></ol>
+    <p class="policy"><b>我们的实验设置</b>　大约每 24 秒找一次句尾或停顿，共 186 个候选，每段取 8 帧。按叙事顺序选片，优先连贯片段，合并相邻区间。程序给开头和结局限定了范围。</p>
+    <details><summary>查看 Qwen 填好的英文目标、统一问句和 8 条判断原文</summary>
+    <div class="details" lang="en"><p>Summarize the core characters&#x27; goals, conflicts, key choices, and consequences from the source film for viewers unfamiliar with the story.</p><p><strong>Does the evidence inside this excerpt support the following statement?</strong></p><ol><li>The clip introduces central characters and their specific situations.</li><li>The clip clarifies the central character&#x27;s motivation.</li><li>The clip shows an obstacle or the stakes involved.</li><li>The clip depicts a significant decision made by a character.</li><li>The clip displays the impact of an earlier action.</li><li>The clip presents the final outcome of the story.</li><li>A viewer can follow the moment on its own.</li><li>The clip contains substantive story content, not filler.</li></ol></div></details></article>
+<details class="minor"><summary>一段视频要问几次？为什么有三组概率？</summary><div class="details">
+<p>同一个候选只发一次请求。程序把“是”“否”“证据不足”轮流放在第一位。同一道题有三种选项顺序，最后按选项含义取三次概率的平均值。</p>
+<p>篮球每段有 4 道题，得到 12 组答案。访谈是 5 道题、15 组答案，电影是 8 道题、24 组答案。轮换控制了选项先后，题目本身的顺序仍可能影响结果。初剪用转写提供声音信息，模型不直接听原声。</p>
+</div></details>
 </section>
 <section id="example">
-<h2><span>02</span>一记进球怎样变成 9.5 秒的片段</h2>
-<p>换到 P01-0001。用户要求剪出所有篮下进球，再精彩的远投也得跳过。看原片的 <strong>05:30 至 05:35</strong>。球员在篮下起跳，随后对方在底线发球，解说也报了进球。模型看到这 5 秒里的 10 帧画面、片内转写和前后各 5 秒的转写。</p>
+<h2><span>03</span>模型的回答怎么决定一记进球留不留？</h2>
+<p>回到篮球首题 P01-0001。用户要看所有篮下进球，远投再精彩也得跳过。看原片的 <strong>05:30 至 05:35</strong>。球员在篮下起跳，随后对方在底线发球，解说也报了进球。模型看到这 5 秒里的 10 帧画面、片内转写和前后各 5 秒的转写。</p>
 <div class="moment">
  <div class="cue"><span>P01　篮球</span>每一问都取概率最高的选项。四问全答“是”，程序才保留这段。</div>
  <div class="switch switch-shot" role="tablist" aria-label="对同一球换问法或换决策模型">
@@ -492,35 +938,9 @@ html:not(.js) .cut-lab{display:none}
 <blockquote><strong>自动题跳过这球，但没有识别出远投。</strong> 手写题版第一问核对出手位置，自动版把动作和进球写在了一起。两版都倾向于肯定。自动版在“球是否进筐”和“是否保留”上选择了证据不足。原片 55:05 附近的外围跳投，两版都留了。</blockquote>
 </div></details>
 </section>
-<section id="questions">
-<h2><span>03</span>篮球、访谈和电影分别问什么</h2>
-<p>篮球要确认一次动作，访谈要把回答放到对应章节，电影要交代人物的选择和后果。三类任务都用选择题，<strong>程序使用答案的方式不同</strong>。</p>
-<p>三项任务一共用了 17 道自动生成的问题。研究者先定问题类型和数量，Qwen3.5-9B 只读英文剪辑要求，填入具体的人物、动作或主题。画面和转写由决策模型读取。</p>
-<div class="switch" role="tablist" aria-label="切换剪辑任务">
-<button type="button" role="tab" id="b01" aria-controls="p01">P01 篮球<span>4 问</span></button><button type="button" role="tab" id="b05" aria-controls="p05">P05 访谈<span>5 问</span></button><button type="button" role="tab" id="b08" aria-controls="p08">P08 电影<span>8 问</span></button>
-</div>
-<article role="tabpanel" tabindex="0" aria-labelledby="b01" id="p01" class="task">
-    <h3>找全实况中的有效篮下进球</h3><p class="note">每 5 秒一窗，共 726 窗。每窗取 10 帧，附解说转写。</p><ol class="qs"><li>这里出现了运动战中命中的上篮、扣篮、近筐投篮或补篮吗？</li><li>出手后，球穿过篮筐了吗？</li><li>这是符合条件的真实动作吗？有没有可能是回放或应排除的类型？</li><li>这里有符合条件、值得剪入的事件吗？</li></ol>
-    <p class="policy"><b>程序怎样用答案</b>　四问都选“是”才保留。每窗向前留 3 秒、向后留 1.5 秒，合并重叠区间，按比赛时间播放。</p>
-    <details><summary>展开英文目标、共同问句和 4 条判断原文</summary>
-    <div class="details" lang="en"><p>Create a highlight reel of made live-ball layups, dunks, close-range shots, and putbacks with their direct leads and releases in chronological order. Exclude: Free throws, long-range shots, missed shots, disallowed baskets, and non-direct leads.</p><p><strong>Does the evidence inside this excerpt support the following statement?</strong></p><ol><li>The excerpt shows a made live-ball layup, dunk, close-range shot near the rim, or putback.</li><li>The ball goes through the hoop after the shot release.</li><li>The action is a genuine eligible occurrence, not a replay or excluded kind.</li><li>The excerpt contains a qualifying event worth including in this edit.</li></ol></div></details></article>
-<article role="tabpanel" tabindex="0" aria-labelledby="b05" id="p05" class="task">
-    <h3>用嘉宾原话答清三个问题</h3><p class="note">按句尾和停顿切分，排除明显提问。共 95 个候选，每段取 8 帧。</p><ol class="qs"><li>只有嘉宾 Maynard Olson 本人在说话吗？</li><li>他讲了自己如何从化学转向分子生物学吗？</li><li>他讲了如何在 Ben Hall 实验室结合酵母遗传学和重组 DNA 技术吗？</li><li>他具体讲了 Ron Davis 的想法如何启发酵母物理图谱项目吗？</li><li>删掉这段会丢掉一个独立的理由、例子或限定条件吗？</li></ol>
-    <p class="policy"><b>程序怎样用答案</b>　把相邻候选合成 20 至 85 秒的回答。结合预设关键词和主题判断，每章选两段，加一张 4 秒题卡。全片限 5 至 6 分钟。</p>
-    <details><summary>展开英文目标、共同问句和 5 条判断原文</summary>
-    <div class="details" lang="en"><p>Create a 5-6 minute guest-soundbite short video covering Maynard Olson&#x27;s career transition, lab work, and project inspiration with question cards replacing interviewer speech.</p><p><strong>Does the evidence inside this excerpt support the following statement?</strong></p><ol><li>The named guest Maynard Olson speaks in his own voice without the interviewer.</li><li>Maynard Olson explains his transition from a background in chemistry to molecular biology.</li><li>Maynard Olson describes combining yeast genetics with recombinant DNA technology in Ben Hall&#x27;s lab.</li><li>Maynard Olson details how Ron Davis&#x27;s ideas inspired his yeast physical mapping project.</li><li>Deleting this passage would remove a distinct reason, example or qualification.</li></ol></div></details></article>
-<article role="tabpanel" tabindex="0" aria-labelledby="b08" id="p08" class="task">
-    <h3>让新观众看懂人物选择和后果</h3><p class="note">大约每 24 秒找一次句尾或停顿，共 186 个候选，每段取 8 帧。</p><ol class="qs"><li>这段介绍了核心人物和他们的具体处境吗？</li><li>这段让主角的动机更清楚了吗？</li><li>这里出现了阻碍，或交代了其中的利害吗？</li><li>这里呈现了人物的重要决定吗？</li><li>这里显示了先前行动的影响吗？</li><li>这里呈现了整个故事最后的结果吗？</li><li>单看这段，观众能看明白吗？</li><li>这里有实际的故事内容吗？</li></ol>
-    <p class="policy"><b>程序怎样用答案</b>　按叙事顺序选片，优先连贯片段，合并相邻区间。程序给开头和结局限定了范围，全片限 180 至 300 秒。</p>
-    <details><summary>展开英文目标、共同问句和 8 条判断原文</summary>
-    <div class="details" lang="en"><p>Summarize the core characters&#x27; goals, conflicts, key choices, and consequences from the source film for viewers unfamiliar with the story.</p><p><strong>Does the evidence inside this excerpt support the following statement?</strong></p><ol><li>The clip introduces central characters and their specific situations.</li><li>The clip clarifies the central character&#x27;s motivation.</li><li>The clip shows an obstacle or the stakes involved.</li><li>The clip depicts a significant decision made by a character.</li><li>The clip displays the impact of an earlier action.</li><li>The clip presents the final outcome of the story.</li><li>A viewer can follow the moment on its own.</li><li>The clip contains substantive story content, not filler.</li></ol></div></details></article>
-<details class="minor"><summary>一段视频要问几次？为什么有三组概率？</summary><div class="details">
-<p>同一个候选只发一次请求。程序把“是”“否”“证据不足”轮流放在第一位。同一道题有三种选项顺序，最后按选项含义取三次概率的平均值。</p>
-<p>篮球每段有 4 道题，得到 12 组答案。访谈是 5 道题、15 组答案，电影是 8 道题、24 组答案。轮换控制了选项先后，题目本身的顺序仍可能影响结果。初剪用转写提供声音信息，模型不直接听原声。</p>
-</div></details>
-</section>
 <section id="check">
-<h2><span>04</span>第一版视频留下了多少目标内容</h2>
+<h2><span>04</span>候选拼成初剪后，观众能看到多少目标内容？</h2>
+<div class="wf-step"><strong>把判断写进剪辑单。</strong>篮球合并重叠的进球片段，访谈把回答放进各章，电影按故事顺序串起镜头。程序按清单导出后，才用本地登记的位置检查原片里哪些内容真的播全了。</div>
 <p>每项只用一条开发原片。篮球核对 20 个进球，访谈核对 12 个要点，电影核对 9 处对白。表中同时列出保留量和成片时长。<strong>每项任务单独比较。</strong></p>
 <div id="comparison" class="tab">
 <table class="wide totals" aria-label="同一份素材上切换提问方式与决策模型">
@@ -552,19 +972,20 @@ html:not(.js) .cut-lab{display:none}
 </div></details>
 </section>
 <section id="revise">
-<h2><span>05</span>实际换一种剪法，多留了什么？</h2>
-<p>第 4 节展示首题初剪。这里先用另外两道题试剪和换片，再看首题中的对白补充。三个实验各自固定原稿，不把它们串在一起计算收益。</p>
+<h2><span>05</span>拿到初剪单后，JEV 还能改哪一刀？</h2>
+<p>一段集锦没剪好，可能是选错了回合，也可能是把关键动作剪掉了。下面每次只改一个决定，核对观众多看到了什么、又少看到了什么。<a href="#edit-plan">直接看下一轮准备怎么改 →</a></p>
 <div class="edits">
  <div><b>移动剪点</b><span>同样长的片段，留多少时间给结尾？</span><a href="#cuts">试剪两记罚球</a></div>
+ <div><b>重选回合</b><span>十秒内看不到局点的结果，就应该换掉这球吗？</span><a href="#rally">比较三种选法</a></div>
  <div><b>原位换段</b><span>换入新回答能多讲清什么？删掉原段会丢掉什么？</span><a href="#change19">看访谈换片</a></div>
  <div><b>补一句话</b><span>前后两段直接相接，观众知道下一句的来由吗？</span><a href="#insert">看电影例子</a></div>
 </div>
 <article id="cuts" class="edit-case">
 <div class="method-label">P01-0004　·　固定 17 段，只改剪点</div>
 <h3>第 1 球应该往后挪，第 28 球呢？</h3>
-<p>这场要求找出实况中的罚球，投失也算。它与第 2 节的篮下进球是两道题。原片长 70 分钟，程序先切成 840 个五秒窗，Valen 每窗看 10 帧和转写，分别判断是否出手、能否确认结果、是不是实况、是否应该收录。</p>
-<p>程序按出手和实况两项的判断挑出 111 段，前后各加 5 帧再问一遍。第一球的“能确认结果”从 7.2% 升到 80.8%。这只能说明模型多看到了画面。要让观众也看到，还得改剪点。</p>
-<p>为单测剪点，固定其中一版初剪的 17 段，每段 9.5 秒。模型看目标窗的 10 帧和前后各 9 帧，回答<strong>“保留出手所在的 5 秒，另外 4.5 秒怎么分，才能从准备看到结果？”</strong></p>
+<p>这场要求找出实况中的罚球，投失也算。它与第 3 节的篮下进球是两道题。原片长 70 分钟，程序先切成 840 个五秒窗，Valen 每窗看 10 帧和转写，分别判断是否出手、能否确认结果、是不是实况、是否应该收录。</p>
+<p>程序先看出手和实况两项。每项都用“是”的概率减去“否”和“证据不足”中较高的概率，按两项中较低的分数挑出 111 个窗，前后各加 5 帧再问一遍。第一球的“能确认结果”从 7.2% 升到 80.8%。这只能说明模型多看到了画面。要让观众也看到，还得改剪点。</p>
+<p>为了单独看剪点的影响，程序用补看后的四项判断，按每窗最弱一项的分数依次选出 17 段，固定每段 9.5 秒。17 是对照实验的数量要求。模型看目标窗的 10 帧和前后各 9 帧，回答<strong>“保留出手所在的 5 秒，另外 4.5 秒怎么分，才能从准备看到结果？”</strong></p>
 <details id="cut-prompt"><summary>展开看实际提问、选项和补看规则</summary>
 <p>先筛出值得补看的目标。去掉无法同时看到两侧的首尾窗，对出手和实况两问分别算“是”的概率减去“否、看不清”中较高的概率。取两问中较小的差值，从大到小取 111 段。这个名额由实验预先固定，模型没有自主决定补看数量。</p>
 <p>选剪点时，输入包括剪辑需求、目标动作、转写和按时间排列的画面。五秒窗标为 TARGET。前面的 A、B、C 和后面的 D、E、F 每块各 1.5 秒、3 帧。模型必须从四版中挑最完整的一版，哪怕没有一版能剪全。下面是代码里用的英文题干和选项。</p>
@@ -611,22 +1032,120 @@ html:not(.js) .cut-lab{display:none}
 <p><strong>两次都后移 1.5 秒，结果相反。</strong>第一球由 82–91.5 秒改为 83.5–93 秒，终于看到球的结果。第二十八球的准备从 2977 秒开始，改为 2978.5 秒开播就丢了开头。两球都更偏好后移，不代表每球都该往后剪。</p>
 <p>17 个原窗里共登记了 11 次目标出手。全部固定前留 3 秒，能剪全 9 次。全部后移 1.5 秒，只能剪全 7 次。<strong>逐段选择剪全 10 次，比原剪法净多 1 次</strong>，补全第 1、31 球，剪坏第 28 球。若连片尾顺带播出的相邻罚球也算上，总数才是 10 次变 13 次。角球和防守篮板各试一场，均未净增。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/event_transfer_results_1222.md">逐球核对与对照设置</a></p>
 </article>
+<article id="rally" class="edit-case">
+ <div class="method-label">SVHighlights　·　排球第 35 场　/　固定剪点，只换入选名单</div>
+ <h3>六段里已有 20 秒高光，为什么重选后全丢了？</h3>
+ <p>罚球实验固定了选中的球，只动剪点。这里把条件倒过来。检测器先在全场找六个相隔至少 14 秒的峰值，按比赛时间标为 A 到 F。程序给每个候选定好十秒的播放起止点，集锦只留三段。</p>
+ <div class="rally-scale" aria-label="从全场到成片的三个范围">
+  <div><small>检测范围</small><b>全场约 140 分钟</b>每两秒一个检测分</div>
+  <div><small>Valen 重选时看到</small><b>6 段 × 14 秒</b>每秒一帧，共 84 帧</div>
+  <div><small>观众实际看到</small><b>3 段 × 10 秒</b>按比赛时间拼成 30 秒</div>
+ </div>
+ <p>Valen 同时看六段局部画面，没有全场概要、解说、检测分或人工标注。我们问它“选哪三段，既能留下重要回合、避免重复，又能看到结果？”六选三，共有 20 种组合。</p>
+ <div class="rally-lab" id="rally-replay">
+  <fieldset class="cut-control">
+   <legend>切换选法，对照同为 30 秒的集锦</legend>
+   <div class="cut-options rally-options">
+    <label><input type="radio" name="rally-choice" value="direct" checked><span>检测初剪<small>按检测分取前三</small></span></label>
+    <label><input type="radio" name="rally-choice" value="joint"><span>JEV 整组选<small>选概率最高的组合</small></span></label>
+    <label><input type="radio" name="rally-choice" value="sum"><span>按单段累计选<small>复用同一批组合概率</small></span></label>
+   </div>
+  </fieldset>
+  <div class="rally-strip" aria-label="按比赛时间排列的六个候选，每段标出与人工高光重叠的秒数">
+   <div data-id="A" data-hit="0"><b>A</b><span>0 秒</span><small>入选</small></div>
+   <div data-id="B" data-hit="10"><b>B</b><span>10 秒</span><small>入选</small></div>
+   <div data-id="C" data-hit="10"><b>C</b><span>10 秒</span><small>入选</small></div>
+   <div data-id="D" data-hit="0"><b>D</b><span>0 秒</span><small>未选</small></div>
+   <div data-id="E" data-hit="0"><b>E</b><span>0 秒</span><small>未选</small></div>
+   <div data-id="F" data-hit="0"><b>F</b><span>0 秒</span><small>未选</small></div>
+  </div>
+  <p class="rally-caption">每格的秒数表示这段与人工高光重叠多久。标注仅用于剪完后核对。</p>
+  <div class="rally-result" aria-live="polite" aria-atomic="true">
+   <div><small>本场高光覆盖</small><b id="rally-total">20 秒</b></div>
+   <p><strong id="rally-list">选 A、B、C</strong><span id="rally-reason">B 和 C 各有十秒落在人工高光里，A 没有重叠。</span></p>
+  </div>
+ </div>
+ <figure class="rally-gallery" aria-label="四个候选的画面核对记录">
+  <figure><div class="rally-slate" role="img" aria-label="局点，塞尔维亚 24 比泰国 25，场上仍在对打"><small>第一局 · 局点</small><b>24 比 25</b></div><figcaption><b>换出 B · 局点对打</b>1,743.48 秒，最后一帧</figcaption></figure>
+  <figure><div class="rally-slate" role="img" aria-label="拦网动作回放，球已经落地"><small>拦网回放</small><b>球已落地</b></div><figcaption><b>换出 C · 拦网回放</b>1,786.48 秒</figcaption></figure>
+  <figure><div class="rally-slate" role="img" aria-label="决胜局 7 比 7，泰国队队员聚拢庆祝"><small>决胜局</small><b>7 比 7</b></div><figcaption><b>换入 E · 队员庆祝</b>7,712.48 秒，7 比 7</figcaption></figure>
+  <figure><div class="rally-slate" role="img" aria-label="决胜局 9 比 9，队员拥抱"><small>决胜局</small><b>9 比 9</b></div><figcaption><b>换入 F · 得分后拥抱</b>7,975.48 秒，9 比 9</figcaption></figure>
+  <figcaption>对照检测初剪和 JEV 整组重选。表中时间和画面内容来自模型实际看到的帧，线上版仅展示文字记录。</figcaption>
+ </figure>
+ <p><strong>B 的问题可能出在画面没给全。</strong>塞尔维亚 24 比 25 落后泰国，最后一帧球还在打。E 和 F 已经能看到庆祝。另把 B 和 E 单独比较，交换展示顺序后两次都选 E，概率为 77.8% 和 77.3%。这仍不能证明模型偏爱庆祝，需要给 B 补看结果再比较。</p>
+ <p><strong>C 的问题可以用已有输出检验。</strong>整组选时 AEF 的概率最高，达到 18.58%，初剪 ABC 只有 4.47%。把所有含 C 的组合概率相加，C 得到 58.0%，超过 F 的 52.4%。按各段累计概率取前三，入选 A、C、E，找回了 10 秒。</p>
+ <details class="wf-more" id="rally-math">
+  <summary>查看 20 种组合和六段的累计概率</summary>
+  <p>每段出现在十种组合里。把这些组合的概率相加，就是这段入选的概率。每种组合都选三段，所以六段的累计概率之和是 300%。</p>
+  <div class="rally-probs" id="rally-margins"></div>
+  <div class="rally-probs all-probs" id="rally-all"></div>
+  <p class="note">按未取整的原始概率计算。整组方案可能兼顾片段之间的关系，按单段取前三则不再单独检查重复。</p>
+ </details>
+ <div class="rally-summary">
+  <h4>换到 56 场，按单段累计只追回 16 秒</h4>
+  <p class="note">每场固定六个候选和十秒剪点。横条表示所有成片与人工高光的重叠总时长，起点为零。</p>
+  <div class="rally-bar" data-method="direct"><span>检测初剪</span><i><em style="width:100%"></em></i><b>1,254 秒</b></div>
+  <div class="rally-bar" data-method="joint"><span>JEV 整组选</span><i><em style="width:86.44338%"></em></i><b>1,084 秒</b></div>
+  <div class="rally-bar" data-method="sum"><span>按单段累计选</span><i><em style="width:87.71930%"></em></i><b>1,100 秒</b></div>
+  <p>从整组改成单段累计，7 场改善，4 场下降，45 场持平。仍比检测初剪少 154 秒。如果沿用整组选出的三段，再让模型改剪点，覆盖还会从 1,084 秒降至 1,072 秒。</p>
+ </div>
+ <details class="wf-more" id="rally-bias">
+  <summary>位置偏差能解释多少？另 211 场只换一段管用吗？</summary>
+  <p>另用一套问题，把六段放在一起逐段问是否保留。只交换前三段和后三段的展示位置，同一段放在前半时，平均保留概率高 11.87 个百分点。56 场里只有 7 场还选出原来的三段。这个结果说明展示顺序有影响，解释不了全部损失。</p>
+  <p>在另 211 场，每次只看一段并附前后解说，分别问比赛影响、能否看到动作和是否值得优先收录。两种选项顺序都支持，才考虑替换初剪里的一个名额。46 场实际发生替换，18 场改善，9 场变差，19 场不变。总覆盖从 4,864 秒到 4,872 秒，平均每场增加 0.038 秒，95% 配对区间为 −0.303 至 +0.370 秒。</p>
+  <p class="note"><a href="https://github.com/irryxeek/HighlightJEV/blob/main/docs/highlightjev_position_2026-12-19.md">查看选片和位置对照</a>。这些秒数衡量和人工标注的重叠，观众喜不喜欢还需要另测。</p>
+ </details>
+ <p class="wf-step"><strong>目前保留检测初剪。</strong>下一轮让模型先确认回合的重要性，再核对直播和回放是否重复。如果缺了决定性动作或结果，先补看再决定剪点。<a href="#edit-plan">查看待验证的问题</a></p>
+</article>
 <article id="change19" class="edit-case">
-<div class="method-label">P05-0019　·　固定共同段，只替换另一段</div>
-<h3>换进来的访谈很精彩，整章会多讲清一件事吗？</h3>
-<p>第三章要谈两个问题，嘉宾怎样经营粉丝，怎样看大模型。如果只看打算换掉和换进来的两段，就不知道另一个保留的片段已经回答了什么。我们把<strong>共同段、原段、备选段</strong>放在同一次输入里，每段 8 帧和转写，分别问“听完哪一版能说出他怎样经营粉丝？”和“哪一版讲了他对大模型的看法？”</p>
-<div class="tab"><table class="edit-methods"><thead><tr><th>每个问题的判断</th><th>换片的影响</th><th>程序怎么用</th></tr></thead><tbody>
-<tr><td>仅改稿有</td><td>多讲清一个要点</td><td>记录一项预计增加的内容。</td></tr>
-<tr><td>仅原稿有</td><td>删掉一项已有回答</td><td>即使能增加另一项，也放弃这次替换。</td></tr>
-<tr><td>两版都有、都没有或无法判断</td><td>看不出有新增内容</td><td>保留三种不同的判断，都不计为新增。</td></tr>
+<div class="method-label">P05-0019　·　同一章保留一段，试换另一段</div>
+<h3>把第二段换掉，能多听到一个完整回答吗？</h3>
+<p>访谈也有选片问题。每章选两段，<strong>初剪方案</strong>是第一次挑出的两段原片。<strong>候选替换方案</strong>只换其中一段，嘉宾说过的话一字不改。先看第 19 题第三章。</p>
+<div class="swap-demo" aria-label="两种剪法均保留第一段，比较两个第二段的时间和内容">
+ <div class="swap-fixed"><b>两版共用第一段</b><span>原片 2661.41–2721.73 秒</span></div>
+ <div class="swap-versions">
+  <div><b>初剪的第二段</b><span>2911.47–2970.70 秒</span><small>59.23 秒</small></div>
+  <div><b>候选的第二段</b><span>2970.81–3037.97 秒</span><small>67.16 秒，多用 7.93 秒</small></div>
+ </div>
+</div>
+<p>换片时 Valen 一次只读这三个不同片段，每段 8 帧和转写。共同段也要给模型看，否则它可能把前面已经说过的内容当成新增信息。</p>
+<div class="tab"><table class="edit-methods"><thead><tr><th>第三章要说清什么</th><th>模型概率最高的选项</th><th>对这次换片的影响</th></tr></thead><tbody>
+<tr><td>机器人伦理</td><td>两版都有　58.4%</td><td>模型预计换片不会损失这一项。</td></tr>
+<tr><td>怎样经营粉丝</td><td class="win">仅替换后有　65.9%</td><td>模型预计新增一项，事后核对也找到了对应原话。</td></tr>
+<tr><td>对大模型的看法</td><td>两版都没有　36.7%</td><td>换片后仍有缺口，不能算整章答全。</td></tr>
 </tbody></table></div>
-<p>模型预计有增加且没有损失，程序还要核对片长，每题最多换一段。第 19 题将 2911.47–2970.70 秒换成 2970.81–3037.97 秒，按登记原话多留下了经营粉丝的回答，代价是<strong>多播 7.93 秒</strong>。要求不加时，这个改法就不能用。</p>
-<p>六道访谈题来自五份原片。固定 77 个备选，问“哪版更吸引人”或“哪版回答了更多要求”，两组各增加 3 项、又丢掉 2 项，最终都保留 22 项。逐项问再检查损失，增加 3 项、丢失 0 项。相对同一份原稿，三组分别多播 15.04 秒、16.95 秒和 31.08 秒，片长不同。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/interview_wide_results_1222.md">同一批候选的三种问法</a></p>
-<p>在 45 个登记要点中，逐项提问保留了 24 项。每题都不能比原稿长时，仍是原来的 21 项。第 22 题有个更短的备选能补上嘉宾患腮腺炎的原话，模型却更相信只有原稿讲了这件事。原稿里是否有同义回答，仍需独立核听。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/interview_no_extension_results_1222.md">不加时对照</a></p>
+<p class="note">上表列出每个问题中概率最高的选项。另有“仅初剪有”和“无法判断”。概率表示模型的判断，原话是否保留由剪完后的核对决定。</p>
+<p><strong>程序怎样决定是否采用替换？</strong>逐项比较后，只有预计能新增回答、没有丢失、时长也合规时才换，每题最多换一段。第 19 题在 6 至 8 分钟内能容纳新增的 7.93 秒。如果限制成片不得长于初剪，就要放弃这个备选。</p>
+<details class="wf-more" id="swap-six">
+ <summary>六题共 77 个换片方案。允许加时多保留三项，不能加时又怎样？</summary>
+ <p>六道访谈来自五份原片，共登记 45 个要点。问哪版更吸引人、哪版回答得更多，两种问法各增加 3 项又丢掉 2 项，都保留了 22 项，分别多播 15.04 秒和 16.95 秒。</p>
+ <p>逐项问得失，保留数从 21 项增加到 24 项，合计多播 31.08 秒。每题都不能超过初剪长度时，77 个备选只剩 43 个，实际保留仍是 21 项。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/interview_wide_results_1222.md">核对六题结果</a></p>
+</details>
+<article id="change22" class="missed-swap">
+ <div class="method-label">P05-0022　·　不加时的反例</div>
+ <h3>有两次机会能用更短的片段补上回答，模型都漏了</h3>
+ <p>按登记原话复核，12 个能多保留内容的替换里，10 个超过初剪时长。还有两个既能缩短又能补内容，模型都没采用。第 22 题第一章的实际问题是<strong>“听完哪一版，你能复述嘉宾在地中海运兵时的船上经历？”</strong></p>
+ <figure class="answer-track">
+  <figcaption>第一段都保留 134.68–188.88 秒。下面只对齐第二段的两个选择，横轴是原片时间。</figcaption>
+  <div class="answer-axis"><span>270 秒</span><span>300 秒</span><span>330 秒</span><span>360 秒</span></div>
+  <div class="answer-lane"><i class="answer-quote"></i></div>
+  <div class="answer-lane"><i class="answer-new"></i><i class="answer-old"></i></div>
+  <ul class="answer-legend">
+   <li><b>事后登记的原话</b>283.56–297.34 秒。嘉宾提到患腮腺炎，险些被隔离。</li>
+   <li><b>候选段</b>274.64–299.93 秒，完整包含这段话。</li>
+   <li><b>初剪段</b>300.88–357.68 秒，从这段话之后开始。</li>
+  </ul>
+ </figure>
+ <div class="answer-votes" aria-label="八次交换顺序后，各选项的平均概率">
+  <span>仅初剪有<b>0.526</b></span><span>两版都有<b>0.386</b></span><span>仅替换后有<b>0.065</b></span><span>两版都没有<b>0.011</b></span><span>无法判断<b>0.011</b></span>
+ </div>
+ <p>模型判断“仅初剪有”的概率最高，程序保留了初剪。换成较早的一段可以补上登记原话，还能省下 <strong>31.51 秒</strong>。初剪里有没有用别的说法回答同一问题，还需要独立核听。</p>
+ <p class="note">嘉宾的病名和隔离经历只用于事后核对。这里按八次换序的原始输出重新对齐标签并取均值，0.386 对应“两版都有”。</p>
+</article>
 <details id="joint-cost"><summary>一次同时问几件事，为什么还要重复推理？</summary><p>一轮输入共用三段素材，同时问本章的两到三项要求，另问吸引力和回答数量作对照。重复推理时改变两版的编号、素材展示顺序和问题顺序，检查模型有没有偏爱排在前面的选项。</p>
 <p>同一批 77 个备选，每个从 8 次改成 4 次，在两套均衡安排中都复现了全部换片决定。累计模型前向时间从 176.15 秒降至 89.72 秒或 86.43 秒。这里只测了减少重复提问的成本，还没有比较多题合问和逐题分问的耗时，也不能据此断言整条流程快于生成式剪辑。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/interview_wide_results_1222.md">提问顺序与计时</a></p></details>
 </article>
-<blockquote><strong>现阶段能说明什么？</strong> 罚球和访谈都能追查到是哪项判断改变了剪辑单。下一步要在新素材上固定候选、输入和片长，比较固定规则、直接选剪法、先判断缺哪部分再选剪法，并记录完整保留、误截和总耗时。现有结果还不能证明这种决策方式普遍优于直接生成剪辑方案。</blockquote>
+<p class="wf-step">访谈换片要看整章是不是已经有了回答。电影还要考虑前后两段能否接上。接下来固定已经选中的片段，只检查中间缺了哪句话。</p>
 <article id="insert" class="insert-case">
 <h3>电影里，青年为什么突然拿到一把琴？</h3>
 <p>两段原声之间跳过了 16 分多钟。程序从跳过的内容中找出能放回去的片段，Valen 只读转写，判断加上哪一句才能让观众听懂下文。</p>
@@ -656,6 +1175,23 @@ html:not(.js) .cut-lab{display:none}
  </ol></div></details>
 <p>解释分等于肯定概率减去另外两项中较大的一项。补段后的分数必须大于零，还要比直接相接高。程序只补提升最大的一处。二次剪辑的题目由研究者另写。</p>
 </div></details>
+</article>
+<article class="edit-case" id="edit-plan">
+ <div class="method-label planned">下一轮设计　·　尚未验证</div>
+ <h3>先问缺了什么，再决定要不要回看原片</h3>
+ <p>现有程序先定好复查位置和可选剪法。下一轮拟让视频理解模块先做一份<strong>带时间戳的全片概要</strong>，再把当前剪辑单、剩余时长和相关原片交给 JEV。把需要它判断的内容写成能直接执行的选项。</p>
+ <ol class="wf-plan">
+  <li><b>先查已有记录</b>对照需求和全片概要，这段内容重要吗？前面已经交代过吗？</li>
+  <li><b>让 JEV 选下一步</b>保留、向前或向后补看、换片，或停止。每个选项都指向具体的原片区间。</li>
+  <li><b>核对播放结果</b>程序检查时长和重叠。JEV 比较新旧剪法，看补上什么、又剪掉什么。</li>
+ </ol>
+ <div class="tab"><table class="edit-methods"><thead><tr><th>分开验证的决策</th><th>具体怎样问</th><th>怎样知道改对了</th></tr></thead><tbody>
+  <tr><td>排球 · 选回合</td><td>这分能决定一局吗？B 和 C 是同一分的实况和回放吗？</td><td>六段画面和剪点固定，只改变是否给局分和比分变化。确认同一分才去重，存疑先保留。比较三段共 30 秒的高光覆盖。</td></tr>
+  <tr><td>体育 · 选剪点</td><td>这球缺少准备、触球还是结果？向后移会丢掉起因吗？</td><td>固定回合和补看预算。若 B 只缺结果，向后补看，再比较等长剪法。分别记剪全、误截和额外带入的动作。</td></tr>
+  <tr><td>访谈 · 换回答</td><td>观众能用自己的话复述答案吗？换掉这段会丢掉唯一的解释吗？</td><td>每题不加时。请两人独立核听同一批 10 对章节，先记回答、同义表述和截断，再记偏好。</td></tr>
+  <tr><td>电影 · 补因果</td><td>观众已经看到人物抵达，能说出他决定要不要回家吗？</td><td>固定原候选，在题面时长内比较严格凑时长和允许少量偏差两种方案。分别看程序能容纳几对情节和模型实际留下几对。</td></tr>
+ </tbody></table></div>
+ <p class="wf-step"><strong>何时停止修改？</strong>内容已齐、没有可行替换或补看预算耗尽时，保留当前剪辑单，记下未解的问题。补看增加的帧数和推理时间单列，成片时长固定。现阶段沿用检测初剪，能追查一次修改的得失，还需验证整套流程能否稳定胜过简单剪法。</p>
 </article>
 </section>
 <section id="experiments">
@@ -725,7 +1261,6 @@ html:not(.js) .cut-lab{display:none}
 <p><strong>一段误选的代价。</strong> 手写题剪 8 段时，补看后选入原片 20 至 25 秒的投篮。模型判断得分的概率从 36.7% 升到 67.1%，前后比分却没有变。这一段挤掉了 43 分 10 秒附近的进球。</p>
 <p><strong>一记被否决的进球。</strong> 原片 24 分 56 秒附近，手写题对篮下、有效得分、实况的肯定概率分别是 58.4%、57.4%、59.5%。但问要不要留，肯定只有 30.7%，否定为 43.5%。在 17 段对照中，把最后一问也算进去，这一球就被换掉了。</p>
 
-
 </div></details>
 <details class="study" id="matched">
 <summary><span>访谈与电影</span>固定片长后，按章节和剧情位置提问有用吗？</summary>
@@ -743,7 +1278,6 @@ html:not(.js) .cut-lab{display:none}
 <p><strong>访谈看章节。</strong> 要点的两部分须在同章讲齐。直接问把研究方向的转变放到介绍实验室工作的题卡后，观众看到的问题与回答对不上。</p>
 <p><strong>电影看剧情。</strong> 同一批手写题，取平均后保住了以琴代款和劝人拿琴去弹的原话。逐位置用分的版本漏了这两处。这里只查事先列出的九处原话，别的镜头也可能交代清楚。</p>
 <p><strong>时长会影响结果。</strong> 前后各挪一两秒，电影里取平均的版本五档都保住了更多参考剧情，但只有一档留下指定结尾。一次剪出结尾还不能证明方法稳定。</p>
-
 
 </div></details>
 <h3 id="handoff">模型的判断怎样影响成片</h3>
@@ -954,11 +1488,26 @@ html:not(.js) .cut-lab{display:none}
 <aside class="scope"><strong>验证范围</strong>　首轮覆盖篮球、访谈和电影。第 5 节的罚球和访谈换片使用另外的开发题。所有数字来自本地参考和程序检查，尚无 FrontierCutBench 官方成绩。独立观众的盲评仍未完成。</aside>
 </section>
 </main>
-<footer><div><a href="#top">回到顶部 ↑</a>HighlightJEV　·　2026 年 12 月 22 日</div>
-<p>第 2 至 4 节展示 P01、P05、P08 三道首题。第 5 节另用 P01-0004 和 P05-0018 至 0023，第 6 节补充各类第二题和 P05-0003 至 0005。体育集锦对照来自 12 月 16 日的检测实验和 12 月 19 日的剪辑实验。页面可离线使用，不含原片。</p></footer>
+<footer><div><a href="#top">回到顶部 ↑</a>HighlightJEV　·　实验记录截至 2026 年 12 月 22 日</div>
+<p>第 1 节追踪 P01-0004、P05-0019 和 P08-0004。第 2 至 4 节展示 P01、P05、P08 各自的首题。第 5 节另用 P01-0004、P05-0018 至 0023 和 SVHighlights，第 6 节补充各类第二题和 P05-0003 至 0005。体育集锦对照来自 12 月 16 日的检测实验和 12 月 19 日的剪辑实验。页面可离线使用。排球示例只列时间和画面内容，不附原片。</p></footer>
 
 <script>
 (() => {
+  // The diagram is self-contained, including its arrows and type styles.
+  const download = document.getElementById('save-workflow');
+  if (window.Blob && window.URL?.createObjectURL) {
+    download.hidden = false;
+    download.addEventListener('click', () => {
+      const svg = document.querySelector('.wf-graphic');
+      const data = new XMLSerializer().serializeToString(svg);
+      const file = new Blob([data], {type: 'image/svg+xml;charset=utf-8'});
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(file);
+      link.download = 'HighlightJEV_workflow.svg';
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 5000);
+    });
+  }
   // Static replay only. The reference action times are used after the model decision.
   const throws = [
     {id: 'attempt-1', core: 85, prep: 84, release: 89.45, result: 92.25, pref: [12.4,31.8,37.6,18.1]},
@@ -996,6 +1545,75 @@ html:not(.js) .cut-lab{display:none}
   cutOptions.forEach(input => input.addEventListener('change',drawCuts));
   window.addEventListener('pageshow', drawCuts);
   drawCuts();
+  // Fixed cuts. All twenty joint probabilities come from one archived Valen answer.
+  // Only the after-the-fact coverage display reads data-hit.
+  const combinations = {
+    "ABC": 0.044677111614214754,
+    "ABD": 0.014631506660630667,
+    "ABE": 0.01474145066802692,
+    "ABF": 0.01597616587788368,
+    "ACD": 0.10063856262156574,
+    "ACE": 0.1191199328310065,
+    "ACF": 0.08149731830719394,
+    "ADE": 0.04946829022860176,
+    "ADF": 0.03448567410131459,
+    "AEF": 0.18578609496760343,
+    "BCD": 0.04203272918622613,
+    "BCE": 0.03784345701739615,
+    "BCF": 0.029907802840743406,
+    "BDE": 0.014465551397595639,
+    "BDF": 0.013263371300587756,
+    "BEF": 0.041671456502063164,
+    "CDE": 0.03862199398273476,
+    "CDF": 0.021039912955252045,
+    "CEF": 0.06470811057908024,
+    "DEF": 0.03542350636027879
+};
+  const cells = [...document.querySelectorAll('.rally-strip [data-id]')];
+  const entries = Object.entries(combinations);
+  const margins = cells.map(({dataset:{id}}) => [
+    id, entries.reduce((sum,[group,p]) => sum + (group.includes(id) ? p : 0), 0)
+  ]);
+  function showProbabilities(where, values) {
+    const box = document.getElementById(where);
+    for (const [name,p] of values) {
+      const tag = document.createElement('span');
+      const key = document.createElement('b');
+      key.textContent = name;
+      tag.append(key,(p*100).toFixed(2) + '%');
+      box.append(tag);
+    }
+  }
+  const byProbability = (a,b) => b[1]-a[1];
+  showProbabilities('rally-margins', margins);
+  showProbabilities('rally-all', [...entries].sort(byProbability));
+  const picks = {
+    direct:'ABC',
+    joint:[...entries].sort(byProbability)[0][0],
+    sum:[...margins].sort(byProbability).slice(0,3).map(([id])=>id).sort().join('')
+  };
+  const reasons = {
+    direct:'B 和 C 各有十秒落在人工高光里，A 没有重叠。',
+    joint:'整组概率最高的是 AEF。B、C 被 E、F 替换，原来的 20 秒全部丢失。',
+    sum:'累计入选概率排前三的是 A、E、C。按时间播放，找回 C 的 10 秒，仍漏掉 B。'
+  };
+  function showRally() {
+    const key = document.querySelector('input[name="rally-choice"]:checked').value;
+    let seconds = 0;
+    for (const el of cells) {
+      const keep = picks[key].includes(el.dataset.id);
+      el.dataset.in = keep ? 'yes' : 'no';
+      el.querySelector('small').textContent = keep ? '入选' : '未选';
+      if (keep) seconds += Number(el.dataset.hit);
+    }
+    document.getElementById('rally-total').textContent = seconds + ' 秒';
+    document.getElementById('rally-list').textContent = '选 ' + [...picks[key]].join('、');
+    document.getElementById('rally-reason').textContent = reasons[key];
+    document.querySelectorAll('.rally-bar').forEach(el => el.classList.toggle('is-method', el.dataset.method===key));
+  }
+  document.querySelectorAll('input[name="rally-choice"]').forEach(input => input.addEventListener('change',showRally));
+  window.addEventListener('pageshow',showRally);
+  showRally();
   const controls = new Map();
   document.documentElement.classList.add('js');
   for (const group of document.querySelectorAll('[role="tablist"]')) {
@@ -1037,11 +1655,14 @@ html:not(.js) .cut-lab{display:none}
   function reveal(hash) {
     const t = document.getElementById(hash.slice(1));
     if (!t) return;
-    if (controls.has(t.id)) controls.get(t.id)();
-    for (let a=t; a; a=a.parentElement) if (a.tagName === 'DETAILS') a.open=true;
+    for (let a=t; a; a=a.parentElement) {
+      if (controls.has(a.id)) controls.get(a.id)();
+      if (a.tagName === 'DETAILS') a.open=true;
+    }
     if (t.type === 'radio') {
       t.checked=true;
       if (t.name === 'cut-split') drawCuts();
+      if (t.name === 'rally-choice') showRally();
     }
     const anchor=t.matches('[role=tabpanel]')?t.parentElement.querySelector('[role=tablist]'):t;
     requestAnimationFrame(() => {anchor.scrollIntoView({block:'start'});current()});
