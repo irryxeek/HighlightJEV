@@ -1,5 +1,9 @@
 # HighlightJEV：视频高光检测与预算选片
 
+**12 月 15 至 22 日组会｜选中了高光，为什么还会剪掉结果？** · [组会讲稿](docs/highlightjev_weekly_progress_2026-12-15_to_2026-12-22.md) · [一页摘要 PDF](docs/presentations/HighlightJEV_组会摘要_2026-12-15至12-22.pdf) · [实验数据备查](docs/meetings/2026-12-22_实验数据备查.md)
+
+同一记罚球，两个版本都长 9.5 秒，只有一个能看到结果。对照检测初剪、按需求选片和局部改剪，区分选错事件、剪掉结果与延长播放的影响。FrontierCutBench 的数字来自本地开发对照，尚无官方成绩。
+
 **从一记进球看懂 JEV 怎样剪片**（12 月 22 日） · [整体设计 HTML](docs/HighlightJEV_design_2026-12-20.html) · [三条访谈的对照与复算方法](docs/artifacts/highlightjev_frontiercut_2026-12-22/README.md)
 
 下载 HTML 后用浏览器打开。先看系统怎样从一场比赛里剪出 9.5 秒，再看篮球、访谈和电影各问了哪些问题。第六节集中展示各项对照和未解决的问题。实验均为本地检查，尚无官方成绩。
