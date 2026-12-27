@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-27",
   "scope": "All active MERIT docs/*.md except the curated index, plus related QVHighlights-ZeroShot docs/*.md. Historical frozen plan publications retained. Raw experiment artifacts are not implicitly published.",
   "standing_user_instruction": "Whenever pushing project updates, include newly created or updated reports, analyses, research plans, and document indexes.",
   "path_aliases": {
@@ -26109,9 +26109,9 @@
     {
       "source": "MERIT:docs/HighlightJEV_整体设计_2026-12-20.html",
       "destination": "docs/HighlightJEV_design_2026-12-20.html",
-      "source_sha256": "ff9f9ac64f4f39c50713b1062b9f3aa88e3c2048378af8ba77a23a1b5bcc3dd6",
-      "publication_sha256": "68859492863599966f0ff9580d35c9a6e9ff29f537c427f5a22bbc1741b22ca9",
-      "basis": "Trace the workflow from the original briefs to model decisions. Replay three volleyball selections and audit interview replacements. Publish timestamps and observations in place of four local video frames."
+      "source_sha256": "571b14df1fb03e85c491744b7f26a6fd1338b5a5aa16563545403763fd29bfef",
+      "publication_sha256": "4477b5432ce874bbbecf6c4ffe4239ccbea73f0d16e4c3116260fef6d638c4b0",
+      "basis": "Seven comparisons from six cases, 13 distinct edits. Publish the edit timelines and local media reader. Keep video, audio, subtitles and frames outside the public repository."
     },
     {
       "source": "MERIT:experiments/jev_frontiercut/brief_results.md",
@@ -27530,9 +27530,9 @@
     {
       "source": "MERIT:docs/meetings/README.md",
       "destination": "docs/meetings/README.md",
-      "source_sha256": "d43f70a39dde344002fbd359706dba413232956147d424a130438379d4aa1c33",
-      "publication_sha256": "8f1cc110328e0c3488ea5f1a7cffa79533375c36bacbd2e3bea2c41793d957a1",
-      "basis": "Repository navigation with publication-specific paths and report coverage. Historical entries retain the corresponding public version."
+      "source_sha256": "65b9e6b3a01afa50ef7f518ff7874ebf25f595fb3207edb4a3cd0de1325a75a6",
+      "publication_sha256": "d004f09ce26deb6fd442b4c0c3311908dbf65c08ed8b324b97dcf63636f562ff",
+      "basis": "Link the design guide, six film comparisons and the associated research notes. Preserve existing publication navigation."
     },
     {
       "source": "MERIT:docs/presentations/HighlightJEV_组会汇报_2026-12-15至12-22.pptx",
@@ -27547,22 +27547,85 @@
       "source_sha256": "1c2c6256d666c83784e9dcbcc0806e0e63c6b6aa8e2b3090030fc01e7ea7f2c3",
       "publication_sha256": "1c2c6256d666c83784e9dcbcc0806e0e63c6b6aa8e2b3090030fc01e7ea7f2c3",
       "basis": "PDF exported from the matching editable presentation. Local comparisons of JEV edit decisions, matched free throws and interview replacements. No private media."
+    },
+    {
+      "source": "MERIT:docs/highlightjev_direct_editing_2026-12-26.md",
+      "destination": "docs/highlightjev_direct_editing_2026-12-26.md",
+      "source_sha256": "9935a748e0fb3233f952aaeae0d92b8121be1837d77e27f56e069096c6eff892",
+      "publication_sha256": "749e53317fe69564427ba19cfbf96f3e7bd7f39ca905216f24d82e2c9166d39c",
+      "basis": "Evidence for the design guide and film comparisons. Tables verified against source. Media and unpublished research workspace paths omitted."
+    },
+    {
+      "source": "MERIT:docs/meetings/2026-12-27_对照12月22日组会的进展.md",
+      "destination": "docs/meetings/2026-12-27_editing_progress.md",
+      "source_sha256": "a171cb23a1ecb083a241b97bf33903e044081887064be9452984f47da94ad244",
+      "publication_sha256": "3ff5ae563b4aa3a58e6a294e2beec7519c1879443fc1a76b2f49085b29d3961e",
+      "basis": "Evidence for the design guide and film comparisons. Tables verified against source. Media and unpublished research workspace paths omitted."
+    },
+    {
+      "source": "MERIT:experiments/jev_frontiercut/p01_three_phase/results.md",
+      "destination": "experiments/jev_frontiercut/p01_three_phase/results.md",
+      "source_sha256": "1b2df20d2553b5b925cf88921be43aa39ed298f5385efedae7ed7f2576e843e4",
+      "publication_sha256": "368ad45dcb7458499b8cdda0da825abbc3c081015145a1e486fcd476dd1bde60",
+      "basis": "Evidence for the design guide and film comparisons. Tables verified against source. Media and unpublished research workspace paths omitted."
+    },
+    {
+      "source": "MERIT:experiments/jev_direct_decisions/visual_results.md",
+      "destination": "experiments/jev_direct_decisions/visual_results.md",
+      "source_sha256": "ff270bdfcca2b137d748bc878e0677768ac45a68aec2cc0d388bac984b0f27e9",
+      "publication_sha256": "116a136ff238891b20a7ad4e22e8f4dc10a33e6527e1cff5753e0f27161b3169",
+      "basis": "Evidence for the design guide and film comparisons. Tables verified against source. Media and unpublished research workspace paths omitted."
+    },
+    {
+      "source": "MERIT:experiments/jev_direct_decisions/placement_results.md",
+      "destination": "experiments/jev_direct_decisions/placement_results.md",
+      "source_sha256": "3b8cd8e957d7821e105e2aae96a9eac947106fc313a38f8bbab4c507c4f42a47",
+      "publication_sha256": "69932bd000ffd6d62a788cf7269f89f747c9fbb984d1600f23b1f4c6ed382b15",
+      "basis": "Evidence for the design guide and film comparisons. Tables verified against source. Media and unpublished research workspace paths omitted."
+    },
+    {
+      "source": "MERIT:experiments/jev_direct_decisions/unseen_results.md",
+      "destination": "experiments/jev_direct_decisions/unseen_results.md",
+      "source_sha256": "27356036ac93af0a0a5256096526fe43cc02a8d1e1542cb3df9b69f98b9ad0a8",
+      "publication_sha256": "f7b51674cd03a333e07c2887bbd5934581a93b01e1b314fc4d2089c7411ec2b6",
+      "basis": "Evidence for the design guide and film comparisons. Tables verified against source. Media and unpublished research workspace paths omitted."
+    },
+    {
+      "source": "MERIT:experiments/jev_direct_decisions/runs_results.md",
+      "destination": "experiments/jev_direct_decisions/runs_results.md",
+      "source_sha256": "d6e7bf92d88df15c50ecf67b468cca202e7f9d003dc51febecd16f71b24a8a8e",
+      "publication_sha256": "08bfc7279996cc35cbc178893b649d58198d397ad4e6d12527a0c7c6fff5f1e9",
+      "basis": "Evidence for the design guide and film comparisons. Tables verified against source. Media and unpublished research workspace paths omitted."
+    },
+    {
+      "source": "MERIT:experiments/jev_direct_decisions/word_trim_results.md",
+      "destination": "experiments/jev_direct_decisions/word_trim_results.md",
+      "source_sha256": "68d7810a1185cadec976bb65733264471543344193f46fe92c868019b317cff1",
+      "publication_sha256": "71537b16c308f5d0ef3bc9b4d0b1bf07bb9bbdd9e10bf375b1717043f638bb0a",
+      "basis": "Evidence for the design guide and film comparisons. Tables verified against source. Media and unpublished research workspace paths omitted."
+    },
+    {
+      "source": "MERIT:experiments/jev_direct_decisions/clock_results.md",
+      "destination": "experiments/jev_direct_decisions/clock_results.md",
+      "source_sha256": "44f95f16299e0c05add04f0252d469a11707c3ce7a65164074f4a62b98b6b87b",
+      "publication_sha256": "15fa961761de9faf7109300ca094b15176adc567d17d0b3b47f2a8e3364030c6",
+      "basis": "Evidence for the design guide and film comparisons. Tables verified against source. Media and unpublished research workspace paths omitted."
     }
   ],
   "indexes": [
     {
       "source": "MERIT:README.md",
       "destination": "README.md",
-      "source_sha256": "51bafb6265bbe819f11c727b1a8d3b2b6623296e7cd9cdc53edbcaf5072f8608",
-      "publication_sha256": "4a4c74eba69a63100e2b6d98f0fdd915ffbcd740bb572584b8c033d54688140c",
-      "basis": "Concise project overview and offline catalog check. Previous homepage archived with rebased links."
+      "source_sha256": "f3581a02d7fc51302c1a90bb17c14e48c27f4fe5bf6e5c7745335d61ad820c5c",
+      "publication_sha256": "14cb763cbfc053357b1320a0cd29d9be86118cbbf96e5bc65fdf6dc479258fd6",
+      "basis": "Link the design guide, six film comparisons and the associated research notes. Preserve existing publication navigation."
     },
     {
       "source": "MERIT:docs/README.md",
       "destination": "docs/README.md",
-      "source_sha256": "eaaa501739da7b20c7cbb56938074ef104a68f12451abea6d974c561dad591bb",
-      "publication_sha256": "f27864e74f813e721b2ee1aa7e52658f64e6ac048da37673e065cfe97e3c7f05",
-      "basis": "Task-based documentation index, sparse checkout and reproducibility links."
+      "source_sha256": "38cb3ca089f8f2b5928c12efa8ca637ed3eff8b9b5512e9480387aec3262c037",
+      "publication_sha256": "0045d703ce900d987dfac5d507462b2c07434b5d0fdd976bd6b37b7edd59b7b3",
+      "basis": "Link the design guide, six film comparisons and the associated research notes. Preserve existing publication navigation."
     }
   ],
   "previous_validation": {
@@ -29444,5 +29507,28 @@
       "docs/artifacts/highlightjev_frontiercut_2026-12-20/brief_salience.md"
     ],
     "scope": "Interactive design and three development cases. Local file, duration and decode checks only. No official scores or private media, transcripts, cache or inference runtime included."
+  },
+  "film_comparisons_2026_12_27": {
+    "guide": "docs/HighlightJEV_design_2026-12-20.html",
+    "cases": 6,
+    "versions": 13,
+    "comparisons": 7,
+    "scope": "Local clip checks, not official scores. The basketball original VLX cut appears in two comparisons. No media uploaded.",
+    "navigation": [
+      "README.md",
+      "docs/README.md",
+      "docs/meetings/README.md"
+    ],
+    "evidence": [
+      "docs/highlightjev_direct_editing_2026-12-26.md",
+      "docs/meetings/2026-12-27_editing_progress.md",
+      "experiments/jev_frontiercut/p01_three_phase/results.md",
+      "experiments/jev_direct_decisions/visual_results.md",
+      "experiments/jev_direct_decisions/placement_results.md",
+      "experiments/jev_direct_decisions/unseen_results.md",
+      "experiments/jev_direct_decisions/runs_results.md",
+      "experiments/jev_direct_decisions/word_trim_results.md",
+      "experiments/jev_direct_decisions/clock_results.md"
+    ]
   }
 }

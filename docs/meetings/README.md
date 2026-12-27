@@ -2,6 +2,12 @@
 
 [文档索引](../README.md) · [演示文稿目录](../presentations/) · [历史归档](../archive/README.md)
 
+## 12 月 22 日会后跟进
+
+[会后进展与剪辑案例](2026-12-27_editing_progress.md) · [技术报告](../highlightjev_direct_editing_2026-12-26.md)
+
+[成片展示 · 六组 13 版](../HighlightJEV_design_2026-12-20.html#showcase) · [篮球对照与逐球核对](../../experiments/jev_frontiercut/p01_three_phase/results.md) · [访谈分章](../../experiments/jev_direct_decisions/placement_results.md) · [剧情线索](../../experiments/jev_direct_decisions/runs_results.md)
+
 ## 2026 年 12 月 22 日 · 选中了高光，为什么还会剪掉结果？
 
 [可编辑 PPT](../presentations/HighlightJEV_组会汇报_2026-12-15至12-22.pptx) · [投影版 PDF](../presentations/HighlightJEV_组会汇报_2026-12-15至12-22.pdf) · [汇报讲稿](../highlightjev_weekly_progress_2026-12-15_to_2026-12-22.md) · [一页摘要 PDF](../presentations/HighlightJEV_组会摘要_2026-12-15至12-22.pdf) · [实验数据备查](2026-12-22_实验数据备查.md)

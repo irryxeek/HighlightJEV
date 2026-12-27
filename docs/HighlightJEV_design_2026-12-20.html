@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta name="description" content="跟着罚球、排球、访谈和电影的剪辑记录，看程序怎样从全片找候选、JEV 每次能看见什么，换回合或改剪点会改变什么。">
-<title>HighlightJEV · 从剪辑要求到成片</title>
+<meta name="description" content="通过六组成片、十三版剪单对比选片结果。跟着罚球、排球、访谈和电影的剪辑记录，看程序怎样从全片找候选、JEV 每次能看见什么，换回合或改剪点会改变什么。">
+<title>HighlightJEV · 从剪辑要求到成片 · 六组对照</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#123445;--navy:#0c3142;--green:#00756b;--soft:#ecf7f4;--line:#d8e5e4;--gray:#4c6570;--warm:#a24c28;--muted:#f3f7f7}
@@ -636,6 +636,222 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
  .rally-options label:not(:has(input:checked)){display:none}
  .rally-lab,.rally-gallery,.rally-summary,.swap-demo,.answer-track,.answer-votes{break-inside:avoid}
 }
+.path-head{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+.path-head small{margin-left:auto;color:#006a62}
+.js .switch.direct-path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;background:var(--line);border:0;border-bottom:3px solid var(--green)}
+.direct-path button{min-width:0;border:0;border-radius:0;line-height:1.35;padding:12px 5px 14px;background:#eff5f5;color:var(--ink);font-size:16px;font-weight:680}
+.direct-path button[aria-selected=true]{background:var(--green);color:white}
+.direct-path button small{display:block;color:inherit;font-weight:500;font-size:13px}
+.direct-path button:not([aria-selected=true]):hover{background:#dcefea}
+.direct-box{padding:17px 20px 15px;border:1px solid var(--line);background:#fbfdfd}
+.direct-box h3{margin:0 0 10px;font-size:19px;line-height:1.5}
+.direct-box dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}
+.direct-box dt{font-weight:650;color:var(--green)}
+.direct-box dd{margin:0}
+.direct-box p{border-top:1px solid var(--line);margin:12px 0 0;padding-top:9px;font-size:15px}
+.direct-chain{margin:10px 0 16px;display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:center}
+.direct-chain div{padding:7px 8px;background:var(--muted);text-align:center;line-height:1.6;font-size:15px}
+.direct-chain b{display:block;color:var(--navy);font-size:22px}
+.direct-chain div:nth-of-type(2){background:#e0f2ed}
+.direct-chain div:nth-of-type(2) b{color:var(--green)}
+.direct-chain div:last-child b{color:var(--warm)}
+@media(max-width:620px){
+ .path-head{gap:0}.path-head small{margin:0}
+ .direct-path button{padding:10px 0;font-size:14px}.direct-path button small{font-size:12px}
+ .direct-box{padding:12px}.direct-box dl{grid-template-columns:1fr;gap:3px}
+ .direct-box dd{margin-bottom:6px}
+ .direct-chain{gap:3px}.direct-chain div{font-size:13px;padding:6px 1px}
+ .direct-chain b{font-size:18px}
+}
+@media print{.js .switch.direct-path{display:none}.direct-box{display:block!important;break-inside:avoid}}
+.trace-switch{min-width:0;padding:12px 14px 7px;background:var(--muted);border:0;margin:20px 0 10px}
+.trace-switch legend{font-size:14px;color:var(--gray);padding:0 6px;background:white}
+.trace-switch label{display:inline-block;cursor:pointer;padding:6px 12px;border:1px solid #89a7ae;color:var(--navy);margin:0 3px 6px 0;font-size:14px;border-radius:4px}
+.trace-switch input{position:absolute;clip-path:inset(50%);width:1px;height:1px}
+.trace-switch input:focus-visible+label{outline:3px solid #e19748;outline-offset:2px}
+.trace-switch input:checked+label{background:var(--navy);border-color:var(--navy);color:white}
+.trace-shot{display:none;margin:7px 0 0;font-size:16px}
+#trace-0:checked~#look-0,#trace-1:checked~#look-1,#trace-2:checked~#look-2{display:block}
+.trace-measures{display:grid;gap:6px;grid-template-columns:repeat(4,minmax(0,1fr));margin:9px 0 11px;font-size:14px;font-variant-numeric:tabular-nums}
+.trace-measures div{background:white;padding:9px 12px;color:var(--gray);border-top:3px solid var(--line)}
+.trace-measures .asked{border-color:var(--green);background:var(--soft)}
+.trace-measures b{display:block;font-size:16px;line-height:1.65}
+.trace-measures .accept{color:var(--green)}.trace-measures .decline{color:var(--warm)}
+@media(max-width:700px){.trace-measures{grid-template-columns:repeat(2,minmax(0,1fr))}.trace-measures div{padding:5px 6px}.trace-measures b{font-size:14px}.trace-switch{padding-inline:6px}.trace-switch label{padding:5px 7px}}
+@media print{.trace-switch label{display:none}.trace-shot{display:block}.trace-shot::before{content:attr(data-name);display:block;color:var(--green)}}
+/* 成片展示 */
+.sc-head{display:flex;flex-wrap:wrap;align-items:center;gap:11px 20px;margin-top:18px}
+.sc-head a{color:#c6e2e3;font-size:14px;line-height:1.5;text-underline-offset:4px}
+.sc-head a:first-child{display:inline-flex;align-items:center;gap:10px;background:#adf1d9;color:#103a3f;font-weight:700;padding:8px 16px;border-radius:4px;text-decoration:none}
+.sc-head svg{fill:currentColor}
+.sc-leap{display:inline-block;font-size:14px;font-weight:650;margin:2px 0 6px;line-height:1.62}
+nav .sc-nav{color:var(--green);font-weight:700}
+#showcase{--night:#102f3c;--mint:#97e5ce;--glass:#274856;--sand:#ffc293;--dimp:#b3ced2;--sp:clamp(14px,2.2vw,25px)}
+#showcase :where(button,input){font-family:inherit;line-height:1.3}
+#showcase [hidden]{display:none!important}
+#showcase button:focus-visible,#showcase input:focus-visible{outline-offset:2px;outline:3px solid #d3862b;z-index:1}
+#showcase button{border:0;font-size:14px;padding:10px 13px;background:#edf4f4;color:#214554;font-weight:630;border-radius:5px;flex:none}
+#showcase button:hover{background:#dcebe9}
+#showcase button:disabled{opacity:.65;cursor:progress}
+#showcase button.sc-primary{color:#0a3738;background:var(--mint)}
+#showcase button.sc-primary:hover{background:#c0f8e5}
+.sc-intro p{margin-bottom:14px}
+.sc-library,.sc-source,.sc-kicker,.sc-reel,.sc-label,.sc-heading,.sc-watch,.sc-choices,.sc-deck,.sc-top,#sc-cue-list,.sc-scrub{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.sc-library,.sc-kicker,.sc-label,.sc-heading,.sc-top{justify-content:space-between}
+.sc-library{border-top:1px solid var(--line);padding-top:14px;margin-bottom:8px}
+.sc-source{font-size:14px;gap:12px;color:var(--gray);flex:1}
+#sc-media-info{min-width:135px;flex:1}
+#showcase #sc-guide{font-size:15px;background:#007569;color:white;min-height:40px}
+#showcase #sc-guide:hover{background:#035c57}
+.sc-instruct,#sc-hint{font-size:13px;color:var(--gray);margin-bottom:9px}
+#sc-hint{color:var(--warm)}
+.sc-reel{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin-top:15px}
+#showcase .sc-reel button{text-align:left;border-radius:5px 5px 0 0;font-size:16px;line-height:1.4;padding:13px 8px 13px 14px}
+.sc-reel button span{display:block;font-size:11px;color:#517379;letter-spacing:.045em;margin-bottom:3px}
+#showcase .sc-reel button[aria-pressed=true]{background:var(--night);color:white;box-shadow:inset 0 3px 0 var(--mint)}
+#showcase .sc-reel button[aria-pressed=true] span{color:var(--mint)}
+.sc-case{border:1px solid #ccddde;border-top:0;border-radius:0 0 6px 6px}
+.sc-sheet,.sc-kicker,#sc-title,#sc-brief{color:#eff7f8;background:var(--night);margin:0;padding-inline:var(--sp)}
+.sc-kicker{padding-top:18px;padding-bottom:8px;font-size:13px;font-weight:660;letter-spacing:.03em;color:var(--mint)}
+#sc-title{font-size:clamp(20px,2.4vw,26px);line-height:1.38;letter-spacing:.01em}
+#sc-brief{padding-top:7px;color:#d3e4e7;font-size:15px;line-height:1.7;padding-bottom:14px}
+#sc-vary{display:flex;gap:4px}
+#showcase :where(.sc-case,.sc-top,.sc-deck,#sc-cue-list) button{color:#d7e9ec;background:var(--glass);font-size:13px;padding:8px 12px}
+#showcase :where(.sc-case,.sc-top,.sc-deck,#sc-cue-list) button:hover{background:#395d6b;color:white}
+#showcase :is(#sc-vary,.sc-deck,#sc-cue-list) button[aria-pressed=true],#showcase .sc-watch button.sc-primary{background:var(--mint);color:#0c343a}
+.sc-sheet{padding-bottom:20px}
+.sc-label{font-size:13px;color:var(--dimp);border-top:1px solid #34515c;padding-top:12px;margin:0 0 10px}
+#sc-metric{font-size:14px;font-weight:660;color:#deedee}
+#sc-legend{font-size:12px}
+.sc-versions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2.3vw,26px)}
+.sc-version{display:flex;flex-direction:column;min-width:0;border-top:2px solid #65848f;padding:10px 0 0}
+.sc-version:last-child{border-top-color:var(--mint)}
+.sc-version.lower{border-top-color:var(--sand)}
+.sc-heading{line-height:1.36;flex-wrap:nowrap}
+.sc-heading b{font-size:15px;display:flex;align-items:center;gap:9px;line-height:1.4}
+.sc-heading b i{font:700 14px/1.6 ui-monospace,monospace;color:#d6e8ed;padding:0 7px;border:1px solid #55757d;border-radius:4px}
+.sc-heading strong{font-size:clamp(21px,2.6vw,27px);color:white;white-space:nowrap}
+.sc-version:last-child .sc-heading strong{color:var(--mint)}
+.sc-version.lower .sc-heading strong{color:var(--sand)}
+.sc-rail{display:flex;gap:3px;margin-top:12px;position:relative}
+#showcase .sc-rail button{min-width:2px;padding:0;background:#365561;color:#c7e1e3;height:32px;line-height:32px;border-radius:2px;font-size:13px;flex:1 1 0}
+#showcase .sc-rail button.mark{color:#0c343a;background:#89d6c1}
+#showcase .sc-rail button.card{background:#e5d6b4}
+#showcase .sc-rail button.current{outline:2px solid #fff;outline-offset:2px;z-index:1}
+#showcase .sc-rail button:hover{filter:brightness(1.14)}
+.sc-rail .sc-pin{position:absolute;pointer-events:none;top:-4px;height:40px;border-left:2px solid white;box-shadow:0 0 3px #10303c;z-index:1}
+.sc-labels{display:flex;justify-content:space-between;gap:5px;align-items:center;font-size:12px;color:var(--dimp);margin-top:6px}
+.sc-mid{font:500 12px/1.5 ui-monospace,monospace}
+.sc-match{margin:8px 0 0;padding:12px 13px;background:#1a3b49;border-radius:4px;flex:1;display:grid;align-content:space-between;gap:4px}
+.sc-match strong{color:#f9fbfc;font-size:16px;line-height:1.45}
+.sc-match span{display:block;font-size:13px;color:#c0d5da;line-height:1.55}
+.sc-choices{margin-top:12px;gap:7px}
+#showcase .sc-choices button{flex:1;white-space:nowrap;padding:8px 6px;background:transparent;color:#d2e7ea;border:1px solid #507380}
+#showcase .sc-choices button:hover{background:#284f5c}
+.sc-watch{padding-top:16px;margin-top:16px;border-top:1px solid #355563}
+#sc-tally{color:var(--dimp);font-size:12px;margin-left:auto}
+.sc-scrub{margin-top:12px;font-size:13px}
+#showcase input[type=range]{flex:1;width:100px;min-width:65px;accent-color:var(--mint);cursor:pointer}
+.sc-why{padding:16px var(--sp) 8px}
+.sc-why strong{color:#006759;font-size:17px}
+.sc-why p{line-height:1.72;margin:5px 0}
+.sc-review{margin:0 var(--sp) 14px}
+.sc-review summary,.sc-index summary{font-size:14px;color:var(--green)}
+.sc-facts{font-size:14px;line-height:1.65;color:var(--gray)}
+#sc-list{max-height:300px;overflow:auto;overscroll-behavior:contain}
+#sc-list table{margin:0;font-size:13px}
+#sc-list td,#sc-list th{padding:7px 9px;font-weight:500}
+#sc-list th{position:sticky;top:0}
+#sc-list td{line-height:1.45}
+#showcase #sc-list button{padding:4px 7px;color:#00655e;background:#e2f1ed;white-space:nowrap}
+#sc-pictures>div{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0;align-items:center}
+#showcase #sc-pictures button{background:#e7f2f1;color:#234855;flex:1 1 10%;border-radius:3px;padding:4px;font-size:12px;font-weight:500}
+#sc-pictures img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;margin:0 0 4px}
+.sc-index{margin:0}
+#sc-screen{background:#0b2029;color:white;padding:0;border:1px solid #395963;border-radius:9px;width:min(1160px,96vw);max-width:none;max-height:95dvh;overflow:auto;overscroll-behavior:contain;color-scheme:dark;box-shadow:0 16px 60px #05192763}
+#sc-screen::backdrop{background:rgba(6,20,27,.82)}
+body:has(#sc-screen[open]){overflow:hidden}
+#sc-screen button{min-height:34px}
+.sc-top{padding:10px 18px;flex-wrap:nowrap;position:sticky;top:0;background:#0b2029;z-index:2}
+.sc-top small{color:var(--mint);font-size:12px}
+.sc-top strong{display:block;color:#f4f9f9;font-size:17px;line-height:1.4}
+#sc-screen video{width:100%;aspect-ratio:16/9;object-fit:contain;background:black;display:block;max-height:67dvh}
+#sc-screen video::cue{font-size:88%}
+.sc-panes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sc-panes figure{margin:0;min-width:0}
+.sc-panes figcaption{margin:0;padding:3px 16px 8px;color:#e2eeee;font-weight:600}
+.sc-panes video{cursor:pointer}
+.sc-deck{padding:12px 16px;gap:7px;background:#112e3a}
+.sc-deck output{font-size:13px;min-width:95px;text-align:center}
+#sc-cue-list{padding:14px 16px 6px}
+#sc-explain,#sc-error{margin:7px 17px 15px;color:#bbd7db;font-size:14px;line-height:1.55}
+#sc-error{color:var(--sand)}
+@media(max-width:860px){
+ .sc-heading b{font-size:14px;gap:5px}
+ #showcase .sc-reel button{font-size:14px;padding:10px 6px}
+ .sc-reel button span{letter-spacing:0;font-size:10px}
+ .sc-match strong{font-size:15px}
+}
+@media(max-width:690px){
+ nav{grid-template-columns:repeat(4,minmax(0,1fr))}
+ nav .sc-nav{grid-column:span 2}
+ nav a span{display:none}
+ :root{--offset:75px}
+ .sc-head{gap:10px 13px}.sc-head a{font-size:13px}
+ .sc-reel{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+ #showcase .sc-reel button{padding:9px;border-radius:4px;font-size:14px}
+ .sc-reel button span{font-size:10px}
+ .sc-case{border-top:4px solid white}
+ .sc-versions{grid-template-columns:1fr;gap:14px}
+ .sc-version{padding-top:7px}
+ .sc-match{padding:9px 10px;gap:2px}
+ .sc-match span{font-size:12px}
+ .sc-labels{margin-top:5px}
+ .sc-heading{gap:5px}
+ .sc-rail{margin-top:8px}
+ .sc-choices{margin-top:7px}
+ #showcase .sc-choices button{padding:6px 5px}
+ .sc-version .sc-heading strong{font-size:20px}
+ #sc-brief{font-size:14px}
+ .sc-kicker{font-size:12px;padding-top:12px}
+ .sc-sheet{padding-bottom:14px}
+ .sc-source{font-size:13px;gap:7px}
+ #sc-tally{width:100%}
+ #showcase :where(.sc-case,.sc-deck,#sc-cue-list) button{padding:8px;font-size:12px}
+ #sc-list table{min-width:480px}
+ #sc-pictures>div b{width:100%}
+ #showcase #sc-pictures button{font-size:10px;min-width:32px;padding:2px}
+ .sc-deck{padding:9px;gap:6px}
+ .sc-deck output{order:3}
+ #showcase .sc-deck button:first-child{order:2}
+ #sc-seek{min-width:100%!important;order:1}
+ #sc-sound0,#sc-sound1{order:4}
+ #sc-sound0{margin-left:auto}
+ .sc-top{padding:8px 12px}
+ .sc-top strong{font-size:15px}
+ #sc-cue-list{padding:9px 11px 4px;gap:5px}
+ #sc-explain,#sc-error{font-size:13px;margin:7px 12px 11px}
+}
+@media(max-width:690px) and (orientation:portrait){
+ .sc-panes{grid-template-columns:1fr;gap:5px}
+ .sc-panes figcaption{font-size:12px;padding:3px 10px}
+ .sc-panes video{max-height:28dvh!important}
+}
+@media(max-height:540px) and (orientation:landscape){
+ #sc-screen{width:min(99vw,1400px);max-height:99dvh}
+ .sc-top{padding:5px 12px}
+ .sc-top small{display:none}
+ .sc-top strong{font-size:14px}
+ #sc-screen video{max-height:58dvh}
+ .sc-panes figcaption{font-size:12px;padding:3px 10px}
+ .sc-deck{padding:6px}
+}
+@media print{
+ #showcase .sc-library,#showcase .sc-reel,#showcase .sc-case,.sc-head,#sc-screen,#sc-how,.sc-leap,#showcase summary{display:none!important}
+ #showcase .sc-index>:not(summary){display:block!important}
+}
+
+.sc-anchor{display:block;height:0}.sc-links{font-size:15px}.sc-head a[hidden]{display:none}
 </style>
 </head>
 <body id="top">
@@ -644,10 +860,11 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
   <span class="brand"><svg viewBox="0 0 32 26" width="32" height="26" fill="none" aria-hidden="true">
    <path fill="#76dbca" d="M0 3h11v7H0zM14 3h17v7H14zM0 15h18v7H0zM21 15h10v7H21z"/><path stroke="white" stroke-width="2" d="M21 0 10 26"/>
   </svg>HighlightJEV <span>技术说明</span></span>
-  <span class="edition">FrontierCutBench　·　SVHighlights</span>
+  <span class="edition">2026.12.27　·　剪辑研究</span>
  </div>
  <h1>从剪辑需求到成片，JEV 怎样做决定？</h1>
- <p>程序从全片找候选，JEV 看局部画面和台词，判断该留哪段、从哪里剪。每个选择都能回到原片核对。</p>
+ <p>把“剪一段给我看”拆成能用原片核对的问题。JEV 选内容和剪法，程序检查能否按时长、顺序和格式交付。</p>
+ <div class="sc-head"><a href="#showcase"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1L13 7 2 13Z"/></svg>成片展示　6 组 · 13 版</a><a href="#watch-q4">同一场篮球，换个问法为什么少了一球？</a></div>
 </header>
 <nav aria-label="页内目录">
  <a href="#flow"><span>01</span>工作流程</a>
@@ -656,13 +873,111 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
  <a href="#check"><span>04</span>核对初剪</a>
  <a href="#revise"><span>05</span>试剪与改进</a>
  <a href="#experiments"><span>06</span>实验明细</a>
+ <a href="#showcase" class="sc-nav"><span>07</span>成片展示</a>
 </nav>
 <main>
 <section id="flow">
-<div class="wf-head">
- <h2><span>01</span>模型和程序怎样分工？</h2>
- <div class="wf-legend" aria-label="流程图图例"><span>JEV 判断</span><span>程序执行</span><span>可选试剪</span></div>
+<div class="path-head"><h2><span>01</span>怎样从一句要求得到一条时间线？</h2><small>六道新委托 · 本地试剪</small></div>
+<p>以访谈为例。委托人想听嘉宾亲口回答三个问题。模型要能指明哪句话回答了哪一问，也要判断换成更短的片段会漏掉什么。沿着下图，可以逐步查到模型看到的证据和交给程序的决定。</p>
+<div class="switch direct-path" role="tablist" aria-label="查看剪辑时各步的输入、问题和输出">
+ <button type="button" role="tab" id="step-ask" aria-controls="step-brief"><small>01</small>读需求</button>
+ <button type="button" role="tab" id="step-look" aria-controls="step-watch"><small>02</small>看原片</button>
+ <button type="button" role="tab" id="step-take" aria-controls="step-select"><small>03</small>选片段</button>
+ <button type="button" role="tab" id="step-move" aria-controls="step-timing"><small>04</small>定剪点</button>
+ <button type="button" role="tab" id="step-give" aria-controls="step-print"><small>05</small>审成片</button>
 </div>
+<article class="direct-box" role="tabpanel" id="step-brief" aria-labelledby="step-ask" tabindex="0">
+ <h3>先确定观众看完应该知道什么</h3>
+ <dl><dt>输入</dt><dd>委托原文、要求回答的问题、时长范围和交付格式。</dd>
+ <dt>拆解</dt><dd>沿用原题指定的章节。模板把每章要求放进相同的两道题，一道核对主题，一道核对这段原话能否给出答案。原文始终保留。</dd>
+ <dt>交给下一步</dt><dd>章节、需要的证据和限制。让 Qwen 填写证据提示也是一条实验路线，无法从原文核对的内容不采纳。</dd></dl>
+ <p>三个章节可以共用一份候选库。同一段话在不同问题下可能有不同用处。</p>
+</article>
+<article class="direct-box" role="tabpanel" id="step-watch" aria-labelledby="step-look" tabindex="0">
+ <h3>程序遍历全片，JEV 每次只看需要判断的一段</h3>
+ <dl><dt>程序</dt><dd>沿时间轴约每 12 秒找一个停顿。每段保存起止点、16 张带时间戳的原帧，以及落在这段的转写。</dd>
+ <dt>JEV 看到</dt><dd>用户要求、当前章节、目标段的 8 帧和原话。全局对照另附整片 8 帧。补看时只增加前半或后半 4 帧。</dd>
+ <dt>输出</dt><dd>六题共 1,368 段。访谈逐章询问，所以总计需要判断 2,192 个片段和要求的配对。</dd></dl>
+ <p>早期三道首题采用不同的分段规则。<a href="#candidates">查看旧版一次给多少帧</a>。</p>
+</article>
+<article class="direct-box" role="tabpanel" id="step-select" aria-labelledby="step-take" tabindex="0">
+ <h3>“讲到这个话题”和“说出了答案”分开问</h3>
+ <dl><dt>JEV</dt><dd>这段话正好在讲这个问题吗？观众只看这一段，能指出一个具体的回答吗？每问均可选是、否或证据不足。</dd>
+ <dt>程序</dt><dd>轮换选项后按含义还原概率。分别计算“是”领先其余选项的幅度，取两问中较小的值。在时长、互斥和章节限制内组合初稿。</dd>
+ <dt>可选补看</dt><dd>另问直接保留、舍弃、看前半还是看后半。若要求补看，带新增帧重新判断，再检查入选名单是否改变。</dd></dl>
+ <p>六题的补看对照收到 3 次请求，共加 12 帧，最终没有一次改变选片。单独检查“要不要看”却多了 2,192 次前向。</p>
+<a class="sc-leap" href="#watch-pan">另看一个补看后确实改了选片的例子，原片第 539 秒 →</a>
+</article>
+<article class="direct-box" role="tabpanel" id="step-timing" aria-labelledby="step-move" tabindex="0">
+ <h3>同一句话，起点挪一点，结尾就会少一点</h3>
+ <dl><dt>程序</dt><dd>固定入选内容和时长。原位、向前、向后最多三种方案，保留中心时刻，排除重叠和越界。</dd>
+ <dt>JEV</dt><dd>开头少了必要的前提，还是结尾少了结果？哪种剪法能把原意交代清楚？将选项换序再看一次。</dd>
+ <dt>交给下一步</dt><dd>实际起止点及两次选择。自由移动对照有 56 段移了位置。额外的安全对照只从避开词中间的剪法中选。</dd></dl>
+ <p>110 段的 220 个端点中，切在转写词内部的由 12 个增至 74 个，限制后为 10 个。这项检查仍需配合听感核对。</p>
+</article>
+<article class="direct-box" role="tabpanel" id="step-print" aria-labelledby="step-give" tabindex="0">
+ <h3>把可以交付的两个版本放在一起，决定是否换稿</h3>
+ <dl><dt>JEV</dt><dd>哪一版让观众看到了委托要求的内容？换一版会失去哪条信息？模型看剪单中的画面和转写样本，按两种顺序比较。</dd>
+ <dt>程序</dt><dd>两次确认同一份改稿才替换。按剪单拼接原片和原声，访谈加入章标题，纪录片附软字幕。复查时长和重复区间。</dd>
+ <dt>输出</dt><dd>可播放的六份成片、时间线、实际问题与概率记录。任务完成度和观感单独评价。</dd></dl>
+ <p>在这组配置里，完整路径计入所有候选稿共 9,015 次前向。只用拆题初剪为 2,192 次。这项成本能否换来更好成片，仍需与初剪比较。</p>
+</article>
+<p class="note">可从第三步直接导出。全局信息、补看、移剪点和审稿分别做了对照。上图展示程序能走的路径，各分支的效果单独核对。</p>
+<a class="sc-leap" href="#watch-talk">看同一句访谈原话怎样从第一章移到第二章 →</a>
+<details class="wf-more" id="look-pair">
+ <summary>让模型自己选补看哪四帧，两次选后半段，为什么一留一删？</summary>
+ <p>两个新任务按约 12 秒切窗。Valen 先看同一窗的八张画面，决定保留、删除、补看前半或补看后半。这里的三次选择都是补看后半。程序再给它四张图，分开问“做了指定动作吗”和“画面能看清结果吗”。</p>
+ <fieldset class="trace-switch">
+ <legend>切换原片位置，比较四种做法</legend>
+ <input type="radio" name="trace-case" id="trace-0" checked><label for="trace-0">仪器 · 1,961 秒</label>
+ <input type="radio" name="trace-case" id="trace-1"><label for="trace-1">仪器 · 1,985 秒</label>
+ <input type="radio" name="trace-case" id="trace-2"><label for="trace-2">海鲜 · 72 秒</label>
+ <div class="trace-shot" id="look-0" data-name="仪器 · 1,961 秒">
+  <strong>要求看到讲师操作后，仪器显示随之变化。</strong>
+  <div class="trace-measures">
+   <div>首轮只看留删<b class="accept">留　+0.004</b></div>
+   <div>原图换两问<b class="decline">删　−0.272</b></div>
+   <div class="asked">照请求补后半<b class="accept">留　+0.127</b></div>
+   <div>改补前半<b class="decline">删　−0.442</b></div>
+  </div>
+  <p>黑板后切到手、装置和示波器。选择后半段补看，模型能确认演示。若只重问原来的八帧，它会删掉这一段。</p>
+ </div>
+ <div class="trace-shot" id="look-1" data-name="仪器 · 1,985 秒">
+  <strong>同一台装置、相同的剪辑要求，为什么这次剪掉了？</strong>
+  <div class="trace-measures">
+   <div>首轮只看留删<b class="accept">留　+0.178</b></div>
+   <div>原图换两问<b class="decline">删　−0.281</b></div>
+   <div class="asked">照请求补后半<b class="decline">删　−0.234</b></div>
+   <div>改补前半<b class="accept">留　+0.118</b></div>
+  </div>
+  <p>首轮已偏向保留。模型仍想看后半段，补完却决定删除。如果把同样四张补图用在前半段，模型会留下这段。</p>
+ </div>
+ <div class="trace-shot" id="look-2" data-name="海鲜 · 72 秒">
+  <strong>要求看到厨师用工具翻动海鲜，直到食材落定。</strong>
+  <div class="trace-measures">
+   <div>首轮只看留删<b class="decline">删　−0.011</b></div>
+   <div>原图换两问<b class="accept">留　+0.276</b></div>
+   <div class="asked">照请求补后半<b class="accept">留　+0.434</b></div>
+   <div>改补前半<b class="accept">留　+0.163</b></div>
+  </div>
+  <p>这次看完后半段确实从删变成留。但只换问法、仍给原来的八帧，也一样会留。不能把改对归功于补图。</p>
+ </div>
+ </fieldset>
+ <p class="note">第一列是首轮留、删概率之差。后三列是两问中较弱一项的肯定概率减去最强的其他选项，正数保留。两类差值不能直接比较大小。绿色边线标出模型实际选的方向。</p>
+ <p>两份原片共 384 窗，15 次要求补看。另一模型两次均确认动作和结果的共 19 窗。直接按首轮留删、按请求补帧、反向补帧各保住 16 窗，保住的内容有差别。这个小实验还不能证明模型普遍知道该看哪一边。</p>
+ <p class="note"><a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_direct_decisions/clock_results.md">对照取帧记录、实际播放时间与机器核对方式</a>　·　<a href="#this-week">看会上问题的进展</a></p>
+</details>
+<details class="wf-more" id="new-revision">
+ <summary>为什么要保留改稿过程？看一场罚球怎样先剪好，又改坏</summary>
+ <p>P01-0004 的九题开发对照中，VLX 在几份已经剪好的版本里选择。以下数字是每版能看完准备、出手和结果的罚球数。</p>
+ <div class="direct-chain"><div>初稿<b>5 次</b></div>→<div>第一次换稿<b>8 次</b></div>→<div>第二次换稿<b>6 次</b></div></div>
+ <p>第二次，模型支持 6 球版的概率为 0.494，支持 8 球版为 0.260。调换先后，仍是 0.761 对 0.101。其他概率分给等价或无法判断。换序一致也可能选错。</p>
+ <p>在九题的 49 对可区分剪单中，VLX 整版呈现时选对 34 对、选错 4 对、未决 11 对。按实际提交次序，每次只和手中一稿比较，一共走了 33 步，其中 2 步变好、2 步变差。成对判断的正确次数不能代替成片效果。</p>
+ <p class="note">这组核对用的是九道开发题，和上图六道新委托分开。所有计数均来自本地登记，未取得官方成绩或人工偏好。</p>
+</details>
+<details class="wf-more" id="old-steps">
+<summary>回看早期流程图和三道首题的设计</summary>
+<div class="wf-legend" aria-label="流程图图例"><span>JEV 判断</span><span>程序执行</span><span>可选试剪</span></div>
 <figure id="first-pass" class="wf-map">
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="346" viewBox="0 0 960 346" role="img" aria-labelledby="wf-title wf-desc" class="wf-graphic">
  <title id="wf-title">HighlightJEV 从原片到成片的工作流程</title>
@@ -733,8 +1048,9 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
  </ol>
  <figcaption><span>图中是 FrontierCutBench 三类任务的流程。JEV 每次判断一段，程序汇总全片的答案。<a href="#rally">体育集锦如何从六段选三段？</a></span><button type="button" id="save-workflow" hidden>下载总图 SVG ↓</button></figcaption>
 </figure>
+</details>
 <div class="scope-intro" id="candidates">
- <h3>从全片找候选，JEV 一次能看多少？</h3>
+ <h3>回到早期三道首题，JEV 一次能看多少？</h3>
  <p>初剪时，程序沿整条时间轴分段，逐段交给 Valen。模型能看当前片段的抽帧、转写和附近的台词，<strong>不会同时收到整部原片、全片概要或其他片段的答卷。</strong>试剪时只取这次改动需要比较的素材。</p>
  <details class="wf-more">
   <summary>看三道英文首题的 1,007 个候选怎样产生，以及后续换片要看几段</summary>
@@ -848,7 +1164,7 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
 <p>已有工作也会用选择题或生成剪辑单。我们要检验的是，<strong>把剪法写成选项，逐项判断修改后的得失，能否在同样片长内保住更多指定内容。</strong>可以直接<a href="#cuts">试剪两记罚球</a>，或<a href="#change19">看一段访谈该不该换</a>。</p>
 </details>
 <details id="proposed" class="wf-more wf-future">
- <summary><span>待验证</span>下一版怎样用全片概要，让 JEV 决定何时补看、何时停剪？</summary>
+ <summary><span>进展</span>从指定改动位置，到由 JEV 主动提出补看</summary>
  <p>现在由实验程序指定复查的位置和剪法。下一轮先让视频理解模块按时间整理比赛比分、访谈主题或电影情节。每条记录附原片时刻，方便回看。JEV 再对照概要、当前剪辑单和剩余时长，判断缺口在哪里。</p>
  <ol class="wf-plan">
   <li><b>读当前剪辑单</b>还缺哪项要求？能再用多少秒？</li>
@@ -856,7 +1172,7 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
   <li><b>程序检查并更新</b>只执行合法改动，更新剪辑单和剩余时间，再交给 JEV 判断。</li>
  </ol>
  <p>例如，观众已经看到主角到达目的地，却还不知道他是否回家。可以让模型决定要不要往后看，再比较保留争论与压缩前文的代价。达到预算或没有可行修改时，保留当前版本并列出未满足的要求。</p>
- <p class="note">这一循环尚未验证。现有实验只比较程序预先列出的操作。<a href="#edit-plan">看三个任务各自的下一步问题与对照方式</a>。</p>
+ <p class="note">上面是早期设想。12 月 26 日已试过<a href="#step-select">补看前后半段</a>和<a href="#new-revision">比较多份剪单</a>。能否依靠成片记忆主动选择改哪一处仍在验证。<a href="#edit-plan">看三个早期任务的对照思路</a>。</p>
 </details>
 </section>
 <section id="questions">
@@ -937,6 +1253,7 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
 <p class="note">显示三次轮换后的均值，四舍五入后每行相加可能略有偏差。四问都选“是”才保留，每问只要求“是”排第一。</p>
 <blockquote><strong>自动题跳过这球，但没有识别出远投。</strong> 手写题版第一问核对出手位置，自动版把动作和进球写在了一起。两版都倾向于肯定。自动版在“球是否进筐”和“是否保留”上选择了证据不足。原片 55:05 附近的外围跳投，两版都留了。</blockquote>
 </div></details>
+<p class="sc-links">固定八个名额，每段 9.5 秒，还能把两个影响分开。<a class="sc-leap" href="#watch-rim">保持问题不变，比较两个模型 →</a>　<a class="sc-leap" href="#watch-q4">固定 VLX，只改第四问 →</a></p>
 </section>
 <section id="check">
 <h2><span>04</span>候选拼成初剪后，观众能看到多少目标内容？</h2>
@@ -1096,6 +1413,7 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
   <p class="note"><a href="https://github.com/irryxeek/HighlightJEV/blob/main/docs/highlightjev_position_2026-12-19.md">查看选片和位置对照</a>。这些秒数衡量和人工标注的重叠，观众喜不喜欢还需要另测。</p>
  </details>
  <p class="wf-step"><strong>目前保留检测初剪。</strong>下一轮让模型先确认回合的重要性，再核对直播和回放是否重复。如果缺了决定性动作或结果，先补看再决定剪点。<a href="#edit-plan">查看待验证的问题</a></p>
+<p class="sc-links">把六选三缩小到只换一个回合，再看出题依据的影响。<a class="sc-leap" href="#watch-ice">冰球多保住 10 秒 →</a>　<a class="sc-leap" href="#watch-court">篮球少保住 10 秒 →</a></p>
 </article>
 <article id="change19" class="edit-case">
 <div class="method-label">P05-0019　·　同一章保留一段，试换另一段</div>
@@ -1144,6 +1462,7 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
 </article>
 <details id="joint-cost"><summary>一次同时问几件事，为什么还要重复推理？</summary><p>一轮输入共用三段素材，同时问本章的两到三项要求，另问吸引力和回答数量作对照。重复推理时改变两版的编号、素材展示顺序和问题顺序，检查模型有没有偏爱排在前面的选项。</p>
 <p>同一批 77 个备选，每个从 8 次改成 4 次，在两套均衡安排中都复现了全部换片决定。累计模型前向时间从 176.15 秒降至 89.72 秒或 86.43 秒。这里只测了减少重复提问的成本，还没有比较多题合问和逐题分问的耗时，也不能据此断言整条流程快于生成式剪辑。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/interview_wide_results_1222.md">提问顺序与计时</a></p></details>
+<a class="sc-leap" href="#watch-talk">换一条访谈，只调整章节归属 →</a>
 </article>
 <p class="wf-step">访谈换片要看整章是不是已经有了回答。电影还要考虑前后两段能否接上。接下来固定已经选中的片段，只检查中间缺了哪句话。</p>
 <article id="insert" class="insert-case">
@@ -1175,6 +1494,7 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
  </ol></div></details>
 <p>解释分等于肯定概率减去另外两项中较大的一项。补段后的分数必须大于零，还要比直接相接高。程序只补提升最大的一处。二次剪辑的题目由研究者另写。</p>
 </div></details>
+<a class="sc-leap" href="#watch-story">换一部剧情片，看请求与答复能不能一起留下 →</a>
 </article>
 <article class="edit-case" id="edit-plan">
  <div class="method-label planned">下一轮设计　·　尚未验证</div>
@@ -1196,6 +1516,19 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
 </section>
 <section id="experiments">
 <h2><span>06</span>分项实验与评测依据</h2>
+<details class="study" id="this-week">
+<summary><span>会后</span>什么时候能靠 JEV 改善剪单？</summary>
+<div class="paper">
+<p><strong>找对访谈原话。</strong> 同样读完整需求、使用同一批转写，播放约 24 秒的连续回答。18 份委托下，专用重排器放对 43/117 个完整要点，Valen 直接分章放对 52 个。区间跨零。后续五题各为 19/44，双方各有十处对方没找到。</p>
+<p><strong>从哪句话开始播？</strong> 同一版访谈留有 52 项完整要点。让模型选停顿编号，保住 51 项。给它看实际会播出来的原话，保住 55 项。多出的三项都靠提前约三至四秒开播。拿掉具体问题也有 55 项，尚不能说模型会按题意修补。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_direct_decisions/word_trim_results.md">听到哪些话、剪掉哪些话</a>。</p>
+<p><strong>换不换回合。</strong> 56 场各放 30 秒，检测前三覆盖 1,254 秒。只在第三与第四名之间比较为 1,256 秒。再告诉模型全场名次变为 1,242 秒。全片能提供信息，替换之后还要量出损失。</p>
+<p><strong>选哪边补看。</strong> 两份新委托逐窗检查动作和结果。给同样的补帧数量，顺着模型的请求和故意换个方向都保住 16/19 个机器确认窗。<a href="#look-pair">切换三个实际例子</a>。</p>
+<p><strong>换成更大的模型呢？</strong> 同剪 120 秒的讲台演示，27B 保住 6 个确认窗，4B 保住 4 个。海鲜镜头同选 18 个窗，27B 保住 4 个，4B 保住 8 个。两份素材换问法后，4B 改了 70 次留删，27B 仅改 3 次。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_direct_decisions/clock_results.md">查看两者看到的画面与成本</a>。</p>
+<p><strong>四份新委托能复现吗？</strong> 各留 66 窗，两次直接问保住 32 个机器确认窗，拆问保住 33 个。唯一改善的一题有 50 秒素材曾用过，单列后其余三题都是 19/25。按原要求尽量找齐，四题从 29 降到 21。两问都要肯定才留，会漏掉犹豫的片段。</p>
+<p><strong>究竟是读懂要求，还是多看了图？</strong> 另做同长比较，通用高光保住 15 个确认窗，读要求直接问一次保住 32 个，允许自主留删和补看保住 34 个。忽略八次补看请求仍有 34 个。按原要求找齐，补看只让自主版从 24 增到 25。第 539 秒，模型看到前半段米饭从锅里盛进盘子，才把这段留下。<a href="https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_direct_decisions/unseen_results.md">逐题比较、原片与实际剪法</a>。</p>
+<p class="note"><a href="https://github.com/irryxeek/HighlightJEV/blob/main/docs/meetings/2026-12-27_editing_progress.md">按组会逐项核对</a>　·　<a href="https://github.com/irryxeek/HighlightJEV/blob/main/docs/highlightjev_direct_editing_2026-12-26.md">技术说明和实验表</a>。均为本地结果，未取得官方分数和观众盲评。</p>
+</div>
+</details>
 <p>前两组沿用三道英文首题，分别检查初剪和修改。最后换用<a href="#next-briefs">三类任务的第二题</a>，再看<a href="#interview-time">三条新访谈怎样分配片长</a>。不同实验的候选范围和片长可能不同，请在同一张表内比较。</p>
 <h3>初剪怎么选</h3>
 <details class="study" id="wording">
@@ -1487,9 +1820,90 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
 </div></details>
 <aside class="scope"><strong>验证范围</strong>　首轮覆盖篮球、访谈和电影。第 5 节的罚球和访谈换片使用另外的开发题。所有数字来自本地参考和程序检查，尚无 FrontierCutBench 官方成绩。独立观众的盲评仍未完成。</aside>
 </section>
+<section id="showcase" aria-labelledby="sc-heading">
+ <span id="watch-ice" class="sc-anchor"></span><span id="watch-court" class="sc-anchor"></span><span id="watch-rim" class="sc-anchor"></span><span id="watch-q4" class="sc-anchor"></span><span id="watch-pan" class="sc-anchor"></span><span id="watch-talk" class="sc-anchor"></span><span id="watch-story" class="sc-anchor"></span>
+ <div class="sc-intro">
+  <h2 id="sc-heading"><span>07</span>成片展示 · 换一段，会差多少？</h2>
+  <p>六组案例共 13 版成片。先看两条剪单的差异，再看整片得失。近筐进球有三版，可以分开比较换模型和换问题的影响。</p>
+ </div>
+ <div class="sc-library">
+  <div class="sc-source">
+   <button id="sc-guide" class="sc-primary" type="button" hidden>▶　96 秒导览</button>
+   <div id="sc-media-info" role="status">无需视频也能查看每段的原片时间和核对结果。</div>
+  </div>
+  <button id="sc-pick" type="button" title="打开本地成片压缩包、单文件放映室或 MP4">载入本地成片</button>
+  <input type="file" id="sc-file" multiple accept=".zip,.html,.mp4" aria-label="选择成片" hidden>
+ </div>
+ <div id="sc-how" class="sc-instruct">可选择上次导出的原版 ZIP、单文件放映室 HTML 或成片 MP4。文件只在浏览器内读取。</div>
+ <div id="sc-hint" role="alert" hidden></div>
+ <div class="sc-reel" id="sc-choices" role="group" aria-label="选择剪辑案例"></div>
+ <div class="sc-case" id="sc-focus">
+  <div class="sc-kicker"><span id="sc-source"></span><div id="sc-vary" role="group" aria-label="本组只改变一个因素" hidden>
+   <button type="button" id="sc-models">同题，换模型</button>
+   <button type="button" id="sc-question">同模型，换第四问</button>
+  </div></div>
+  <h3 id="sc-title" aria-live="polite"></h3>
+  <p id="sc-brief"></p>
+  <div class="sc-sheet">
+   <div class="sc-label"><span id="sc-metric"></span><span id="sc-legend"></span></div>
+   <div class="sc-versions" id="sc-versions"></div>
+   <div class="sc-watch">
+    <button type="button" class="sc-primary" id="sc-pair" hidden>▶　并排看差异</button>
+    <button type="button" id="sc-paper">回放剪单差异</button>
+    <button type="button" id="sc-reset">回到差异段</button>
+    <button type="button" id="sc-mini" hidden>播放 9.5 秒讲解版</button>
+    <span id="sc-tally"></span>
+   </div>
+   <div class="sc-scrub" hidden id="sc-scrub"><input aria-label="剪单回放进度" id="sc-bar" type="range" min="0" step="0.01" value="0"><output for="sc-bar" id="sc-pt"></output></div>
+  </div>
+  <div class="sc-why"><strong id="sc-finding"></strong><p id="sc-why"></p></div>
+  <details class="sc-review" id="sc-details"><summary>核对条件和计数方法</summary>
+   <div class="sc-facts">
+    <p id="sc-rule"></p><p id="sc-caution"></p>
+    <p><a id="sc-proof" href="#this-week" target="_blank" rel="noopener">查看这组对照的实验记录</a></p>
+    <div id="sc-pictures"></div>
+    <div id="sc-list"></div>
+   </div>
+  </details>
+ </div>
+ <p class="note">数字来自这几条成片与本地记录的核对。每组只比较同一份素材。片段是否看得懂、整片是否更好看，仍需要独立观众盲评。<a href="#this-week">回到多样本实验</a></p>
+ <details class="sc-index">
+  <summary>查看全部成片的核对结果</summary>
+  <div class="tab"><table class="wide" id="sc-matrix">
+   <thead><tr><th>案例</th><th>改变的条件</th><th>A → B</th><th>核对内容</th></tr></thead>
+   <tbody><tr><td><a href="#watch-ice">冰球集锦</a></td><td data-label="改变的条件">解说出题 → 画面出题</td><td data-label="A → B">20 秒 → 30 秒</td><td data-label="核对内容">与人工高光重合</td></tr>
+    <tr><td><a href="#watch-court">篮球取舍</a></td><td data-label="改变的条件">解说出题 → 画面出题</td><td data-label="A → B">24 秒 → 14 秒</td><td data-label="核对内容">与人工高光重合</td></tr>
+    <tr><td><a href="#watch-rim">近筐进球</a></td><td data-label="改变的条件">同题，Valen → VLX</td><td data-label="A → B">3 球 → 6 球</td><td data-label="核对内容">完整目标进球</td></tr>
+    <tr><td><a href="#watch-q4">近筐进球</a></td><td data-label="改变的条件">VLX 原题 → 改第四问</td><td data-label="A → B">6 球 → 5 球</td><td data-label="核对内容">完整目标进球</td></tr>
+    <tr><td><a href="#watch-pan">出锅盛菜</a></td><td data-label="改变的条件">直接问 → 自主留删与补看</td><td data-label="A → B">11 / 17 → 10 / 17</td><td data-label="核对内容">机器确认窗</td></tr>
+    <tr><td><a href="#watch-talk">人物访谈</a></td><td data-label="改变的条件">时间顺序 → JEV 分章</td><td data-label="A → B">2 / 9 → 3 / 9</td><td data-label="核对内容">放对并播全的要点</td></tr>
+    <tr><td><a href="#watch-story">剧情摘要</a></td><td data-label="改变的条件">分开判断 → 联合判断</td><td data-label="A → B">1 / 6 → 2 / 6</td><td data-label="核对内容">完整剧情线索对</td></tr></tbody>
+  </table></div>
+  <p class="note">两次近筐进球对照共用 VLX 的原题版。两张剪单里的同一回合可能出现在不同位置，核对时以原片起止点为准。</p>
+ </details>
+ <dialog id="sc-screen" aria-label="成片播放器">
+  <div class="sc-top"><div><small id="sc-ref"></small><strong id="sc-name"></strong></div><button type="button" id="sc-close" aria-label="关闭播放器">关闭　×</button></div>
+  <div id="sc-single"><video id="sc-player" playsinline controls preload="metadata" aria-label="单版播放"></video></div>
+  <div id="sc-double" hidden>
+   <div class="sc-panes">
+    <figure><figcaption id="sc-caption0"></figcaption><video id="sc-film0" playsinline preload="metadata" aria-label="A 版"></video></figure>
+    <figure><figcaption id="sc-caption1"></figcaption><video id="sc-film1" playsinline preload="metadata" aria-label="B 版"></video></figure>
+   </div>
+   <div class="sc-deck">
+    <button id="sc-toggle" type="button">暂停</button>
+    <input type="range" min="0" value="0" step="0.01" id="sc-seek" aria-label="并排播放进度">
+    <output for="sc-seek" id="sc-time"></output>
+    <button type="button" id="sc-sound0">听 A</button><button type="button" id="sc-sound1">听 B</button>
+   </div>
+  </div>
+  <div id="sc-cue-list"></div><div id="sc-explain"></div>
+  <div id="sc-error" role="alert" hidden></div>
+ </dialog>
+</section>
+
 </main>
-<footer><div><a href="#top">回到顶部 ↑</a>HighlightJEV　·　实验记录截至 2026 年 12 月 22 日</div>
-<p>第 1 节追踪 P01-0004、P05-0019 和 P08-0004。第 2 至 4 节展示 P01、P05、P08 各自的首题。第 5 节另用 P01-0004、P05-0018 至 0023 和 SVHighlights，第 6 节补充各类第二题和 P05-0003 至 0005。体育集锦对照来自 12 月 16 日的检测实验和 12 月 19 日的剪辑实验。页面可离线使用。排球示例只列时间和画面内容，不附原片。</p></footer>
+<footer><div><a href="#top">回到顶部 ↑</a>HighlightJEV　·　流程与改稿更新至 2026 年 12 月 27 日，原案例保留各轮口径</div>
+<p>第 1 节追踪 P01-0004、P05-0019 和 P08-0004。第 2 至 4 节展示 P01、P05、P08 各自的首题。第 5 节另用 P01-0004、P05-0018 至 0023 和 SVHighlights，第 6 节补充各类第二题和 P05-0003 至 0005。第 7 节另对照冰球 37、篮球 06、P01-0001、P01-0022、P05-0030 和 P08-0004。公开版保留剪单、原片时间和本地核对结果，可载入已获授权的成片回放。</p></footer>
 
 <script>
 (() => {
@@ -1678,6 +2092,499 @@ html:not(.js) .rally-lab,html:not(.js) #rally-math{display:none}
   document.addEventListener('toggle',current,true);
   current();
 })();
+
+</script>
+<script id="sc-data" type="application/json">{"assets":{"pan-a":[[151672550,"1b07e2219f287521bed39096e3dd884d528d3d3ca976ad1ac66a8f1aabbd70a1"],[39590924,"7402e26f525462bf58fe61772a6258e29059506506770faae8acf3c1b085ea9a"]],"pan-b":[[134087514,"a40992eb47ce01941394ebf5f73c71b7555663aabfc3baaa1072678779c7bf7c"],[35464793,"7fc5ea34fc85f822af3cb15e72e4bfcb26832add7b8214ee5ca5bf93e30a4272"]],"talk-b":[[37453164,"1abb919f7bd5b933ddb672e5e1cc12bcbf9ee772aca50f4fdb06302bc28e9d3f"],[15603035,"2dfa18c396f57dfd443f50afb6e7431d31f6510fd7301e8fc43f5c1ec2aff478"]],"talk-a":[[37432478,"0466158aacbcc67d34f95338254ff75451f69b624686cf08d65affdf759b1124"],[15568738,"6845700d18de4af67cfecde4ac7c302ddb448111e94b465772b274206468cf9d"]],"story-b":[[28820577,"9aa3c2b75a1da4ecb03a5044d5a7341f799cc43c8f5fd32d4f36a47da27bbe1e"],[7892832,"158d5493b76101bb6cdab044cf15dbad99e61ff7b68dcff0f7bcf65c342c75f1"]],"story-a":[[21663546,"7a4f753dcafba6a1a6580cac0efde45fe60aeb397b7c64ad874cd45ef852dbfa"],[6493778,"e6567bc4564ea89e10bbaa215eca2fb565009647e4358e1a2f6681015113aac2"]],"rim-a":[[17641795,"aca95d601389363348ac24757b3dc0ce1da097acacee0569008f075b022896a6"],[6347452,"23ec0fe3bda3ee5885fbc8246e8ee2e6f864eaddcf939030cf92405add0d6ee9"]],"rim-b":[[16845012,"86b0a49bf404db1be9878593904aecae7bf41028b7e14b822ac75c13e2e95c00"],[6204886,"23fe0c3cf5ea69ff5552458544cc17b8d1459ebddf289e8b4096a8ec74692ad0"]],"ice-b":[[11500551,"2ea22a4c4150229893cab085c1790aa401ca4df453ece3158bb326aa0d8df53a"],[4223174,"66ad541eb713a3926e7eeb584fdac2c0e5e42ffcf2a9eb2c8d0c6ce01bd633c2"]],"ice-a":[[10710587,"0772a17a8dd3d818dc14c649195f87d2d39dbf7dfcfb70a3d71080b87e487cc8"],[4010165,"7acc407857d94f98bd6ababbd6aa29b486c324709d3df391f6a22f102838b89c"]],"court-a":[[8442279,"0d5e77237e3d09a23e74ae6f73300d6691d4f4f9f5f2e96dcf41d228d08d97c1"],[3522352,"f111ae6a1ea98a97dbe7e644d2722d0e340131af2b82a22ef4a4105f94feb27d"]],"court-b":[[7061060,"896dc3b2cf468444b9378b8fef24262858c4e8f6e9e6eabb340a81eb33484822"],[3199879,"eade05698dfce50b530149827bba5af3792913aa0a35495e5e23bd06c3fe02cf"]],"rim-c":[[16907226,"2409781e364e357a7540c4ec50f398fbac0cc3b981c0c376d97d44429eb8b09f"],[6225631,"b2828c012ff5a3155b28a5175c406ca90a2ed4698813bcd6e3a7e62cd14771cc"]],"reel":[[58948374,"3e1f75818c33394043f829686d941ecfa18f54040064e62f1dbfba110da89cd1"],[18371662,"e83843d88f3ba810cf1a17d03153ae4ec6b67624bae6558e7beb3c34993240d7"]],"lesson":[[3444081,"d64678181c80ed390c632b1d82e4cfa881683707ed0508827ef469ccc99320d3"]]},"cases":[{"id":"ice","label":"冰球集锦","hook":"换掉一段扑救回放","title":"门前争抢，还是扑救回放？","ref":"SVHighlights  /  冰球 37","brief":"六个候选里留下三个回合，每段十秒，按比赛顺序剪成 30 秒集锦。","gears":["解说出题","画面出题"],"score":["20 秒","30 秒"],"metric":"与人工高光重合","anchor":[20,10],"span":10,"aside":["门将横移挡住射门","球门前的争抢"],"why":"两版沿用相同的两个回合。用解说出题时，模型选了守门员扑救的回放。改为先看画面出题，模型留下球门前的争抢。","detail":"两版各有 30 秒。用人工标注和实际播放区间取交集，B 版多保住 10 秒。这只说明这一场的变化。","rule":"Qwen3.5-9B 从解说或画面出题，Valen-4B 核实并选片。","tip":"两版各放发生变化的十秒，起点不同。","cues":[[[0,"开场进球"],[10,"第二个回合"],[20,"扑救回放"]],[[0,"开场进球"],[10,"门前争抢"],[20,"最后一攻"]]],"no":1,"times":[30.0,30.0],"reel":0.0,"key":"ice","media":["ice-a","ice-b"],"paths":[[[0,10,1104,1114,"开场进球 · 重合 10 秒",10],[10,20,5198,5208,"第二个回合 · 重合 10 秒",10],[20,30,6026,6036,"扑救回放 · 重合 0 秒",0]],[[0,10,1104,1114,"开场进球 · 重合 10 秒",10],[10,20,4170,4180,"门前争抢 · 重合 10 秒",10],[20,30,5198,5208,"最后一攻 · 重合 10 秒",10]]],"pictures":[[["ice-a-0.jpg",6027.5048166666675,21.504816666667466],["ice-a-1.jpg",6029.506816666667,23.506816666666964],["ice-a-2.jpg",6031.492133333334,25.492133333334095],["ice-a-3.jpg",6033.494133333334,27.494133333333593],["ice-a-4.jpg",6035.496133333334,29.496133333334]],[["ice-b-0.jpg",4171.500666666667,11.500666666666802],["ice-b-1.jpg",4173.502666666667,13.50266666666721],["ice-b-2.jpg",4175.504666666667,15.504666666666708],["ice-b-3.jpg",4177.506666666667,17.506666666667115],["ice-b-4.jpg",4179.491983333333,19.491983333333337]]]},{"id":"court","label":"篮球取舍","hook":"关键三分被换掉了","title":"看见球员倒地，就该换片吗？","ref":"SVHighlights  /  篮球 06","brief":"都播 30 秒，首尾各十秒相同。对照中间那一段，哪一版留下了更关键的回合？","gears":["解说出题","画面出题"],"score":["24 秒","14 秒"],"metric":"与人工高光重合","anchor":[10,10],"span":10,"aside":["最后时刻的三分","球员倒地的回合"],"why":"A 版保留了最后时刻的三分球。B 版的问题是能否看见球员倒地。模型认出了倒地，换掉了原本在人工高光里的十秒。","detail":"两版来自同一条比赛素材，原片中包含不同比赛的镜头。数字按完整 30 秒成片与标注的交集计算。这一例中辨认出动作，仍然换错了回合。","rule":"和上一组相同的对照。56 场合计覆盖从 1,256 秒变为 1,252 秒，差异区间跨零。","tip":"同步播放两版 00:10 至 00:20，声音可切换。","cues":[[[0,"共同开头"],[10,"三分球"],[20,"共同结尾"]],[[0,"共同开头"],[10,"球员倒地"],[20,"共同结尾"]]],"no":2,"times":[30.0,30.0],"reel":30.0,"key":"court","media":["court-a","court-b"],"paths":[[[0,10,118,128,"共同开头 · 重合 6 秒",6],[10,20,6254,6264,"三分球 · 重合 10 秒",10],[20,30,6320,6330,"共同结尾 · 重合 8 秒",8]],[[0,10,118,128,"共同开头 · 重合 6 秒",6],[10,20,2770,2780,"球员倒地 · 重合 0 秒",0],[20,30,6320,6330,"共同结尾 · 重合 8 秒",8]]],"pictures":[[["court-a-0.jpg",6255.5,11.5],["court-a-1.jpg",6257.5,13.5],["court-a-2.jpg",6259.5,15.5],["court-a-3.jpg",6261.5,17.5],["court-a-4.jpg",6263.5,19.5]],[["court-b-0.jpg",2771.5,11.5],["court-b-1.jpg",2773.5,13.5],["court-b-2.jpg",2775.5,15.5],["court-b-3.jpg",2777.5,17.5],["court-b-4.jpg",2779.5,19.5]]]},{"id":"rim","label":"近筐进球","hook":"同剪 76 秒，谁选对了球","title":"只要运动战里的近筐进球","ref":"FrontierCutBench  /  P01-0001","brief":"保留有效上篮、扣篮、补篮等近筐进球，排除罚球和远投。这里固定每版八段，每段 9.5 秒。","gears":["Valen-4B","VLX-Decide-27B"],"score":["3 球","6 球"],"metric":"完整目标进球","anchor":[19,19],"span":9.5,"aside":["第 3 段 · 未计目标球","第 3 段 · 夹击下打进"],"why":"两版使用同一套自动问题。第 3 个名额，27B 选中了原片 542 秒起、夹击下的近筐进球。4B 版没有这段。","detail":"本地核对要求原五秒目标窗里有指定出手，成片还得播全登记的动作区间。单场有效球的计数不代表其他任务也有同样提升。","rule":"两版都用原自动题，前三问核对类别、是否命中和进球资格。这个对照只换决策模型。","tip":"同时播放各自第 3 段。来自不同回合，按名额对齐。","cues":[[[9.5,"目标球 1"],[19,"第 3 段"],[28.5,"目标球 2"],[47.5,"目标球 3"]],[[9.5,"目标球 1"],[19,"夹击下进球"],[28.5,"目标球 3"],[66.5,"最后一球"]]],"no":3,"times":[76.0,76.0],"reel":40.0,"key":"rim","media":["rim-a","rim-b"],"paths":[[[0.0,9.5,17.0,26.5,"未计入目标球",0],[9.5,19.0,152.0,161.5,"计入目标球",1],[19.0,28.5,437.0,446.5,"未计入目标球",0],[28.5,38.0,447.0,456.5,"计入目标球",1],[38.0,47.5,1072.0,1081.5,"未计入目标球",0],[47.5,57.0,2152.0,2161.5,"计入目标球",1],[57.0,66.5,2302.0,2311.5,"未计入目标球",0],[66.5,76.0,2912.0,2921.5,"未计入目标球",0]],[[0.0,9.5,207.0,216.5,"未计入目标球",0],[9.5,19.0,327.0,336.5,"计入目标球",1],[19.0,28.5,542.0,551.5,"夹击下进球",1],[28.5,38.0,1302.0,1311.5,"计入目标球",1],[38.0,47.5,2122.0,2131.5,"计入目标球",1],[47.5,57.0,2152.0,2161.5,"计入目标球",1],[57.0,66.5,2197.0,2206.5,"未计入目标球",0],[66.5,76.0,2852.0,2861.5,"计入目标球",1]]]},{"id":"rim","label":"近筐进球","hook":"同剪 76 秒，谁选对了球","title":"换个问法，为什么少了一球？","ref":"FrontierCutBench  /  P01-0001","brief":"同一个 VLX，仍选八段。前三问和画面不变，第四问从“值不值得选”改成“能否看全起因、出手和结果”。","gears":["原第四问","改问过程完整性"],"score":["6 球","5 球"],"metric":"完整目标进球","anchor":[19,47.5],"span":9.5,"aside":["原题保留 · 夹击下进球","换题新增 · 原片 2207 秒起"],"why":"看 A 版中原片 542 秒起的进球。第四问的肯定概率从 69.6% 降到 64.2%，综合排名从第 8 降到第 15，跌出了八个名额。两版共有六段，B 版新选的两段都没有完整覆盖登记的目标球。","detail":"片段按原片顺序播放。A 版成片中第 3 段就是原先评分排第 8 的回合。相同改法下，Valen 的八段完全没变，仍保留 3 球。","rule":"固定 VLX-Decide-27B、自动任务说明和前三问。A 问这段是否有符合要求、值得收入集锦的事件。B 问能否在同一回合里看清直接促成出手的传球、突破或篮板，接着看到出手及结果。两版各 76 秒。","tip":"各看一处变化。A 版展示后来落选的进球，B 版展示两段新入选片段之一。两者没有一一替换关系。","cues":[[[9.5,"目标球 1"],[19,"夹击下进球"],[28.5,"目标球 3"],[66.5,"最后一球"]],[[0,"开场进球"],[28.5,"共同片段"],[47.5,"新增片段 1"],[66.5,"新增片段 2"]]],"no":3,"times":[76.0,76.0],"reel":40.0,"sources":["rim-b","rim-c"],"key":"q4","media":["rim-b","rim-c"],"paths":[[[0.0,9.5,207.0,216.5,"未计入目标球",0],[9.5,19.0,327.0,336.5,"计入目标球",1],[19.0,28.5,542.0,551.5,"夹击下进球",1],[28.5,38.0,1302.0,1311.5,"计入目标球",1],[38.0,47.5,2122.0,2131.5,"计入目标球",1],[47.5,57.0,2152.0,2161.5,"计入目标球",1],[57.0,66.5,2197.0,2206.5,"未计入目标球",0],[66.5,76.0,2852.0,2861.5,"计入目标球",1]],[[0.0,9.5,327.0,336.5,"计入目标球",1],[9.5,19.0,1302.0,1311.5,"计入目标球",1],[19.0,28.5,2122.0,2131.5,"计入目标球",1],[28.5,38.0,2152.0,2161.5,"计入目标球",1],[38.0,47.5,2197.0,2206.5,"未计入目标球",0],[47.5,57.0,2207.0,2216.5,"未计入目标球",0],[57.0,66.5,2852.0,2861.5,"计入目标球",1],[66.5,76.0,2872.0,2881.5,"未计入目标球",0]]]},{"id":"pan","label":"出锅盛菜","hook":"补看四帧才留下这段","title":"哪几帧让模型留下了盛饭的动作？","ref":"FrontierCutBench  /  P01-0022","brief":"按原片顺序找齐大锅里翻炒、摊匀和盛出的动作，保留铲子入锅与可见结果。只拍锅面或碰一下食物不算。","gears":["直接问一次","自主留删与补看"],"score":["11 / 17","10 / 17"],"metric":"机器确认窗","anchor":[191.7,167.73333333333332],"span":11.9,"aside":["A 版最后一段","B 版最后一段"],"why":"看 B 版片尾。模型申请看前半段，新增四帧拍到锅铲和盘子，才把原本倾向删除的 539.13–551.11 秒留下。只用原图换题，或者改看后半段，都会删掉它。","detail":"这次补看救回了一处，但自主版全片仍少保留一个机器确认窗。A、B 长度不同，统计的是 Qwen3.5-9B 核对通过的约 12 秒窗口，一个动作可能跨窗。补看可能用到复核图。","rule":"Valen-4B 执行。Qwen 核对动作和证据。这一题取自含有 50 秒旧片的素材，展示的片尾镜头位于重合区间之外。","tip":"两个版本各自的最后约 12 秒，原片时刻不同。","cues":[[[0,"从头看"],[131.78,"看锅中动作"],[179.7,"倒数第 2 段"],[191.7,"最后一段"]],[[0,"从头看"],[107.814,"看锅中动作"],[155.733,"倒数第 2 段"],[167.73333333333332,"补看后保留"]]],"no":4,"times":[203.66666666666666,179.7],"reel":49.5,"key":"pan","media":["pan-a","pan-b"],"paths":[[[0.0,11.9667,0.0,11.981,"未播全确认窗",0],[11.9667,23.9667,35.942,47.923,"未播全确认窗",0],[23.9667,59.9,59.903,95.845,"完整保留 3 个确认窗",3],[59.9,95.8333,119.807,155.749,"完整保留 3 个确认窗",3],[95.8333,119.8,167.729,191.691,"完整保留 1 个确认窗",1],[119.8,179.7,215.652,275.556,"完整保留 3 个确认窗",3],[179.7,191.7,515.169,527.15,"未播全确认窗",0],[191.7,203.6667,599.034,611.014,"完整保留 1 个确认窗",1]],[[0.0,11.9667,32.947,44.928,"未播全确认窗",0],[11.9667,47.9333,59.903,95.845,"完整保留 3 个确认窗",3],[47.9333,71.9,119.807,143.768,"完整保留 2 个确认窗",2],[71.9,95.8333,167.729,191.691,"完整保留 1 个确认窗",1],[95.8333,155.7333,215.652,275.556,"完整保留 3 个确认窗",3],[155.7333,167.7333,515.169,527.15,"未播全确认窗",0],[167.7333,179.7,539.13,551.111,"盛饭入盘 · 完整保留 1 个确认窗",1]]],"pictures":[[["pan-0-0.jpg",539.5,168.10289833333331],["pan-0-1.jpg",541.0,169.60289833333331],["pan-0-2.jpg",542.5,171.10289833333331],["pan-0-3.jpg",544.0,172.60289833333331]],[["pan-1-0.jpg",545.5,174.10289833333331],["pan-1-1.jpg",547.0,175.60289833333331],["pan-1-2.jpg",548.5,177.10289833333331],["pan-1-3.jpg",550.0,178.60289833333331]]]},{"id":"talk","label":"人物访谈","hook":"同一句话从第一章移到第二章","title":"这句话在回答哪一道问题？","ref":"FrontierCutBench  /  P05-0030","brief":"用嘉宾原话剪出三章，依次讨论辩论的本质、情绪与表达、职业选择。每章之前用一张问题卡代替主持人提问。","gears":["按原片顺序分章","JEV 选择章节"],"score":["2 / 9","3 / 9"],"metric":"放对并播全的要点","anchor":[129.133333,195.6],"span":14.9,"aside":["第 1 章 · 辩论的本质","第 2 章 · 情绪与表达"],"why":"原片 747.32–759.38 秒，嘉宾说到情绪如何影响自己在辩论场上的表现。按时间分章时这句话在第一章。Valen 把它移到讨论情绪与表达的第二章。","detail":"两版用到同一批原声，内容和总时长不变。只有在对应题卡后能连续听完登记的原话，才算保住该要点。相同要点只计一次。可能存在未登记的同义回答。","rule":"对照时只改变章节归属，模型为 Valen-4B。播放器中原始题卡保留英文。","tip":"两版定位到同一句原话。切换 A、B 可分别回看各自题卡。","cues":[[[0,"第一章"],[129.133333,"情绪与状态"],[162.1,"第二章"],[228.56666666666666,"第三章"]],[[0,"第一章"],[163.56666666666666,"第二章"],[195.6,"情绪与状态"],[228.56666666666666,"第三章"]]],"no":5,"times":[329.8,329.8],"reel":61.46666666666667,"key":"talk","media":["talk-a","talk-b"],"paths":[[[0.0,4.0,null,null,"第一章题卡",null],[4.0,16.2,323.93,336.13,"第一章 · 嘉宾发言",0],[16.2,51.9667,348.17,383.93,"第一章 · 嘉宾发言",0],[51.9667,75.6333,456.1,479.76,"第一章 · 嘉宾发言",0],[75.6333,88.9667,562.615,575.96,"第一章 · 嘉宾发言",0],[88.9667,113.0667,624.0,648.11,"第一章 · 辩论的价值",1],[113.0667,125.2,659.91,672.04,"第一章 · 嘉宾发言",0],[125.2,149.9,743.29,767.98,"第一章 · 情绪与状态放错章",0],[149.9,162.1,947.785,960.0,"第一章 · 嘉宾发言",0],[162.1,166.1,null,null,"第二章题卡",null],[166.1,178.2,995.93,1008.01,"第二章 · 嘉宾发言",0],[178.2,190.1667,1079.96,1091.95,"第二章 · 嘉宾发言",0],[190.1667,203.1,1163.58,1176.51,"第二章 · 嘉宾发言",0],[203.1,216.6667,1198.53,1212.07,"第二章 · 嘉宾发言",0],[216.6667,228.5667,1332.0,1343.92,"第二章 · 嘉宾发言",0],[228.5667,232.5667,null,null,"第三章题卡",null],[232.5667,256.6,1428.02,1452.06,"第三章 · 两种工作满足不同需要",1],[256.6,281.6333,1474.995,1500.01,"第三章 · 嘉宾发言",0],[281.6333,293.8333,1620.01,1632.22,"第三章 · 嘉宾发言",0],[293.8333,317.8333,1667.96,1691.95,"第三章 · 嘉宾发言",0],[317.8333,329.8,1716.08,1728.04,"第三章 · 嘉宾发言",0]],[[0.0,4.0,null,null,"第一章题卡",null],[4.0,16.2,323.93,336.13,"第一章 · 嘉宾发言",0],[16.2,27.9667,348.17,359.95,"第一章 · 嘉宾发言",0],[27.9667,40.0,371.91,383.93,"第一章 · 嘉宾发言",0],[40.0,63.6667,456.1,479.76,"第一章 · 嘉宾发言",0],[63.6667,77.0,562.615,575.96,"第一章 · 嘉宾发言",0],[77.0,101.1,624.0,648.11,"第一章 · 辩论的价值",1],[101.1,113.2,995.93,1008.01,"第一章 · 嘉宾发言",0],[113.2,125.2,1079.96,1091.95,"第一章 · 嘉宾发言",0],[125.2,138.1,1163.58,1176.51,"第一章 · 嘉宾发言",0],[138.1,151.6667,1198.53,1212.07,"第一章 · 嘉宾发言",0],[151.6667,163.5667,1332.0,1343.92,"第一章 · 嘉宾发言",0],[163.5667,167.5667,null,null,"第二章题卡",null],[167.5667,179.5333,359.95,371.91,"第二章 · 嘉宾发言",0],[179.5333,191.6667,659.91,672.04,"第二章 · 嘉宾发言",0],[191.6667,216.3667,743.29,767.98,"第二章 · 情感和比赛状态",1],[216.3667,228.5667,947.785,960.0,"第二章 · 嘉宾发言",0],[228.5667,232.5667,null,null,"第三章题卡",null],[232.5667,256.6,1428.02,1452.06,"第三章 · 两种工作满足不同需要",1],[256.6,281.6333,1474.995,1500.01,"第三章 · 嘉宾发言",0],[281.6333,293.8333,1620.01,1632.22,"第三章 · 嘉宾发言",0],[293.8333,317.8333,1667.96,1691.95,"第三章 · 嘉宾发言",0],[317.8333,329.8,1716.08,1728.04,"第三章 · 嘉宾发言",0]]]},{"id":"story","label":"剧情摘要","hook":"找人和答复能否一起留下","title":"她在找谁，工作人员怎么回答？","ref":"FrontierCutBench  /  P08-0004","brief":"用 135 秒概括长片剧情。观察一段请求和回应能否完整保留，以及为了它放弃了哪些情节。","gears":["分开判断","合在一起判断"],"score":["1 / 6","2 / 6"],"metric":"完整剧情线索对","anchor":[58,10.1],"span":19.63,"aside":["关于离开的争论","查找朋友与被拒"],"why":"A 版保住了指责离开与解释照顾家人的对话。B 版合看相邻两段，换进了找人被拒、追问 Ari 去向后的争吵，也丢掉了原来的那组对话。","detail":"每版都是三个 45 秒片段。六组本地登记线索中，只有前后两处都播全才计入。完整线索增多，并不能说明观众一定更容易看懂故事。","rule":"Valen-4B 判断是否应该交付。自带中文字幕由已有英文字幕翻译，仅用于看片，未改变原视频。","tip":"两版选中不同剧情。可以分别切到 A、B 听完整对白。","cues":[[[0,"第一段"],[58,"指责与回应"],[90,"最后一段"]],[[10.1,"寻找老友"],[24.85,"工作人员答复"],[45,"来电"],[119.8,"追问 Ari"]]],"no":6,"times":[135.0,135.0],"reel":76.36666666666666,"key":"story","media":["story-a","story-b"],"paths":[[[0.0,45.0,213.75,258.75,"未播全登记的线索对",0],[45.0,90.0,675.0,720.0,"指责离开和回应",1],[90.0,135.0,4511.25,4556.25,"未播全登记的线索对",0]],[[0.0,45.0,2115.0,2160.0,"找人和答复",1],[45.0,90.0,4241.25,4286.25,"未播全登记的线索对",0],[90.0,135.0,5107.5,5152.5,"追问去向和争吵",1]]]}],"reports":{"ice":"https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_direct_decisions/visual_results.md","court":"https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_direct_decisions/visual_results.md","pan":"https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_direct_decisions/unseen_results.md","talk":"https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_direct_decisions/placement_results.md","story":"https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_direct_decisions/runs_results.md","rim":"https://github.com/irryxeek/HighlightJEV/blob/main/experiments/jev_frontiercut/p01_three_phase/results.md"}}</script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  'use strict';
+  const el = id => document.getElementById('sc-' + id);
+  const txt = (id,value) => el(id).textContent = value;
+  const node = (tag,text,cls='') => {
+    const part = document.createElement(tag);
+    if(text != null) part.textContent = text;
+    if(cls) part.className = cls;
+    return part;
+  };
+  const btn = (label,fn) => {
+    const b = node('button',label); b.type='button'; b.onclick=fn; return b;
+  };
+  const pad = t => String(t).padStart(2,'0');
+  const stamp = t => {
+    const n = Math.round(Math.max(0,t)*10);
+    return pad(Math.floor(n/600))+':'+pad(Math.floor(n%600/10))+(n%10?'.'+n%10:'');
+  };
+  const seconds = t => Number(t.toFixed(2))+' 秒';
+  const raw = cut => cut[2]===null?'章节题卡':Number(cut[2].toFixed(2))+'–'+seconds(cut[3]);
+  const data = JSON.parse(el('data').textContent);
+  const rows = new Map(data.cases.map(c=>[c.key,c]));
+  const series = data.cases.filter(c=>c.key!=='q4');
+  const isEmbedded = !!document.getElementById('file-ice-a');
+  const local = data.library && location.protocol==='file:' ? data.library : '';
+  const library = new Map(), posters = new Map(), subtitles = new Map(), temp=[];
+  const names = Object.keys(data.assets);
+  const urlFor = blob => { const u=URL.createObjectURL(blob); temp.push(u); return u; };
+  function playKey(k){
+    if(k==='reel')return 'HighlightJEV_成片展示.mp4';
+    if(k==='lesson')return 'HighlightJEV_换第四问_9.5秒对照.mp4';
+    return 'media/'+k+'.mp4';
+  }
+  const has = key => library.has(key) || !!local || (isEmbedded && !!document.getElementById('file-'+key));
+  const previewImages = el('stills') ? JSON.parse(el('stills').textContent) : {};
+  const still = name => posters.get(name)||previewImages[name]||(local?local+'posters/'+name:'');
+  function decodeBase64(text){
+    const bytes=[];
+    for(let at=0;at<text.length;at+=524288){
+      const part=text.slice(at,at+524288);
+      if(typeof Uint8Array.fromBase64==='function') bytes.push(Uint8Array.fromBase64(part));
+      else{
+        const ascii=atob(part), values=new Uint8Array(ascii.length);
+        for(let i=0;i<values.length;i++)values[i]=ascii.charCodeAt(i);
+        bytes.push(values);
+      }
+    }
+    return new Blob(bytes,{type:'video/mp4'});
+  }
+  function source(key){
+    if(library.has(key))return urlFor(library.get(key));
+    if(isEmbedded)return urlFor(decodeBase64(document.getElementById('file-'+key).textContent));
+    if(local)return key==='lesson'?data.lesson:local+playKey(key);
+    throw Error('还没有读取这一版视频。');
+  }
+  function getDigest(bytes){
+    return Array.from(new Uint8Array(bytes),n=>n.toString(16).padStart(2,'0')).join('');
+  }
+  // Compare known exports, independent of the filename chosen by the browser.
+  async function identify(video,accept){
+    const match=names.filter(key=>data.assets[key].some(m=>m[0]===video.size));
+    if(!match.length)return;
+    if(!window.crypto?.subtle)throw Error('请用 Chrome 或 Edge 在本地打开 HTML，以核对文件。');
+    const digest=getDigest(await crypto.subtle.digest('SHA-256',await video.arrayBuffer()));
+    const key=match.find(k=>data.assets[k].some(m=>m[1]===digest));
+    if(key)accept.set(key,video.slice(0,video.size,'video/mp4'));
+  }
+  // The distributed ZIP uses stored entries. Select only exact filenames and never unpack paths.
+  async function zipItems(file,add){
+    const limit=Math.max(0,file.size-65557);
+    const tail=new DataView(await file.slice(limit).arrayBuffer());
+    let p=tail.byteLength-22;
+    while(p>=0 && tail.getUint32(p,true)!==0x06054b50)p--;
+    if(p<0)throw Error('ZIP 文件不完整。请重新下载，或解压后选择 MP4。');
+    const len=tail.getUint16(p+10,true),size=tail.getUint32(p+12,true),pos=tail.getUint32(p+16,true);
+    if(len>260||size>2048000||pos+size>file.size)throw Error('请选择本次导出的原版 ZIP。');
+    const dir=new DataView(await file.slice(pos,pos+size).arrayBuffer());
+    for(let i=0,j=0;i<len;i++){
+      if(dir.getUint32(j,true)!==0x02014b50)break;
+      const method=dir.getUint16(j+10,true),bytes=dir.getUint32(j+20,true);
+      const count=dir.getUint16(j+28,true),base=dir.getUint32(j+42,true);
+      const path=new TextDecoder().decode(new Uint8Array(dir.buffer,j+46,count));
+      j+=46+count+dir.getUint16(j+30,true)+dir.getUint16(j+32,true);
+      if(method!==0||base+30+bytes>file.size||!(/\.(mp4|jpg|srt)$/.test(path)))continue;
+      const head=new DataView(await file.slice(base,base+30).arrayBuffer());
+      if(head.getUint32(0,true)!==0x04034b50)continue;
+      const start=base+30+head.getUint16(26,true)+head.getUint16(28,true);
+      await add(path,file.slice(start,start+bytes));
+    }
+  }
+  // Treat the selected document strictly as data. No imported HTML or script is executed.
+  async function htmlItems(file,add,images,tracks){
+    if(file.size>500000000)throw Error('请选择单文件放映室或技术文档。');
+    const prefix=await file.slice(0,6500000).text();
+    const json=id=>{
+      const start=prefix.indexOf('<script id="'+id+'" type="application/json">');
+      if(start<0)return null;
+      const lo=prefix.indexOf('>',start)+1,hi=prefix.indexOf('</scr'+'ipt>',lo);
+      if(hi<0)return null;
+      try{return JSON.parse(prefix.slice(lo,hi))}catch(e){return null}
+    };
+    for(const [name,value] of Object.entries(json('thumbnails')||json('sc-stills')||{})){
+      if(/^[a-z0-9-]+\.jpg$/.test(name)&&typeof value==='string'&&/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(value))images.set(name,value);
+    }
+    const program=json('program'),caps=(Array.isArray(program)?program.find(r=>r.id==='story')?.track:null)||json('sc-data')?.captions;
+    if(Array.isArray(caps))caps.slice(0,2).forEach((v,j)=>{if(typeof v==='string'&&v.startsWith('WEBVTT')&&v.length<50000)tracks.set('story-'+'ab'[j],v)});
+    const chunk=2**20,dec=new TextDecoder('windows-1252');
+    let offset=0,rolling='',keep=null;
+    while(offset<file.size){
+      const s=rolling+dec.decode(await file.slice(offset,offset+chunk).arrayBuffer());
+      let i=0;
+      while(i<s.length){
+        if(keep){
+          const stop=s.indexOf('<',i);
+          if(stop<0)break;
+          const end=offset-rolling.length+stop,key=keep.key;
+          if(end>keep.start&&data.assets[key].some(([n])=>4*Math.ceil(n/3)===end-keep.start)){
+            const blob=decodeBase64(await file.slice(keep.start,end).text());
+            await add(playKey(key),blob);
+          }
+          keep=null;i=stop+1;
+        }else{
+          const tag=/<script type="application\/octet-stream" id="file-([a-z0-9-]+)">/g;
+          tag.lastIndex=i;const hit=tag.exec(s);
+          if(!hit)break;
+          i=tag.lastIndex;
+          if(names.includes(hit[1]))keep={key:hit[1],start:offset-rolling.length+i};
+        }
+      }
+      rolling=keep?'':s.slice(-95);offset+=chunk;
+    }
+  }
+  async function loadMedia(files){
+    if(!files.length||el('pick').disabled)return;
+    const pending=new Map(), images=new Map(),tracks=new Map();
+    el('pick').disabled=true;el('hint').hidden=true;stopTrace();
+    const add=async(name,blob)=>{
+      if(name.toLowerCase().endsWith('.mp4')){
+        await identify(blob,pending);
+        txt('media-info','正在核对成片，已识别 '+pending.size+' 个视频…');
+      }else if(/^posters\/[a-z0-9-]+\.jpg$/.test(name)&&blob.size<500000){
+        images.set(name.slice(8),blob.slice(0,blob.size,'image/jpeg'));
+      }else if(/^media\/story-[ab]\.zh\.srt$/.test(name)&&blob.size<50000){
+        tracks.set(name.slice(6,13),'WEBVTT\n\n'+(await blob.text()).replace(/(\d\d),(\d\d\d)/g,'$1.$2'));
+      }
+    };
+    try{
+      txt('media-info','正在读取本地成片…');
+      for(const f of files){
+        if(/\.zip$/i.test(f.name))await zipItems(f,add);
+        else if(/\.html?$/i.test(f.name))await htmlItems(f,add,images,tracks);
+        else await add(f.name,f);
+      }
+      if(!pending.size)throw Error('没有找到匹配的成片。请选择 12 月 27 日导出的 ZIP、单文件放映室或其中的 MP4。');
+      pending.forEach((file,k)=>library.set(k,file));
+      images.forEach((pic,k)=>{
+        if(posters.has(k))URL.revokeObjectURL(posters.get(k));
+        posters.set(k,typeof pic==='string'?pic:URL.createObjectURL(pic));
+      });
+      tracks.forEach((v,k)=>subtitles.set(k,v));
+      const first=data.cases.find(r=>r.media.some(k=>pending.has(k)));
+      if(!first&&pending.has('lesson'))choose('q4');
+      else if(!row.media.some(k=>pending.has(k))&&first)choose(first.key);
+      else selectView();
+    }catch(e){
+      txt('hint',e.message.startsWith('请')||e.message.startsWith('没有')||e.message.startsWith('ZIP')?e.message:'请使用完整的放映室 HTML、原版 ZIP 或解压后的 MP4。');
+      el('hint').hidden=false;
+    }finally{
+      el('file').value='';el('pick').disabled=false;refreshMedia();
+    }
+  }
+
+  const refs=['冰球集锦','篮球取舍','近筐进球','出锅盛菜','人物访谈','剧情摘要'];
+  const tags=['SV · 冰球 37','SV · 篮球 06','P01-0001','P01-0022','P05-0030','P08-0004'];
+  const headlines={
+    ice:'换一个回合，多保住 10 秒高光。',
+    court:'认出了球员倒地，却换走了关键三分。',
+    rim:'同样的八个名额，VLX 多选中三球。',
+    q4:'要求看全进攻过程，反而漏掉了一次夹击下的进球。',
+    pan:'补看保住了一次盛饭，整片仍少留一个确认窗。',
+    talk:'没有多剪一句话，换到第二章就能答对题。',
+    story:'多接上两对线索，也拆掉了原来的一对。'
+  };
+  let row=rows.get('rim'),picks=[],timer=0,elapsed=0,running=false;
+  const holder=document.getElementById('showcase');
+  const setDown=(b,v)=>b.setAttribute('aria-pressed',String(v));
+  function refreshMedia(){
+    const n=names.filter(k=>k.includes('-')&&has(k)).length;
+    el('guide').hidden=!has('reel');
+    el('mini').hidden=!(row.key==='q4'&&has('lesson'));
+    el('pair').hidden=!row.media.every(has);
+    el('how').hidden=n===13&&has('reel')&&has('lesson');
+    if(n||has('reel')||has('lesson')){
+      txt('media-info',(n===13?'13 版完整成片 · 合计 27 分 41 秒':n?'已载入 '+n+' 版成片':'已载入展示视频')+(has('lesson')?' · 含第四问对照':''));
+      if(!n&&has('lesson'))txt('media-info',row.key==='q4'?'已载入第四问对照，点击下方的 9.5 秒讲解版即可播放。':'已载入第四问对照，切换到近筐进球的第四问即可播放。');
+    }else txt('media-info','公开版可回放差异段的剪单。载入本地文件后，可观看原声成片和并排对照。');
+    txt('pick',n?'补充成片':'载入本地成片');
+    el('pick').hidden=!!local||isEmbedded;
+  }
+  function slotAt(j,t){
+    const idx=row.paths[j].findIndex(z=>t<z[1]-0.00001);
+    return idx<0?row.paths[j].length-1:idx;
+  }
+  function point(j,t,pin=false){
+    const idx=slotAt(j,t);
+    const parts=row.paths[j],seg=parts[idx];
+    const v=el('edition'+j);
+    if(picks[j]!==idx){
+      picks[j]=idx;
+      [...v.querySelectorAll('.sc-block')].forEach((b,n)=>{b.classList.toggle('current',n===idx);setDown(b,n===idx)});
+      txt('where'+j,seg[2]===null?'章节题卡':'原片 '+raw(seg));
+      txt('what'+j,seg[4]);
+      txt('range'+j,'第 '+(idx+1)+' 段　'+stamp(seg[0])+' – '+stamp(seg[1]));
+      txt('from'+j,'从第 '+(idx+1)+' 段看');
+    }
+    const cursor=el('pin'+j);
+    cursor.hidden=!pin;
+    if(pin){
+      const cell=cursor.parentElement.children[idx];
+      const ratio=Math.min(1,Math.max(0,(t-seg[0])/(seg[1]-seg[0])));
+      const left=cell.offsetLeft+cell.offsetWidth*ratio;
+      cursor.style.left=100*left/Math.max(1,cell.parentElement.offsetWidth)+'%';
+    }
+    txt('when'+j,pin?stamp(t):'共 '+parts.length+' 段');
+  }
+  function stopTrace(){
+    cancelAnimationFrame(timer);running=false;
+    txt('paper',elapsed>0&&elapsed<row.span?'继续回放':'回放剪单差异');
+  }
+  function tick(t){
+    elapsed=Math.min(row.span,t);
+    el('bar').value=elapsed;txt('pt',stamp(elapsed)+' / '+stamp(row.span));
+    row.anchor.forEach((a,j)=>point(j,a+Math.min(elapsed,row.span-.02),true));
+  }
+  function reset(){
+    stopTrace();elapsed=0;el('scrub').hidden=true;
+    txt('paper','回放剪单差异');el('bar').max=row.span;
+    row.anchor.forEach((a,j)=>point(j,a));
+  }
+  function trace(){
+    if(running){stopTrace();return}
+    if(elapsed>=row.span)elapsed=0;
+    running=true;txt('paper','暂停回放');el('scrub').hidden=false;
+    const origin=performance.now()-elapsed*1000;
+    function step(t){
+      if(!running)return;
+      tick(Math.max(0,t-origin)/1000);
+      if(elapsed>=row.span)stopTrace();else timer=requestAnimationFrame(step);
+    }
+    timer=requestAnimationFrame(step);
+  }
+  function pick(j,idx){
+    stopTrace();elapsed=0;txt('paper','回放剪单差异');el('scrub').hidden=true;
+    for(let k=0;k<2;k++)point(k,row.paths[k][k===j?idx:picks[k]][0]);
+  }
+  function buildEdition(parts,j){
+    const version=node('div',null,'sc-version');
+    version.id='sc-edition'+j;
+    if(j&&parseFloat(row.score[1])<parseFloat(row.score[0]))version.classList.add('lower');
+    const hd=node('div',null,'sc-heading'),b=node('b'),rail=node('div',null,'sc-rail');
+    b.append(node('i','AB'[j]),document.createTextNode(row.gears[j]));
+    hd.append(b,node('strong',row.score[j]));
+    rail.setAttribute('role','group');rail.setAttribute('aria-label','AB'[j]+' 版各段，按成片顺序');
+    parts.forEach((z,n)=>{
+      const cell=btn(parts.length>12?'':n+1,()=>pick(j,n));
+      cell.className='sc-block '+(z[5]>0?'mark':z[2]===null?'card':'');
+      cell.title='第 '+(n+1)+' 段　'+stamp(z[0])+' 起　'+raw(z)+'　'+z[4];
+      cell.setAttribute('aria-label',cell.title);
+      cell.style.flexGrow=parts.length>12?1:Math.max(1,z[1]-z[0]);
+      rail.append(cell);
+    });
+    const pin=node('i',null,'sc-pin');pin.id='sc-pin'+j;pin.hidden=true;rail.append(pin);
+    const labels=node('div',null,'sc-labels'),mid=node('span',null,'sc-mid');
+    mid.id='sc-when'+j;labels.append(node('span','00:00'),mid,node('span',stamp(row.times[j])));
+    const fact=node('div',null,'sc-match');
+    for(const [id,tag] of [['range','span'],['what','strong'],['where','span']]){
+      const p=node(tag);p.id='sc-'+id+j;fact.append(p);
+    }
+    const actions=node('div',null,'sc-choices');
+    const from=btn('',()=>openMovie(j,parts[picks[j]][0]));from.id='sc-from'+j;
+    actions.append(btn('▶　'+('AB'[j])+' 版全片',()=>openMovie(j,0)),from);
+    actions.hidden=!has(row.media[j]);
+    version.append(hd,rail,labels,fact,actions);el('versions').append(version);
+  }
+  function buildTable(){
+    const table=node('table'),thead=node('thead'),tr=node('tr'),body=node('tbody');
+    ['版本','成片起点','原片区间','核对内容'].forEach(v=>tr.append(node('th',v)));
+    thead.append(tr);table.append(thead,body);
+    row.paths.forEach((parts,j)=>parts.forEach((z,k)=>{
+      const line=node('tr');const jump=node('td');
+      jump.append(btn(stamp(z[0]),()=>{
+        pick(j,k);if(has(row.media[j]))openMovie(j,z[0]);else el('focus').scrollIntoView({block:'start'});
+      }));
+      line.append(node('td','AB'[j]+' · '+(k+1)),jump,node('td',raw(z)),node('td',z[4]));
+      body.append(line);
+    }));
+    el('list').replaceChildren(table);el('list').scrollTop=0;
+    el('pictures').replaceChildren();
+    if(row.pictures&&still(row.pictures[0][0][0])){
+      el('pictures').append(node('p','模型核对时用到的画面，标注为原片秒数。点击可从相应位置播放。'));
+      row.pictures.forEach((group,j)=>{
+        const line=node('div');
+        line.append(node('b',row.key==='pan'?['补前半 · 留','换后半 · 删'][j]:'AB'[j]+' 版'));
+        group.forEach(([pic,sourceTime,at])=>{
+          const file=still(pic);if(!file)return;
+          const b=btn(sourceTime.toFixed(2),()=>openMovie(row.key==='pan'?1:j,at));
+          const im=node('img');im.loading='lazy';im.src=file;im.alt='原片 '+seconds(sourceTime);
+          b.prepend(im);line.append(b);
+        });
+        el('pictures').append(line);
+      });
+    }
+  }
+  function selectView(){
+    stopTrace();picks=[];el('details').open=false;
+    [...el('choices').children].forEach((b,j)=>setDown(b,series[j].id===row.id));
+    txt('source',row.ref);
+    el('vary').hidden=row.id!=='rim';
+    setDown(el('models'),row.key==='rim');setDown(el('question'),row.key==='q4');
+    txt('title',row.title);txt('brief',row.brief);
+    txt('metric',row.metric);
+    txt('legend',(row.key==='talk'?'点选查看每段，米色为题卡':'点选各段查看原片时间')+' · 白框为当前段 · 浅绿为'+({rim:'完整进球',talk:'答对章的要点',pan:'含确认窗的片段',story:'完整线索对'}[row.id]||'与人工高光重叠'));
+    txt('tally','差异对照　'+seconds(row.span));
+    txt('finding',headlines[row.key]);txt('why',row.why);
+    const captioned=row.id==='story'&&(data.captions||subtitles.size===2);
+    txt('rule',row.id==='story'&&!captioned?'Valen-4B 判断是否保留片段。成对核对一个请求和之后的答复，或指责和回应。':row.rule);
+    txt('caution',row.detail);
+    el('proof').href=data.reports[row.id];
+    el('versions').replaceChildren();row.paths.forEach(buildEdition);
+    reset();buildTable();refreshMedia();
+  }
+  function choose(key,remember=true){
+    if(!rows.has(key))return;
+    row=rows.get(key);selectView();
+    if(remember){
+      try{history.replaceState(null,'','#watch-'+key)}catch(_){}
+    }
+  }
+  function route(){
+    const dest=location.hash.slice(1);
+    if(dest.startsWith('watch-'))choose(dest.slice(6),false);
+    else if(dest!=='showcase')stopTrace();
+  }
+
+  const box=el('screen'),solo=el('player'),twins=[el('film0'),el('film1')];
+  let session=0,audible=1,progress=0,playing=false,syncId=0,seeking=false,resume=false;
+  function halt(){
+    playing=false;cancelAnimationFrame(syncId);
+    twins.forEach(v=>v.pause());txt('toggle','播放');
+  }
+  function unload(){
+    session++;halt();progress=0;seeking=false;resume=false;
+    for(const v of [solo,...twins]){
+      v.onerror=null;v.onloadedmetadata=null;v.ontimeupdate=null;v.pause();
+      v.replaceChildren();v.removeAttribute('poster');
+      if(v.hasAttribute('src')){v.removeAttribute('src');v.load()}
+    }
+    temp.splice(0).forEach(u=>URL.revokeObjectURL(u));
+    el('cue-list').replaceChildren();el('error').hidden=true;
+  }
+  function warning(msg){txt('error',msg);el('error').hidden=false}
+  function attach(v,key,at){
+    const generation=session;
+    v.onerror=()=>{
+      if(session!==generation)return;
+      halt();warning('视频读取失败。请在原目录打开，或关闭播放器后重新载入本地文件。');
+      el('pick').hidden=false;
+    };
+    const stillName=key==='lesson'?'rim-b.jpg':key+'.jpg';
+    const poster=still(stillName);if(poster)v.poster=poster;
+    const sub=subtitles.get(key)||((key==='story-a'||key==='story-b')?data.captions?.[key==='story-b'?1:0]:null);
+    if(sub){
+      const track=node('track');track.kind='subtitles';track.label='中文';track.srclang='zh';track.default=true;
+      track.src=urlFor(new Blob([sub],{type:'text/vtt;charset=utf-8'}));v.append(track);track.track.mode='showing';
+    }
+    v.src=source(key);v.currentTime=at;
+    v.onloadedmetadata=()=>{if(generation===session&&at>0&&v.currentTime<.05)v.currentTime=at};
+  }
+  function audio(j){
+    audible=j;
+    twins.forEach((v,n)=>{v.muted=j!==n;setDown(el('sound'+n),j===n)});
+  }
+  function pairTime(t,seek=false){
+    progress=Math.min(row.span,Math.max(0,t));
+    el('seek').value=progress;txt('time',stamp(progress)+' / '+stamp(row.span));
+    if(seek)twins.forEach((v,j)=>{v.currentTime=row.anchor[j]+Math.min(progress,row.span-.04)});
+  }
+  function sync(){
+    if(!playing)return;
+    const master=twins[audible],slave=twins[1-audible];
+    const t=master.currentTime-row.anchor[audible];
+    if(t>=row.span-.01||twins.some(v=>v.ended)){halt();pairTime(row.span);return}
+    if(t>=0&&twins.every(v=>v.readyState>=2&&!v.seeking)&&!seeking){
+      if(Math.abs(slave.currentTime-row.anchor[1-audible]-t)>.125)slave.currentTime=row.anchor[1-audible]+t;
+      pairTime(t);
+    }
+    syncId=requestAnimationFrame(sync);
+  }
+  function run(){
+    if(playing)return;
+    if(progress>=row.span-.05)pairTime(0,true);
+    const token=session;playing=true;txt('toggle','暂停');
+    Promise.all(twins.map(v=>v.play())).then(()=>{
+      if(token===session&&playing){cancelAnimationFrame(syncId);sync()}
+    }).catch(e=>{
+      if(token===session&&e.name!=='AbortError'){halt();warning('浏览器暂停了并排播放。请点播放键，或分别观看 A、B 两版。')}
+    });
+  }
+  function cue(label,fn){const b=btn(label,fn);el('cue-list').append(b);return b}
+  function openMovie(which,at=0){
+    stopTrace();unload();
+    const duo=which==='pair',guide=which==='reel',lesson=which==='lesson';
+    const token=session;
+    el('single').hidden=duo;el('double').hidden=!duo;
+    txt('ref',guide?'HighlightJEV　/　六组案例':row.ref);
+    if(!box.open)box.showModal();box.scrollTop=0;
+    try{
+      if(duo){
+        txt('name',row.title);
+        txt('explain',row.tip);
+        el('seek').max=row.span;
+        twins.forEach((v,j)=>{
+          txt('caption'+j,'AB'[j]+'　'+row.aside[j]+'　·　'+stamp(row.anchor[j])+' 起');
+          attach(v,row.media[j],row.anchor[j]);
+          cue('看 '+('AB'[j])+' 版全片',()=>openMovie(j));
+        });
+        audio(1);pairTime(0);run();return;
+      }
+      const key=guide||lesson?which:row.media[which];
+      const label=guide?'96 秒导览　·　先看 30 秒完整冰球集锦':lesson?'仅替换第四问　·　两版各取 9.5 秒':'AB'[which]+'　'+row.gears[which]+'　·　'+row.label;
+      txt('name',label);
+      txt('explain',guide?'后五组为节选，点击章节跳转。导览中两版并排时使用右侧原声。':lesson?'左侧进球换题后落选，右侧为两段新入选片段之一。此处使用左侧原声。':row.why);
+      const marks=guide?series.map((r,j)=>[r.reel,refs[j]]):lesson?[]:row.cues[which];
+      const controls=marks.map(([time,tag])=>cue(stamp(time)+'　'+tag,()=>{
+        solo.onloadedmetadata=null;solo.currentTime=time;
+        solo.play().catch(()=>{});
+      }));
+      solo.ontimeupdate=()=>{
+        const k=marks.filter(m=>m[0]<=solo.currentTime+.025).length-1;
+        controls.forEach((b,j)=>setDown(b,j===k));
+      };
+      if(guide)cue('查看这组剪单',()=>{
+        const k=series.filter(v=>v.reel<=solo.currentTime+.025).length-1;
+        box.close();choose(series[Math.max(k,0)].key);holder.scrollIntoView({block:'start'});
+      });
+      if(!guide&&!lesson&&row.media.every(has))cue('并排看差异',()=>openMovie('pair'));
+      if(lesson)cue('回到剪单',()=>box.close());
+      attach(solo,key,at);solo.muted=false;
+      solo.play().catch(e=>{if(session===token&&e.name!=='AbortError')warning('点击播放器里的播放键即可继续。')});
+    }catch(e){warning('未能打开该视频，请重新载入本地成片。')}
+  }
+  box.onclose=()=>{if(!box.open)unload()};
+  box.addEventListener('click',e=>{if(e.target===box){const p=box.getBoundingClientRect();if(e.clientX<p.left||e.clientX>p.right||e.clientY<p.top||e.clientY>p.bottom)box.close()}});
+  el('close').onclick=()=>box.close();
+  el('pair').onclick=()=>openMovie('pair');
+  el('guide').onclick=()=>openMovie('reel');
+  el('mini').onclick=()=>openMovie('lesson');
+  el('sound0').onclick=()=>audio(0);el('sound1').onclick=()=>audio(1);
+  el('toggle').onclick=()=>playing?halt():run();
+  twins.forEach(v=>{v.onclick=el('toggle').onclick;v.onended=()=>{halt();pairTime(row.span)}});
+  el('seek').onpointerdown=()=>{seeking=true;resume=playing;halt()};
+  el('seek').oninput=e=>pairTime(+e.target.value,true);
+  el('seek').onpointerup=el('seek').onchange=el('seek').onpointercancel=()=>{seeking=false;if(resume)run();resume=false};
+  el('paper').onclick=trace;el('reset').onclick=reset;
+  el('bar').oninput=e=>{tick(+e.target.value);stopTrace()};
+  el('models').onclick=()=>choose('rim');el('question').onclick=()=>choose('q4');
+  el('pick').onclick=()=>el('file').click();
+  el('file').onchange=e=>loadMedia(Array.from(e.target.files));
+  holder.addEventListener('dragover',e=>{if(e.dataTransfer.types.includes('Files'))e.preventDefault()});
+  holder.addEventListener('drop',e=>{if(e.dataTransfer.files.length){e.preventDefault();loadMedia(Array.from(e.dataTransfer.files))}});
+  series.forEach((r,j)=>{
+    const b=btn(null,()=>choose(r.id));b.append(node('span',tags[j]),node('b',refs[j]));
+    el('choices').append(b);
+  });
+  const spot=el('hero-guide');
+  if(spot){
+    spot.hidden=!has('reel');
+    spot.onclick=e=>{e.preventDefault();openMovie('reel')};
+  }
+  if(location.hash.startsWith('#watch-')&&rows.has(location.hash.slice(7)))row=rows.get(location.hash.slice(7));
+  selectView();
+  window.addEventListener('hashchange',()=>{if(box.open)box.close();route()});
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href^="#watch-"]');
+    if(a)choose(a.hash.slice(7),false);
+  });
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){if(running)stopTrace();if(playing)halt();if(box.open)solo.pause()}});
+  window.addEventListener('pagehide',()=>{stopTrace();if(box.open)box.close()});
+}, {once:true});
 
 </script>
 </body></html>

@@ -4,8 +4,12 @@
 
 ## 当前实验范围
 
+下载 HTML 后在浏览器打开，点「成片展示」可逐段查看两版剪单。授权用户可在页面内载入放映室 HTML、原版 ZIP 或单个 MP4，文件只在本机读取。
+
 | 你想了解什么 | 先读 | 再查 |
 | --- | --- | --- |
+| 同一份素材，换模型或改问题，成片有什么变化 | [第 07 节 · 六组 13 版成片](HighlightJEV_design_2026-12-20.html#showcase) | [篮球换第四问](HighlightJEV_design_2026-12-20.html#watch-q4) · [同一段原声换章节](HighlightJEV_design_2026-12-20.html#watch-talk) |
+| 哪些变化能在更多素材上复现 | [会后实验与结果](meetings/2026-12-27_editing_progress.md) | [直接剪辑技术报告](highlightjev_direct_editing_2026-12-26.md) |
 | 从剪辑要求到成片，JEV 和程序怎样分工 | [流程总图与三类交互案例（离线 HTML）](HighlightJEV_design_2026-12-20.html) | [方法详解](highlightjev_frontiercut_editing_2026-12-19.md) |
 | 选片、补看和调整起止点分别有什么用 | [体育、访谈和长片对照](../experiments/jev_frontiercut/README.md) | [评测范围与限制](frontiercutbench_for_highlightjev.md) |
 | 体育转播里如何定位关键两秒 | [选段与精定位](highlightjev_weekly_progress_2026-12-08_to_2026-12-15.md) | [早期十事件复评基线](highlightjev_mainline.md) |
