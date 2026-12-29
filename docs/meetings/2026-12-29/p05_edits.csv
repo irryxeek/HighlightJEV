@@ -1,0 +1,325 @@
+﻿题号,来源组,初稿,输入或方法,顺序,初稿保留,菜单数,可无损补回的改法,首轮前二,实际步骤,试过或比较的改法数,最后选择,补回,误删,交付保留,换序同稿
+P05-0006,6,Qwen,逐一比较,逐项换位,2,9,,,,9,T5,0,0,2,
+P05-0006,6,Qwen,剪接前后句,正序,2,9,,T5 T7,stop,0,原稿,0,0,2,1
+P05-0006,6,Qwen,剪接前后句,倒序,2,9,,T5 T7,preview-T5 undo-T5 stop,1,原稿,0,0,2,1
+P05-0006,6,Qwen,全片转写索引,正序,2,9,,T1 T3,read-T1 preview-T1 stop-T1,1,原稿,0,0,2,1
+P05-0006,6,Qwen,全片转写索引,倒序,2,9,,T3 T5,read-T5 preview-T5 stop-T5,1,原稿,0,0,2,1
+P05-0006,6,Qwen,全片图文索引,正序,2,9,,T1 T3,read-T1 preview-T1 stop-T1,1,原稿,0,0,2,1
+P05-0006,6,Qwen,全片图文索引,倒序,2,9,,T3 T5,read-T5 preview-T5 stop-T5,1,原稿,0,0,2,1
+P05-0006,6,Qwen,图文索引加补看,正序,2,9,,T1 T3,read-T1 preview-T1 stop-T1,1,原稿,0,0,2,1
+P05-0006,6,Qwen,图文索引加补看,倒序,2,9,,T3 T5,read-T5 preview-T5 stop-T5,1,原稿,0,0,2,1
+P05-0006,6,Valen,逐一比较,逐项换位,2,9,T1,,,9,T1,1,0,3,
+P05-0006,6,Valen,剪接前后句,正序,2,9,T1,T1 T6,preview-T6 undo-T6 stop,1,原稿,0,0,2,1
+P05-0006,6,Valen,剪接前后句,倒序,2,9,T1,T5 T6,preview-T6 undo-T6 stop,1,原稿,0,0,2,1
+P05-0006,6,Valen,全片转写索引,正序,2,9,T1,T1 T6,preview-T6 undo-T6 stop,1,原稿,0,0,2,1
+P05-0006,6,Valen,全片转写索引,倒序,2,9,T1,T1 T6,preview-T6 undo-T6 stop,1,原稿,0,0,2,1
+P05-0006,6,Valen,全片图文索引,正序,2,9,T1,T1 T6,preview-T6 undo-T6 stop,1,原稿,0,0,2,1
+P05-0006,6,Valen,全片图文索引,倒序,2,9,T1,T1 T6,preview-T6 undo-T6 stop,1,原稿,0,0,2,1
+P05-0006,6,Valen,图文索引加补看,正序,2,9,T1,T1 T6,preview-T6 undo-T6 stop,1,原稿,0,0,2,1
+P05-0006,6,Valen,图文索引加补看,倒序,2,9,T1,T1 T6,preview-T6 undo-T6 stop,1,原稿,0,0,2,1
+P05-0007,7,Qwen,逐一比较,逐项换位,3,9,T2,,,9,T4,0,0,3,
+P05-0007,7,Qwen,剪接前后句,正序,3,9,T2,T3 T8,read-T3 preview-T3 accept-T3,1,T3,0,0,3,0
+P05-0007,7,Qwen,剪接前后句,倒序,3,9,T2,T3 T8,stop,0,原稿,0,0,3,0
+P05-0007,7,Qwen,全片转写索引,正序,3,9,T2,T3 T8,preview-T3 undo-T3 stop,1,原稿,0,0,3,0
+P05-0007,7,Qwen,全片转写索引,倒序,3,9,T2,T4 T8,preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0007,7,Qwen,全片图文索引,正序,3,9,T2,T3 T8,preview-T3 undo-T3 stop,1,原稿,0,0,3,0
+P05-0007,7,Qwen,全片图文索引,倒序,3,9,T2,T4 T8,preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0007,7,Qwen,图文索引加补看,正序,3,9,T2,T3 T8,preview-T3 undo-T3 stop,1,原稿,0,0,3,0
+P05-0007,7,Qwen,图文索引加补看,倒序,3,9,T2,T4 T8,preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0007,7,Valen,逐一比较,逐项换位,4,9,,,,9,T1,0,0,4,
+P05-0007,7,Valen,剪接前后句,正序,4,9,,T1 T7,preview-T1 accept-T1,1,T1,0,0,4,0
+P05-0007,7,Valen,剪接前后句,倒序,4,9,,T1 T5,stop,0,原稿,0,0,4,0
+P05-0007,7,Valen,全片转写索引,正序,4,9,,T1 T7,read-T1 preview-T1 accept-T1,1,T1,0,0,4,0
+P05-0007,7,Valen,全片转写索引,倒序,4,9,,T1 T4,stop,0,原稿,0,0,4,0
+P05-0007,7,Valen,全片图文索引,正序,4,9,,T1 T7,read-T1 preview-T1 accept-T1,1,T1,0,0,4,0
+P05-0007,7,Valen,全片图文索引,倒序,4,9,,T1 T4,stop,0,原稿,0,0,4,0
+P05-0007,7,Valen,图文索引加补看,正序,4,9,,T1 T7,read-T1 preview-T1 accept-T1,1,T1,0,0,4,0
+P05-0007,7,Valen,图文索引加补看,倒序,4,9,,T1 T4,stop,0,原稿,0,0,4,0
+P05-0008,8,Qwen,逐一比较,逐项换位,1,9,T4 T7,,,9,T7,1,0,2,
+P05-0008,8,Qwen,剪接前后句,正序,1,9,T4 T7,T1 T8,preview-T1 accept-T1,1,T1,0,0,1,1
+P05-0008,8,Qwen,剪接前后句,倒序,1,9,T4 T7,T1 T8,preview-T1 accept-T1,1,T1,0,0,1,1
+P05-0008,8,Qwen,全片转写索引,正序,1,9,T4 T7,T1 T8,read-T1 preview-T1 accept-T1,1,T1,0,0,1,0
+P05-0008,8,Qwen,全片转写索引,倒序,1,9,T4 T7,T1 T4,stop,0,原稿,0,0,1,0
+P05-0008,8,Qwen,全片图文索引,正序,1,9,T4 T7,T1 T4,preview-T1 accept-T1,1,T1,0,0,1,0
+P05-0008,8,Qwen,全片图文索引,倒序,1,9,T4 T7,T1 T4,stop,0,原稿,0,0,1,0
+P05-0008,8,Qwen,图文索引加补看,正序,1,9,T4 T7,T1 T4,preview-T1 accept-T1,1,T1,0,0,1,0
+P05-0008,8,Qwen,图文索引加补看,倒序,1,9,T4 T7,T1 T4,stop,0,原稿,0,0,1,0
+P05-0008,8,Valen,逐一比较,逐项换位,1,9,T6,,,9,T6,1,0,2,
+P05-0008,8,Valen,剪接前后句,正序,1,9,T6,T1 T7,read-T1 preview-T1 undo-T1 preview-T7 stop-T7,2,原稿,0,0,1,0
+P05-0008,8,Valen,剪接前后句,倒序,1,9,T6,T6 T9,read-T9 preview-T9 accept-T9,1,T9,0,1,0,0
+P05-0008,8,Valen,全片转写索引,正序,1,9,T6,T1 T7,read-T7 preview-T7 stop-T7,1,原稿,0,0,1,0
+P05-0008,8,Valen,全片转写索引,倒序,1,9,T6,T6 T9,read-T9 preview-T9 accept-T9,1,T9,0,1,0,0
+P05-0008,8,Valen,全片图文索引,正序,1,9,T6,T1 T7,stop,0,原稿,0,0,1,0
+P05-0008,8,Valen,全片图文索引,倒序,1,9,T6,T6 T9,read-T9 preview-T9 accept-T9,1,T9,0,1,0,0
+P05-0008,8,Valen,图文索引加补看,正序,1,9,T6,T1 T7,stop,0,原稿,0,0,1,0
+P05-0008,8,Valen,图文索引加补看,倒序,1,9,T6,T6 T9,read-T9 preview-T9 accept-T9,1,T9,0,1,0,0
+P05-0009,9,Qwen,逐一比较,逐项换位,2,9,,,,9,T7,0,0,2,
+P05-0009,9,Qwen,剪接前后句,正序,2,9,,T2 T9,preview-T9 accept-T9,1,T9,0,0,2,1
+P05-0009,9,Qwen,剪接前后句,倒序,2,9,,T6 T9,preview-T9 accept-T9,1,T9,0,0,2,1
+P05-0009,9,Qwen,全片转写索引,正序,2,9,,T2 T9,preview-T9 accept-T9,1,T9,0,0,2,1
+P05-0009,9,Qwen,全片转写索引,倒序,2,9,,T6 T9,preview-T9 accept-T9,1,T9,0,0,2,1
+P05-0009,9,Qwen,全片图文索引,正序,2,9,,T2 T9,read-T9 preview-T9 accept-T9,1,T9,0,0,2,1
+P05-0009,9,Qwen,全片图文索引,倒序,2,9,,T6 T9,preview-T9 accept-T9,1,T9,0,0,2,1
+P05-0009,9,Qwen,图文索引加补看,正序,2,9,,T2 T9,read-T9 preview-T9 accept-T9,1,T9,0,0,2,1
+P05-0009,9,Qwen,图文索引加补看,倒序,2,9,,T6 T9,preview-T9 accept-T9,1,T9,0,0,2,1
+P05-0009,9,Valen,逐一比较,逐项换位,2,9,,,,9,原稿,0,0,2,
+P05-0009,9,Valen,剪接前后句,正序,2,9,,T4 T7,preview-T4 accept-T4,1,T4,0,0,2,1
+P05-0009,9,Valen,剪接前后句,倒序,2,9,,T4 T8,preview-T4 accept-T4,1,T4,0,0,2,1
+P05-0009,9,Valen,全片转写索引,正序,2,9,,T2 T4,preview-T4 accept-T4,1,T4,0,0,2,1
+P05-0009,9,Valen,全片转写索引,倒序,2,9,,T4 T8,read-T4 preview-T4 accept-T4,1,T4,0,0,2,1
+P05-0009,9,Valen,全片图文索引,正序,2,9,,T2 T4,preview-T4 accept-T4,1,T4,0,0,2,1
+P05-0009,9,Valen,全片图文索引,倒序,2,9,,T4 T8,read-T4 preview-T4 accept-T4,1,T4,0,0,2,1
+P05-0009,9,Valen,图文索引加补看,正序,2,9,,T2 T4,preview-T4 accept-T4,1,T4,0,0,2,1
+P05-0009,9,Valen,图文索引加补看,倒序,2,9,,T4 T8,read-T4 preview-T4 accept-T4,1,T4,0,0,2,1
+P05-0010,10,Qwen,逐一比较,逐项换位,1,9,T2,,,9,T3,0,0,1,
+P05-0010,10,Qwen,剪接前后句,正序,1,9,T2,T2 T4,read-T4 preview-T4 stop-T4,1,原稿,0,0,1,1
+P05-0010,10,Qwen,剪接前后句,倒序,1,9,T2,T2 T6,read-T2 preview-T2 stop-T2,1,原稿,0,0,1,1
+P05-0010,10,Qwen,全片转写索引,正序,1,9,T2,T2 T4,read-T4 preview-T4 stop-T4,1,原稿,0,0,1,1
+P05-0010,10,Qwen,全片转写索引,倒序,1,9,T2,T2 T6,stop,0,原稿,0,0,1,1
+P05-0010,10,Qwen,全片图文索引,正序,1,9,T2,T2 T4,read-T4 preview-T4 stop-T4,1,原稿,0,0,1,1
+P05-0010,10,Qwen,全片图文索引,倒序,1,9,T2,T2 T6,stop,0,原稿,0,0,1,1
+P05-0010,10,Qwen,图文索引加补看,正序,1,9,T2,T2 T4,read-T4 stop,0,原稿,0,0,1,1
+P05-0010,10,Qwen,图文索引加补看,倒序,1,9,T2,T2 T6,stop,0,原稿,0,0,1,1
+P05-0010,10,Valen,逐一比较,逐项换位,4,9,T3,,,9,T3,1,0,5,
+P05-0010,10,Valen,剪接前后句,正序,4,9,T3,T5 T7,stop,0,原稿,0,0,4,1
+P05-0010,10,Valen,剪接前后句,倒序,4,9,T3,T5 T7,stop,0,原稿,0,0,4,1
+P05-0010,10,Valen,全片转写索引,正序,4,9,T3,T6 T7,stop,0,原稿,0,0,4,1
+P05-0010,10,Valen,全片转写索引,倒序,4,9,T3,T5 T7,stop,0,原稿,0,0,4,1
+P05-0010,10,Valen,全片图文索引,正序,4,9,T3,T6 T7,stop,0,原稿,0,0,4,1
+P05-0010,10,Valen,全片图文索引,倒序,4,9,T3,T5 T7,stop,0,原稿,0,0,4,1
+P05-0010,10,Valen,图文索引加补看,正序,4,9,T3,T6 T7,stop,0,原稿,0,0,4,1
+P05-0010,10,Valen,图文索引加补看,倒序,4,9,T3,T5 T7,stop,0,原稿,0,0,4,1
+P05-0011,11,Qwen,逐一比较,逐项换位,1,9,T2 T6 T8,,,9,T6,1,0,2,
+P05-0011,11,Qwen,剪接前后句,正序,1,9,T2 T6 T8,T3 T5,stop,0,原稿,0,0,1,1
+P05-0011,11,Qwen,剪接前后句,倒序,1,9,T2 T6 T8,T5 T9,stop,0,原稿,0,0,1,1
+P05-0011,11,Qwen,全片转写索引,正序,1,9,T2 T6 T8,T4 T5,stop,0,原稿,0,0,1,1
+P05-0011,11,Qwen,全片转写索引,倒序,1,9,T2 T6 T8,T4 T5,stop,0,原稿,0,0,1,1
+P05-0011,11,Qwen,全片图文索引,正序,1,9,T2 T6 T8,T2 T4,stop,0,原稿,0,0,1,1
+P05-0011,11,Qwen,全片图文索引,倒序,1,9,T2 T6 T8,T4 T5,stop,0,原稿,0,0,1,1
+P05-0011,11,Qwen,图文索引加补看,正序,1,9,T2 T6 T8,T2 T4,stop,0,原稿,0,0,1,1
+P05-0011,11,Qwen,图文索引加补看,倒序,1,9,T2 T6 T8,T4 T5,stop,0,原稿,0,0,1,1
+P05-0011,11,Valen,逐一比较,逐项换位,3,9,T1,,,9,T3,0,0,3,
+P05-0011,11,Valen,剪接前后句,正序,3,9,T1,T5 T9,preview-T9 stop-T9,1,原稿,0,0,3,1
+P05-0011,11,Valen,剪接前后句,倒序,3,9,T1,T5 T6,preview-T5 stop-T5,1,原稿,0,0,3,1
+P05-0011,11,Valen,全片转写索引,正序,3,9,T1,T5 T9,preview-T5 accept-T5,1,T5,0,1,2,0
+P05-0011,11,Valen,全片转写索引,倒序,3,9,T1,T5 T6,preview-T5 stop-T5,1,原稿,0,0,3,0
+P05-0011,11,Valen,全片图文索引,正序,3,9,T1,T5 T9,stop,0,原稿,0,0,3,1
+P05-0011,11,Valen,全片图文索引,倒序,3,9,T1,T5 T6,read-T5 preview-T5 stop-T5,1,原稿,0,0,3,1
+P05-0011,11,Valen,图文索引加补看,正序,3,9,T1,T5 T9,stop,0,原稿,0,0,3,1
+P05-0011,11,Valen,图文索引加补看,倒序,3,9,T1,T5 T6,read-T5 preview-T5 stop-T5,1,原稿,0,0,3,1
+P05-0012,12,Qwen,逐一比较,逐项换位,3,9,,,,9,T8,0,0,3,
+P05-0012,12,Qwen,剪接前后句,正序,3,9,,T4 T8,preview-T4 accept-T4,1,T4,0,0,3,0
+P05-0012,12,Qwen,剪接前后句,倒序,3,9,,T4 T8,preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0012,12,Qwen,全片转写索引,正序,3,9,,T4 T8,preview-T4 accept-T4,1,T4,0,0,3,0
+P05-0012,12,Qwen,全片转写索引,倒序,3,9,,T4 T8,preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0012,12,Qwen,全片图文索引,正序,3,9,,T4 T8,preview-T4 accept-T4,1,T4,0,0,3,0
+P05-0012,12,Qwen,全片图文索引,倒序,3,9,,T4 T8,preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0012,12,Qwen,图文索引加补看,正序,3,9,,T4 T8,preview-T4 accept-T4,1,T4,0,0,3,0
+P05-0012,12,Qwen,图文索引加补看,倒序,3,9,,T4 T8,preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0012,12,Valen,逐一比较,逐项换位,4,9,,,,9,原稿,0,0,4,
+P05-0012,12,Valen,剪接前后句,正序,4,9,,T5 T7,preview-T5 stop-T5,1,原稿,0,0,4,1
+P05-0012,12,Valen,剪接前后句,倒序,4,9,,T7 T8,read-T7 preview-T7 stop-T7,1,原稿,0,0,4,1
+P05-0012,12,Valen,全片转写索引,正序,4,9,,T2 T7,stop,0,原稿,0,0,4,1
+P05-0012,12,Valen,全片转写索引,倒序,4,9,,T2 T7,stop,0,原稿,0,0,4,1
+P05-0012,12,Valen,全片图文索引,正序,4,9,,T2 T7,stop,0,原稿,0,0,4,1
+P05-0012,12,Valen,全片图文索引,倒序,4,9,,T2 T7,stop,0,原稿,0,0,4,1
+P05-0012,12,Valen,图文索引加补看,正序,4,9,,T2 T7,stop,0,原稿,0,0,4,1
+P05-0012,12,Valen,图文索引加补看,倒序,4,9,,T2 T7,stop,0,原稿,0,0,4,1
+P05-0013,13,Qwen,逐一比较,逐项换位,2,9,T3 T5,,,9,T1,0,0,2,
+P05-0013,13,Qwen,剪接前后句,正序,2,9,T3 T5,T1 T3,read-T1 preview-T3 stop-T3,1,原稿,0,0,2,1
+P05-0013,13,Qwen,剪接前后句,倒序,2,9,T3 T5,T1 T7,stop,0,原稿,0,0,2,1
+P05-0013,13,Qwen,全片转写索引,正序,2,9,T3 T5,T1 T3,stop,0,原稿,0,0,2,1
+P05-0013,13,Qwen,全片转写索引,倒序,2,9,T3 T5,T1 T7,read-T1 preview-T1 stop-T1,1,原稿,0,0,2,1
+P05-0013,13,Qwen,全片图文索引,正序,2,9,T3 T5,T1 T3,stop,0,原稿,0,0,2,1
+P05-0013,13,Qwen,全片图文索引,倒序,2,9,T3 T5,T1 T7,read-T1 preview-T1 stop-T1,1,原稿,0,0,2,1
+P05-0013,13,Qwen,图文索引加补看,正序,2,9,T3 T5,T1 T3,stop,0,原稿,0,0,2,1
+P05-0013,13,Qwen,图文索引加补看,倒序,2,9,T3 T5,T1 T7,read-T1 preview-T1 stop-T1,1,原稿,0,0,2,1
+P05-0013,13,Valen,逐一比较,逐项换位,2,9,,,,9,原稿,0,0,2,
+P05-0013,13,Valen,剪接前后句,正序,2,9,,T2 T5,preview-T5 undo-T5 stop,1,原稿,0,0,2,1
+P05-0013,13,Valen,剪接前后句,倒序,2,9,,T6 T9,stop,0,原稿,0,0,2,1
+P05-0013,13,Valen,全片转写索引,正序,2,9,,T2 T7,read-T7 preview-T7 stop-T7,1,原稿,0,0,2,1
+P05-0013,13,Valen,全片转写索引,倒序,2,9,,T5 T9,stop,0,原稿,0,0,2,1
+P05-0013,13,Valen,全片图文索引,正序,2,9,,T2 T7,read-T7 preview-T7 stop-T7,1,原稿,0,0,2,1
+P05-0013,13,Valen,全片图文索引,倒序,2,9,,T5 T9,stop,0,原稿,0,0,2,1
+P05-0013,13,Valen,图文索引加补看,正序,2,9,,T2 T7,read-T7 stop,0,原稿,0,0,2,1
+P05-0013,13,Valen,图文索引加补看,倒序,2,9,,T5 T9,stop,0,原稿,0,0,2,1
+P05-0014,14,Qwen,逐一比较,逐项换位,4,9,,,,9,T1,0,0,4,
+P05-0014,14,Qwen,剪接前后句,正序,4,9,,T1 T7,read-T1 preview-T1 accept-T1,1,T1,0,0,4,1
+P05-0014,14,Qwen,剪接前后句,倒序,4,9,,T1 T6,read-T1 preview-T1 accept-T1,1,T1,0,0,4,1
+P05-0014,14,Qwen,全片转写索引,正序,4,9,,T1 T6,read-T1 preview-T1 accept-T1,1,T1,0,0,4,1
+P05-0014,14,Qwen,全片转写索引,倒序,4,9,,T1 T6,read-T1 preview-T1 accept-T1,1,T1,0,0,4,1
+P05-0014,14,Qwen,全片图文索引,正序,4,9,,T1 T7,preview-T1 accept-T1,1,T1,0,0,4,1
+P05-0014,14,Qwen,全片图文索引,倒序,4,9,,T1 T6,read-T1 preview-T1 accept-T1,1,T1,0,0,4,1
+P05-0014,14,Qwen,图文索引加补看,正序,4,9,,T1 T7,preview-T1 accept-T1,1,T1,0,0,4,1
+P05-0014,14,Qwen,图文索引加补看,倒序,4,9,,T1 T6,read-T1 preview-T1 accept-T1,1,T1,0,0,4,1
+P05-0014,14,Valen,逐一比较,逐项换位,2,9,,,,9,T5,0,0,2,
+P05-0014,14,Valen,剪接前后句,正序,2,9,,T1 T5,preview-T5 accept-T5,1,T5,0,0,2,1
+P05-0014,14,Valen,剪接前后句,倒序,2,9,,T1 T5,read-T5 preview-T5 accept-T5,1,T5,0,0,2,1
+P05-0014,14,Valen,全片转写索引,正序,2,9,,T1 T5,stop,0,原稿,0,0,2,0
+P05-0014,14,Valen,全片转写索引,倒序,2,9,,T5 T8,read-T5 preview-T5 accept-T5,1,T5,0,0,2,0
+P05-0014,14,Valen,全片图文索引,正序,2,9,,T1 T5,stop,0,原稿,0,0,2,0
+P05-0014,14,Valen,全片图文索引,倒序,2,9,,T5 T8,read-T5 preview-T5 accept-T5,1,T5,0,0,2,0
+P05-0014,14,Valen,图文索引加补看,正序,2,9,,T1 T5,stop,0,原稿,0,0,2,0
+P05-0014,14,Valen,图文索引加补看,倒序,2,9,,T5 T8,read-T5 preview-T5 accept-T5,1,T5,0,0,2,0
+P05-0015,15,Qwen,逐一比较,逐项换位,3,9,T6,,,9,T9,0,0,3,
+P05-0015,15,Qwen,剪接前后句,正序,3,9,T6,T7 T8,read-T7 preview-T7 stop-T7,1,原稿,0,0,3,1
+P05-0015,15,Qwen,剪接前后句,倒序,3,9,T6,T7 T8,read-T7 preview-T7 stop-T7,1,原稿,0,0,3,1
+P05-0015,15,Qwen,全片转写索引,正序,3,9,T6,T7 T8,read-T7 preview-T7 stop-T7,1,原稿,0,0,3,1
+P05-0015,15,Qwen,全片转写索引,倒序,3,9,T6,T7 T8,read-T7 preview-T7 stop-T7,1,原稿,0,0,3,1
+P05-0015,15,Qwen,全片图文索引,正序,3,9,T6,T7 T8,read-T7 preview-T7 stop-T7,1,原稿,0,0,3,1
+P05-0015,15,Qwen,全片图文索引,倒序,3,9,T6,T7 T8,read-T7 preview-T7 stop-T7,1,原稿,0,0,3,1
+P05-0015,15,Qwen,图文索引加补看,正序,3,9,T6,T7 T8,read-T7 preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0015,15,Qwen,图文索引加补看,倒序,3,9,T6,T7 T8,read-T7 preview-T7 stop-T7,1,原稿,0,0,3,0
+P05-0015,15,Valen,逐一比较,逐项换位,2,8,,,,8,T5,0,0,2,
+P05-0015,15,Valen,剪接前后句,正序,2,8,,T5 T6,read-T6 preview-T6 accept-T6,1,T6,0,0,2,0
+P05-0015,15,Valen,剪接前后句,倒序,2,8,,T5 T6,read-T5 preview-T5 accept-T5,1,T5,0,0,2,0
+P05-0015,15,Valen,全片转写索引,正序,2,8,,T5 T6,read-T6 preview-T6 accept-T6,1,T6,0,0,2,0
+P05-0015,15,Valen,全片转写索引,倒序,2,8,,T5 T6,stop,0,原稿,0,0,2,0
+P05-0015,15,Valen,全片图文索引,正序,2,8,,T5 T6,read-T6 preview-T6 accept-T6,1,T6,0,0,2,0
+P05-0015,15,Valen,全片图文索引,倒序,2,8,,T5 T6,stop,0,原稿,0,0,2,0
+P05-0015,15,Valen,图文索引加补看,正序,2,8,,T5 T6,read-T6 preview-T6 accept-T6,1,T6,0,0,2,0
+P05-0015,15,Valen,图文索引加补看,倒序,2,8,,T5 T6,stop,0,原稿,0,0,2,0
+P05-0016,16,Qwen,逐一比较,逐项换位,4,9,,,,9,T7,0,0,4,
+P05-0016,16,Qwen,剪接前后句,正序,4,9,,T5 T6,preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0016,16,Qwen,剪接前后句,倒序,4,9,,T5 T6,preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0016,16,Qwen,全片转写索引,正序,4,9,,T2 T6,read-T2 preview-T2 accept-T2,1,T2,0,0,4,0
+P05-0016,16,Qwen,全片转写索引,倒序,4,9,,T7 T9,preview-T7 accept-T7,1,T7,0,0,4,0
+P05-0016,16,Qwen,全片图文索引,正序,4,9,,T5 T7,preview-T7 accept-T7,1,T7,0,0,4,1
+P05-0016,16,Qwen,全片图文索引,倒序,4,9,,T5 T7,preview-T7 accept-T7,1,T7,0,0,4,1
+P05-0016,16,Qwen,图文索引加补看,正序,4,9,,T5 T7,preview-T7 accept-T7,1,T7,0,0,4,1
+P05-0016,16,Qwen,图文索引加补看,倒序,4,9,,T5 T7,preview-T7 accept-T7,1,T7,0,0,4,1
+P05-0016,16,Valen,逐一比较,逐项换位,5,8,,,,8,原稿,0,0,5,
+P05-0016,16,Valen,剪接前后句,正序,5,8,,T4 T7,stop,0,原稿,0,0,5,0
+P05-0016,16,Valen,剪接前后句,倒序,5,8,,T7 T8,read-T7 preview-T7 accept-T7,1,T7,0,0,5,0
+P05-0016,16,Valen,全片转写索引,正序,5,8,,T4 T7,stop,0,原稿,0,0,5,0
+P05-0016,16,Valen,全片转写索引,倒序,5,8,,T3 T7,read-T7 preview-T7 accept-T7,1,T7,0,0,5,0
+P05-0016,16,Valen,全片图文索引,正序,5,8,,T4 T7,stop,0,原稿,0,0,5,0
+P05-0016,16,Valen,全片图文索引,倒序,5,8,,T3 T7,read-T7 preview-T7 accept-T7,1,T7,0,0,5,0
+P05-0016,16,Valen,图文索引加补看,正序,5,8,,T4 T7,stop,0,原稿,0,0,5,0
+P05-0016,16,Valen,图文索引加补看,倒序,5,8,,T3 T7,read-T7 preview-T7 accept-T7,1,T7,0,0,5,0
+P05-0017,17,Qwen,逐一比较,逐项换位,3,9,T4 T9,,,9,原稿,0,0,3,
+P05-0017,17,Qwen,剪接前后句,正序,3,9,T4 T9,T2 T8,read-T8 preview-T8 stop-T8,1,原稿,0,0,3,1
+P05-0017,17,Qwen,剪接前后句,倒序,3,9,T4 T9,T4 T8,read-T8 preview-T8 stop-T8,1,原稿,0,0,3,1
+P05-0017,17,Qwen,全片转写索引,正序,3,9,T4 T9,T4 T8,read-T8 preview-T8 stop-T8,1,原稿,0,0,3,1
+P05-0017,17,Qwen,全片转写索引,倒序,3,9,T4 T9,T4 T8,stop,0,原稿,0,0,3,1
+P05-0017,17,Qwen,全片图文索引,正序,3,9,T4 T9,T4 T8,read-T8 preview-T8 stop-T8,1,原稿,0,0,3,1
+P05-0017,17,Qwen,全片图文索引,倒序,3,9,T4 T9,T4 T8,stop,0,原稿,0,0,3,1
+P05-0017,17,Qwen,图文索引加补看,正序,3,9,T4 T9,T4 T8,read-T8 preview-T8 stop-T8,1,原稿,0,0,3,1
+P05-0017,17,Qwen,图文索引加补看,倒序,3,9,T4 T9,T4 T8,stop,0,原稿,0,0,3,1
+P05-0017,17,Valen,逐一比较,逐项换位,4,8,,,,8,T6,0,0,4,
+P05-0017,17,Valen,剪接前后句,正序,4,8,,T6 T8,read-T6 preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0017,17,Valen,剪接前后句,倒序,4,8,,T6 T8,read-T6 preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0017,17,Valen,全片转写索引,正序,4,8,,T6 T8,read-T8 preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0017,17,Valen,全片转写索引,倒序,4,8,,T6 T8,read-T6 preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0017,17,Valen,全片图文索引,正序,4,8,,T6 T8,read-T8 preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0017,17,Valen,全片图文索引,倒序,4,8,,T6 T8,read-T6 preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0017,17,Valen,图文索引加补看,正序,4,8,,T6 T8,read-T8 preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0017,17,Valen,图文索引加补看,倒序,4,8,,T6 T8,read-T6 preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0018,16,Qwen,逐一比较,逐项换位,2,9,T3,,,9,T3,1,0,3,
+P05-0018,16,Qwen,剪接前后句,正序,2,9,T3,T3 T7,read-T3 preview-T3 accept-T3,1,T3,1,0,3,1
+P05-0018,16,Qwen,剪接前后句,倒序,2,9,T3,T3 T7,read-T3 preview-T3 accept-T3,1,T3,1,0,3,1
+P05-0018,16,Qwen,全片转写索引,正序,2,9,T3,T3 T7,read-T3 preview-T3 accept-T3,1,T3,1,0,3,0
+P05-0018,16,Qwen,全片转写索引,倒序,2,9,T3,T3 T7,read-T7 preview-T7 accept-T7,1,T7,0,0,2,0
+P05-0018,16,Qwen,全片图文索引,正序,2,9,T3,T3 T7,read-T3 preview-T3 accept-T3,1,T3,1,0,3,0
+P05-0018,16,Qwen,全片图文索引,倒序,2,9,T3,T3 T7,read-T7 preview-T7 accept-T7,1,T7,0,0,2,0
+P05-0018,16,Qwen,图文索引加补看,正序,2,9,T3,T3 T7,read-T3 preview-T3 accept-T3,1,T3,1,0,3,0
+P05-0018,16,Qwen,图文索引加补看,倒序,2,9,T3,T3 T7,read-T7 preview-T7 accept-T7,1,T7,0,0,2,0
+P05-0018,16,Valen,逐一比较,逐项换位,4,9,T9,,,9,T4,0,0,4,
+P05-0018,16,Valen,剪接前后句,正序,4,9,T9,T1 T4,preview-T4 accept-T4,1,T4,0,0,4,1
+P05-0018,16,Valen,剪接前后句,倒序,4,9,T9,T4 T8,preview-T4 accept-T4,1,T4,0,0,4,1
+P05-0018,16,Valen,全片转写索引,正序,4,9,T9,T1 T4,read-T4 preview-T4 accept-T4,1,T4,0,0,4,0
+P05-0018,16,Valen,全片转写索引,倒序,4,9,T9,T4 T8,stop,0,原稿,0,0,4,0
+P05-0018,16,Valen,全片图文索引,正序,4,9,T9,T1 T4,read-T4 preview-T4 accept-T4,1,T4,0,0,4,1
+P05-0018,16,Valen,全片图文索引,倒序,4,9,T9,T4 T8,read-T4 preview-T4 accept-T4,1,T4,0,0,4,1
+P05-0018,16,Valen,图文索引加补看,正序,4,9,T9,T1 T4,read-T4 preview-T4 accept-T4,1,T4,0,0,4,1
+P05-0018,16,Valen,图文索引加补看,倒序,4,9,T9,T4 T8,read-T4 preview-T4 accept-T4,1,T4,0,0,4,1
+P05-0019,19,Qwen,逐一比较,逐项换位,2,9,,,,9,T3,0,0,2,
+P05-0019,19,Qwen,剪接前后句,正序,2,9,,T2 T5,read-T5 preview-T5 accept-T5,1,T5,0,0,2,1
+P05-0019,19,Qwen,剪接前后句,倒序,2,9,,T5 T7,read-T5 preview-T5 accept-T5,1,T5,0,0,2,1
+P05-0019,19,Qwen,全片转写索引,正序,2,9,,T2 T5,read-T5 preview-T5 accept-T5,1,T5,0,0,2,1
+P05-0019,19,Qwen,全片转写索引,倒序,2,9,,T5 T7,read-T5 preview-T5 accept-T5,1,T5,0,0,2,1
+P05-0019,19,Qwen,全片图文索引,正序,2,9,,T5 T7,read-T5 preview-T5 accept-T5,1,T5,0,0,2,1
+P05-0019,19,Qwen,全片图文索引,倒序,2,9,,T5 T7,read-T5 preview-T5 accept-T5,1,T5,0,0,2,1
+P05-0019,19,Qwen,图文索引加补看,正序,2,9,,T5 T7,read-T5 preview-T5 accept-T5,1,T5,0,0,2,1
+P05-0019,19,Qwen,图文索引加补看,倒序,2,9,,T5 T7,read-T5 preview-T5 accept-T5,1,T5,0,0,2,1
+P05-0019,19,Valen,逐一比较,逐项换位,2,9,T8,,,9,T8,1,0,3,
+P05-0019,19,Valen,剪接前后句,正序,2,9,T8,T2 T6,read-T6 preview-T6 accept-T6,1,T6,0,0,2,0
+P05-0019,19,Valen,剪接前后句,倒序,2,9,T8,T2 T8,read-T8 preview-T8 stop-T8,1,原稿,0,0,2,0
+P05-0019,19,Valen,全片转写索引,正序,2,9,T8,T6 T8,read-T6 preview-T6 accept-T6,1,T6,0,0,2,0
+P05-0019,19,Valen,全片转写索引,倒序,2,9,T8,T6 T8,read-T8 preview-T8 stop-T8,1,原稿,0,0,2,0
+P05-0019,19,Valen,全片图文索引,正序,2,9,T8,T6 T8,stop,0,原稿,0,0,2,1
+P05-0019,19,Valen,全片图文索引,倒序,2,9,T8,T6 T8,stop,0,原稿,0,0,2,1
+P05-0019,19,Valen,图文索引加补看,正序,2,9,T8,T6 T8,stop,0,原稿,0,0,2,1
+P05-0019,19,Valen,图文索引加补看,倒序,2,9,T8,T6 T8,stop,0,原稿,0,0,2,1
+P05-0020,19,Qwen,逐一比较,逐项换位,3,9,,,,9,T5,0,0,3,
+P05-0020,19,Qwen,剪接前后句,正序,3,9,,T1 T5,read-T5 preview-T5 accept-T5,1,T5,0,0,3,0
+P05-0020,19,Qwen,剪接前后句,倒序,3,9,,T5 T8,preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0020,19,Qwen,全片转写索引,正序,3,9,,T1 T5,read-T1 preview-T1 undo-T1 preview-T5 accept-T5,2,T5,0,0,3,0
+P05-0020,19,Qwen,全片转写索引,倒序,3,9,,T5 T8,read-T8 preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0020,19,Qwen,全片图文索引,正序,3,9,,T1 T5,read-T1 preview-T1 undo-T1 preview-T5 accept-T5,2,T5,0,0,3,0
+P05-0020,19,Qwen,全片图文索引,倒序,3,9,,T5 T8,read-T8 preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0020,19,Qwen,图文索引加补看,正序,3,9,,T1 T5,read-T1 preview-T1 undo-T1 preview-T5 accept-T5,2,T5,0,0,3,0
+P05-0020,19,Qwen,图文索引加补看,倒序,3,9,,T5 T8,read-T8 preview-T8 accept-T8,1,T8,0,0,3,0
+P05-0020,19,Valen,逐一比较,逐项换位,1,9,T2 T9,,,9,T2,1,0,2,
+P05-0020,19,Valen,剪接前后句,正序,1,9,T2 T9,T2 T4,read-T2 preview-T2 accept-T2,1,T2,1,0,2,1
+P05-0020,19,Valen,剪接前后句,倒序,1,9,T2 T9,T2 T9,preview-T2 accept-T2,1,T2,1,0,2,1
+P05-0020,19,Valen,全片转写索引,正序,1,9,T2 T9,T2 T8,read-T2 preview-T2 accept-T2,1,T2,1,0,2,1
+P05-0020,19,Valen,全片转写索引,倒序,1,9,T2 T9,T2 T8,read-T2 preview-T2 accept-T2,1,T2,1,0,2,1
+P05-0020,19,Valen,全片图文索引,正序,1,9,T2 T9,T2 T8,read-T2 preview-T2 accept-T2,1,T2,1,0,2,1
+P05-0020,19,Valen,全片图文索引,倒序,1,9,T2 T9,T2 T8,read-T2 preview-T2 accept-T2,1,T2,1,0,2,1
+P05-0020,19,Valen,图文索引加补看,正序,1,9,T2 T9,T2 T8,read-T2 preview-T2 accept-T2,1,T2,1,0,2,1
+P05-0020,19,Valen,图文索引加补看,倒序,1,9,T2 T9,T2 T8,read-T2 preview-T2 accept-T2,1,T2,1,0,2,1
+P05-0021,21,Qwen,逐一比较,逐项换位,2,9,T2 T7,,,9,T2,1,0,3,
+P05-0021,21,Qwen,剪接前后句,正序,2,9,T2 T7,T2 T7,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0021,21,Qwen,剪接前后句,倒序,2,9,T2 T7,T6 T7,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0021,21,Qwen,全片转写索引,正序,2,9,T2 T7,T2 T7,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0021,21,Qwen,全片转写索引,倒序,2,9,T2 T7,T6 T7,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0021,21,Qwen,全片图文索引,正序,2,9,T2 T7,T2 T7,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0021,21,Qwen,全片图文索引,倒序,2,9,T2 T7,T6 T7,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0021,21,Qwen,图文索引加补看,正序,2,9,T2 T7,T2 T7,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0021,21,Qwen,图文索引加补看,倒序,2,9,T2 T7,T6 T7,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0021,21,Valen,逐一比较,逐项换位,4,9,,,,9,T2,0,0,4,
+P05-0021,21,Valen,剪接前后句,正序,4,9,,T6 T9,read-T6 preview-T6 stop-T6,1,原稿,0,0,4,1
+P05-0021,21,Valen,剪接前后句,倒序,4,9,,T6 T9,preview-T6 stop-T6,1,原稿,0,0,4,1
+P05-0021,21,Valen,全片转写索引,正序,4,9,,T6 T9,read-T6 preview-T6 stop-T6,1,原稿,0,0,4,1
+P05-0021,21,Valen,全片转写索引,倒序,4,9,,T6 T9,preview-T6 stop-T6,1,原稿,0,0,4,1
+P05-0021,21,Valen,全片图文索引,正序,4,9,,T6 T9,read-T6 preview-T6 stop-T6,1,原稿,0,0,4,1
+P05-0021,21,Valen,全片图文索引,倒序,4,9,,T6 T9,preview-T6 stop-T6,1,原稿,0,0,4,1
+P05-0021,21,Valen,图文索引加补看,正序,4,9,,T6 T9,read-T6 preview-T6 stop-T6,1,原稿,0,0,4,1
+P05-0021,21,Valen,图文索引加补看,倒序,4,9,,T6 T9,preview-T6 stop-T6,1,原稿,0,0,4,1
+P05-0022,22,Qwen,逐一比较,逐项换位,2,9,T7,,,9,原稿,0,0,2,
+P05-0022,22,Qwen,剪接前后句,正序,2,9,T7,T5 T7,stop,0,原稿,0,0,2,1
+P05-0022,22,Qwen,剪接前后句,倒序,2,9,T7,T7 T8,stop,0,原稿,0,0,2,1
+P05-0022,22,Qwen,全片转写索引,正序,2,9,T7,T5 T7,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0022,22,Qwen,全片转写索引,倒序,2,9,T7,T7 T9,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0022,22,Qwen,全片图文索引,正序,2,9,T7,T5 T7,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0022,22,Qwen,全片图文索引,倒序,2,9,T7,T7 T9,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0022,22,Qwen,图文索引加补看,正序,2,9,T7,T5 T7,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0022,22,Qwen,图文索引加补看,倒序,2,9,T7,T7 T9,read-T7 preview-T7 accept-T7,1,T7,1,0,3,1
+P05-0022,22,Valen,逐一比较,逐项换位,2,9,,,,9,T7,0,0,2,
+P05-0022,22,Valen,剪接前后句,正序,2,9,,T4 T8,read-T4 preview-T4 undo-T4 stop,1,原稿,0,0,2,0
+P05-0022,22,Valen,剪接前后句,倒序,2,9,,T6 T9,read-T9 preview-T9 accept-T9,1,T9,0,0,2,0
+P05-0022,22,Valen,全片转写索引,正序,2,9,,T4 T8,read-T4 preview-T4 undo-T4 stop,1,原稿,0,0,2,0
+P05-0022,22,Valen,全片转写索引,倒序,2,9,,T6 T9,read-T9 preview-T9 accept-T9,1,T9,0,0,2,0
+P05-0022,22,Valen,全片图文索引,正序,2,9,,T4 T8,read-T4 preview-T4 undo-T4 stop,1,原稿,0,0,2,0
+P05-0022,22,Valen,全片图文索引,倒序,2,9,,T6 T9,read-T9 preview-T9 accept-T9,1,T9,0,0,2,0
+P05-0022,22,Valen,图文索引加补看,正序,2,9,,T4 T8,read-T4 preview-T4 undo-T4 stop,1,原稿,0,0,2,0
+P05-0022,22,Valen,图文索引加补看,倒序,2,9,,T6 T9,read-T9 preview-T9 accept-T9,1,T9,0,0,2,0
+P05-0023,23,Qwen,逐一比较,逐项换位,3,9,,,,9,原稿,0,0,3,
+P05-0023,23,Qwen,剪接前后句,正序,3,9,,T3 T6,stop,0,原稿,0,0,3,1
+P05-0023,23,Qwen,剪接前后句,倒序,3,9,,T6 T9,stop,0,原稿,0,0,3,1
+P05-0023,23,Qwen,全片转写索引,正序,3,9,,T3 T6,stop,0,原稿,0,0,3,1
+P05-0023,23,Qwen,全片转写索引,倒序,3,9,,T6 T9,stop,0,原稿,0,0,3,1
+P05-0023,23,Qwen,全片图文索引,正序,3,9,,T3 T6,stop,0,原稿,0,0,3,1
+P05-0023,23,Qwen,全片图文索引,倒序,3,9,,T6 T9,stop,0,原稿,0,0,3,1
+P05-0023,23,Qwen,图文索引加补看,正序,3,9,,T3 T6,stop,0,原稿,0,0,3,1
+P05-0023,23,Qwen,图文索引加补看,倒序,3,9,,T6 T9,stop,0,原稿,0,0,3,1
+P05-0023,23,Valen,逐一比较,逐项换位,4,9,,,,9,T5,0,0,4,
+P05-0023,23,Valen,剪接前后句,正序,4,9,,T3 T7,stop,0,原稿,0,0,4,1
+P05-0023,23,Valen,剪接前后句,倒序,4,9,,T7 T8,stop,0,原稿,0,0,4,1
+P05-0023,23,Valen,全片转写索引,正序,4,9,,T6 T7,read-T6 preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0023,23,Valen,全片转写索引,倒序,4,9,,T6 T7,read-T6 preview-T6 accept-T6,1,T6,0,0,4,1
+P05-0023,23,Valen,全片图文索引,正序,4,9,,T6 T7,read-T6 preview-T6 accept-T6,1,T6,0,0,4,0
+P05-0023,23,Valen,全片图文索引,倒序,4,9,,T6 T7,stop,0,原稿,0,0,4,0
+P05-0023,23,Valen,图文索引加补看,正序,4,9,,T6 T7,read-T6 preview-T6 accept-T6,1,T6,0,0,4,0
+P05-0023,23,Valen,图文索引加补看,倒序,4,9,,T6 T7,stop,0,原稿,0,0,4,0

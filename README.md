@@ -2,6 +2,8 @@
 
 HighlightJEV 研究如何让决策模型根据用户要求，从长视频里找到高光并剪出完整片段。
 
+[12 月 29 日组会汇报](docs/highlightjev_weekly_progress_2026-12-22_to_2026-12-29.md) · [五页 PDF](docs/highlightjev_weekly_progress_2026-12-22_to_2026-12-29.pdf) · [访谈剪辑决策回放](docs/HighlightJEV_剪辑决策回放_2026-12-29.html)
+
 以一次罚球为例，检测模型找到了出手时刻，但片段在观众看清结果前就结束了。JEV 先判断结果是否可见，再比较相同时长的不同剪法。程序检查时长和片段重叠，按剪辑清单渲染成片。
 
 [整体设计（下载 HTML 后打开）](docs/HighlightJEV_design_2026-12-20.html) · [直接剪辑技术报告](docs/highlightjev_direct_editing_2026-12-26.md) · [早期技术说明](docs/highlightjev_frontiercut_editing_2026-12-19.md) · [实验与复现](experiments/jev_frontiercut/README.md) · [组会材料](docs/meetings/README.md)

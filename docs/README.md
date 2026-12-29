@@ -2,6 +2,8 @@
 
 [项目首页](../README.md) · [组会汇报与数据备查](meetings/README.md) · [剪辑实验与复现](../experiments/jev_frontiercut/README.md) · [历史归档](archive/README.md)
 
+[12 月 29 日 · JEV 自主试剪的效果与开销](highlightjev_weekly_progress_2026-12-22_to_2026-12-29.md) · [PDF](highlightjev_weekly_progress_2026-12-22_to_2026-12-29.pdf) · [可编辑 Word](highlightjev_weekly_progress_2026-12-22_to_2026-12-29.docx) · [逐稿核算](meetings/2026-12-29/README.md)
+
 ## 当前实验范围
 
 下载 HTML 后在浏览器打开，点「成片展示」可逐段查看两版剪单。授权用户可在页面内载入放映室 HTML、原版 ZIP 或单个 MP4，文件只在本机读取。

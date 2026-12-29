@@ -2,6 +2,12 @@
 
 [文档索引](../README.md) · [演示文稿目录](../presentations/) · [历史归档](../archive/README.md)
 
+## 2026 年 12 月 29 日 · JEV 能自己决定下一刀，剪得更好了吗？
+
+[组会汇报](../highlightjev_weekly_progress_2026-12-22_to_2026-12-29.md) · [五页 PDF](../highlightjev_weekly_progress_2026-12-22_to_2026-12-29.pdf) · [可编辑 Word](../highlightjev_weekly_progress_2026-12-22_to_2026-12-29.docx) · [逐步回放（下载 HTML 后打开）](../HighlightJEV_剪辑决策回放_2026-12-29.html) · [实验备查](2026-12-29/README.md)
+
+用 56 场比赛检查换片得失，再跟随三份访谈初稿看查证、试剪和撤回。表中分列模型工作量与实际保留的内容。
+
 ## 12 月 22 日会后跟进
 
 [会后进展与剪辑案例](2026-12-27_editing_progress.md) · [技术报告](../highlightjev_direct_editing_2026-12-26.md)
